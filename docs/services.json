@@ -317,7 +317,7 @@
   "theme": "space",
   "detail": [
    {
-    "h": "산사 사이트 제작기간은 얼마인가요",
+    "h": "만드는 데 얼마나 걸렸나요",
     "p": "코덱스에 절을 만들어 달라고 한 뒤 첫 버전을 올리기까지 30분이 걸렸어요. 그때 버튼은 '절하기' 하나뿐이었어요. 사람이 몰린 뒤 서버와 자리를 늘리고 화면을 다듬는 데 거의 하루가 더 들었다고 해요."
    },
    {
@@ -4877,8 +4877,8 @@
    "level": "full",
    "url": "https://www.geo.tv/latest/655482-gods-view-the-rise-of-ai-war-dashboards"
   },
-  "buildTime": "하루에서 주말 한 번 (매체마다 다름)",
-  "buildTimeEn": "A day to a weekend, depending on the report",
+  "buildTime": "주말 한 번",
+  "buildTimeEn": "One weekend",
   "launched": "2026-01",
   "figures": [
    {
@@ -9343,7 +9343,7 @@
    "level": "full",
    "url": "https://www.sportico.com/business/tech/2026/nfl-game-20-0-vibe-code-lottery-1234942924/"
   },
-  "buildTime": "거의 앉은자리에서",
+  "buildTime": "한자리에서 거의 완성",
   "buildTimeEn": "Essentially one sitting",
   "launched": "2026-06",
   "figures": [

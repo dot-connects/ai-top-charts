@@ -45,6 +45,11 @@ class Rules(unittest.TestCase):
         s = service(fig("downloads", 100_000), fig("daily_peak", 8_000))
         self.assertEqual(core.headline(s)["metric"], "downloads")
 
+    def test_people_ignores_plays_and_second_hand_counts(self):
+        s = service(fig("plays", 9_000_000), fig("cumulative_users", 500_000, trust="retold"), fig("daily_peak", 8_000))
+        self.assertEqual(core.people(s), 8_000)
+        self.assertEqual(core.people(service(fig("downloads", 9))), 0)
+
     def test_views_and_money_never_set_the_tier(self):
         self.assertIsNone(core.tier(service(fig("pageviews", 5_000_000), fig("revenue_krw", 9e9))))
 

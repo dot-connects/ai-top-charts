@@ -72,6 +72,21 @@ def headline(service: dict) -> dict | None:
     return max(lowest.values(), key=lambda f: (floor_of(f["value"]), f["metric"] in PEOPLE, f["value"], -TRUST_ORDER[f["trust"]]), default=None)
 
 
+def people(service: dict) -> int:
+    """Smallest proven count of people (never plays, installs or second-hand figures); 0 when unknown."""
+    counted = [f for f in service["figures"] if f["metric"] in PEOPLE and f["trust"] != "retold"]
+    top = headline({"figures": counted})
+    return int(top["value"]) if top else 0
+
+
+TOOL_FAMILY = {"Claude Code": "Claude", "Claude Opus": "Claude", "Gemini 2.5 Pro": "Gemini", "Gemini CLI": "Gemini",
+               "Google AI Studio": "Gemini", "Claude 3.7 Sonnet": "Claude", "GPT-4": "ChatGPT", "GPT": "ChatGPT", "ChatGPT Images": "ChatGPT"}
+
+
+def tools(service: dict) -> list[str]:
+    return list(dict.fromkeys(TOOL_FAMILY.get(name, name) for name in service.get("aiTools") or []))
+
+
 def tier(service: dict) -> int | None:
     top = headline(service)
     return floor_of(top["value"]) if top else None
@@ -113,6 +128,8 @@ def problems(services: list[dict], today: date) -> list[str]:
                 bad.append(f"{who}: {key} is empty")
         if s.get("category") not in CATEGORIES:
             bad.append(f"{who}: unknown category {s.get('category')}")
+        if s.get("closed") is not None and not ASOF.match(str(s["closed"])):
+            bad.append(f"{who}: closed must be YYYY-MM or YYYY-MM-DD")
         if s.get("launched") is not None and not ASOF.match(str(s["launched"])):
             bad.append(f"{who}: launched must be YYYY-MM or YYYY-MM-DD")
         if s.get("url") is not None and not is_url(s["url"]):
@@ -130,7 +147,7 @@ def problems(services: list[dict], today: date) -> list[str]:
             bad.append(f"{who}: unknown theme {s['theme']}")
         if s.get("makerType") is not None and (s["makerType"] not in MAKERS or not s.get("makerNote")):
             bad.append(f"{who}: makerType needs a known value and a makerNote")
-        for store, host in (("ios", "apps.apple.com"), ("play", "play.google.com")):
+        for store, host in (("ios", "apps.apple.com"), ("play", "play.google.com"), ("steam", "store.steampowered.com")):
             link = (s.get("stores") or {}).get(store)
             if link is not None and not (is_url(link) and urlparse(link).scheme == "https" and urlparse(link).netloc == host):
                 bad.append(f"{who}: {store} link is not on {host}")

@@ -84,30 +84,11 @@ footer p { max-width: 44rem; margin-bottom: .5rem; }
 footer a { color: var(--form); }
 [hidden] { display: none !important; }
 
-@media (min-width: 60rem) {
-  .brand { font-size: 3rem; }
-  .top nav a { padding-inline: .8rem; font-size: 1rem; }
-  .filters { display: flex; justify-content: space-between; border-bottom: 1px solid var(--rule); }
-  .filters .tabs { border-bottom: 0; }
-  .filters .tabs + .tabs { border-left: 1px solid var(--rule); }
-  .filters .tabs + .tabs button:last-child { border-right: 0; }
-  .head { padding: 2.2rem 1.6rem 1.8rem; }
-  .group, .row, .record .big { padding-inline: 1.6rem; }
-  .body { padding: 1.8rem 1.6rem 2.2rem; }
-  .row { grid-template-columns: 15rem minmax(0, 1fr) 11.5rem 9rem; align-items: center; column-gap: 1.2rem; }
-  .row .what { grid-column: 2; font-size: .95rem; }
-  .row .fig { grid-column: 3; grid-row: 1; }
-  .row { grid-template-rows: auto; }
-  .row .proof { grid-column: 4; margin: 0; flex-direction: column; align-items: flex-start; gap: .25rem; }
-  .form th { width: 9rem; padding-left: 1.6rem; }
-}
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-.hooks { list-style: none; padding: 0; margin-top: 1rem; display: flex; flex-direction: column; align-items: flex-start; gap: .1rem; }
-.hooks a { display: inline-block; padding: .45rem 0; font-weight: 500; line-height: 1.45; text-decoration-color: var(--pen); text-decoration-thickness: 2px; }
-.hooks a:hover { background: var(--mark); }
 .tabs :focus-visible { outline-offset: -5px; }
 .tabs [aria-current]:focus-visible, .tabs [aria-pressed="true"]:focus-visible { outline-color: var(--mark); }
 .tally { display: flex; flex-wrap: wrap; gap: .55rem .7rem; margin-top: 1.3rem; }
+.tally .pale { stroke: #bfd0c4; }
 .tally svg { width: 1.9rem; height: 1.95rem; fill: none; stroke: var(--pen); stroke-width: 2.6; stroke-linecap: round; }
 .tallynote { margin-top: .4rem; font-size: .84rem; color: var(--soft); }
 summary.group { cursor: pointer; list-style: none; justify-content: flex-start; padding-bottom: 1.1rem; }
@@ -118,3 +99,56 @@ details[open] > summary.group::after { content: "\2212"; }
 .search { display: block; width: 100%; min-height: 3rem; padding: .6rem 1rem; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; background: none; color: var(--ink); font: 400 1rem/1.4 var(--sans); }
 .search::placeholder { color: var(--soft); opacity: 1; }
 .search:focus-visible { outline-offset: -3px; }
+:lang(en) { --figure: "Gaegu", "IBM Plex Sans KR", sans-serif; }
+:lang(en) .num, :lang(en) .log b, :lang(en) .club b { font-weight: 700; }
+.finding { padding: 1.3rem 1rem 1.2rem; border-bottom: 1px solid var(--rule); }
+.say { font-weight: 700; font-size: clamp(1.2rem, 4.9vw, 1.7rem); line-height: 1.42; letter-spacing: -.02em; max-width: 34rem; text-wrap: balance; }
+.club { list-style: none; padding: 0; margin-top: .9rem; border-top: 1px solid var(--form); }
+.club li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 .8rem; align-items: baseline; padding: .45rem 0; border-bottom: 1px solid var(--rule); }
+.club a { font-weight: 500; text-decoration-color: var(--rule); }
+.club b { font: 400 1.5rem/1.2 var(--figure); color: var(--pen); text-align: right; }
+.club span { font-size: .86rem; color: var(--soft); }
+.club + .tallynote { margin-top: .8rem; }
+.doors { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; }
+.doors li { border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.doors li:nth-child(2n) { border-right: 0; }
+.doors li:nth-last-child(-n+2) { border-bottom: 0; }
+.doors a { display: block; height: 100%; padding: .9rem 1rem 1rem; text-decoration: none; line-height: 1.45; }
+.doors a:hover { background: var(--mark); }
+.doors b { display: block; color: var(--form); text-decoration: underline; text-decoration-thickness: 1px; }
+.doors span { font-size: .86rem; color: var(--soft); }
+.split { padding: .8rem 1rem; background: #f1f7f1; border-bottom: 1px solid var(--rule); font-size: .88rem; color: var(--form); }
+.chart { padding: 1rem 1rem 1.2rem; border-bottom: 1px solid var(--rule); }
+.chart ul { list-style: none; padding: 0; }
+.chart li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .1rem .8rem; padding: .55rem 0; }
+.chart li a { font-weight: 700; text-decoration-color: var(--rule); }
+.chart .ratio { font-size: .88rem; color: var(--soft); }
+.chart .tally { grid-column: 1 / -1; margin: .1rem 0 0; gap: .35rem .5rem; }
+.chart .tally svg { width: 1.35rem; height: 1.4rem; stroke-width: 3; }
+summary.group { border-bottom: 1px solid var(--rule); padding-top: 1.1rem; }
+.group { scroll-margin-top: 1rem; }
+@media (min-width: 60rem) {
+  .brand { font-size: 3rem; }
+  .top nav a { padding-inline: .8rem; font-size: 1rem; }
+  .filters { display: flex; justify-content: space-between; border-bottom: 1px solid var(--rule); }
+  .filters .tabs { border-bottom: 0; }
+  .filters .tabs + .tabs { border-left: 1px solid var(--rule); }
+  .filters .tabs + .tabs button:last-child { border-right: 0; }
+  .head { padding: 2.2rem 1.6rem 1.8rem; }
+  .group, .row, .record .big, .aside, .finding, .chart, .split { padding-inline: 1.6rem; }
+  .body { padding: 1.8rem 1.6rem 2.2rem; }
+  .row { grid-template-columns: minmax(0, 1fr) 12rem 15rem; grid-template-rows: auto auto; align-items: center; column-gap: 1.8rem; }
+  .row .fig { grid-column: 2; }
+  .row .proof { grid-column: 3; grid-row: 1 / span 2; margin: 0; }
+  .doors { grid-template-columns: repeat(4, 1fr); }
+  .doors li { border-bottom: 0; }
+  .doors a { padding-inline: 1.6rem 1rem; }
+  .doors li:nth-child(2) { border-right: 1px solid var(--rule); }
+  .club li { grid-template-columns: 1fr 9rem 16rem; }
+  .chart li { grid-template-columns: 15rem 7rem 1fr; align-items: center; }
+  .chart .tally { grid-column: 3; margin: 0; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 1px solid var(--rule); }
+  .record .pair .big { border-bottom: 0; border-right: 1px solid var(--rule); }
+  .pair .form tr:last-child > * { border-bottom: 0; }
+  .form th { width: 7.5rem; }
+}

@@ -15,8 +15,9 @@ function apply() {
     const count = group.querySelector("[data-count]");
     if (count) count.textContent = count.textContent.replace(/\d+/, shown);
   });
-  const folded = document.querySelector("details[data-group]");
-  if (folded && words.length) folded.open = true;
+  const narrowed = Boolean(words.length || chosen.region || chosen.kind);
+  if (narrowed) document.querySelectorAll("details[data-group]").forEach((group) => { group.open = true; });
+  document.querySelectorAll(".split").forEach((line) => { line.hidden = narrowed; });
   document.querySelector("#none").hidden = Boolean(document.querySelector(".row:not([hidden])"));
   document.querySelectorAll("[data-filter] button").forEach((button) => {
     button.setAttribute("aria-pressed", String(chosen[button.parentElement.dataset.filter] === button.value));
@@ -53,4 +54,9 @@ document.querySelectorAll("[data-copy]").forEach((button) => {
     }
     setTimeout(() => { button.textContent = label; }, 2500);
   });
+});
+
+// Bring the current tab into view when the row of tabs is wider than the phone.
+document.querySelectorAll(".tabs [aria-current]").forEach((tab) => {
+  tab.parentElement.scrollLeft = tab.offsetLeft - tab.parentElement.offsetLeft - 16;
 });

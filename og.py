@@ -43,7 +43,7 @@ def card(lang: str, title: str, label: str, value: str, trust: str | None) -> Im
     d.line((40, 505, 1160, 505), fill="#a9c6b0", width=3)
     d.text((80, 100), title, font=fit(d, title, "IBMPlexSansKR-Bold.ttf", 62, 1040), fill=INK, anchor="lm")
     d.text((80, 205), label, font=font("IBMPlexSansKR-Medium.ttf", 34), fill=SOFT, anchor="lm")
-    d.text((76, 365), value, font=fit(d, value, "NanumPenScript-Regular.ttf" if trust is None else "SingleDay-Regular.ttf", 230, 760 if trust else 1040), fill=PEN, anchor="lm")
+    d.text((76, 365), value, font=fit(d, value, "NanumPenScript-Regular.ttf" if trust is None else "SingleDay-Regular.ttf" if lang == "ko" else "Gaegu-Bold.ttf", 230, 760 if trust else 1040), fill=PEN, anchor="lm")
     if trust:
         stamp(img, T[lang]["trust"][trust], (990, 345))
     d.text((80, 548), T[lang]["brand"], font=font("NanumPenScript-Regular.ttf", 58), fill=PEN, anchor="lm")
@@ -51,14 +51,67 @@ def card(lang: str, title: str, label: str, value: str, trust: str | None) -> Im
     return img
 
 
+JEONG = (((3, 4), (29, 4)), ((16, 4), (16, 29)), ((16, 16), (26, 16)), ((8, 15), (8, 29)), ((2, 29), (30, 29)))
+GATE = (((5, 3), (5, 29)), ((12, 4), (12, 30)), ((19, 3), (19, 29)), ((26, 4), (26, 30)), ((1, 24), (31, 9)))
+
+
+def strokes(d: ImageDraw.ImageDraw, x: float, y: float, size: float, count: int, dark: int, lang: str) -> None:
+    lines, k = (JEONG if lang == "ko" else GATE), size / 32
+    for i in range(count):
+        ox = x + (i // 5) * size * 1.3
+        a, b = lines[i % 5]
+        d.line((ox + a[0] * k, y + a[1] * k, ox + b[0] * k, y + b[1] * k), fill=PEN if i < dark else "#bfd0c4", width=max(2, int(size / 9)))
+
+
+def frame() -> tuple[Image.Image, ImageDraw.ImageDraw]:
+    img = Image.new("RGB", (1200, 630), DESK)
+    d = ImageDraw.Draw(img)
+    d.rectangle((40, 40, 1160, 590), fill=SHEET, outline=FORM, width=5)
+    return img, d
+
+
+def story(lang: str, question: str, bars: list[tuple[str, int, int, str]], path: Path) -> None:
+    """The chart from a story page: one stroke per product."""
+    img, d = frame()
+    d.text((80, 108), question, font=fit(d, question, "IBMPlexSansKR-Bold.ttf", 60, 1040), fill=INK, anchor="lm")
+    d.line((40, 170, 1160, 170), fill=FORM, width=5)
+    step = 340 / len(bars)
+    size = min(46, step * .66, 740 / (max(n for _, n, _, _ in bars) / 5 + 1) / 1.3)
+    for i, (name, n, k, _) in enumerate(bars):
+        y = 185 + step * i + step / 2
+        d.text((80, y), name, font=fit(d, name, "IBMPlexSansKR-Bold.ttf", 30, 300), fill=INK, anchor="lm")
+        strokes(d, 400, y - size / 2, size, n, k, lang)
+    d.text((80, 557), T[lang]["chartnote"], font=font("IBMPlexSansKR-Medium.ttf", 23), fill=SOFT, anchor="lm")
+    d.text((1120, 557), T[lang]["brand"], font=font("NanumPenScript-Regular.ttf", 50), fill=PEN, anchor="rm")
+    img.save(path, optimize=True)
+
+
+def club(lang: str, sentence: str, rows: list[tuple[str, str, str]], path: Path) -> None:
+    """Home image: the finding in words and the products behind it."""
+    img, d = frame()
+    big, lines = font("IBMPlexSansKR-Bold.ttf", 48), [""]
+    for word in sentence.split():
+        if d.textlength(f"{lines[-1]} {word}", font=big) > 1030:
+            lines.append("")
+        lines[-1] = f"{lines[-1]} {word}".strip()
+    for i, line in enumerate(lines):
+        d.text((80, 98 + i * 64), line, font=big, fill=INK, anchor="lm")
+    y = 98 + len(lines) * 64
+    d.line((40, y, 1160, y), fill=FORM, width=5)
+    face = "SingleDay-Regular.ttf" if lang == "ko" else "Gaegu-Bold.ttf"
+    for i, (name, value, time) in enumerate(rows):
+        cy = y + 44 + i * 66
+        d.text((80, cy), name, font=fit(d, name, "IBMPlexSansKR-Bold.ttf", 32, 400), fill=INK, anchor="lm")
+        d.text((690, cy), value, font=font(face, 52), fill=PEN, anchor="rm")
+        d.text((740, cy), time, font=fit(d, time, "IBMPlexSansKR-Medium.ttf", 27, 380), fill=SOFT, anchor="lm")
+    d.text((1120, 550), T[lang]["brand"], font=font("NanumPenScript-Regular.ttf", 58), fill=PEN, anchor="rm")
+    img.save(path, optimize=True)
+
+
 def draw_all(services: list[dict], out: Path, label, amount, month, pick) -> None:
     """The four functions come from build.py so images and pages always say the same thing."""
     out.mkdir(parents=True, exist_ok=True)
     for lang in T:
-        home = "몇 명이나 왔다 갔을까?" if lang == "ko" else "How many were here?"
-        card(lang, "AI로 만든 서비스 이용 기록" if lang == "ko" else "AI-built apps, on the record",
-             f"{len(services)}곳, 숫자마다 출처" if lang == "ko" else f"{len(services)} products, every number sourced",
-             home, None).save(out / f"home-{lang}.png", optimize=True)
         for s in services:
             top = core.headline(s)
             if top:
