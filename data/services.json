@@ -1279,6 +1279,15 @@
     "sourceName": "App Store",
     "sourceUrl": "https://apps.apple.com/kr/app/id6800343219",
     "trust": "store"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 986,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6800343219",
+    "trust": "store"
    }
   ],
   "stores": {
@@ -1453,6 +1462,15 @@
     "asOf": "2026-12-25",
     "sourceName": "Google Play",
     "sourceUrl": "https://play.google.com/store/apps/details?id=com.slbcareer.app",
+    "trust": "store"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 183,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6819516070",
     "trust": "store"
    },
    {
@@ -4445,6 +4463,15 @@
     "sourceName": "App Store",
     "sourceUrl": "https://apps.apple.com/us/app/wrestle-ai/id6751189075",
     "trust": "store"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 10000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=app.rork.wrestleai",
+    "trust": "store"
    }
   ],
   "stores": {
@@ -5124,6 +5151,15 @@
     "sourceName": "Starter Story",
     "sourceUrl": "https://www.starterstory.com/stories/i-found-a-successful-app-made-it-1-different-and-now-make-12k-month-stoppr",
     "trust": "maker"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 10000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.stoppr.sugar.app",
+    "trust": "store"
    }
   ],
   "stores": {
@@ -5232,6 +5268,15 @@
    {
     "metric": "ios_ratings",
     "value": 334,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/cn/app/%E5%B0%8F%E7%8C%AB%E8%A1%A5%E5%85%89%E7%81%AF-%E8%8A%B1%E5%8F%94%E5%AE%98%E6%96%B9%E5%87%BA%E5%93%81/id6737742513",
+    "trust": "store"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 336,
     "approx": false,
     "asOf": "2026-12-25",
     "sourceName": "App Store",
@@ -5437,6 +5482,15 @@
     "sourceName": "Entrepreneur",
     "sourceUrl": "https://www.entrepreneur.com/business-news/entrepreneurs-who-arent-coding-are-flooding-apples-app-store-crazy-money",
     "trust": "press"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 83,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/id6762463647",
+    "trust": "store"
    }
   ],
   "stores": {
@@ -5724,6 +5778,15 @@
    {
     "metric": "ios_ratings",
     "value": 804,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/gb/app/38-0-0-football-squad-draft/id6776756035",
+    "trust": "store"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 805,
     "approx": false,
     "asOf": "2026-12-25",
     "sourceName": "App Store",
@@ -6225,6 +6288,24 @@
    {
     "metric": "ios_ratings",
     "value": 5998,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/stella-manifest-anything/id6757347283",
+    "trust": "store"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 50000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.priestess.manifestation",
+    "trust": "store"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 6006,
     "approx": false,
     "asOf": "2026-12-25",
     "sourceName": "App Store",
@@ -8639,6 +8720,15 @@
     "sourceUrl": "https://apps.apple.com/kr/app/id6760472941",
     "trust": "store",
     "sourceNameEn": "App Store"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 10000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.randori.oneBaseADay",
+    "trust": "store"
    }
   ],
   "stores": {
@@ -8817,6 +8907,15 @@
     "sourceUrl": "https://apps.apple.com/kr/app/id6745242463",
     "trust": "store",
     "sourceNameEn": "App Store"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 50000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.stairs.friedegg",
+    "trust": "store"
    }
   ],
   "stores": {
@@ -9028,7 +9127,26 @@
   "buildTime": "공개까지 약 나흘",
   "buildTimeEn": "About four days to release",
   "launched": "2026-10",
-  "figures": [],
+  "figures": [
+   {
+    "metric": "play_installs_floor",
+    "value": 1000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.ieumoffice.mobile",
+    "trust": "store"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 9,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6840882729",
+    "trust": "store"
+   }
+  ],
   "stores": {
    "ios": "https://apps.apple.com/kr/app/id6840882729",
    "play": "https://play.google.com/store/apps/details?id=com.ieumoffice.mobile"
@@ -9378,6 +9496,24 @@
     "sourceUrl": "https://www.sportico.com/business/tech/2026/nfl-game-20-0-vibe-code-lottery-1234942924/",
     "trust": "press",
     "sourceNameEn": "Sportico"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 10000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.twentyzero.app",
+    "trust": "store"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 7217,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/id6778259127",
+    "trust": "store"
    }
   ],
   "stores": {
@@ -9782,6 +9918,15 @@
     "sourceUrl": "https://apps.apple.com/us/app/id6751152119",
     "trust": "store",
     "sourceNameEn": "App Store"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 1762,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/id6751152119",
+    "trust": "store"
    }
   ],
   "stores": {
@@ -10127,6 +10272,24 @@
     "sourceUrl": "https://www.starterstory.com/stories/i-built-this-app-for-my-dad-now-it-makes-18k-month",
     "trust": "maker",
     "sourceNameEn": "Starter Story"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 1000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.voicyiosapp",
+    "trust": "store"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 2,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/id6760223007",
+    "trust": "store"
    }
   ],
   "stores": {
@@ -10326,6 +10489,24 @@
     "sourceName": "Curve Clash",
     "sourceUrl": "https://curveclash.com",
     "trust": "maker"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 500,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.curveclash.game",
+    "trust": "store"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 1,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/id6752038389",
+    "trust": "store"
    }
   ],
   "stores": {
@@ -10996,7 +11177,26 @@
   "buildTime": "다시 만드는 데 2주쯤",
   "buildTimeEn": "About two weeks to rebuild",
   "launched": "2024-10",
-  "figures": [],
+  "figures": [
+   {
+    "metric": "play_installs_floor",
+    "value": 1000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.stateshift.app",
+    "trust": "store"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 125,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/id6639612800",
+    "trust": "store"
+   }
+  ],
   "stores": {
    "ios": "https://apps.apple.com/us/app/id6639612800",
    "play": "https://play.google.com/store/apps/details?id=com.stateshift.app"
@@ -11067,7 +11267,26 @@
   "buildTime": null,
   "buildTimeEn": null,
   "launched": "2023-07-26",
-  "figures": [],
+  "figures": [
+   {
+    "metric": "play_installs_floor",
+    "value": 100000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.ma.waveapp",
+    "trust": "store"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 12898,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/id6451491556",
+    "trust": "store"
+   }
+  ],
   "stores": {
    "ios": "https://apps.apple.com/us/app/id6451491556",
    "play": "https://play.google.com/store/apps/details?id=com.ma.waveapp"
