@@ -16,12 +16,18 @@ class Store(unittest.TestCase):
         self.assertEqual(refresh.store_country("https://apps.apple.com/cn/app/x/id1"), "cn")
         self.assertEqual(refresh.store_country("https://apps.apple.com/app/x/id1"), "us")
 
-    def test_same_value_moves_the_date_and_new_value_adds_a_row(self):
+    def test_install_buckets_keep_history(self):
         s = {"figures": []}
-        self.assertTrue(refresh.record(s, "ios_ratings", 5, "App Store", "u", "2026-12-25"))
-        self.assertFalse(refresh.record(s, "ios_ratings", 5, "App Store", "u", "2027-01-01"))
-        self.assertTrue(refresh.record(s, "ios_ratings", 9, "App Store", "u", "2027-01-08"))
-        self.assertEqual([(f["value"], f["asOf"]) for f in s["figures"]], [(5, "2027-01-01"), (9, "2027-01-08")])
+        self.assertTrue(refresh.record(s, "play_installs_floor", 500, "Google Play", "u", "2026-12-25"))
+        self.assertFalse(refresh.record(s, "play_installs_floor", 500, "Google Play", "u", "2027-01-01"))
+        self.assertTrue(refresh.record(s, "play_installs_floor", 1000, "Google Play", "u", "2027-01-08"))
+        self.assertEqual([(f["value"], f["asOf"]) for f in s["figures"]], [(500, "2027-01-01"), (1000, "2027-01-08")])
+
+    def test_ratings_keep_one_current_row(self):
+        s = {"figures": []}
+        refresh.record(s, "ios_ratings", 5, "App Store", "u", "2026-12-25")
+        refresh.record(s, "ios_ratings", 9, "App Store", "u", "2027-01-01")
+        self.assertEqual([(f["value"], f["asOf"]) for f in s["figures"]], [(9, "2027-01-01")])
 
     def test_only_headlines_with_a_count_are_kept(self):
         for title in ("혼자 만든 앱에 30만명 몰렸다", "AI로 만든 앱, 앱스토어 1위", "Vibe coded game hits 1.2 million players", "AI app passes 50,000 paid users"):

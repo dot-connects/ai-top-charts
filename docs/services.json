@@ -1253,31 +1253,12 @@
     "sourceNameEn": "Kyeonggi Ilbo"
    },
    {
-    "metric": "ios_ratings",
-    "value": 975,
-    "approx": false,
-    "asOf": "2026-12-25",
-    "sourceName": "App Store",
-    "sourceUrl": "https://apps.apple.com/kr/app/id6800343219",
-    "trust": "store",
-    "sourceNameEn": "App Store Korea"
-   },
-   {
     "metric": "play_installs_floor",
     "value": 10000,
     "approx": true,
     "asOf": "2026-12-25",
     "sourceName": "Google Play",
     "sourceUrl": "https://play.google.com/store/apps/details?id=com.therookie.game",
-    "trust": "store"
-   },
-   {
-    "metric": "ios_ratings",
-    "value": 986,
-    "approx": false,
-    "asOf": "2026-12-25",
-    "sourceName": "App Store",
-    "sourceUrl": "https://apps.apple.com/kr/app/id6800343219",
     "trust": "store"
    },
    {
@@ -1446,31 +1427,12 @@
     "sourceNameEn": "Kyeonggi Ilbo"
    },
    {
-    "metric": "ios_ratings",
-    "value": 182,
-    "approx": false,
-    "asOf": "2026-12-25",
-    "sourceName": "App Store",
-    "sourceUrl": "https://apps.apple.com/kr/app/id6819516070",
-    "trust": "store",
-    "sourceNameEn": "App Store Korea"
-   },
-   {
     "metric": "play_installs_floor",
     "value": 10000,
     "approx": true,
     "asOf": "2026-12-25",
     "sourceName": "Google Play",
     "sourceUrl": "https://play.google.com/store/apps/details?id=com.slbcareer.app",
-    "trust": "store"
-   },
-   {
-    "metric": "ios_ratings",
-    "value": 183,
-    "approx": false,
-    "asOf": "2026-12-25",
-    "sourceName": "App Store",
-    "sourceUrl": "https://apps.apple.com/kr/app/id6819516070",
     "trust": "store"
    },
    {
@@ -5260,24 +5222,6 @@
     "metric": "ios_ratings",
     "value": 336,
     "approx": false,
-    "asOf": "2026-12-24",
-    "sourceName": "App Store",
-    "sourceUrl": "https://apps.apple.com/cn/app/%E5%B0%8F%E7%8C%AB%E8%A1%A5%E5%85%89%E7%81%AF-%E8%8A%B1%E5%8F%94%E5%AE%98%E6%96%B9%E5%87%BA%E5%93%81/id6737742513",
-    "trust": "store"
-   },
-   {
-    "metric": "ios_ratings",
-    "value": 334,
-    "approx": false,
-    "asOf": "2026-12-25",
-    "sourceName": "App Store",
-    "sourceUrl": "https://apps.apple.com/cn/app/%E5%B0%8F%E7%8C%AB%E8%A1%A5%E5%85%89%E7%81%AF-%E8%8A%B1%E5%8F%94%E5%AE%98%E6%96%B9%E5%87%BA%E5%93%81/id6737742513",
-    "trust": "store"
-   },
-   {
-    "metric": "ios_ratings",
-    "value": 336,
-    "approx": false,
     "asOf": "2026-12-25",
     "sourceName": "App Store",
     "sourceUrl": "https://apps.apple.com/cn/app/%E5%B0%8F%E7%8C%AB%E8%A1%A5%E5%85%89%E7%81%AF-%E8%8A%B1%E5%8F%94%E5%AE%98%E6%96%B9%E5%87%BA%E5%93%81/id6737742513",
@@ -5777,15 +5721,6 @@
    },
    {
     "metric": "ios_ratings",
-    "value": 804,
-    "approx": false,
-    "asOf": "2026-12-25",
-    "sourceName": "App Store",
-    "sourceUrl": "https://apps.apple.com/gb/app/38-0-0-football-squad-draft/id6776756035",
-    "trust": "store"
-   },
-   {
-    "metric": "ios_ratings",
     "value": 805,
     "approx": false,
     "asOf": "2026-12-25",
@@ -6275,24 +6210,6 @@
     "sourceName": "Starter Story",
     "sourceUrl": "https://www.starterstory.com/stories/she-built-this-300k-month-app-in-60-days",
     "trust": "maker"
-   },
-   {
-    "metric": "ios_ratings",
-    "value": 6000,
-    "approx": false,
-    "asOf": "2026-12-24",
-    "sourceName": "App Store",
-    "sourceUrl": "https://apps.apple.com/us/app/stella-manifest-anything/id6757347283",
-    "trust": "store"
-   },
-   {
-    "metric": "ios_ratings",
-    "value": 5998,
-    "approx": false,
-    "asOf": "2026-12-25",
-    "sourceName": "App Store",
-    "sourceUrl": "https://apps.apple.com/us/app/stella-manifest-anything/id6757347283",
-    "trust": "store"
    },
    {
     "metric": "play_installs_floor",
@@ -9908,16 +9825,6 @@
     "sourceUrl": "https://www.starterstory.com/ethan",
     "trust": "maker",
     "sourceNameEn": "Starter Story"
-   },
-   {
-    "metric": "ios_ratings",
-    "value": 1759,
-    "approx": false,
-    "asOf": "2026-12-25",
-    "sourceName": "App Store",
-    "sourceUrl": "https://apps.apple.com/us/app/id6751152119",
-    "trust": "store",
-    "sourceNameEn": "App Store"
    },
    {
     "metric": "ios_ratings",

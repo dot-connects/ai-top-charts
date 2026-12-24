@@ -66,11 +66,12 @@ def installs(page: str) -> int | None:
 
 
 def record(service: dict, metric: str, value: int, source: str, url: str, day: str) -> bool:
-    """Keep one row per distinct value. Returns True when the value is new."""
+    """Record what a store shows today. Returns True when a new row was added."""
     same = [f for f in service["figures"] if f["metric"] == metric and f["trust"] == "store"]
     last = max(same, key=lambda f: f["asOf"], default=None)
-    if last and last["value"] == value:
-        last["asOf"] = day
+    if last and (last["value"] == value or metric == "ios_ratings"):
+        # Rating counts creep up every week; one current row is enough. Install buckets keep their history.
+        last.update(value=value, asOf=day)
         return False
     service["figures"].append({"metric": metric, "value": value, "approx": metric == "play_installs_floor",
                                "asOf": day, "sourceName": source, "sourceUrl": url, "trust": "store"})
