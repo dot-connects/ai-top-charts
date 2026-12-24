@@ -256,11 +256,15 @@ def record(s: dict, services: list[dict], boards: dict[str, list], p: Page) -> s
                 f'<textarea class="quote" rows="3" readonly aria-label="{t["badge"]}">{esc(badge)}</textarea><button class="button quiet" type="button" data-copy>{t["copy"]}</button>')
     near = sorted((o for o in services if o["id"] != s["id"] and o["category"] == s["category"] and core.headline(o)), key=order_key)[:5]
     more = f'<section class="sheet"><div class="group"><h2>{t["near"]}</h2></div><ol class="rows">{"".join(row(o, core.headline(o), p) for o in near)}</ol></section>' if near else ""
+    detail = (s.get("detailEn") if lang == "en" else s.get("detail")) or []
+    links = "".join(f'<li><a href="{esc(x["url"])}" rel="noopener">{esc(pick(x, "title", lang))}</a></li>' for x in s.get("links") or [])
     issue = f"{REPO}/issues/new?template=fix.yml&title={esc(s['id'])}"
     body = (f'<article class="sheet record"><div class="head"><h1>{esc(name)}</h1><p>{esc(pick(s, "oneLiner", lang))}</p></div>{big}{table}'
             f'<div class="body">{state}<div class="actions">{acts}</div><p>{esc(pick(s, "story", lang))}</p>'
             + (f'<p class="note">{esc(pick(s, "caveat", lang))}</p>' if s.get("caveat") else "")
+            + "".join(f'<h2>{esc(x["h"])}</h2><p>{esc(x["p"])}</p>' for x in detail)
             + (f'<h2>{t["log"]}</h2><ol class="log">{log}</ol>' if log else "")
+            + (f'<h2>{t["read"]}</h2><ul>{links}</ul>' if links else "")
             + f'{cite}<h2>{t["wrong"]}</h2><p>{t["wrongnote"]} <a href="{issue}">{t["fix"]}</a></p></div></article>{more}')
     if top:
         title = t["rectitle"].format(name=name, label=label(top, lang), value=amount(top, lang))

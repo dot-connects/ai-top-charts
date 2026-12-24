@@ -110,12 +110,19 @@ def problems(services: list[dict], today: date) -> list[str]:
                 bad.append(f"{who}: {key} is empty")
         if s.get("category") not in CATEGORIES:
             bad.append(f"{who}: unknown category {s.get('category')}")
+        if s.get("launched") is not None and not ASOF.match(str(s["launched"])):
+            bad.append(f"{who}: launched must be YYYY-MM or YYYY-MM-DD")
         if s.get("url") is not None and not is_url(s["url"]):
             bad.append(f"{who}: bad url")
         if s.get("buildSpan") is not None and (s["buildSpan"] not in SPANS or not s.get("buildTime")):
             bad.append(f"{who}: buildSpan needs a known value and a buildTime")
         if any(c not in CHANNELS for c in s.get("spreadVia") or []) or (s.get("spreadVia") and not s.get("spread")):
             bad.append(f"{who}: spreadVia needs known values and a spread sentence")
+        for x in s.get("links") or []:
+            if not is_url(x.get("url")) or not x.get("title"):
+                bad.append(f"{who}: further reading needs a title and a link")
+        if any(not x.get("h") or not x.get("p") for x in (s.get("detail") or []) + (s.get("detailEn") or [])):
+            bad.append(f"{who}: detail needs a heading and a paragraph")
         if s.get("theme") is not None and s["theme"] not in THEMES:
             bad.append(f"{who}: unknown theme {s['theme']}")
         if s.get("makerType") is not None and (s["makerType"] not in MAKERS or not s.get("makerNote")):
