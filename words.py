@@ -5,13 +5,13 @@ UNIT: dict[str, dict[str, tuple[str, str]]] = {
     "ko": {
         "cumulative_visitors": ("누적 방문자", "명"), "cumulative_users": ("누적 이용자", "명"), "members": ("회원", "명"),
         "daily_peak": ("하루 최고", "명"), "monthly_active": ("한 달 이용자", "명"), "downloads": ("다운로드", "회"),
-        "play_installs_floor": ("플레이스토어 설치", "회"), "copies_sold": ("판매", "장"), "plays": ("플레이", "회"), "pageviews": ("조회", "회"), "visits": ("누적 방문", "회"),
+        "play_installs_floor": ("플레이스토어 설치", "회"), "copies_sold": ("판매", "장"), "plays": ("플레이", "회"), "pageviews": ("조회", "회"), "visits": ("누적 방문", "회"), "package_downloads": ("개발 패키지 내려받기", "회"),
         "ios_ratings": ("앱스토어 평가", "개"), "revenue_krw": ("매출", ""), "revenue_usd": ("매출", ""), "hn_points": ("해커뉴스 추천", "점"),
     },
     "en": {
         "cumulative_visitors": ("total visitors", ""), "cumulative_users": ("total users", ""), "members": ("members", ""),
         "daily_peak": ("on the best day", ""), "monthly_active": ("in a month", ""), "downloads": ("downloads", ""),
-        "play_installs_floor": ("Google Play installs", ""), "copies_sold": ("copies sold", ""), "plays": ("plays", ""), "pageviews": ("page views", ""), "visits": ("visits", ""),
+        "play_installs_floor": ("Google Play installs", ""), "copies_sold": ("copies sold", ""), "plays": ("plays", ""), "pageviews": ("page views", ""), "visits": ("visits", ""), "package_downloads": ("package downloads", ""),
         "ios_ratings": ("App Store ratings", ""), "revenue_krw": ("revenue", ""), "revenue_usd": ("revenue", ""), "hn_points": ("Hacker News points", ""),
     },
 }
@@ -33,9 +33,9 @@ T: dict[str, dict] = {
         "trust": {"store": "직접 확인", "press": "언론 보도", "maker": "제작자 발표", "retold": "재인용"},
         "old": "6개월 지난 기록",
         "board": {"visits": "방문자", "users": "이용자", "peak": "하루 최고", "downloads": "다운로드", "sales": "판매", "plays": "플레이", "revenue": "매출(원)", "revenue-usd": "매출(달러)"},
-        "boardh1": {"visits": "누적 방문자 순위", "users": "누적 이용자 순위", "peak": "하루 최고 이용자 순위", "downloads": "다운로드 순위", "sales": "판매량 순위", "plays": "플레이 횟수 순위", "revenue": "공개된 매출 순위", "revenue-usd": "공개된 매출 순위 (달러)"},
+        "boardh1": {"visits": "방문자 순위", "users": "누적 이용자 순위", "peak": "하루 최고 이용자 순위", "downloads": "다운로드 순위", "sales": "판매량 순위", "plays": "플레이 횟수 순위", "revenue": "공개된 매출 순위", "revenue-usd": "공개된 매출 순위 (달러)"},
         "boardnote": {
-            "visits": "문을 연 뒤 다녀간 사람을 모두 더한 숫자예요. 시점이 서로 다르니 함께 봐 주세요.",
+            "visits": "공개된 방문자 수를 견줬어요. 일주일 치만 알려진 곳도 있으니 숫자 아래 기간을 함께 봐 주세요.",
             "users": "가입했거나 실제로 써 본 사람 수예요.",
             "peak": "가장 붐빈 하루에 몇 명이 왔는지 비교했어요.",
             "downloads": "앱을 받은 횟수예요. '+'가 붙은 값은 플레이스토어가 알려 주는 최소 설치 수예요.",
@@ -92,7 +92,7 @@ T: dict[str, dict] = {
         "howh1": "숫자를 싣는 기준", "howdesc": "왔다감이 이용 수치를 고르고 순서를 정하는 방법",
         "how": """<h2>우리가 잰 숫자가 아니에요</h2><p>언론, 만든 사람, 앱 장터가 공개한 숫자를 모아 출처와 함께 적어요. 추정하거나 계산해서 만든 숫자는 싣지 않아요.</p>
 <h2>도장은 누가 확인해 준 숫자인지 알려 줘요</h2><ul><li>직접 확인: 앱 장터나 공개된 화면에 적힌 값을 우리가 봤어요.</li><li>언론 보도: 기사에 실렸어요. 만든 사람이 기자에게 말한 값인 경우가 많아요.</li><li>제작자 발표: 만든 사람이나 제작 도구 회사가 직접 밝혔어요.</li><li>재인용: 다른 글이 옮긴 값이에요. 처음 출처를 찾지 못해 순위에는 넣지 않아요.</li></ul><p>목록 맨 앞에 쓴 숫자의 도장은 {mix}이에요. 여섯 달이 지난 숫자는 기록 페이지에 따로 표시해요.</p>
-<h2>서로 다른 숫자를 바꿔 계산하지 않아요</h2><p>방문자 100명과 판매 100장은 무게가 달라요. 그래서 첫 화면에서는 규모만 묶고, 1위와 2위는 같은 종류의 숫자끼리만 매겨요.</p><p>하루에 28만 명이 왔다면 전체 방문도 28만 명 이상이에요. 이런 방식으로 확실한 최소 규모만 써요. 같은 달의 숫자가 출처마다 다르면 둘 다 적고 작은 쪽을 기준으로 삼아요. 조회 수, 평가 수, 매출은 규모를 정할 때 쓰지 않아요.</p>
+<h2>서로 다른 숫자를 바꿔 계산하지 않아요</h2><p>방문자 100명과 판매 100장은 무게가 달라요. 그래서 첫 화면에서는 규모만 묶고, 1위와 2위는 같은 종류의 숫자끼리만 매겨요.</p><p>하루에 28만 명이 왔다면 전체 방문도 28만 명 이상이에요. 이런 방식으로 확실한 최소 규모만 써요. 같은 달의 숫자가 출처마다 다르면 둘 다 적고 작은 쪽을 기준으로 삼아요. 조회 수, 평가 수, 매출, 개발 패키지 내려받기는 규모를 정할 때 쓰지 않아요.</p>
 <h2>싣는 곳</h2><p>개인이나 작은 팀이 만들었고, AI로 만들었다는 근거를 링크로 확인할 수 있어야 해요. 도박, 성인물, 특정인을 쫓는 서비스는 싣지 않아요. 문을 닫은 곳도 기록은 남겨 둬요.</p>
 <h2>광고와 순서</h2><p>돈을 받고 순서를 바꾸지 않아요.</p>
 <h2 id="fix">수정, 삭제, 추가 요청</h2><p>근거 링크가 있으면 고쳐요. 만든 분이 삭제를 원하면 이유를 묻지 않고 내려요. 지금은 GitHub 계정이 필요해요.</p><p class="actions"><a class="button" href="{issue}">수정·삭제 요청</a><a class="button quiet" href="{add}">새 서비스 알리기</a></p>""",
@@ -117,7 +117,7 @@ T: dict[str, dict] = {
         "board": {"visits": "Visitors", "users": "Users", "peak": "Best day", "downloads": "Downloads", "sales": "Copies sold", "plays": "Plays", "revenue": "Revenue (₩)", "revenue-usd": "Revenue ($)"},
         "boardh1": {"visits": "Most visited AI-built sites", "users": "AI-built products with the most users", "peak": "Busiest single day", "downloads": "Most downloaded AI-built apps", "sales": "Best-selling AI-built games and apps", "plays": "Most played", "revenue": "Published revenue, in won", "revenue-usd": "Published revenue of AI-built products"},
         "boardnote": {
-            "visits": "Everyone who came since launch. The dates differ, so read them together.",
+            "visits": "Published visitor counts. Some cover only a week, so check the period under each number.",
             "users": "People who signed up or used the product.",
             "peak": "How many people came on the busiest day.",
             "downloads": "Times the app was downloaded. A plus sign marks the minimum shown by Google Play.",
@@ -174,7 +174,7 @@ T: dict[str, dict] = {
         "howh1": "How numbers get in", "howdesc": "How Were Here chooses usage figures and decides the order",
         "how": """<h2>We did not measure these</h2><p>We collect figures published by the press, by makers and by app stores, and show the source for each. We never estimate a number.</p>
 <h2>The stamp says who vouches for it</h2><ul><li>We checked: we saw the value on an app store or another public page.</li><li>Press: a news outlet reported it, often quoting the maker.</li><li>Maker says: the maker, or the AI tool company, published it.</li><li>Second-hand: another article repeated it and we could not find the original. These never enter a ranking.</li></ul><p>Stamps on the headline figures: {mix}. A figure over six months old is marked on its record page.</p>
-<h2>We do not convert one kind of number into another</h2><p>A hundred visits and a hundred sales are not the same thing. The front page groups entries by size only. Places are given only among figures of the same kind.</p><p>If 280,000 people came in one day, the total is at least 280,000. We use only that kind of certain minimum. When two sources disagree about the same month, we show both and use the smaller. Page views, ratings and revenue never decide the size.</p>
+<h2>We do not convert one kind of number into another</h2><p>A hundred visits and a hundred sales are not the same thing. The front page groups entries by size only. Places are given only among figures of the same kind.</p><p>If 280,000 people came in one day, the total is at least 280,000. We use only that kind of certain minimum. When two sources disagree about the same month, we show both and use the smaller. Page views, ratings, revenue and package downloads never decide the size.</p>
 <h2>What gets listed</h2><p>Products by individuals and small teams, with a link that shows AI built them. No gambling, no adult content, nothing that tracks a person. Closed products keep their record.</p>
 <h2>Ads and order</h2><p>Nobody can pay to change the order.</p>
 <h2 id="fix">Corrections, removals, additions</h2><p>Send a link and we will fix it. If you made it and want it gone, we remove it without asking why. You will need a GitHub account for now.</p><p class="actions"><a class="button" href="{issue}">Correct or remove</a><a class="button quiet" href="{add}">Suggest a product</a></p>""",

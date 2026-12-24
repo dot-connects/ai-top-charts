@@ -233,6 +233,11 @@ def filter_tabs(key: str, values: tuple[str, ...], p: Page) -> str:
         f'<button type="button" value="{v}" aria-pressed="{"false" if v else "true"}">{p.t[key][v]}</button>' for v in values) + "</div>"
 
 
+def crowd(s: dict) -> dict:
+    """The figure behind core.people()."""
+    return next(f for f in s["figures"] if f["metric"] in core.PEOPLE and f["trust"] != "retold" and int(f["value"]) == core.people(s))
+
+
 def million_club(services: list[dict]) -> list[dict]:
     return sorted((s for s in services if core.people(s) >= 1_000_000), key=lambda s: -core.people(s))
 
@@ -258,7 +263,7 @@ def home(services: list[dict], p: Page) -> str:
     t, f = p.t, findings(services)
     sized = [s for s in services if core.headline(s)]
     top = "".join(f'<li><a href="{p.link("s/" + s["id"] + "/")}">{esc(pick(s, "name", p.lang))}</a><b>{number(core.people(s), p.lang)}</b>'
-                  f'<span>{esc(pick(s, "buildTime", p.lang) or t["unknown"])}</span></li>' for s in million_club(services)[:5])
+                  f'<span><mark>{esc(pick(s, "buildTime", p.lang) or t["unknown"])}</mark> {esc(label(crowd(s), p.lang))}</span></li>' for s in million_club(services)[:5])
     doors = "".join(f'<li><a href="{p.link(path)}"><b>{name}</b><span>{note.format(**f)}</span></a></li>'
                     for (name, note), path in zip(t["doors"], ("ideas/", "makers/", "build-time/", "tools/")))
     parts = [f'<section class="sheet"><div class="head"><h1>{t["h1"]}</h1><p>{t["lead"].format(n=len(services), f=len(sized))}</p></div>'

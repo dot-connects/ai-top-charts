@@ -12,7 +12,7 @@ DATA = Path(__file__).parent / "data" / "services.json"
 # Each of these proves "at least N people/visits/installs". Page views, ratings and money do not.
 SIZE = ("cumulative_visitors", "cumulative_users", "members", "daily_peak",
         "monthly_active", "downloads", "play_installs_floor", "copies_sold", "plays")
-METRICS = SIZE + ("visits", "pageviews", "ios_ratings", "revenue_krw", "revenue_usd", "hn_points")
+METRICS = SIZE + ("visits", "package_downloads", "pageviews", "ios_ratings", "revenue_krw", "revenue_usd", "hn_points")
 TRUST_ORDER = {"store": 0, "press": 1, "maker": 2, "retold": 3}
 TIERS = (1_000_000, 100_000, 10_000, 1_000, 0)
 CATEGORIES = ("지도·생활", "쉼·놀이", "게임", "운세", "도구", "정보", "기타")
