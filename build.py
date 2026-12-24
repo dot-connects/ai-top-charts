@@ -95,7 +95,10 @@ def money(f: dict, lang: str) -> str:
     return f"{n}달러" if lang == "ko" else f"${n}"
 
 
-def amount(f: dict, lang: str) -> str:
+def amount(f: dict, lang: str, exact: bool = False) -> str:
+    """The figure as text. Over a million, odd digits are cut to a floor and marked "+" unless `exact`."""
+    if not exact and f["metric"] in core.SIZE and f["value"] >= 1_000_000 and f["value"] % 10_000:
+        return number(f["value"] // 10_000 * 10_000, lang) + "+"
     if f["metric"].startswith("revenue"):
         return money(f, lang)
     if f["metric"] == "play_installs_floor":
@@ -263,7 +266,7 @@ def recent(services: list[dict], p: Page) -> str:
 def home(services: list[dict], p: Page) -> str:
     t, f = p.t, findings(services)
     sized = [s for s in services if core.headline(s)]
-    top = "".join(f'<li><a href="{p.link("s/" + s["id"] + "/")}">{esc(pick(s, "name", p.lang))}</a><b>{number(core.people(s), p.lang)}</b>'
+    top = "".join(f'<li><a href="{p.link("s/" + s["id"] + "/")}">{esc(pick(s, "name", p.lang))}</a><b>{amount(crowd(s), p.lang)}</b>'
                   f'<span><mark>{esc(pick(s, "buildTime", p.lang) or t["unknown"])}</mark> {esc(label(crowd(s), p.lang))}</span></li>' for s in million_club(services)[:5])
     doors = "".join(f'<li><a href="{p.link(path)}"><b>{name}</b><span>{note.format(**f)}</span></a></li>'
                     for (name, note), path in zip(t["doors"], ("ideas/", "makers/", "build-time/", "tools/")))
@@ -313,7 +316,7 @@ def record(s: dict, services: list[dict], boards: dict[str, list], p: Page) -> s
         big = (f'<div class="big">{figure(top, p)}<div class="proof">{seal(top["trust"], p)}{when(top["asOf"], p, True)}'
                f'<a href="{esc(top["sourceUrl"])}" rel="noopener">{esc(pick(top, "sourceName", lang))}</a>{f"<span>{t['dayno'].format(n=n)}</span>" if (n := days_open(s, top)) else ""}</div>{tally(top["value"], p)}</div>')
     else:
-        big = f'<div class="big"><p>{t["norecord"]}</p></div>'
+        big = f'<div class="big"><p>{t["norecord"]} <a href="{p.link("how/")}#fix">{t["tellus"]}</a></p></div>'
     ev = s["aiEvidence"]
     known_tools = tool_names(services)
     family = [(x, core.TOOL_FAMILY.get(x, x)) for x in s.get("aiTools") or []]
@@ -331,10 +334,10 @@ def record(s: dict, services: list[dict], boards: dict[str, list], p: Page) -> s
               (t["f"]["open"], month(s["launched"], lang) if s.get("launched") else ""),
               (t["f"]["spread"], to(f"spread/{s['spreadVia'][0]}/", pick(s, "spread", lang)) if s.get("spreadVia") else esc(pick(s, "spread", lang)))]
     places = [f'<a href="{p.link(f"boards/{k}/")}">{t["placed"].format(board=t["board"][k], n=place)}</a>'
-              for k, rows in boards.items() for place, other, _ in rows if other["id"] == s["id"]]
+              for k, rows in boards.items() for place, other, _ in rows if other["id"] == s["id"] and place <= 10]
     fields.append((t["f"]["place"], ", ".join(places)))
     table = '<table class="form">' + "".join(f"<tr><th scope=row>{k}</th><td>{v}</td></tr>" for k, v in fields if v) + "</table>"
-    log = "".join(f'<li><time datetime="{f["asOf"]}">{month(f["asOf"], lang)}</time><div><b>{amount(f, lang)}</b>'
+    log = "".join(f'<li><time datetime="{f["asOf"]}">{month(f["asOf"], lang)}</time><div><b>{amount(f, lang, exact=True)}</b>'
                   f'<small>{esc(label(f, lang))}{" (" + esc(pick(f, "scope", lang)) + ")" if f.get("scope") else ""}, <a href="{esc(f["sourceUrl"])}" rel="noopener">{esc(pick(f, "sourceName", lang))}</a></small></div>{seal(f["trust"], p)}</li>'
                   for f in sorted(s["figures"], key=lambda f: (f is top, f["asOf"]), reverse=True))
     buttons = [(s.get("url"), t["visit"]), ((s.get("stores") or {}).get("ios"), "App Store"), ((s.get("stores") or {}).get("play"), "Google Play"), ((s.get("stores") or {}).get("steam"), "Steam")]
@@ -343,7 +346,8 @@ def record(s: dict, services: list[dict], boards: dict[str, list], p: Page) -> s
     if s.get("closed"):
         state = f'<p class="note">{t["closed"].format(day=month(s["closed"], lang))}</p>'
     elif s.get("url") and s.get("urlStatus") not in (200, None):
-        state = f'<p class="note">{t["down"].format(day=s.get("checkedAt", TODAY.isoformat()))}</p>'
+        state = f'<p class="note">{t["down"].format(day=day(s.get("checkedAt", TODAY.isoformat()), lang))}</p>'
+        acts = "".join(f'<a class="button quiet" href="{esc(u)}" rel="noopener">{text}</a>' for u, text in buttons[1:] if u)
     if not acts and not state:
         state = f'<p class="note">{esc(pick(s, "linkNote", lang)) or t["nolink"]}</p>'
     page_url = SITE + p.full
@@ -371,9 +375,11 @@ def record(s: dict, services: list[dict], boards: dict[str, list], p: Page) -> s
     if top:
         bits.append(f"{label(top, lang)} {amount(top, lang)}" if lang == "ko" else f"{amount(top, lang)} {label(top, lang)}")
     if built:
-        bits.append(t["builtin"].format(time=built))
-    title = f"{name}: " + (", ".join(bits) or pick(s, "oneLiner", lang))
-    desc = f'{pick(s, "oneLiner", lang)}. {pick(s, "story", lang)}'[:155]
+        bits.append(t["builtin"].format(time=built if lang == "ko" else built[0].lower() + built[1:]))
+    title = f"{name}: " + ", ".join(bits if top else [pick(s, "oneLiner", lang)] + bits)
+    desc = f'{pick(s, "oneLiner", lang)}. {pick(s, "story", lang)}'
+    if len(desc) > 155:
+        desc = desc[:154].rsplit(" ", 1)[0] + "…"
     org = {"@type": "Organization", "name": t["brand"], "url": SITE}
     about = {"@type": "WebSite" if s["kind"] == "web" else "SoftwareApplication", "name": name}
     if s.get("url"):
@@ -443,7 +449,7 @@ def story_part(key: str, k: str, services: list[dict], p: Page, path: str, names
     title = t["part"][key].format(name=name, n=len(group))
     big = sum(core.people(s) >= 100_000 for s in group)
     facts = [about[k]] if about else []
-    facts.append(t["partbig"].format(n=len(group), k=big))
+    facts.append(t["partbig"].format(n=len(group), k=big) if big else t["partnone"])
     top = next((s for s in group if core.people(s)), None)
     if top:
         facts.append(t["parttop"].format(name=esc(pick(top, "name", lang)), label=esc(label(crowd(top), lang)), value=amount(crowd(top), lang)))
@@ -576,7 +582,7 @@ def main() -> int:
         for key, args in stories(services, p).items():
             og.story(lang, T[lang][key + "h1"], bars_for(services, p, args["names"], args["test"], args["path"]), OUT / "og" / f"{args['path'].strip('/')}-{lang}.png")
         og.club(lang, T[lang]["say"].format(**findings(services)),
-                [(pick(s, "name", lang), number(core.people(s), lang), pick(s, "buildTime", lang) or T[lang]["unknown"]) for s in million_club(services)[:4]],
+                [(pick(s, "name", lang), amount(crowd(s), lang), pick(s, "buildTime", lang) or T[lang]["unknown"]) for s in million_club(services)[:4]],
                 OUT / "og" / f"home-{lang}.png")
     print(f"{len(services)} services, {len(paths)} pages")
     return 0
