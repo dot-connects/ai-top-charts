@@ -105,6 +105,10 @@ def problems(services: list[dict], today: date) -> list[str]:
             bad.append(f"{who}: unknown category {s.get('category')}")
         if s.get("url") is not None and not is_url(s["url"]):
             bad.append(f"{who}: bad url")
+        for store, host in (("ios", "apps.apple.com"), ("play", "play.google.com")):
+            link = (s.get("stores") or {}).get(store)
+            if link is not None and not (is_url(link) and urlparse(link).scheme == "https" and urlparse(link).netloc == host):
+                bad.append(f"{who}: {store} link is not on {host}")
         evidence = s.get("aiEvidence") or {}
         if evidence.get("level") not in ("full", "assisted") or not is_url(evidence.get("url")):
             bad.append(f"{who}: no source for the AI-made claim")

@@ -6,6 +6,7 @@ candidates.md for a person to judge. Usage: python refresh.py [--candidates FILE
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import re
 import sys
@@ -27,9 +28,31 @@ QUERIES = {
 KOREAN_UNIT = {"천": 1_000, "만": 10_000, "억": 100_000_000}
 
 
-def fetch(url: str) -> tuple[int, str]:
+MAX_BYTES = 8_000_000
+
+
+def fetch(url: str) -> str:
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=25) as r:
-        return r.status, r.read().decode("utf-8", "replace")
+        body = r.read(MAX_BYTES + 1)
+    if len(body) > MAX_BYTES:
+        raise urllib.error.URLError("page too large")
+    return body.decode("utf-8", "replace")
+
+
+def status(url: str) -> int:
+    """Response code only; the body is never read."""
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=25) as r:
+        return r.status
+
+
+def news_line(title: str, link: str) -> str | None:
+    """A checklist line that cannot carry Markdown, HTML, mentions or foreign links into the issue."""
+    if not re.fullmatch(r"https://news\.google\.com/[^\s()<>]+", link):
+        return None
+    text = html.escape(" ".join(title.split()), quote=False)
+    text = re.sub(r"([\\`*_\[\]()~|!])", r"\\\1", text)
+    text = re.sub(r"([@#])", "\\1\u200b", text)
+    return f"- [ ] [{text}]({link})"
 
 
 def installs(page: str) -> int | None:
@@ -55,7 +78,7 @@ def update(service: dict, day: str) -> list[str]:
     stores = service.get("stores") or {}
     if stores.get("play"):
         try:
-            value = installs(fetch(stores["play"] + ("&" if "?" in stores["play"] else "?") + "hl=ko&gl=KR")[1])
+            value = installs(fetch(stores["play"] + ("&" if "?" in stores["play"] else "?") + "hl=ko&gl=KR"))
             if value and record(service, "play_installs_floor", value, "Google Play", stores["play"], day):
                 news.append(f"{service['name']}: Google Play {value:,}+")
         except (urllib.error.URLError, TimeoutError) as e:
@@ -64,7 +87,7 @@ def update(service: dict, day: str) -> list[str]:
     if app:
         try:
             country = "kr" if service.get("country") == "KR" else "us"
-            found = json.loads(fetch(f"https://itunes.apple.com/lookup?id={app[1]}&country={country}")[1])["results"]
+            found = json.loads(fetch(f"https://itunes.apple.com/lookup?id={app[1]}&country={country}"))["results"]
             count = found[0].get("userRatingCount") if found else None
             if count and record(service, "ios_ratings", count, "App Store", stores["ios"], day):
                 news.append(f"{service['name']}: App Store ratings {count:,}")
@@ -72,7 +95,7 @@ def update(service: dict, day: str) -> list[str]:
             print(f"ios failed {service['id']}: {e}", file=sys.stderr)
     if service.get("url"):
         try:
-            service["urlStatus"] = fetch(service["url"])[0]
+            service["urlStatus"] = status(service["url"])
         except urllib.error.HTTPError as e:
             # 401/403/429 mean the site is up but refuses robots.
             service["urlStatus"] = 200 if e.code in (401, 403, 429) else e.code
@@ -88,7 +111,7 @@ def headlines(known: list[str]) -> list[str]:
         place = {"hl": "ko", "gl": "KR", "ceid": "KR:ko"} if lang == "ko" else {"hl": "en-US", "gl": "US", "ceid": "US:en"}
         for q in queries:
             try:
-                feed = ET.fromstring(fetch("https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q + " when:8d", **place}))[1])
+                feed = ET.fromstring(fetch("https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q + " when:8d", **place})))
             except (urllib.error.URLError, TimeoutError, ET.ParseError) as e:
                 print(f"news failed {q}: {e}", file=sys.stderr)
                 continue
@@ -97,7 +120,9 @@ def headlines(known: list[str]) -> list[str]:
                 if title in seen or not re.search(r"\d", title) or any(k in title for k in known):
                     continue
                 seen.add(title)
-                lines.append(f"- [ ] [{title.replace('[', '(').replace(']', ')')}]({item.findtext('link')})")
+                line = news_line(title, item.findtext("link") or "")
+                if line:
+                    lines.append(line)
             time.sleep(1)
     return lines
 
@@ -106,8 +131,13 @@ def main() -> int:
     args = argparse.ArgumentParser()
     args.add_argument("--candidates", type=Path)
     options = args.parse_args()
-    day = datetime.now(timezone(timedelta(hours=9))).date().isoformat()
+    today = datetime.now(timezone(timedelta(hours=9))).date()
+    day = today.isoformat()
     services = core.load()
+    bad = core.problems(services, today)  # before any address in the file is opened
+    if bad:
+        print("\n".join(bad), file=sys.stderr)
+        return 1
     news = [line for s in services for line in update(s, day)]
     core.DATA.write_text(json.dumps(services, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     print("\n".join(news) or "no store changes")

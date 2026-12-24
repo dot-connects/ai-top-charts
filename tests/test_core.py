@@ -57,6 +57,11 @@ class Rules(unittest.TestCase):
             self.assertIn(expected, text)
         self.assertEqual(core.problems([service(fig("members", 5))], TODAY), [])
 
+    def test_store_links_must_be_on_the_store(self):
+        for link in ("javascript:alert(1)", "https://apps.apple.com.evil.example/x", "file:///etc/passwd"):
+            self.assertIn("ios link", " ".join(core.problems([service(stores={"ios": link})], TODAY)))
+        self.assertEqual(core.problems([service(stores={"ios": "https://apps.apple.com/kr/app/id1"})], TODAY), [])
+
 
 if __name__ == "__main__":
     unittest.main()

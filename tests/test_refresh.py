@@ -19,6 +19,16 @@ class Store(unittest.TestCase):
         self.assertTrue(refresh.record(s, "ios_ratings", 9, "App Store", "u", "2027-01-08"))
         self.assertEqual([(f["value"], f["asOf"]) for f in s["figures"]], [(5, "2027-01-01"), (9, "2027-01-08")])
 
+    def test_news_titles_cannot_inject(self):
+        link = "https://news.google.com/rss/articles/abc?oc=5"
+        line = refresh.news_line("hi @someone\n# x](https://evil.example) <img src=x> `a`", link)
+        self.assertNotIn("\n", line)
+        self.assertNotIn("@someone", line)
+        self.assertNotIn("<img", line)
+        self.assertNotIn("x](https://evil", line)
+        self.assertIsNone(refresh.news_line("t", "https://evil.example/news.google.com/"))
+        self.assertIsNone(refresh.news_line("t", "javascript:alert(1)"))
+
 
 if __name__ == "__main__":
     unittest.main()
