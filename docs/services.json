@@ -78,7 +78,55 @@
   "buildSpan": "week",
   "spreadVia": [],
   "makerType": null,
-  "theme": "map"
+  "theme": "map",
+  "detail": [
+   {
+    "h": "식당은 누가 올리나요",
+    "p": "이용자가 '제보하기'를 눌러 가게 이름과 메뉴, 가격을 적으면 지도에 올라가요. 운영 쪽은 올라온 뒤에 확인해요. 8,000원이 넘는데 그만한 이유가 없으면 지우는 식이에요. 가게 주인이 직접 올린 것으로 보이는 제보가 늘자, 걸러내겠다는 공지도 냈어요."
+   },
+   {
+    "h": "왜 이름이 거지맵인가요",
+    "p": "개발자는 카카오톡 '거지방'에서 활동하던 이용자였어요. 거지방은 지출을 올리면 서로 농담 섞어 말려 주는 채팅방이에요. 그 이름을 이어받아, 어려운 때를 웃으며 함께 넘기자는 뜻을 담았다고 개발자는 설명해요."
+   },
+   {
+    "h": "어떻게 알려졌나요",
+    "p": "3월 20일에 문을 열었고, 첫날 방문은 1,200건이었어요. 중고거래 앱 당근과 대학생 커뮤니티에 소개되면서 열하루 만에 누적 4만 5천 건이 됐어요. 그 뒤 언론 보도가 이어졌어요."
+   },
+   {
+    "h": "거지맵은 돈을 버나요",
+    "p": "공개된 매출 자료는 찾지 못했어요. 앱에는 광고가 나오고, 안내된 쇼핑몰에서 물건을 사면 포인트를 주는 기능도 있어요. 모은 포인트는 기프티콘으로 바꿀 수 있지만 현금으로는 못 바꿔요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Who adds the restaurants?",
+    "p": "Users do. They press a report button and type in the restaurant's name, a dish and its price. The site checks entries after they go up, and removes places above 8,000 won if there is no good reason for the price. When some reports looked like they came from restaurant owners, the site posted a notice saying it would weed them out."
+   },
+   {
+    "h": "Why call it a 'beggar' map?",
+    "p": "The developer was a member of a 'beggar room', a KakaoTalk group chat where people post what they spent and others jokingly talk them out of it. KakaoTalk is Korea's main messaging app. He says the name stands for people getting through hard times together with humour."
+   },
+   {
+    "h": "How did people find it?",
+    "p": "It opened on 20 March 2026 with 1,200 visits on the first day. Posts on Karrot, a second-hand trading app, and on a student community site brought the total to 45,000 visits in eleven days. News coverage followed."
+   },
+   {
+    "h": "Does it make money?",
+    "p": "We found no published revenue. The app shows ads, and it gives points to people who shop through its partner store links. Points can be swapped for mobile gift vouchers but not for cash."
+   }
+  ],
+  "links": [
+   {
+    "title": "거지맵 개발자가 말하는 '절약 놀이'",
+    "titleEn": "Interview with the Geoji Map developer (Korean)",
+    "url": "https://news.mtn.co.kr/news-detail/2026040713461011499"
+   },
+   {
+    "title": "거지방에서 거지맵이 나오기까지",
+    "titleEn": "How a chat room joke became a map (Korean)",
+    "url": "https://v.daum.net/v/20260331060153465"
+   }
+  ]
  },
  {
   "id": "saju-kid",
@@ -123,6 +171,18 @@
     "sourceUrl": "https://www.joongang.co.kr/article/25472520",
     "trust": "press",
     "sourceNameEn": "JoongAng Ilbo"
+   },
+   {
+    "metric": "revenue_krw",
+    "value": 6000000000,
+    "approx": true,
+    "asOf": "2026-10-25",
+    "sourceName": "중앙일보",
+    "sourceNameEn": "JoongAng Ilbo",
+    "sourceUrl": "https://www.joongang.co.kr/article/25472520",
+    "trust": "press",
+    "label": "약 1년 매출",
+    "labelEn": "revenue in about a year"
    }
   ],
   "stores": {
@@ -138,7 +198,55 @@
   "buildSpan": "longer",
   "spreadVia": [],
   "makerType": "other",
-  "theme": null
+  "theme": null,
+  "detail": [
+   {
+    "h": "990원이면 무엇을 볼 수 있나요",
+    "p": "사주 해설 한 건이나 궁합 한 건이 990원이에요. 월 구독 없이 볼 때마다 결제해요. 오늘의 운세는 하루 한 번 무료이고, 신년운세 같은 풀이는 일부를 먼저 읽고 나서 살지 정할 수 있어요."
+   },
+   {
+    "h": "왜 만들었나요",
+    "p": "창업자는 미국에 살 때 사주를 보고 싶었지만 갈 곳이 없었고, 온라인 사주도 마음에 들지 않았다고 해요. 그래서 직접 만들기 시작했어요. 생년월일을 사주로 바꾸는 계산은 AI에 맡기면 자꾸 틀렸어요. 이 부분은 전문 서적을 구해 규칙을 직접 정했다고 해요."
+   },
+   {
+    "h": "사주아이 매출은 얼마인가요",
+    "p": "중앙일보는 2026년 10월 인터뷰 기사에서 1년 매출을 60억 원으로 전했어요. 판매는 600만 건이 넘었고 광고비는 쓰지 않았다고 해요. 회사가 낸 재무 자료가 아니라 인터뷰에 나온 숫자예요."
+   },
+   {
+    "h": "지금도 혼자 운영하나요",
+    "p": "아니에요. 미국에서 채용 서비스를 하던 창업팀이 합류해 지금은 공동대표 두 명이 이끌어요. 두 사람은 미국 시장도 준비하고 있어요. 그곳에서는 사람들에게 익숙한 점성술까지 다룰 계획이라고 12월 행사에서 밝혔어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "What do you get for 990 won?",
+    "p": "One reading, or one compatibility check between two people, costs 990 won, which is less than one US dollar. Saju is a Korean form of fortune telling based on the hour and date of birth. There is no subscription. A short daily fortune is free, and some longer readings show a free part before you decide to pay."
+   },
+   {
+    "h": "Why was it made?",
+    "p": "The founder says she wanted a saju reading while living in the United States, had nowhere to go, and did not like the online ones. So she started building her own. AI kept getting one part wrong: turning a birth date into a saju chart. She says she worked out those rules herself from specialist books."
+   },
+   {
+    "h": "How much does it earn?",
+    "p": "JoongAng Ilbo, a national newspaper, put sales at 6 billion won over about a year in an October 2026 interview. It reported more than 6 million readings sold and no money spent on advertising. These numbers come from an interview, not from published accounts."
+   },
+   {
+    "h": "Is it still a one-person company?",
+    "p": "No. A startup team that ran a hiring service in the US joined, and there are now two co-heads. They are preparing for the American market. At a startup event in December they said they plan to add astrology, which people there already know."
+   }
+  ],
+  "links": [
+   {
+    "title": "사주아이를 만든 과정 인터뷰",
+    "titleEn": "Interview on how Saju Kid was built (Korean)",
+    "url": "https://fastcampus.co.kr/story_interview_sajuvibecoding"
+   },
+   {
+    "title": "숫자로 본 사주아이의 첫 1년",
+    "titleEn": "A look at Saju Kid's first year (Korean)",
+    "url": "https://brunch.co.kr/@kap/1960"
+   }
+  ]
  },
  {
   "id": "sansa",
@@ -206,7 +314,60 @@
   "makerType": "other",
   "caveat": "150만은 10월 31일부터 11월 6일까지 일주일 동안의 방문자예요. 전체 누적은 이보다 많을 수 있어요.",
   "caveatEn": "The 1.5 million visitors came in one week, 31 October to 6 November. The total since launch may be higher.",
-  "theme": "space"
+  "theme": "space",
+  "detail": [
+   {
+    "h": "산사 사이트 제작기간은 얼마인가요",
+    "p": "코덱스에 절을 만들어 달라고 한 뒤 첫 버전을 올리기까지 30분이 걸렸어요. 그때 버튼은 '절하기' 하나뿐이었어요. 사람이 몰린 뒤 서버와 자리를 늘리고 화면을 다듬는 데 거의 하루가 더 들었다고 해요."
+   },
+   {
+    "h": "왜 퍼졌나요",
+    "p": "새벽에 스레드에 올리고 잠들었는데, 일어나 보니 천 명 넘게 들어와 있었어요. 서버가 멈췄다는 글을 올리자 궁금해진 사람들이 더 모였어요. 20개로 시작한 방석은 1만 개까지 늘었고, 대만과 베트남에서도 들어왔어요."
+   },
+   {
+    "h": "왜 채팅이 없나요",
+    "p": "조용히 쉬는 곳이 되길 바라서 일부러 뺐어요. 제작자는 불교 신자가 아니에요. 어릴 때 부모님과 절에 가던 기억에서 떠올렸다고 해요."
+   },
+   {
+    "h": "산사는 돈을 버나요",
+    "p": "11월 인터뷰 때는 서버 비용을 이용자 후원으로 냈어요. 광고도 생각하고 있지만 분위기에 맞는 것만 받고 싶다고 했어요. 아이폰 앱은 무료이고 결제나 후원 기능이 없어요. 지금은 편의점 커피 브랜드와 함께 만든 가상 카페도 있어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How long did it take to build?",
+    "p": "Thirty minutes passed between asking Codex for a temple and putting the first version online. It had a single button, for bowing. After crowds arrived, the maker says adding servers and seats and improving the look took most of another day."
+   },
+   {
+    "h": "How did it spread?",
+    "p": "The maker posted it on Threads in the early hours and went to sleep. By morning more than a thousand people were inside. A post saying the server had crashed drew even more. The hall began with 20 cushions and grew to 10,000, with visitors from Taiwan and Vietnam too."
+   },
+   {
+    "h": "Why is there no chat?",
+    "p": "It was left out on purpose, so the place would stay quiet. The maker is not Buddhist. The idea came from childhood visits to temples with family, the maker says."
+   },
+   {
+    "h": "Does it make money?",
+    "p": "In a November interview the maker said user donations were paying for the servers. The maker was open to ads, but only ones that suit the mood. The iPhone app is free, with no purchases or donations. It now also has a virtual cafe made with a convenience store coffee brand."
+   }
+  ],
+  "links": [
+   {
+    "title": "30분 만에 만든 절, 제작자 인터뷰",
+    "titleEn": "Interview with the maker of Sansa (Korean)",
+    "url": "https://toss.im/apps-in-toss/blog/sansa"
+   },
+   {
+    "title": "사흘 동안 60만 명이 다녀간 온라인 절",
+    "titleEn": "600,000 visits in three days (Korean)",
+    "url": "https://kbmaeil.com/article/20261031500130"
+   },
+   {
+    "title": "왜 사람들은 채팅 없는 공간에 모일까",
+    "titleEn": "Why people gather in silent online rooms (Korean)",
+    "url": "https://premium.sbs.co.kr/article/jzQMrK8O0"
+   }
+  ]
  },
  {
   "id": "online-damta",
@@ -232,7 +393,7 @@
   },
   "buildTime": "첫 버전 하루",
   "buildTimeEn": "First version in one day",
-  "launched": null,
+  "launched": "2025-11",
   "figures": [
    {
     "metric": "daily_peak",
@@ -249,8 +410,8 @@
    "ios": null,
    "play": null
   },
-  "story": "'담타'는 담배 타임의 줄임말이에요. 화면 속 담배가 타는 동안 모르는 사람과 수다를 떨고, 다 타면 대화도 끝나요. 1년 넘게 묵힌 아이디어를 디자이너가 하루 만에 첫 버전으로 만들었어요.",
-  "storyEn": "'Damta' is Korean office slang for a cigarette break. Here nobody smokes: you chat with strangers while an on-screen cigarette burns down. A product designer made the first version in a day after sitting on the idea for over a year.",
+  "story": "담배를 피우지 않는 사람도 '담배 타임'을 가질 수 있는 익명 채팅이에요. 가상 담배가 타는 동안 이야기를 나눠요. 하고 싶은 말을 적으면 잠깐 떠올랐다가 사라져요.",
+  "storyEn": "An anonymous chat that gives non-smokers a smoke break. You talk while a virtual cigarette burns. Each line floats up and then disappears.",
   "spread": "링크드인에 올린 소개 글이 크게 반응을 얻었어요.",
   "spreadEn": "It took off after the designer shared it on LinkedIn.",
   "addedAt": "2026-12-25",
@@ -262,7 +423,60 @@
    "text"
   ],
   "makerType": "other",
-  "theme": "space"
+  "theme": "space",
+  "detail": [
+   {
+    "h": "온라인 담타는 어떻게 하나요",
+    "p": "가입 없이 들어가 화면 속 담배를 누르면 불이 붙어요. 타는 동안 다른 사람들이 쓴 말이 연기처럼 떠올랐다 사라져요. 회사 옥상이나 야구장 같은 장소도 고를 수 있어요. 담배 모양을 숨기는 '스텔스 모드'는 이용자 의견을 받아 넣었어요."
+   },
+   {
+    "h": "담배를 안 피우는 사람이 만들었다고요",
+    "p": "네, 제작자는 비흡연자예요. 동료들이 담배를 피우러 나가 무슨 이야기를 하는지 궁금했다고 해요. 담배를 피우지 않아도 잠깐 쉴 곳이 있으면 재밌겠다고 생각했어요."
+   },
+   {
+    "h": "어떻게 알려졌나요",
+    "p": "2025년 11월 링크드인에 처음 공개했어요. 2026년 3월부터 네이버 검색이 크게 늘었고, 4월에는 비흡연자의 '담타'로 여러 언론에 나왔어요. 동시 접속은 가장 많을 때 800명이었다고 제작자는 말해요."
+   },
+   {
+    "h": "수익은 있나요",
+    "p": "4월 인터뷰에서 제작자는 수익을 낼 방법을 고민하는 중이라고 했어요. 광고를 붙이더라도 단순한 맛을 해치지 않는 것이 기준이에요. 그때 하루 방문은 1만~2만 명 정도로 안정됐다고 했어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How does it work?",
+    "p": "There is no sign-up. Press the cigarette on screen and it lights, and lines written by other visitors float up and fade like smoke. You can pick a setting such as an office rooftop or a baseball stadium. A 'stealth mode' that hides the cigarette came from user feedback."
+   },
+   {
+    "h": "Did a non-smoker really make this?",
+    "p": "Yes. The maker does not smoke and was curious about what colleagues talked about on cigarette breaks. In many Korean offices those breaks are also a social moment that non-smokers miss. She thought it would be fun to give everyone a place to pause."
+   },
+   {
+    "h": "How did it become known?",
+    "p": "It was first shared on LinkedIn in November 2025. Searches on Naver, Korea's main search site, jumped from March 2026, and in April several news outlets covered it as a smoke break for non-smokers. The maker says up to 800 people were online at once."
+   },
+   {
+    "h": "Does it earn anything?",
+    "p": "In an April interview the maker said she was still working out how it could earn money. Any ad would have to leave the simple feel intact. She said daily visits had settled at around 10,000 to 20,000 by then."
+   }
+  ],
+  "links": [
+   {
+    "title": "온라인 담타를 만든 디자이너 인터뷰",
+    "titleEn": "Interview with the designer behind it (Korean)",
+    "url": "https://yozm.wishket.com/magazine/detail/3734/"
+   },
+   {
+    "title": "비흡연자들이 온라인 담타를 찾는 이유",
+    "titleEn": "Why non-smokers use it (Korean)",
+    "url": "https://www.hankyung.com/amp/202604278452g"
+   },
+   {
+    "title": "온라인 담타를 소개한 영어 기사",
+    "titleEn": "News story on Online Damta, in English",
+    "url": "https://view.asiae.co.kr/en/article/2026042215405641771"
+   }
+  ]
  },
  {
   "id": "lovebug-map",
@@ -327,7 +541,36 @@
   "buildSpan": "day",
   "spreadVia": [],
   "makerType": "developer",
-  "theme": "map"
+  "theme": "map",
+  "detail": [
+   {
+    "h": "지도에서 무엇을 볼 수 있나요",
+    "p": "서울과 주변 지역을 시와 구별로 나눠 러브버그가 얼마나 나왔는지 보여줘요. 이용자가 남긴 제보를 모아 만든 지도예요. 러브버그는 둘씩 붙어 다니는 작은 날벌레로, 정식 이름은 붉은등우단털파리예요."
+   },
+   {
+    "h": "언제 가장 많이 찾았나요",
+    "p": "벌레가 급격히 늘기 시작한 6월 22일에 하루 페이지 조회가 29만 회였다고 조선일보가 전했어요. 사이트는 그보다 한 달쯤 앞선 5월 11일에 열렸어요."
+   },
+   {
+    "h": "관리는 어떻게 하나요",
+    "p": "만든 사람은 회사 일이 끝난 뒤 여가 시간에 여러 서비스를 만드는 개발자예요. 사이트를 손보는 일도 AI로 5분이면 끝낸다고 말했어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "What does the map show?",
+    "p": "It covers Seoul and the area around it, district by district, and shows how heavy the lovebug swarms are. The levels come from reports left by users. Lovebugs are small black flies that go about in joined pairs and fill parts of the capital area in early summer."
+   },
+   {
+    "h": "When was it busiest?",
+    "p": "Chosun Ilbo, a national newspaper, reported 290,000 page views on 22 June 2026, when the swarms began to surge. The site had opened more than a month earlier, on 11 May."
+   },
+   {
+    "h": "Who looks after it?",
+    "p": "The maker is a working developer who builds small services outside office hours. Upkeep is done with AI too, and a fix takes about five minutes, the maker told a newspaper."
+   }
+  ],
+  "links": []
  },
  {
   "id": "jensen-footprints",
@@ -353,7 +596,7 @@
   },
   "buildTime": "6시간",
   "buildTimeEn": "Six hours",
-  "launched": null,
+  "launched": "2026-05-31",
   "figures": [
    {
     "metric": "cumulative_visitors",
@@ -393,7 +636,42 @@
    "text"
   ],
   "makerType": "developer",
-  "theme": "map"
+  "theme": "map",
+  "detail": [
+   {
+    "h": "왜 주가까지 보여줬나요",
+    "p": "제작자는 인터넷 농담에서 떠올렸다고 해요. 태풍 이름이 '노루'면 노루페인트 주식을 사야 한다는 농담이에요. 젠슨 황이 야구 시구를 한다는 소식에 관련 회사 주가가 오르자, 동선과 주가를 함께 보면 재밌겠다고 생각했어요."
+   },
+   {
+    "h": "어떻게 만들었나요",
+    "p": "클로드 코드에 일을 맡기고 다른 일을 하면서 틈틈이 확인했다고 해요. 사이트는 언론 기사를 자동으로 모아 예상 방문지를 지도에 찍었어요. 공식 일정이 아니라 추정이라는 안내도 붙였어요."
+   },
+   {
+    "h": "어떻게 알려졌나요",
+    "p": "방한을 앞둔 5월 31일에 공개했고, 이틀 뒤 방문자가 1만 5천 명을 넘었어요. X에서 퍼지면서 중화권을 비롯한 해외에서도 들어왔어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Why did it show share prices?",
+    "p": "The maker says it began with an internet joke: when a typhoon is named Noru, buy shares in Noroo Paint. When news that Nvidia's chief would throw the first pitch at a baseball game lifted a related company's shares, he thought it would be fun to show the route and the prices together."
+   },
+   {
+    "h": "How was it built?",
+    "p": "He handed the work to Claude Code and checked in between other tasks. The site collected news stories automatically and marked likely stops on a map. It carried a note saying the stops were estimates and not an official schedule."
+   },
+   {
+    "h": "How did it spread?",
+    "p": "It went public on 31 May 2026, just before the visit, and passed 15,000 visitors two days later. It spread on X and also drew readers from abroad, including Chinese-speaking countries."
+   }
+  ],
+  "links": [
+   {
+    "title": "방한 전부터 화제가 된 동선 추적 사이트",
+    "titleEn": "The tracker that appeared before the visit (Korean)",
+    "url": "https://www.mt.co.kr/article/2026060213483987695"
+   }
+  ]
  },
  {
   "id": "geuneulro",
@@ -477,7 +755,50 @@
    "moment"
   ],
   "makerType": "other",
-  "theme": "map"
+  "theme": "map",
+  "detail": [
+   {
+    "h": "그늘길은 어떻게 찾나요",
+    "p": "걷는 시각의 해 위치와 건물 높이로 그림자를 계산해요. 여기에 가로수 같은 공공데이터를 더해 가장 빠른 길과 그늘이 많은 길을 함께 보여줘요. 겨울에는 반대로 볕이 드는 길을 고를 수 있어요."
+   },
+   {
+    "h": "왜 만들었나요",
+    "p": "학교를 오가는 길이 너무 더워서, 이번 여름에 본인이 쓸 앱을 만들기로 했다고 해요. 먼저 토스 안의 미니앱으로 내놓고 반응을 봤어요. 산책이나 러닝 코스는 쓰는 사람들이 요청해서 나중에 생겼어요."
+   },
+   {
+    "h": "인기가 몰렸을 때 무슨 일이 있었나요",
+    "p": "바깥 지도 서비스를 무료로 쓸 수 있는 한도가 약 1,000건이라 금방 바닥났어요. 제작자는 이틀쯤 밤을 새우며 구조를 바꿨다고 해요. 원래는 자신과 몇십 명이 쓸 거라고 생각했대요."
+   },
+   {
+    "h": "그늘로는 돈을 버나요",
+    "p": "앱은 무료이고 광고가 붙어 있어요. 8월에는 광고 수익이 모자라 총 200만 원쯤 들었다고 했어요. 9월 인터뷰에서는 큰 수익은 아니어도 운영비는 광고로 충당한다고 말했어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How does it find shade?",
+    "p": "It works out shadows from building heights and the position of the sun at the time you will be walking. It adds public data such as street trees, then shows the fastest route next to the shadier one. In winter you can ask for the sunny side instead."
+   },
+   {
+    "h": "Why was it made?",
+    "p": "The maker found the trip to university too hot and decided to build something for his own summer. He first released it as a mini app inside Toss, a finance app widely used in Korea, to see how people reacted. Walking and running courses were added later because users asked."
+   },
+   {
+    "h": "What happened when it took off?",
+    "p": "The free limit on an outside service it relied on was only about 1,000 requests, and it ran out. The maker says he stayed up for about two nights to rework the app. He had expected only a few dozen users besides himself."
+   },
+   {
+    "h": "Does it make money?",
+    "p": "The app is free and carries ads. In August the maker said ads did not cover the cost and he had spent about 2 million won in total. In a September interview he said ads now paid the running costs, without much left over."
+   }
+  ],
+  "links": [
+   {
+    "title": "토스에서 시작한 그늘로 이야기",
+    "titleEn": "How Geuneulro began inside Toss (Korean)",
+    "url": "https://toss.im/apps-in-toss/blog/geuneulro"
+   }
+  ]
  },
  {
   "id": "online-gatbawi",
@@ -540,7 +861,42 @@
    "moment"
   ],
   "makerType": "other",
-  "theme": "space"
+  "theme": "space",
+  "detail": [
+   {
+    "h": "소원은 어떻게 비나요",
+    "p": "별명을 정하고 캐릭터를 골라 들어가요. 절 한 번이나 염주 100알에 1공덕이 쌓여요. 공덕 30이면 양초, 200이면 기왓장을 올리고 소원을 적을 수 있어요. 합격 기도방과 프로야구 응원방은 따로 있어요."
+   },
+   {
+    "h": "왜 만들었나요",
+    "p": "아들이 대학 입시를 준비할 때 아버지와 갓바위에 올라 기도한 기억에서 시작했어요. 몸이 불편하거나 멀어서 못 가는 사람도 기도할 수 있게 하고 싶었다고 해요. 기능과 홍보는 아들이 맡고, 3D 화면은 아버지가 맡았어요."
+   },
+   {
+    "h": "실제 절과 관계가 있나요",
+    "p": "없어요. 개인이 운영하고, 온라인에서 올린 공양이 실제 절에 전달되지 않는다고 사이트에 적어 두었어요. 이용은 무료이고, 원하는 사람만 카카오페이로 후원할 수 있어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How do you make a wish?",
+    "p": "You pick a nickname and a character and walk in. One bow, or 100 prayer beads, earns one merit point. Thirty points buy a candle and 200 buy a roof tile to offer with a written wish. There are separate rooms for exam prayers and for baseball fans."
+   },
+   {
+    "h": "Why was it made?",
+    "p": "It began with a memory. The son had climbed to the real Gatbawi, a stone Buddha on a mountain near Daegu, with his father to pray before his university entrance exam. They wanted people who live far away or cannot climb to be able to pray too. The son planned the features and the father built the 3D scene."
+   },
+   {
+    "h": "Is it linked to the real temple?",
+    "p": "No. It is run privately, and the site states that offerings made online do not reach any temple. It is free to use, and people who wish to can send a donation through a mobile payment app."
+   }
+  ],
+  "links": [
+   {
+    "title": "수능 앞두고 북적인 온라인 갓바위",
+    "titleEn": "The site in the week before the national exam (Korean)",
+    "url": "https://www.imaeil.com/page/view/2026111500485241319"
+   }
+  ]
  },
  {
   "id": "yajang-map",
@@ -624,7 +980,28 @@
    "video"
   ],
   "makerType": null,
-  "theme": "map"
+  "theme": "map",
+  "detail": [
+   {
+    "h": "야장맵은 어떻게 쓰나요",
+    "p": "지금 있는 곳에서 가까운 야외 자리를 거리순으로 보여줘요. 옥상 자리나 테라스도 찾을 수 있어요. 자리가 남았는지는 다른 이용자가 알려줘요. 로그인하지 않아도 검색하고 제보할 수 있지만, 만 18세 이상을 대상으로 해요."
+   },
+   {
+    "h": "AI가 없었다면 어땠을까요",
+    "p": "만든 팀에는 전문 개발자가 없어요. AI가 없었다면 몇 달이 걸리거나 야장 철을 놓쳤을 거라고 팀은 말해요. 예전에는 가게가 야외 자리를 여는지 SNS에서 하나씩 확인해야 했어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How do you use it?",
+    "p": "It lists outdoor seating near you by distance, including rooftops and terraces. Other users say whether a table is free. You can search and report without logging in, though the app is meant for people aged 18 and over."
+   },
+   {
+    "h": "What if there had been no AI?",
+    "p": "The team has no professional developer. They say that without AI it would have taken months, or they would have missed the outdoor season. Before the map, people had to check social media bar by bar to learn whether outside tables were open."
+   }
+  ],
+  "links": []
  },
  {
   "id": "jeo-naeryeoyo",
@@ -696,7 +1073,42 @@
   "buildSpan": "day",
   "spreadVia": [],
   "makerType": "other",
-  "theme": "map"
+  "theme": "map",
+  "detail": [
+   {
+    "h": "어떻게 쓰나요",
+    "p": "앉아 있는 사람이 노선과 칸, 내릴 역을 적어요. 서 있는 사람은 같은 방향 열차에서 곧 빌 자리를 볼 수 있어요. 서울경제 보도 때는 수도권 14개 노선을 지원했어요."
+   },
+   {
+    "h": "자리를 예약하는 건가요",
+    "p": "아니에요. 내릴 사람이 스스로 알려 주는 정보일 뿐이고, 자리를 맡는 기능은 없다고 앱에 적혀 있어요. 빈 임산부석을 알려 주는 기능도 있어요."
+   },
+   {
+    "h": "지금은 어떤가요",
+    "p": "웹사이트로 먼저 나왔고 6월 26일에 앱이 나왔어요. 제작자는 앱에 위치 정보와 로그인이 들어가면 전문 개발자의 도움이 필요하다고 6월에 말했어요. 이제 앱에서 빈자리 알림도 받을 수 있어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How does it work?",
+    "p": "A seated passenger enters the line, the carriage and the station where they will get off. People standing can then see which seats will free up soon on trains going the same way. When a business daily covered it in May 2026, it supported 14 lines in and around Seoul."
+   },
+   {
+    "h": "Does it reserve seats?",
+    "p": "No. The app says it only shares what departing passengers choose to post, and nobody can hold a seat. It also shows when seats set aside for pregnant women are empty."
+   },
+   {
+    "h": "Where is it now?",
+    "p": "It started as a website, and the app followed on 26 June 2026. That month the maker said location data and logins would need help from a professional developer. The app can now send an alert when a seat opens up."
+   }
+  ],
+  "links": [
+   {
+    "title": "출시 초기의 '저 내려요'",
+    "titleEn": "The service in its first weeks (Korean)",
+    "url": "https://www.sedaily.com/article/20045037"
+   }
+  ]
  },
  {
   "id": "gazua-temple",
@@ -761,7 +1173,42 @@
    "moment"
   ],
   "makerType": "developer",
-  "theme": "space"
+  "theme": "space",
+  "detail": [
+   {
+    "h": "법당에서 무엇을 하나요",
+    "p": "오르길 바라면 빨간 승복, 내리길 바라면 파란 승복을 입고 차트 앞에서 절해요. 손해 본 주식 이름을 넣으면 작두가 잘라 주고, 투자 실패를 털어놓는 참회실도 있어요. 비트코인과 미국 주식 방도 따로 있어요."
+   },
+   {
+    "h": "어떻게 만들었나요",
+    "p": "10월 29일 퇴근 후에 시작해 몇 시간 만에 내놨어요. 서버 비용을 아끼려고 집에 있는 컴퓨터를 서버로 썼다고 해요. 제작자도 주식과 코인에 투자하다 마음고생을 했고, 친구들과 나누던 농담을 법당에 옮겼어요."
+   },
+   {
+    "h": "언제 사람이 몰리나요",
+    "p": "주식 시장이 크게 흔들리는 날이라고 SBS가 전했어요. 주말에 손해 본 삼성전자 투자자를 위로하는 행사를 열었는데, 월요일에 주가가 실제로 올라 이용자들이 농담을 주고받기도 했어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "What do you do there?",
+    "p": "You bow in front of a live price chart, in a red robe if you want it to rise and a blue one if you want it to fall. In Korea red means prices are up. You can feed the name of a losing stock to a blade that chops it, or confess bad trades in a side room. Bitcoin and US shares have rooms of their own."
+   },
+   {
+    "h": "How was it made?",
+    "p": "The maker started after work on 29 October 2026 and released it a few hours later. To save money a computer at home served as the server. The maker also invests in shares and crypto, has had losses, and filled the temple with jokes shared among friends."
+   },
+   {
+    "h": "When is it busiest?",
+    "p": "On days when the stock market swings hard, according to the broadcaster SBS. One weekend it held a mock memorial for people who had lost money on Samsung Electronics. The share price rose that Monday, and users joked that the ritual had worked."
+   }
+  ],
+  "links": [
+   {
+    "title": "가즈아 법당 개발자 인터뷰",
+    "titleEn": "Interview with the developer (Korean)",
+    "url": "https://www.fnnews.com/news/202611091705247018"
+   }
+  ]
  },
  {
   "id": "the-rookie",
@@ -841,7 +1288,36 @@
   "buildSpan": "longer",
   "spreadVia": [],
   "makerType": null,
-  "theme": "career"
+  "theme": "career",
+  "detail": [
+   {
+    "h": "어떤 게임인가요",
+    "p": "투수나 야수를 골라 하루하루 무엇을 할지 정해요. 무리하면 다치고, 너무 쉬면 동기에게 밀려요. 감독과 친구와 쌓은 관계도 이야기에 영향을 줘요. 저절로 굴러가는 방치형 게임은 아니에요."
+   },
+   {
+    "h": "개발은 어떻게 했나요",
+    "p": "제작자는 데이터 분석에 쓰는 기본 코딩만 할 줄 알았어요. 능력치가 경기에 어떻게 나타날지는 직접 정하고, 구현은 클로드 코드에 맡겼어요. 재미와 기록의 균형을 잡는 일은 사람이 해야 했다고 말해요."
+   },
+   {
+    "h": "돈은 얼마나 들었나요",
+    "p": "경기일보는 이 게임과 '이번 생은 야구다'의 개발 비용을 한 달 40만~60만 원 수준으로 전했어요. 앱에는 돈을 내고 뽑는 카드가 들어 있어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "What kind of game is it?",
+    "p": "You choose a pitcher or a fielder and decide what he does each day of high school. Push too hard and he gets hurt; rest too much and teammates pull ahead. Ties with the coach and friends open up their own stories. It does not play itself, unlike many Korean mobile games."
+   },
+   {
+    "h": "How was it developed?",
+    "p": "The maker knew only the basic coding used in data analysis. The maker decided how a player's abilities should show up in a match and had Claude Code build it. Judging whether it was fun, and whether the statistics felt like real baseball, still had to be done by a person."
+   },
+   {
+    "h": "What did it cost?",
+    "p": "A regional newspaper put the cost of making this game and another solo baseball game, Second Life Baseball, at about 400,000 to 600,000 won a month. The app includes paid random card draws."
+   }
+  ],
+  "links": []
  },
  {
   "id": "cagong-map",
@@ -905,7 +1381,20 @@
   "buildSpan": "week",
   "spreadVia": [],
   "makerType": null,
-  "theme": "map"
+  "theme": "map",
+  "detail": [
+   {
+    "h": "어떤 카페를 찾아주나요",
+    "p": "공부하기 좋은 카페만 모아 보여줘요. 앱 소개에 따르면 이용 후기를 AI로 분석해서, 후기가 적은 곳도 공부에 맞는지 알려줘요. 새 카페를 직접 등록할 수도 있어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Which cafes does it show?",
+    "p": "Only ones that suit studying, which many Koreans do in cafes for hours at a time. According to the app's own description, AI reads visitor reviews and rates how suitable a place is, even when it has few reviews. Users can add cafes themselves."
+   }
+  ],
+  "links": []
  },
  {
   "id": "second-life-baseball",
@@ -985,7 +1474,36 @@
    "community"
   ],
   "makerType": "other",
-  "theme": "career"
+  "theme": "career",
+  "detail": [
+   {
+    "h": "어떤 게임인가요",
+    "p": "훈련 방향을 고르고 시즌을 치르며 기록을 쌓아요. 계약이나 해외 진출 같은 갈림길은 직접 정해요. 은퇴한 선수는 따로 모아 두고, 새 인생을 시작해 지난 기록과 비교할 수 있어요."
+   },
+   {
+    "h": "혼자 어떻게 만들었나요",
+    "p": "기획과 글, 디자인, 코딩을 여러 AI에 나눠 맡겼어요. 제작자는 간단한 홈페이지를 만들어 본 정도였다고 해요. 공개한 뒤에도 가상 선수 약 14만 명을 돌려 보며 수치를 맞췄어요."
+   },
+   {
+    "h": "어떻게 알려졌나요",
+    "p": "혼자 하려던 게임이 야구 커뮤니티에 소개되면서 사람이 늘었어요. 서버를 연 지 2주 남짓 지난 9월 12일에 이용자가 1만 8천 명을 넘었어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "What kind of game is it?",
+    "p": "You choose how to train, play through seasons and build up a record. Turning points such as contracts or a move abroad are yours to decide. Retired players are kept in a collection, and you can start a new life and compare it with the last one."
+   },
+   {
+    "h": "How did one person make it?",
+    "p": "The maker split planning, writing, design and coding among several AI tools. The only earlier experience was a simple website. After release the numbers were tuned by simulating about 140,000 made-up players."
+   },
+   {
+    "h": "How did people find it?",
+    "p": "It was meant for the maker alone, but it was shared on baseball forums. By 12 September 2026, a little over two weeks after the server opened, more than 18,000 people had played."
+   }
+  ],
+  "links": []
  },
  {
   "id": "food-doesnt-come",
@@ -1011,7 +1529,7 @@
   },
   "buildTime": null,
   "buildTimeEn": null,
-  "launched": null,
+  "launched": "2026-05",
   "figures": [
    {
     "metric": "ios_ratings",
@@ -1022,6 +1540,18 @@
     "sourceUrl": "https://apps.apple.com/kr/app/id6805903190",
     "trust": "store",
     "sourceNameEn": "App Store Korea"
+   },
+   {
+    "metric": "monthly_active",
+    "value": 35000,
+    "approx": true,
+    "asOf": "2026-07-18",
+    "sourceName": "와이넷",
+    "sourceNameEn": "Ynet",
+    "sourceUrl": "https://www.ynetnews.com/culture/lifestyle/article/rjscutenfx",
+    "trust": "press",
+    "label": "한 주 이용자",
+    "labelEn": "in a week"
    }
   ],
   "stores": {
@@ -1041,7 +1571,52 @@
    "text"
   ],
   "makerType": null,
-  "theme": "toy"
+  "theme": "toy",
+  "detail": [
+   {
+    "h": "주문하면 무슨 일이 생기나요",
+    "p": "가상 식당에서 음식을 담고 주문서를 쓰면 배달원이 지도 위로 움직여요. 빠른 토끼배달과 느린 거북이배달이 있어요. 마지막에는 음식 대신 아낀 칼로리가 나와요. 주소와 연락처는 휴대폰에만 남는다고 앱에 적혀 있어요."
+   },
+   {
+    "h": "왜 만들었나요",
+    "p": "제작자는 배달 음식을 너무 자주 시켜 건강과 돈을 해쳤다고 해요. 오지 않는 음식을 주문하고 싶다는 생각을 X에 올렸더니 반응이 많았어요. 처음엔 농담으로 만들었다고 말해요."
+   },
+   {
+    "h": "얼마나 많이 쓰나요",
+    "p": "이스라엘 매체 와이넷은 7월에 5월 공개 이후 가짜 주문이 약 70만 건이라고 전했어요. 일주일에 약 3만 5천 명이 쓴다고 해요. 영국 신문 더타임스도 한국의 가짜 배달앱 유행을 다뤘어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "What happens when you order?",
+    "p": "You fill a cart at a made-up restaurant, complete the order form and watch a courier move across a map. There is a fast rabbit delivery and a slow turtle one. At the end you see the calories you saved. The app says any address you type stays on your phone."
+   },
+   {
+    "h": "Why was it made?",
+    "p": "The maker says ordering delivery too often had hurt both health and savings. A post on X about wanting to order food that never comes drew a big response. It was built as a joke, the maker says."
+   },
+   {
+    "h": "How many people use it?",
+    "p": "In July 2026 the Israeli news site Ynet reported about 700,000 fake orders since the launch in May, with some 35,000 people using it each week. The Times of London also wrote about fake delivery apps in Korea."
+   }
+  ],
+  "links": [
+   {
+    "title": "오지 않는 음식을 70만 번 주문한 사람들",
+    "titleEn": "Why 700,000 people ordered food that never comes (English)",
+    "url": "https://www.ynetnews.com/culture/lifestyle/article/rjscutenfx"
+   },
+   {
+    "title": "가짜 배달앱이 유행하는 이유",
+    "titleEn": "Fake delivery apps and high prices (English)",
+    "url": "https://en.sedaily.com/culture/2026/06/29/fake-delivery-apps-win-over-koreas-gen-z-in-era-of-high"
+   },
+   {
+    "title": "사람들이 좋아한 바이브 코딩 사이트들",
+    "titleEn": "Why some vibe-coded sites caught on (Korean)",
+    "url": "https://brunch.co.kr/@solobiznight/48"
+   }
+  ]
  },
  {
   "id": "slotbound",
@@ -1106,7 +1681,55 @@
   "buildSpan": "longer",
   "spreadVia": [],
   "makerType": null,
-  "theme": "game"
+  "theme": "game",
+  "detail": [
+   {
+    "h": "아이디어는 어디서 나왔나요",
+    "p": "슬롯머신 게임 '클로버핏'을 하다가, 같은 그림 세 개가 맞을 때 병사가 나오면 재밌겠다고 생각했대요. 찾아보니 그런 게임이 없어 바로 시작했어요."
+   },
+   {
+    "h": "코드는 정말 AI가 다 썼나요",
+    "p": "개발자는 코드를 \"사실상 거의 전부 AI가 썼다\"고 말해요. 자신은 무엇을 만들지 정하고 직접 해 보며 틀린 곳을 잡았어요. 하나를 고치면 다른 곳이 망가져서, 게임 전체를 자동으로 점검하는 테스트를 계속 늘렸다고 해요. 스팀 페이지에는 일부 그림에도 AI를 썼다고 밝혔어요."
+   },
+   {
+    "h": "개발비는 얼마였나요",
+    "p": "월 3만 원 정도인 AI 도구 계정 두 개와 그림 묶음 구매비, 스팀 등록비가 대부분이었어요. 투자나 지원금은 받지 않았어요. 생활비가 모자라 가구와 옷을 팔기도 했다고 해요."
+   },
+   {
+    "h": "어디서 많이 팔렸나요",
+    "p": "개발자에 따르면 판매는 중국이 가장 많고, 후기도 절반쯤이 중국어예요. 가격은 1만 2천 원이에요. 출시 뒤 열흘 동안 오류를 고치는 업데이트를 열 번 넘게 냈어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Where did the idea come from?",
+    "p": "The maker was playing CloverPit, a slot machine game, and imagined soldiers appearing whenever three symbols matched. He looked for a game like that, found none and started at once."
+   },
+   {
+    "h": "Did AI really write all the code?",
+    "p": "The developer says AI wrote practically all of it. His part was deciding what to make, playing it and catching mistakes. Fixing one thing often broke another, so he kept adding automatic tests that checked the whole game. The Steam page says AI was also used for some of the artwork."
+   },
+   {
+    "h": "How much did it cost to make?",
+    "p": "Mostly two AI tool accounts at about 30,000 won a month each, plus ready-made art and the Steam fee. He took no investment or grants. To cover living costs he says he sold furniture and clothes."
+   },
+   {
+    "h": "Where did it sell best?",
+    "p": "China, according to the developer, and about half the reviews are in Chinese. The game costs 12,000 won in Korea. In the ten days after release he put out more than ten updates to fix problems."
+   }
+  ],
+  "links": [
+   {
+    "title": "슬롯바운드 개발자 인터뷰 (영어판)",
+    "titleEn": "Interview with the Slotbound developer (English)",
+    "url": "https://www.invenglobal.com/articles/29038/slotbound-sold-200000-copies-made-solo-by-first-time-developer"
+   },
+   {
+    "title": "개발 과정을 공개한 행사 소식",
+    "titleEn": "A seminar on how the game was made (Korean)",
+    "url": "https://zdnet.co.kr/view?no=20261204162254"
+   }
+  ]
  },
  {
   "id": "seokgamoney",
@@ -1165,7 +1788,42 @@
   "buildSpan": null,
   "spreadVia": [],
   "makerType": null,
-  "theme": "toy"
+  "theme": "toy",
+  "detail": [
+   {
+    "h": "앱에서 무엇을 하나요",
+    "p": "목탁을 치거나 염주를 굴리면 운이 쌓여요. 걸음 수를 세는 산책 수행도 있어요. 염주를 108번 굴리면 '평안운 +10' 같은 문구가 떠요."
+   },
+   {
+    "h": "왜 갑자기 유행했나요",
+    "p": "원하는 사진으로 염주알을 꾸미는 '애착염주'가 SNS에서 퍼졌어요. 좋아하는 가수나 반려동물 사진을 넣는 식이에요. 앱은 9월 14일 한국 앱스토어 전체 1위에 올랐고, 화장품 회사들도 제품 사진을 넣은 염주 영상을 만들었어요."
+   },
+   {
+    "h": "누가 만들었나요",
+    "p": "오픈애즈는 불교를 소재로 콘텐츠를 만드는 창작자 '김부따'의 앱이라고 소개했어요. 앱 안에서 추가로 결제할 수 있는 항목도 있어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "What do you do in the app?",
+    "p": "You tap a wooden temple block or roll prayer beads to collect luck. A walking exercise counts your steps. Roll all 108 beads, a number that matters in Buddhism, and a message such as 'peace luck +10' appears."
+   },
+   {
+    "h": "Why did it take off?",
+    "p": "People began sharing beads decorated with their own photos, such as a favourite singer or a pet. The app reached number one overall on the Korean App Store on 14 September 2026. Cosmetics brands then made videos with their products on the beads."
+   },
+   {
+    "h": "Who made it?",
+    "p": "A Korean marketing site credits a creator of Buddhist-themed content who goes by Kimbuddhaa. The app is free and offers in-app purchases."
+   }
+  ],
+  "links": [
+   {
+    "title": "요즘 세대가 불교를 즐기는 방법",
+    "titleEn": "How young Koreans are enjoying Buddhism (Korean)",
+    "url": "https://www.openads.co.kr/content/contentDetail?contsId=20579"
+   }
+  ]
  },
  {
   "id": "trend-widget",
@@ -1237,7 +1895,36 @@
   "buildSpan": null,
   "spreadVia": [],
   "makerType": "developer",
-  "theme": null
+  "theme": null,
+  "detail": [
+   {
+    "h": "실시간 검색어는 어디서 가져오나요",
+    "p": "구글과 다음, 네이트의 검색 자료를 AI로 분석해 순위를 만든다고 앱은 설명해요. 검색어를 누르면 관련 뉴스와 영상까지 한 번에 볼 수 있어요."
+   },
+   {
+    "h": "개발자가 직접 코딩했나요",
+    "p": "제작자는 개발 경력이 8~9년인데도 \"제가 쓴 코드는 거의 없네요\"라고 적었어요. 처음에는 커서로 시험판을 만들었고, 그다음에는 무료라서 키로를 썼다고 해요."
+   },
+   {
+    "h": "사람들이 계속 쓰나요",
+    "p": "2025년 10월 글에서 제작자는 매일 4천 명 넘게 쓰고, 4주가 지나도 절반 이상이 남는다고 밝혔어요. 다만 남에게 퍼지는 힘은 약해서 보완하는 중이라고 했어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Where do the search terms come from?",
+    "p": "The app says AI analyses search data from Google and two Korean portals, Daum and Nate, to build its ranking. Tap a term and you see related news and videos in one place."
+   },
+   {
+    "h": "Did the developer write the code?",
+    "p": "The maker has eight or nine years of experience but wrote that almost none of the code was typed by hand. Cursor was used for the first trial version. Kiro came next, because it was free."
+   },
+   {
+    "h": "Do people keep using it?",
+    "p": "In an October 2025 post the maker reported more than 4,000 daily users, with over half still there after four weeks. The same post said the app did not spread easily from person to person, and that work on this was under way."
+   }
+  ],
+  "links": []
  },
  {
   "id": "reincarnated-pitcher",
@@ -1308,7 +1995,42 @@
   "buildSpan": null,
   "spreadVia": [],
   "makerType": "other",
-  "theme": "career"
+  "theme": "career",
+  "detail": [
+   {
+    "h": "어떻게 하는 게임인가요",
+    "p": "투수의 능력을 키우고, 공은 직접 던져요. 던질 때 휴대폰 진동으로 손맛을 냈어요. 프로 지명을 받지 못하면 더 강해진 상태로 고교 시절부터 다시 시작해요."
+   },
+   {
+    "h": "AI에게 1위를 만들어 달라고 했다고요",
+    "p": "게임이 어느 정도 완성된 뒤 코덱스에 앱스토어 1위를 목표로 고쳐 달라고 했어요. 코덱스는 점수 기준을 세우고 모자란 부분을 하나씩 고쳤다고 해요. 기획은 그보다 먼저 챗GPT가 묻고 제작자가 답하는 식으로 정리했어요."
+   },
+   {
+    "h": "돈은 버나요",
+    "p": "광고와 추가 결제가 없는 유료 게임이에요. 서버를 두지 않아서 많이 팔려도 운영비가 크게 늘지 않는다고 해요. 제작자는 하루 100건쯤 팔릴 때도 있고 200건을 넘긴 날도 있다고 말해요. 구체적인 금액은 밝히지 않았어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How do you play?",
+    "p": "You build up a high school pitcher's skills and throw the pitches yourself, with the phone's vibration giving each one some feel. If no professional team picks him, he starts high school again a little stronger."
+   },
+   {
+    "h": "Did he really ask AI for a number one game?",
+    "p": "Once the game was mostly done, he told Codex to improve it with the top of the App Store as the goal. He says it set up a scoring system and worked through the weak spots. The plan had come earlier, from having ChatGPT interview him."
+   },
+   {
+    "h": "Does it make money?",
+    "p": "It is a paid game with no ads and no extra purchases. It has no server, so costs barely rise as sales grow. The maker says it sells about 100 copies on some days and has passed 200. He did not give an amount in won."
+   }
+  ],
+  "links": [
+   {
+    "title": "같은 제작자의 다른 앱과 게임",
+    "titleEn": "Other apps and games by the same maker (Korean)",
+    "url": "https://solmatter.kr"
+   }
+  ]
  },
  {
   "id": "kyro",
@@ -1389,7 +2111,36 @@
    "video"
   ],
   "makerType": "other",
-  "theme": "habit"
+  "theme": "habit",
+  "detail": [
+   {
+    "h": "왜 만들었나요",
+    "p": "창업자는 달리기를 시작했다가 기록만 보게 되면서 재미를 잃었다고 해요. 땅을 차지하는 호주 앱을 써 보고, 불편한 점을 고쳐 아시아에 맞게 만들기로 했어요. 따라 했다는 지적에는 틀린 말이 아니라고 인정했어요."
+   },
+   {
+    "h": "어떻게 알려졌나요",
+    "p": "출시 석 달쯤 전부터 만드는 과정을 인스타그램 영상으로 올렸어요. 유료 광고는 하지 않았다고 해요. 일본에서는 한 채널의 소개 영상이 조회 수 100만 회를 넘기며 알려졌어요."
+   },
+   {
+    "h": "키로는 돈을 버나요",
+    "p": "2026년 가을에 구독을 시작했어요. 값은 1년에 6만 9천 원, 1주일에 4천 원이에요. 10월 보도 때는 시작한 지 한 달쯤이라 성과를 말하기 일렀어요. AI 도구에 월 60만 원, 서버에 월 50만 원 정도가 든다고 해요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Why was it made?",
+    "p": "The founder took up running but lost interest once it became only about times. After trying an Australian app where runners claim territory, he set out to fix what annoyed him and make a version for Asia. When people said he had copied it, he said they were not wrong."
+   },
+   {
+    "h": "How did people hear about it?",
+    "p": "He posted videos of the building process on Instagram for about three months before launch and says he has never paid for ads. In Japan, one channel's video about the app reached a million views."
+   },
+   {
+    "h": "Does it make money?",
+    "p": "A subscription began in autumn 2026, at 69,000 won a year or 4,000 won a week. When it was reported in October the plan was about a month old, too early to judge. Running costs were given as roughly 600,000 won a month for AI tools and 500,000 won for servers."
+   }
+  ],
+  "links": []
  },
  {
   "id": "lolspi",
@@ -1441,7 +2192,28 @@
    "community"
   ],
   "makerType": "other",
-  "theme": "career"
+  "theme": "career",
+  "detail": [
+   {
+    "h": "어떻게 하는 건가요",
+    "p": "가상 돈으로 리그 오브 레전드 한국 프로팀을 사고팔아요. 원래는 인터넷 방송 출연자들이 200만 원을 받은 셈 치고 하던 코너예요. 진짜 돈은 오가지 않아요."
+   },
+   {
+    "h": "만들면서 무엇이 어려웠나요",
+    "p": "접속이 한꺼번에 몰리면 데이터베이스가 버티지 못했어요. 제작자는 오류 기록을 AI에 그대로 보여주며 구조를 고쳤다고 해요. 이상한 거래를 잡는 기능을 다듬는 데는 몇 주가 더 걸렸어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How does it work?",
+    "p": "You buy and sell teams from Korea's professional League of Legends league with pretend money. It began as a segment on an online show, where the hosts each traded with an imaginary 2 million won. No real money changes hands."
+   },
+   {
+    "h": "What was hard about it?",
+    "p": "The database could not cope when everyone arrived at once. The maker's fix was to show the error logs to AI and improve the setup. Extra features, such as spotting suspicious trades, took a few more weeks."
+   }
+  ],
+  "links": []
  },
  {
   "id": "bwajuma-club",
@@ -1506,7 +2278,44 @@
    "video"
   ],
   "makerType": null,
-  "theme": null
+  "theme": null,
+  "detail": [
+   {
+    "h": "왜 만들었나요",
+    "p": "영상을 너무 많이 봐서, 이미 본 것을 자꾸 다시 눌렀다고 해요. 무엇을 봤고 오늘 무엇이 새로 올라왔는지 한눈에 보고 싶었어요."
+   },
+   {
+    "h": "영상은 어떻게 모으나요",
+    "p": "유튜브의 새 영상을 자동으로 모아요. 하루 1,700편쯤 들어오고 11월까지 15만 8천 편이 쌓였어요. 다른 가수의 영상이 섞이지 않게 고르는 일이 가장 어려웠다고 해요."
+   },
+   {
+    "h": "사람이 몰린 날은 언제였나요",
+    "p": "소개 영상이 유튜브 추천을 타면서 하루 만에 500명이 가입했어요. 두 번째 영상을 올린 밤에는 사이트가 한 시간 가까이 멈춰 더 큰 서버로 옮겼어요."
+   },
+   {
+    "h": "수익은 있나요",
+    "p": "없어요. 제작자는 시간과 서버비가 들어갈 뿐이라고 적었어요. 그래도 운영해 보는 경험이 언젠가 도움이 될 거라고 해요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Why was it made?",
+    "p": "The maker watched so many videos of the group that the same ones kept getting clicked again. The idea was one page showing what had been watched and what was new that day."
+   },
+   {
+    "h": "How are the videos collected?",
+    "p": "New YouTube videos are gathered automatically, about 1,700 a day, and 158,000 had been collected by November 2026. The maker says the hardest part was keeping out videos of other singers."
+   },
+   {
+    "h": "When did the crowds come?",
+    "p": "A short introduction video was picked up by YouTube's recommendations, and 500 people joined within a day. On the night of a second video the site froze for almost an hour, so it was moved to a bigger server."
+   },
+   {
+    "h": "Does it earn anything?",
+    "p": "No. The maker writes that it only costs time and server fees, but calls running it experience that may pay off later."
+   }
+  ],
+  "links": []
  },
  {
   "id": "daydream-intranet",
@@ -1532,8 +2341,8 @@
    "level": "full",
    "url": "https://yozm.wishket.com/magazine/detail/3628/"
   },
-  "buildTime": null,
-  "buildTimeEn": null,
+  "buildTime": "한 달 남짓",
+  "buildTimeEn": "A little over a month",
   "launched": null,
   "figures": [
    {
@@ -1559,12 +2368,41 @@
   "checkedAt": "2026-12-25",
   "caveat": "비공식 팬 작품이에요.",
   "caveatEn": "An unofficial fan project.",
-  "buildSpan": null,
+  "buildSpan": "month",
   "spreadVia": [
    "text"
   ],
   "makerType": "other",
-  "theme": "space"
+  "theme": "space",
+  "detail": [
+   {
+    "h": "원작을 몰라도 볼 수 있나요",
+    "p": "게스트로 들어가 둘러볼 수 있어요. 소설 속 주인공은 현실과 닮은 괴담 세계에 끌려 들어가 회사에 다녀요. 사이트 곳곳에는 갑자기 나타나는 무서운 효과가 숨어 있어요."
+   },
+   {
+    "h": "어떻게 만들었나요",
+    "p": "재미로 무언가 만들어 보자고 2025년 12월에 시작해 한 달 남짓 걸렸어요. 제미나이와 기획서를 다듬은 뒤 러버블에 넣어 화면을 만들었어요. 자료를 정리하는 구조를 잘못 잡아서 다시 만드는 데만 3~4일을 썼다고 해요."
+   },
+   {
+    "h": "올리자마자 화제가 됐나요",
+    "p": "아니에요. 9~10일쯤 지나서야 반응이 왔다고 해요. 이 작업을 글로 정리해 둔 것이 취업에도 도움이 됐다고 제작자는 말해요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Can you enjoy it without the novel?",
+    "p": "Yes, you can enter as a guest. In the web novel, the hero is pulled into a world of ghost stories and has to hold down an office job there. The fan site copies that company's internal network and hides sudden scares around the pages."
+   },
+   {
+    "h": "How was it made?",
+    "p": "It started in December 2025 as something to do for fun and took a little over a month. The maker refined a plan with Gemini and gave it to Lovable to build the pages. The data had been organised badly at first, and redoing it took three or four days."
+   },
+   {
+    "h": "Was it an instant hit?",
+    "p": "No. The maker says nothing much happened for nine or ten days after it was posted. The written record of the project later helped with finding a job, the maker adds."
+   }
+  ],
+  "links": []
  },
  {
   "id": "sauna-goyo",
@@ -1617,7 +2455,28 @@
   "buildSpan": "day",
   "spreadVia": [],
   "makerType": "other",
-  "theme": "space"
+  "theme": "space",
+  "detail": [
+   {
+    "h": "안에서 무엇을 하나요",
+    "p": "건식 사우나와 냉탕, 바깥 쉼터를 차례로 돌면 한 세트가 끝나요. 노천탕이나 카페에서 소리만 틀어 놓고 쉬어도 돼요. 같은 방에 있는 사람과 채팅도 할 수 있는데, 대화는 서버에 저장하지 않는다고 적혀 있어요."
+   },
+   {
+    "h": "개발을 모르는데 어떻게 만들었나요",
+    "p": "제작자는 구직자를 돕는 AI 교육 과정에서 도구 쓰는 법과 웹의 기본을 배웠어요. 그 뒤 AI의 도움으로 첫 버전을 만들었어요. 사이트가 멈춘 뒤에는 유료 서버로 옮기고 오류를 고쳤어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "What do you do inside?",
+    "p": "Go from the dry sauna to the cold pool to the outdoor rest area and you have finished one round. You can also just sit in the open-air bath or the cafe and listen. People in the same room can chat, and the site says the messages are not saved on its server."
+   },
+   {
+    "h": "How did someone with no coding background make it?",
+    "p": "The maker joined an AI training course for job seekers and learned the tools and the basics of how websites work. AI then helped build the first version. After the site went down on opening day, it was moved to a paid server and repaired."
+   }
+  ],
+  "links": []
  },
  {
   "id": "striker-career",
@@ -1682,7 +2541,50 @@
    "video"
   ],
   "makerType": "other",
-  "theme": "career"
+  "theme": "career",
+  "detail": [
+   {
+    "h": "왜 만들었나요",
+    "p": "AI로 만든 야구 게임을 우연히 해 보고, 자신의 아이디어도 게임이 될 수 있겠다고 생각했대요. 곧바로 챗GPT 유료 서비스를 구독하고 중고 맥북을 샀어요. 일주일이면 될 줄 알았지만 50일이 걸렸어요."
+   },
+   {
+    "h": "AI는 어디까지 했나요",
+    "p": "코덱스가 기능을 만들고 일레븐랩스가 소리를 만들었어요. 경기에서 나올 상황과 선택지는 제작자가 직접 짰어요. AI가 낸 것은 원하는 재미와 맞지 않을 때가 많았다고 해요."
+   },
+   {
+    "h": "평가는 어땠나요",
+    "p": "AI로 만든 게임을 돈 받고 파느냐는 댓글이 있었어요. 완성도를 지적하는 말도 나왔어요. 11월 보도 때 앱스토어 평점은 5점 만점에 4.0점이었어요."
+   },
+   {
+    "h": "다음 계획은 있나요",
+    "p": "국내 퍼블리셔(게임을 대신 내고 알리는 회사)와 해외 출시를 준비해요. 대만과 동남아시아에 내는 방안을 이야기하고 있어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Why was it made?",
+    "p": "The maker happened to play a baseball game built with AI and thought his own idea might work too. He paid for ChatGPT and bought a used MacBook. He expected to need a week. It took 50 days."
+   },
+   {
+    "h": "How much did AI do?",
+    "p": "Codex built the features and ElevenLabs made the sound. The maker wrote the match situations and choices himself, because what AI suggested often did not feel like the game he wanted."
+   },
+   {
+    "h": "What did players say?",
+    "p": "Some commenters objected to charging money for a game made with AI, and others criticised its quality. When it was reported in November 2026 its App Store rating was 4.0 out of 5."
+   },
+   {
+    "h": "What comes next?",
+    "p": "A Korean publisher offered to work with him on a release abroad. Taiwan and Southeast Asia are under discussion."
+   }
+  ],
+  "links": [
+   {
+    "title": "50일 만에 게임을 만든 과정 인터뷰",
+    "titleEn": "Interview on the 50 days of development (Korean)",
+    "url": "https://zdnet.co.kr/view?no=20261112111211"
+   }
+  ]
  },
  {
   "id": "direct-dating",
@@ -1732,7 +2634,42 @@
   "buildSpan": "longer",
   "spreadVia": [],
   "makerType": "other",
-  "theme": null
+  "theme": null,
+  "detail": [
+   {
+    "h": "왜 앱을 만들지 않았나요",
+    "p": "일부러 만들지 않았어요. 앱에서는 프로필이 많은 사람에게 보이는데, 그 부담을 없애려는 뜻이에요. 정보는 인스타그램 메시지로만 받고, 달리기나 클라이밍처럼 같은 운동을 하는 사람을 먼저 이어줘요."
+   },
+   {
+    "h": "누가 쓰나요",
+    "p": "8월에 회사가 밝힌 이용자는 여성이 60.5%, 남성이 39.5%예요. 시작하고 두 달 만에 여성이 더 많아졌다고 해요."
+   },
+   {
+    "h": "돈은 버나요",
+    "p": "9월 인터뷰에서 대표는 이용자의 59%가 돈을 낸다고 밝혔어요. 매출액은 나오지 않았어요. 외부에 개발을 맡겼다면 3천만~5천만 원이 들었을 거라고 봤어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Why is there no app?",
+    "p": "That was a deliberate choice. In a dating app your profile is shown to many strangers, and the service wanted to remove that worry. Details are taken only through Instagram messages, and people who do the same sport, such as running or climbing, are matched first."
+   },
+   {
+    "h": "Who uses it?",
+    "p": "In August 2026 the company said 60.5% of users were women and 39.5% were men. It said women became the majority two months after launch."
+   },
+   {
+    "h": "Does it make money?",
+    "p": "In a September interview the founder said 59% of users pay. The article gave no sales figure. The founder reckoned that hiring outside developers would have cost 30 to 50 million won."
+   }
+  ],
+  "links": [
+   {
+    "title": "여성 이용자가 더 많아진 소개팅 서비스들",
+    "titleEn": "Dating services where women outnumber men (Korean)",
+    "url": "https://www.hankyung.com/article/202608070621H"
+   }
+  ]
  },
  {
   "id": "suseong-rsts",
@@ -1754,8 +2691,8 @@
    "level": "full",
    "url": "https://www.kbmaeil.com/article/20261105500544"
   },
-  "buildTime": null,
-  "buildTimeEn": null,
+  "buildTime": "약 넉 달",
+  "buildTimeEn": "About four months",
   "launched": null,
   "figures": [
    {
@@ -1781,10 +2718,45 @@
   "checkedAt": "2026-12-25",
   "caveat": "사람 수가 아니라 접속 횟수예요.",
   "caveatEn": "This counts visits, not separate people.",
-  "buildSpan": null,
+  "buildSpan": "longer",
   "spreadVia": [],
   "makerType": "other",
-  "theme": "tool"
+  "theme": "tool",
+  "detail": [
+   {
+    "h": "무엇을 확인할 수 있나요",
+    "p": "주소를 넣으면 부동산 광고에 적어야 하는 12개 항목을 건축물대장과 비교해 줘요. 결과는 통과인지, 확인이 필요한지, 위반이 의심되는지로 나와요. 최근 1년 실거래와 전세가율도 볼 수 있어요. 가입 없이 전국 주소를 무료로 조회해요."
+   },
+   {
+    "h": "왜 만들었나요",
+    "p": "광고에 층수나 면적을 잘못 적어 과태료를 무는 일이 크게 늘었어요. 단순한 실수도 처벌받으니 민원이 이어졌어요. 그래서 광고를 올리거나 계약하기 전에 미리 확인하는 도구를 만들었어요."
+   },
+   {
+    "h": "평가는 어땠나요",
+    "p": "정부가 주최한 지방정부 AI 사례 대회에서 장관상을 받았어요. 대구시 대회에서는 최우수상을 받았어요. 따로 쓴 개발 예산은 0원이고, 기획부터 완성까지 약 4개월이 걸렸다고 해요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "What can you check?",
+    "p": "Enter an address and it compares the 12 items a property advert must state with the official building record. Each comes back as fine, needs checking or possible violation. It also shows a year of real sale prices. It is free, needs no account and covers the whole country."
+   },
+   {
+    "h": "Why was it made?",
+    "p": "Fines for property adverts with the wrong floor or size had risen sharply in the district. Even honest mistakes were punished, and complaints kept coming. The tool lets people check before they post an advert or sign a contract."
+   },
+   {
+    "h": "How was it received?",
+    "p": "It won a minister's prize at a national contest for local government AI projects, and the top prize at one run by Daegu city. It was made with no development budget and took about four months from plan to finished tool."
+   }
+  ],
+  "links": [
+   {
+    "title": "공무원이 만든 부동산 검증 서비스",
+    "titleEn": "The property checker built by a civil servant (Korean)",
+    "url": "https://www.kbmaeil.com/article/20260915500468"
+   }
+  ]
  },
  {
   "id": "pieceful",
@@ -1801,7 +2773,11 @@
   "maker": null,
   "makerNote": "전직 외과 의사인 전업주부",
   "makerNoteEn": "A former surgeon turned stay-at-home parent",
-  "aiTools": [],
+  "aiTools": [
+   "Claude Code",
+   "Antigravity",
+   "Gemini"
+  ],
   "aiEvidence": {
    "level": "full",
    "url": "https://www.joongang.co.kr/article/25423878"
@@ -1834,7 +2810,42 @@
   "buildSpan": "month",
   "spreadVia": [],
   "makerType": "other",
-  "theme": "habit"
+  "theme": "habit",
+  "detail": [
+   {
+    "h": "어떻게 기록하나요",
+    "p": "잠금화면에서 바로 열어 메신저에 쓰듯 사진이나 짧은 글을 남겨요. 그러면 AI가 내용을 보고 태그를 달아 분류해요. 나중에 찾기 쉽게 하려는 거예요."
+   },
+   {
+    "h": "왜 유료로 팔았나요",
+    "p": "처음에는 가족과 친구가 쓰려고 만들었어요. 그러다 일주일 안에 무엇이든 팔아야 하는 강의 과제를 받고 0.99달러를 붙였어요. 값이 싸서 부담 없이 산 사람이 많았고, 그 덕에 유료 순위가 올랐다고 봐요."
+   },
+   {
+    "h": "그 뒤 어떻게 됐나요",
+    "p": "이용자가 갑자기 늘까 걱정돼 값을 1만 4천 원으로 올렸다고 해요. 같은 수준의 수익이 계속되지는 않았다고 나중에 밝혔어요. 제작자는 이후 야구 게임 '야구 못하면 또 환생함'을 냈어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How do you record something?",
+    "p": "You open it straight from the lock screen and drop in a photo or a short line, as if texting yourself. AI then reads it, adds tags and sorts it, so it is easier to find later."
+   },
+   {
+    "h": "Why was it sold as a paid app?",
+    "p": "It was first meant for family and friends. Then a course the maker was taking set a task: sell something within a week. He put a price of 0.99 dollars on it. He thinks the low price made it an easy buy, which pushed it up the paid chart."
+   },
+   {
+    "h": "What happened next?",
+    "p": "He says he raised the price to 14,000 won because he worried about too many users arriving at once. He later said the early income did not last at the same level. He went on to release a baseball game in which a failed pitcher is reborn."
+   }
+  ],
+  "links": [
+   {
+    "title": "육아하며 만든 첫 앱 이야기",
+    "titleEn": "How the first app was made between childcare (Korean)",
+    "url": "https://yozm.wishket.com/magazine/detail/3613/"
+   }
+  ]
  },
  {
   "id": "broken-soul",
@@ -1887,7 +2898,42 @@
   "buildSpan": "longer",
   "spreadVia": [],
   "makerType": "other",
-  "theme": "game"
+  "theme": "game",
+  "detail": [
+   {
+    "h": "어떻게 만들었나요",
+    "p": "뼈대를 만드는 데 2주, 다듬어 안드로이드용으로 옮기는 데 2주, 서버를 붙이는 데 2주쯤 걸렸어요. 게임 엔진은 어려워서 웹 기술로 만들었어요. 움직이는 그림은 AI가 그린 장면을 한 장씩 이어 붙였어요."
+   },
+   {
+    "h": "막힌 곳은 없었나요",
+    "p": "그림을 너무 많이 만들다 챗GPT 사용이 몇 시간씩 막혔다고 해요. 그래서 출퇴근 지하철에서 조금씩 나눠 만들었어요. AI끼리 서로의 답을 확인하게 하기도 했어요."
+   },
+   {
+    "h": "지금은 어떤가요",
+    "p": "구글플레이에 '브로큰소울S2'라는 이름으로 올라와 있어요. 다른 이용자와 겨루는 기능이 생겼고, 일부 캐릭터는 돈을 내야 열 수 있어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How was it made?",
+    "p": "The maker counts two weeks for the skeleton, two for polishing it and moving it to Android, and two for connecting a server. A game engine proved too hard, so it was built with web technology. The animation is a series of AI-drawn pictures played in order."
+   },
+   {
+    "h": "What went wrong?",
+    "p": "Making too many pictures got the maker locked out of ChatGPT's image tool for hours at a time. The work was then spread over subway rides to and from the office. Answers from one AI were also checked with another."
+   },
+   {
+    "h": "Where is it now?",
+    "p": "It is on Google Play as Broken Soul S2. Players can now fight each other, and some characters have to be bought."
+   }
+  ],
+  "links": [
+   {
+    "title": "비개발자가 쓴 게임 개발 기록",
+    "titleEn": "The maker's own development notes (Korean)",
+    "url": "https://news.hada.io/topic?id=21499"
+   }
+  ]
  },
  {
   "id": "munchae",
@@ -1904,7 +2950,10 @@
   "maker": null,
   "makerNote": "영상 제작 일을 하는 비개발자",
   "makerNoteEn": "A video producer, not a developer",
-  "aiTools": [],
+  "aiTools": [
+   "Claude",
+   "Claude Code"
+  ],
   "aiEvidence": {
    "level": "full",
    "url": "https://www.khan.co.kr/article/202606021614001"
@@ -1946,7 +2995,42 @@
   "buildSpan": "week",
   "spreadVia": [],
   "makerType": "other",
-  "theme": "habit"
+  "theme": "habit",
+  "detail": [
+   {
+    "h": "다른 독서 앱과 무엇이 다른가요",
+    "p": "책뿐 아니라 영상이나 노래에서 만난 문장도 모아요. 문장이 쌓이면 AI가 어떤 말에 끌리는지 정리해 줘요. 인터넷을 보다가 바로 저장하는 크롬 확장 프로그램도 있어요."
+   },
+   {
+    "h": "왜 만들었나요",
+    "p": "취업이 안 되던 힘든 시기에 문장을 옮겨 적으며 스스로를 알게 됐다고 해요. 그런데 쓰던 메모 앱으로는 정리가 잘 안 됐어요. 이름은 '문장 채집'을 줄인 말이에요."
+   },
+   {
+    "h": "7일 동안 무슨 일이 있었나요",
+    "p": "회사 일 앞뒤와 주말에 클로드와 만들었어요. 한 번에 파일 42개를 고쳤다가 화면이 까맣게 나와 이전으로 되돌린 적도 있어요. 지인 두 명이 시험해 보며 혼자서는 못 찾을 오류를 알려줬어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How is it different from a reading app?",
+    "p": "It keeps lines from videos and songs as well as books. Once you have saved enough, AI describes what kind of sentences you are drawn to. A Chrome extension lets you save a line while browsing."
+   },
+   {
+    "h": "Why was it made?",
+    "p": "During a hard spell of job hunting, the maker copied out sentences and found that they showed what mattered to them. Ordinary note apps did not keep the lines in order. The name is short for 'sentence collecting' in Korean."
+   },
+   {
+    "h": "What happened in those seven days?",
+    "p": "It was built with Claude before and after work and at the weekend. Changing 42 files at once left a black screen, and the maker had to go back to an earlier version. Two friends who tested it found faults that one person would have missed."
+   }
+  ],
+  "links": [
+   {
+    "title": "7일 만에 앱을 낸 디자이너의 기록",
+    "titleEn": "The maker's own account of the seven days (Korean)",
+    "url": "https://yozm.wishket.com/magazine/detail/3774/"
+   }
+  ]
  },
  {
   "id": "half-and-half",
@@ -1998,7 +3082,36 @@
   "buildSpan": null,
   "spreadVia": [],
   "makerType": null,
-  "theme": "quick"
+  "theme": "quick",
+  "detail": [
+   {
+    "h": "하루에 얼마를 버나요",
+    "p": "아이템을 팔지 않아 수익은 광고뿐이에요. 10월 말 사흘 사이에 하루 광고 수익이 4,656원에서 2만 5,613원으로 늘었어요. 광고 오류를 고친 때와 토스 추천으로 사람이 는 때가 겹쳤어요."
+   },
+   {
+    "h": "해 봤지만 안 된 것도 있나요",
+    "p": "'그만하기' 버튼을 1.5초 늦게 보여줬더니 그 화면을 본 사람의 32%가 게임을 닫았어요. 하루 만에 되돌렸어요. 첫 판을 광고 없이 하게 한 시도는 한 사람이 하는 판 수를 39% 늘렸어요."
+   },
+   {
+    "h": "지금도 많이 하나요",
+    "p": "11월 12일에는 하루 이용자가 100명대로 줄었어요. 같은 동작을 반복하는 게임이라 다시 찾을 이유가 약하다고 제작자는 봐요. 처음 이름은 '수박 반반'이었어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How much does it earn a day?",
+    "p": "It sells nothing, so ads are the only income. Over three days in late October 2026, daily ad income went from 4,656 won to 25,613 won. The maker had just fixed a fault with the ads, and Toss, the finance app that hosts the game, was recommending it at the same time."
+   },
+   {
+    "h": "Did anything fail?",
+    "p": "Showing the quit button 1.5 seconds late made 32% of the people who saw that screen close the game. It was undone within a day. Letting people play the first round without an ad worked better: rounds per person were 39% higher."
+   },
+   {
+    "h": "Is it still popular?",
+    "p": "By 12 November daily players had fallen to somewhere in the 100s. The maker thinks a game that repeats one action gives people little reason to return. It was first called 'Watermelon Half and Half'."
+   }
+  ],
+  "links": []
  },
  {
   "id": "fever2048",
@@ -2061,7 +3174,42 @@
   "buildSpan": null,
   "spreadVia": [],
   "makerType": "other",
-  "theme": "quick"
+  "theme": "quick",
+  "detail": [
+   {
+    "h": "보통 2048과 무엇이 다른가요",
+    "p": "같은 숫자를 합치는 규칙은 같아요. 여기에 판을 흔들거나 작은 숫자를 치워 주는 파워카드가 나와요. 2048까지 가기가 어려워서, 누구나 쉽게 즐기게 하려고 넣었다고 해요."
+   },
+   {
+    "h": "만드는 데 얼마나 걸렸나요",
+    "p": "중간에 그만두지 않으려고 50일 안에 끝내기로 정하고 시작했어요. 기본 게임은 15분 만에 나왔지만, 그 뒤 고치는 일이 훨씬 길었다고 해요. 클로드가 만들고 제미나이가 검토하는 식으로 역할을 나눴어요."
+   },
+   {
+    "h": "출시는 쉬웠나요",
+    "p": "애플 심사에서 비슷한 앱이 많다는 이유로 세 번 거절당했어요. 이의를 제기하고 개발자 게시판에 글을 올린 끝에 승인을 받았어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How is it different from normal 2048?",
+    "p": "You still merge matching numbers. This version adds power cards that shake the board or clear small tiles. The maker found it hard to reach 2048 in the original and wanted a version anyone could enjoy."
+   },
+   {
+    "h": "How long did it take?",
+    "p": "The maker set a 50-day limit so as not to give up halfway. AI produced a basic game in 15 minutes, but fixing and tuning took far longer. Claude did the building and Gemini reviewed the result."
+   },
+   {
+    "h": "Was it easy to release?",
+    "p": "Apple turned it down three times under its rule against apps too much like others. It was approved after the maker appealed and wrote on the developer forum."
+   }
+  ],
+  "links": [
+   {
+    "title": "앱 출시까지의 과정을 적은 글",
+    "titleEn": "The maker's account of the whole process (Korean)",
+    "url": "https://www.clien.net/service/board/use/19092198"
+   }
+  ]
  },
  {
   "id": "dubai-cookie-map",
@@ -2117,7 +3265,36 @@
    "text"
   ],
   "makerType": "other",
-  "theme": "map"
+  "theme": "map",
+  "detail": [
+   {
+    "h": "왜 만들었나요",
+    "p": "2025년 11월, 여자친구와 이 쿠키를 찾아다니다 고생한 일이 시작이었어요. 가게에 전화하면 재고를 알리는 자동 응답이 나올 만큼 문의가 많았다고 해요. 재고를 한곳에 모으면 손님도 가게도 편해질 거라고 봤어요."
+   },
+   {
+    "h": "가게 정보는 어떻게 모았나요",
+    "p": "처음에는 카페 100곳쯤을 직접 입력하고 사장님들에게 메시지를 보냈지만 참여가 적었어요. 1월에 스레드에 올린 제작 이야기가 퍼진 뒤 이용자가 몰렸어요. 토스 블로그는 입점 카페가 2천 곳까지 늘었다고 전했어요."
+   },
+   {
+    "h": "재고가 틀리면 어떻게 하나요",
+    "p": "갔는데 없었다는 신고가 종종 들어왔어요. 그래서 최근에 고친 가게를 위에 보여주고, 오래 고치지 않은 곳은 숨겼어요. 별점도 넣었어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Why was it made?",
+    "p": "In November 2025 the maker and his girlfriend struggled to find the cookie, a chewy Dubai-chocolate-style sweet that was selling out across Korea. So many people were calling that some cafes had a recorded message about stock. He thought one shared list would help both sides."
+   },
+   {
+    "h": "How did cafes get on the map?",
+    "p": "At first he typed in about 100 cafes himself and messaged the owners, but few joined. Users came in January 2026, when his story about making it spread on Threads. A blog post by Toss, the finance app that hosts one version, put the number of listed cafes at 2,000."
+   },
+   {
+    "h": "What if the stock is wrong?",
+    "p": "People sometimes reported arriving to find none left. The map now puts recently updated cafes first and hides those that have not been updated for a while. It also added star ratings."
+   }
+  ],
+  "links": []
  },
  {
   "id": "to-do-medicine",
@@ -2168,7 +3345,20 @@
    "video"
   ],
   "makerType": "other",
-  "theme": "habit"
+  "theme": "habit",
+  "detail": [
+   {
+    "h": "어떻게 쓰나요",
+    "p": "하루를 아침, 점심, 저녁 약봉지로 나눠 할 일을 담아요. 하나를 끝내면 약을 먹은 것으로 쳐요. 휴대폰 앱과 웹사이트에서 똑같이 쓸 수 있고, 웹에서는 친구와 댓글도 주고받아요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How do you use it?",
+    "p": "The day is split into morning, midday and evening medicine packets, like the ones Korean pharmacies hand out, and you put tasks in each. Finishing a task counts as taking a dose. It works the same on phone and web, and friends can leave each other comments on the website."
+   }
+  ],
+  "links": []
  },
  {
   "id": "soundgo",
@@ -2209,7 +3399,34 @@
    "video"
   ],
   "makerType": "developer",
-  "theme": "toy"
+  "theme": "toy",
+  "detail": [
+   {
+    "h": "어떻게 연주하나요",
+    "p": "웹캠을 켜고 허공에서 손을 움직이면 화음과 멜로디가 나와요. 건반이나 마우스는 필요 없어요."
+   },
+   {
+    "h": "왜 해외에서도 퍼졌나요",
+    "p": "연주하는 모습을 찍어 올리는 챌린지가 되면서 관련 영상 조회 수가 100만~200만 회에 이르렀다고 한국경제가 전했어요. 한 IT 글쓴이는 음악에는 언어 장벽이 없고, 손으로 연주하는 모습이 보는 재미를 준다고 풀이했어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How do you play it?",
+    "p": "Turn on your webcam and move your hands in the air to make chords and melodies. No keyboard or mouse is needed."
+   },
+   {
+    "h": "Why did it spread abroad?",
+    "p": "Filming yourself playing became a challenge, and Korea Economic Daily reported that such videos reached one to two million views. One Korean tech writer's explanation is that music has no language barrier and hand movements are fun to watch."
+   }
+  ],
+  "links": [
+   {
+    "title": "사람들이 좋아한 바이브 코딩 사이트들",
+    "titleEn": "Why some vibe-coded sites caught on (Korean)",
+    "url": "https://brunch.co.kr/@solobiznight/48"
+   }
+  ]
  },
  {
   "id": "unknown-reality",
@@ -2248,7 +3465,34 @@
   "buildSpan": "day",
   "spreadVia": [],
   "makerType": "developer",
-  "theme": "toy"
+  "theme": "toy",
+  "detail": [
+   {
+    "h": "새로운 작품은 얼마나 자주 나오나요",
+    "p": "사이트에는 매주 두 편을 더한다고 적혀 있어요. 대표는 아이디어를 떠올리는 과정이 가장 오래 걸린다고 말해요."
+   },
+   {
+    "h": "이걸로 사업도 하나요",
+    "p": "네, 기업과 브랜드, 아티스트에게 웹 체험 콘텐츠를 만들어 줘요. 컬러렌즈를 화면에서 미리 껴 보는 서비스도 운영한다고 9월에 전해졌어요. 서비스가 복잡해지면 AI에만 맡기기 어렵다고 대표는 말해요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How often is there something new?",
+    "p": "The site says it adds two works every week. The head of the studio says coming up with the idea is the part that takes longest."
+   },
+   {
+    "h": "Is it a business?",
+    "p": "Yes. The studio makes interactive web pieces for companies, brands and artists. In September 2026 it was reported to be running a page where shoppers try on coloured contact lenses on screen. Its head says AI alone is not enough once a service gets complex."
+   }
+  ],
+  "links": [
+   {
+    "title": "바이브 코딩으로 사업하는 사람들",
+    "titleEn": "People running businesses with vibe coding (Korean)",
+    "url": "https://www.hankyung.com/article/202609233686H"
+   }
+  ]
  },
  {
   "id": "aircon-stop",
@@ -2287,7 +3531,28 @@
   "buildSpan": "week",
   "spreadVia": [],
   "makerType": "developer",
-  "theme": "map"
+  "theme": "map",
+  "detail": [
+   {
+    "h": "정보는 어디서 가져왔나요",
+    "p": "서울시가 공개한 버스 스마트쉘터 자료와 지자체 문서를 모았어요. 스마트쉘터는 냉방이 되는 버스 정류장이에요. 공공데이터가 있는 곳만 넣어서 서울과 성남 일부만 나와요."
+   },
+   {
+    "h": "더 넣을 계획이 있나요",
+    "p": "8월에 제작자는 지자체가 무료 생수를 나눠 주는 곳도 넣으려고 준비한다고 말했어요. 코딩은 모두 AI에 맡겼다고 해요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Where does the data come from?",
+    "p": "From Seoul's open data on 'smart shelters', which are bus stops with cooling, and from local government documents. Only places with public data could be included, so it covers parts of Seoul and Seongnam, a city next to it."
+   },
+   {
+    "h": "Are there plans to add more?",
+    "p": "In August 2026 the maker was preparing to add places where local governments hand out free bottled water. All of the coding was left to AI, the maker said."
+   }
+  ],
+  "links": []
  },
  {
   "id": "lawmaker-food-map",
@@ -2326,7 +3591,47 @@
   "buildSpan": null,
   "spreadVia": [],
   "makerType": null,
-  "theme": "map"
+  "theme": "map",
+  "detail": [
+   {
+    "h": "맛집은 어떻게 골랐나요",
+    "p": "영수증에 나온 식당 7,550곳에 점수를 매겼어요. 얼마나 다양한 의원이 갔는지, 얼마나 자주 갔는지 같은 기준이에요. 그중 431곳을 골라 보수와 진보, 양쪽 모두가 찾는 집으로 나눠 보여줬어요."
+   },
+   {
+    "h": "왜 만들었나요",
+    "p": "제작자는 비리를 고발하려는 게 아니라 궁금했을 뿐이라고 해요. 비싼 곳보다 동네 맛집이 더 많았다고 말했어요. 코드는 한 줄도 직접 쓰지 않았대요."
+   },
+   {
+    "h": "지금은 볼 수 없나요",
+    "p": "토스에서는 내려갔어요. 5월에 제작자는 6월 선거가 끝나면 개인 사이트로 다시 여는 것을 생각한다고 했어요. 다른 개발자가 만든 비슷한 지도도 있는데, 2012년부터 2024년까지 의원 735명의 지출을 담았어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How were the restaurants chosen?",
+    "p": "The receipts named 7,550 restaurants. Each was scored on things like how many different lawmakers went and how often. The top 431 were shown as favourites of conservatives, of progressives or of both."
+   },
+   {
+    "h": "Why was it made?",
+    "p": "The maker says it came from curiosity and was not meant to expose wrongdoing. Most places turned out to be local restaurants that were not very expensive, the maker said, adding that no code was written by hand."
+   },
+   {
+    "h": "Can you still see it?",
+    "p": "It was removed from Toss, the finance app that hosted it. In May the maker spoke of reopening it on a personal site after the June 2026 elections. A different engineer has made a similar map, covering spending by 735 lawmakers from 2012 to 2024."
+   }
+  ],
+  "links": [
+   {
+    "title": "하루아침에 닫힌 맛집 지도",
+    "titleEn": "How the map was shut down (Korean)",
+    "url": "https://bloomingbit.io/feed/news/112234"
+   },
+   {
+    "title": "비슷한 다른 지도, 의원 735명의 식당",
+    "titleEn": "A similar map covering 735 lawmakers (Korean)",
+    "url": "https://www.segye.com/newsView/20260618513863"
+   }
+  ]
  },
  {
   "id": "ten-pm-ghost-radio",
@@ -2367,7 +3672,42 @@
   "buildSpan": null,
   "spreadVia": [],
   "makerType": null,
-  "theme": "space"
+  "theme": "space",
+  "detail": [
+   {
+    "h": "방송은 어떻게 듣나요",
+    "p": "화면 속 다이얼을 돌려 주파수를 맞춰요. 지지직거리던 소리가 맞는 순간 조용해지고, 이야기가 한 줄씩 떠올라요. 시간을 놓쳤다면 지난 방송을 다시 들을 수 있어요."
+   },
+   {
+    "h": "이야기는 누가 쓰나요",
+    "p": "AI가 초안을 쓰고 제작자가 살펴본 뒤 내보내요. 잔인한 장면은 넣지 않고, 귀신의 정체를 끝까지 설명하지 않는 규칙을 세웠어요. 줄 사이의 침묵 길이까지 정해 뒀다고 해요."
+   },
+   {
+    "h": "돈을 내야 하나요",
+    "p": "매일 밤 방송은 돈을 내지 않아도 들을 수 있어요. 광고를 보면 그날 이야기를 밤 10시 전에 먼저 들려줘요. 일본 특별판 다섯 편은 1,100원에 판다고 했어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How do you listen?",
+    "p": "You turn a dial on the screen to find the station. The static stops when you hit it, and the story appears one line at a time with narration. If you miss the hour, past episodes can be replayed."
+   },
+   {
+    "h": "Who writes the stories?",
+    "p": "AI drafts them and the maker reviews them before broadcast. There are rules: no gore, and never explain what the ghost is. Even the length of the silence between lines is fixed."
+   },
+   {
+    "h": "Do you have to pay?",
+    "p": "Not for the nightly show. Watching an ad lets you hear it before 10 pm. A set of five Japan special episodes was on sale for 1,100 won when the maker wrote about it."
+   }
+  ],
+  "links": [
+   {
+    "title": "괴담 라디오를 만든 사람이 쓴 글",
+    "titleEn": "The maker's post about the ghost radio (Korean)",
+    "url": "https://www.clien.net/service/board/park/19224747"
+   }
+  ]
  },
  {
   "id": "mallo",
@@ -2400,19 +3740,53 @@
    "ios": null,
    "play": null
   },
-  "story": "말로 하면 글자로 옮겨주는 맥용 앱이에요. 이름도 '말로 하세요'에서 따왔어요. 영어권 이용자를 먼저 겨냥해 레딧과 X에서 알렸어요.",
+  "story": "말로 하면 글자로 옮겨주는 맥용 앱이에요. 이름도 '말로 하세요'에서 따왔어요. 영어권 이용자를 먼저 겨냥해 SNS에서 알렸어요.",
   "storyEn": "A Mac dictation app; the name comes from the Korean for 'say it out loud'. The solo developer used AI for nearly everything from planning to release. It targeted English-speaking users first.",
-  "spread": "레딧과 X 같은 해외 채널에서 알렸어요.",
-  "spreadEn": "The developer promoted it on Reddit and X.",
+  "spread": "제작자의 개인 SNS에서 알렸어요.",
+  "spreadEn": "The maker promoted it on personal social media.",
   "addedAt": "2026-12-25",
   "checkedAt": "2026-12-25",
   "buildSpan": "month",
   "spreadVia": [
-   "text",
-   "community"
+   "text"
   ],
   "makerType": null,
-  "theme": "tool"
+  "theme": "tool",
+  "detail": [
+   {
+    "h": "어떻게 쓰나요",
+    "p": "단축키를 누르고 말하면, 지금 쓰던 창에 글자가 바로 들어가요. 메신저나 문서뿐 아니라 챗GPT 입력창에도 쓸 수 있어요."
+   },
+   {
+    "h": "왜 만들었나요",
+    "p": "AI에게 코딩을 시키다 보니 타자 치는 것마저 귀찮아졌다고 해요. 비슷한 서비스는 대부분 구독료를 내야 해서 직접 만들었어요. 지금은 AI와 일할 때 주로 말로 시킨다고 해요."
+   },
+   {
+    "h": "어떻게 팔고 있나요",
+    "p": "출시 한 달쯤 뒤 인터뷰에서 제작자는 자신의 SNS로만 알린다고 했어요. 필요해서 만든 김에 팔아 보는 것이라 적극적으로 홍보할 계획은 없다고 했어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How do you use it?",
+    "p": "Press a shortcut key and speak, and the words appear in whatever window you are using. That can be a chat, a document or the ChatGPT box."
+   },
+   {
+    "h": "Why was it made?",
+    "p": "The maker spent so much time telling AI what to code that typing became a chore. Similar services mostly charged a subscription, so the answer was to build one. The maker says most of the work with AI is now done by voice."
+   },
+   {
+    "h": "How is it sold?",
+    "p": "In an interview about a month after launch the maker said it was promoted only on personal social media. It was built out of need, and there was no plan to market it hard."
+   }
+  ],
+  "links": [
+   {
+    "title": "영어권에 앱을 파는 1인 개발자 인터뷰",
+    "titleEn": "Interview with the developer on selling abroad (Korean)",
+    "url": "https://yozm.wishket.com/magazine/detail/3652/"
+   }
+  ]
  },
  {
   "id": "repview",
@@ -2451,7 +3825,34 @@
   "buildSpan": null,
   "spreadVia": [],
   "makerType": null,
-  "theme": null
+  "theme": null,
+  "detail": [
+   {
+    "h": "무엇을 볼 수 있나요",
+    "p": "의원 이름을 찾으면 최근에 낸 법안과 표결 기록이 나와요. 두 의원을 나란히 비교하거나, 표결 참여율과 불참 횟수로 매긴 순위도 볼 수 있어요."
+   },
+   {
+    "h": "의견은 어떻게 반영했나요",
+    "p": "4월 1일 커뮤니티에 올린 뒤 하루 만에 비교와 순위 기능을 더했어요. 불참한 표결을 보고 싶다는 댓글이 있었고, 그 목록도 생겼어요. 발언까지 요약하는 일은 의원이 많아 무리라고 답했어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "What can you see?",
+    "p": "Search for a member of Korea's National Assembly and you get recent bills and voting records. You can compare two members side by side, or see rankings by voting attendance and missed votes."
+   },
+   {
+    "h": "Did feedback change it?",
+    "p": "The maker posted it on a community site on 1 April 2026 and had added comparison and ranking pages by the next day. One commenter asked to see missed votes, and that list was added too. Summarising every member's speeches, the maker replied, would be too much."
+   }
+  ],
+  "links": [
+   {
+    "title": "만든 사람이 커뮤니티에 올린 소개 글",
+    "titleEn": "The maker's introduction post (Korean)",
+    "url": "https://damoang.net/development/2916"
+   }
+  ]
  },
  {
   "id": "level-up-designer",
@@ -2468,13 +3869,18 @@
   "maker": null,
   "makerNote": "디자인 학원 운영자 (비개발자)",
   "makerNoteEn": "A design school owner, not a developer",
-  "aiTools": [],
+  "aiTools": [
+   "Gemini",
+   "GPT",
+   "Midjourney",
+   "Suno"
+  ],
   "aiEvidence": {
    "level": "full",
    "url": "https://toss.im/apps-in-toss/blog/designprep"
   },
-  "buildTime": null,
-  "buildTimeEn": null,
+  "buildTime": "약 두 달",
+  "buildTimeEn": "About two months",
   "launched": null,
   "figures": [],
   "stores": {
@@ -2487,10 +3893,45 @@
   "spreadEn": null,
   "addedAt": "2026-12-25",
   "checkedAt": "2026-12-25",
-  "buildSpan": null,
+  "buildSpan": "longer",
   "spreadVia": [],
   "makerType": "other",
-  "theme": "game"
+  "theme": "game",
+  "detail": [
+   {
+    "h": "왜 하필 게임이었나요",
+    "p": "게임이 가장 어려워 보여서 골랐다고 해요. 이것만 해내면 나머지도 할 수 있을 것 같았대요. 약 두 달 동안 퇴근 뒤와 주말을 모두 썼어요."
+   },
+   {
+    "h": "어떤 AI를 썼나요",
+    "p": "코딩은 주로 제미나이로 했어요. 캐릭터는 GPT, 배경 그림은 미드저니, 소리는 수노로 만들었어요. 코드가 길어지자 AI가 앞의 내용을 잊고 엉뚱하게 덮어써서, 고칠 곳을 정확히 짚어 줘야 했다고 해요."
+   },
+   {
+    "h": "돈을 벌려고 만들었나요",
+    "p": "당장은 아니에요. 가르치는 이론을 시험하고, 학원을 색다르게 알리는 것이 먼저였어요. 두 번째로 만든 면접 연습 앱은 수강생에게 무료 이용권을 줘요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Why a game?",
+    "p": "The maker picked a game because it looked like the hardest thing to build. If that worked, anything else would too. It took about two months of evenings and weekends."
+   },
+   {
+    "h": "Which AI tools were used?",
+    "p": "Mostly Gemini for the code, with GPT for characters, Midjourney for backgrounds and Suno for sound. As the code grew, AI forgot earlier parts and wrote over them, so the maker had to spell out exactly what to change."
+   },
+   {
+    "h": "Was it made to earn money?",
+    "p": "Not for now. The first aims were to test the design theory taught in class and to promote the school in a fresh way. Students get free passes to the second app, which runs practice job interviews."
+   }
+  ],
+  "links": [
+   {
+    "title": "게임을 만든 디자인 학원 선생님 인터뷰",
+    "titleEn": "Interview with the design teacher who made it (Korean)",
+    "url": "https://toss.im/apps-in-toss/blog/designprep"
+   }
+  ]
  },
  {
   "id": "mudi",
@@ -2529,7 +3970,42 @@
   "buildSpan": "longer",
   "spreadVia": [],
   "makerType": "other",
-  "theme": null
+  "theme": null,
+  "detail": [
+   {
+    "h": "왜 독립영화인가요",
+    "p": "만들어도 틀 곳이 없다는 문제를 보고 시작했어요. 제작자가 만난 업계 사람들은 상영조차 못 하는 작품이 80%쯤 된다고 했대요. 영화는 감독들에게 메일로 부탁해 모았어요."
+   },
+   {
+    "h": "왜 세 번이나 멈췄나요",
+    "p": "처음 도와주던 개발자가 취업하고 제작자도 군대에 가면서 멈췄어요. 다음에는 대회 상금을 들여 외주를 맡겼지만, 접속하는 데 10초 넘게 걸리는 결과물이 나왔어요. 세 번째 팀은 모두 부업이라 개발이 점점 늦어졌어요."
+   },
+   {
+    "h": "지금은 어떤가요",
+    "p": "토스 알림을 보내면 들어오는 사람은 늘지만, 남는 사람은 아직 많지 않다고 해요. 긴 영화가 부담스러울 수 있어서 재밌는 장면을 먼저 보여주는 기능을 생각하고 있어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Why independent films?",
+    "p": "The project began with the problem that such films have nowhere to be shown. People in the field told the maker that about 80% never get a screening. The films were gathered by emailing directors."
+   },
+   {
+    "h": "Why did it stall three times?",
+    "p": "First, the developer who was helping found a job and the maker left for military service, which is compulsory for Korean men. Next, contest prize money went to a freelancer, but the result took over ten seconds to open. For the third team it was a side project, and the work slowed to a stop."
+   },
+   {
+    "h": "How is it doing now?",
+    "p": "Notifications sent through Toss, the finance app that hosts it, bring people in, but the maker says not many stay yet. A full film can feel like a big commitment, so one idea is to show a highlight first."
+   }
+  ],
+  "links": [
+   {
+    "title": "3년 만에 나온 독립영화 앱 이야기",
+    "titleEn": "The three-year story behind Mudi (Korean)",
+    "url": "https://toss.im/apps-in-toss/blog/mudi"
+   }
+  ]
  },
  {
   "id": "fly-pieter",
@@ -5206,7 +6682,44 @@
   "makerType": "developer",
   "theme": "toy",
   "caveat": "사람 수가 아니라 방문 횟수예요.",
-  "caveatEn": "This counts visits, not separate people."
+  "caveatEn": "This counts visits, not separate people.",
+  "detail": [
+   {
+    "h": "어떻게 하나요",
+    "p": "학교를 고르고 폭탄이나 지진 같은 도구로 건물을 무너뜨려요. 실제 건물 배치를 따라서 수업을 듣던 건물도 찾을 수 있어요. 10월 말 기준 197개 대학 캠퍼스가 들어 있었어요. 설치 없이 무료로 할 수 있어요."
+   },
+   {
+    "h": "왜 2주도 안 돼 퍼졌나요",
+    "p": "친구들과 하려고 만들었다가 다른 학교 지인들의 부탁으로 캠퍼스를 늘렸어요. 학교별 점수 순위가 생기자 모교를 1위로 올리려는 경쟁이 붙었어요. X에 올라온 한 플레이 영상은 조회 수 367만을 넘었어요."
+   },
+   {
+    "h": "위험하다는 말은 없었나요",
+    "p": "제작자는 건물을 단순한 블록 모양으로 만들고 사람이 다치는 장면을 넣지 않았어요. 가상 공간의 놀이로만 즐기고 실제 학교는 존중해 달라고 부탁했어요. 한 심리학 교수는 가볍게 즐기는 정도는 괜찮지만 빠져들지는 말라고 말했어요."
+   },
+   {
+    "h": "서버 비용은 어떻게 내나요",
+    "p": "학생이 혼자 내기에는 부담이 커서 사이트에 후원받는 곳을 만들었어요. 사람이 갑자기 몰려 서버 운영도 어려웠다고 해요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How do you play?",
+    "p": "Pick a university and bring its buildings down with tools such as bombs or earthquakes. The layout follows the real campus, so you can find the hall where you have classes. By late October 2026 it covered 197 campuses. It is free and runs in a browser."
+   },
+   {
+    "h": "Why did it spread in under two weeks?",
+    "p": "It was made to play with friends, and campuses were added as people at other universities asked for theirs. Once there was a ranking by school, students competed to put their own at the top. One gameplay video on X passed 3.67 million views."
+   },
+   {
+    "h": "Did anyone worry about it?",
+    "p": "The maker kept the buildings as simple blocks and shows nobody getting hurt. Players are asked to treat it as make-believe and respect real schools. A psychology professor said light play is fine but warned against getting absorbed in it."
+   },
+   {
+    "h": "Who pays for the servers?",
+    "p": "The cost was too much for a student, so the site added a way to donate. The sudden crowds also made the servers hard to keep running."
+   }
+  ],
+  "links": []
  },
  {
   "id": "oh-my-opencode",
@@ -5263,7 +6776,44 @@
   "makerType": "developer",
   "theme": "tool",
   "caveat": "공개 뒤 첫 한 달의 값이에요. 같은 사람이 여러 번 받은 것도 들어 있을 수 있어요.",
-  "caveatEn": "This covers the first month. It may include repeat downloads by the same person."
+  "caveatEn": "This covers the first month. It may include repeat downloads by the same person.",
+  "detail": [
+   {
+    "h": "무엇을 해 주는 도구인가요",
+    "p": "오픈코드라는 공개 코딩 프로그램에 붙여 써요. 팀장 역할을 하는 AI가 일을 나누고, 각 일을 잘하는 다른 AI를 불러요. 일이 끝나지 않았는데 멈추려 하면 계속하게 만들어요."
+   },
+   {
+    "h": "왜 만들었나요",
+    "p": "AI가 쓴 코드는 티가 나는데, 제작자는 그 점이 싫었다고 해요. 회사 일에도 쓸 수 있게 사람이 쓴 것처럼 나오길 바랐어요. 원래는 친구들이 편하게 쓰도록 묶은 것이었어요."
+   },
+   {
+    "h": "정말 2만 4천 달러를 썼나요",
+    "p": "아니에요. 제작자는 그만큼 돈을 낸 것이 아니라고 바로잡았어요. 월 200달러 요금제로 한 달 반 동안 쓴 양을 다른 요금으로 계산하면 그 정도라는 뜻이에요."
+   },
+   {
+    "h": "어떻게 해외까지 퍼졌나요",
+    "p": "X에 꾸준히 알리다가 한 유명 이용자가 언급하면서 퍼졌다고 해요. 이름은 개발자들이 많이 쓰는 '오 마이 제트셸'에서 따왔어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "What does it do?",
+    "p": "It plugs into OpenCode, a free and open program for coding with AI. One AI acts as team leader, splits up the job and calls in other models for the parts they do best. If it tries to stop before the job is done, the tool pushes it to carry on."
+   },
+   {
+    "h": "Why was it made?",
+    "p": "The developer disliked how obvious AI-written code looks and wanted results that could pass as human work and be used on the job. It was first packaged so that friends could use the same setup easily."
+   },
+   {
+    "h": "Did it really cost 24,000 dollars?",
+    "p": "No. The developer has corrected this. A 200-dollar monthly plan was used, and 24,000 dollars is what about six weeks of that usage would have cost at pay-as-you-go prices."
+   },
+   {
+    "h": "How did it reach people abroad?",
+    "p": "The developer kept posting about it on X until a well-known user mentioned it. The name comes from Oh My Zsh, a popular add-on for programmers' command lines."
+   }
+  ],
+  "links": []
  },
  {
   "id": "one-in-8-billion",
@@ -5322,7 +6872,55 @@
   "makerType": null,
   "theme": "toy",
   "caveat": "한순간에 함께 접속한 사람 수예요. 하루 전체 이용자는 이보다 많을 수 있어요.",
-  "caveatEn": "This is how many people were online at the same moment. The day's total may be higher."
+  "caveatEn": "This is how many people were online at the same moment. The day's total may be higher.",
+  "detail": [
+   {
+    "h": "어떻게 진행되나요",
+    "p": "태어날 곳이 정해지면 0세부터 한 해씩 흘러가요. 진학이나 이주 같은 순간에는 직접 골라요. 하지만 공부하고 싶어도 형편이 안 돼 학교에 못 갈 수도 있어요. 사이트는 177개 나라와 지역의 통계를 쓴다고 밝혀요."
+   },
+   {
+    "h": "왜 만들었나요",
+    "p": "제작자는 여러 나라를 옮겨 다니며 살다가, 세상이 생각보다 넓고 사람마다 사는 모습이 다르다는 것을 알게 됐다고 해요. 게임에서 느낀 마음이 다른 삶에 대한 존중으로 이어지면 좋겠다고 말해요."
+   },
+   {
+    "h": "누구나 해도 되나요",
+    "p": "15세 이상에게 맞춘 게임이에요. 죽음이나 폭력 같은 일도 통계대로 일어나요. 그 장면을 그리지는 않고, 도움받을 곳을 함께 알려 준다고 적혀 있어요."
+   },
+   {
+    "h": "돈을 내야 하나요",
+    "p": "무료이고 가입도 필요 없어요. 살아 본 삶을 앨범 등으로 남기는 유료 상품은 따로 있어요. 일본 게임 매체는 이 상품을 사지 않아도 똑같이 할 수 있다고 전했어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How does a life unfold?",
+    "p": "Once your birthplace is drawn, life moves forward year by year from age zero. You choose at moments such as schooling or moving abroad. Still, you may want to study and find the family cannot afford it. The site says it uses statistics from 177 countries and regions."
+   },
+   {
+    "h": "Why was it made?",
+    "p": "The maker has lived in several countries and says it showed how large the world is and how differently people live. The hope is that what players feel will turn into respect for other lives."
+   },
+   {
+    "h": "Is it for everyone?",
+    "p": "It is meant for people aged 15 and over. Death and violence happen as often as the statistics say. The site says it does not depict such scenes and points players to places that can help."
+   },
+   {
+    "h": "Do you have to pay?",
+    "p": "No, and there is no sign-up. A paid extra lets you keep a finished life as an album and in other forms. A Japanese games site noted that the game plays the same without it."
+   }
+  ],
+  "links": [
+   {
+    "title": "제작자가 이 게임으로 전하고 싶었던 것",
+    "titleEn": "What the maker wanted players to feel (Japanese)",
+    "url": "https://gamewith.jp/gamedb/18821/articles/64676"
+   },
+   {
+    "title": "일본에 소개된 80억 분의 1",
+    "titleEn": "How the game was introduced in Japan (Japanese)",
+    "url": "https://kai-you.net/article/96815"
+   }
+  ]
  },
  {
   "id": "haru-ilru",
@@ -5394,7 +6992,36 @@
    "people"
   ],
   "makerType": null,
-  "theme": "habit"
+  "theme": "habit",
+  "detail": [
+   {
+    "h": "무엇이 자동으로 채워지나요",
+    "p": "경기를 고르면 점수와 구장, 선발 투수가 들어가요. 이용자는 좌석과 사진, 메모만 더하면 돼요. 집에서 본 경기도 남길 수 있고, 구장별 좌석에서 보이는 모습도 확인할 수 있어요."
+   },
+   {
+    "h": "왜 만들었나요",
+    "p": "제작자는 사진과 표, 메모가 여기저기 흩어져 있는 것이 불편했다고 해요. 휴대폰을 바꿔도 기록이 사라지지 않게 서버에 저장하기로 했어요. 처음 만든 기능은 비로 바뀌는 경기 일정을 쉽게 보는 것이었어요."
+   },
+   {
+    "h": "돈은 버나요",
+    "p": "9월 인터뷰에서 제작자는 유지하려면 수익 구조가 필요하다고 느꼈다고 했어요. 매출은 밝히지 않았어요. 지금 앱에는 돈을 내는 항목이 있어요. 다음에는 팬들이 좌석과 먹거리 정보를 나누는 공간을 만들려고 해요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "What does it fill in for you?",
+    "p": "Choose a game and the score, stadium and starting pitchers are added. You only add your seat, photos and notes. Games watched at home can be logged too, and you can see what the view is like from different seats."
+   },
+   {
+    "h": "Why was it made?",
+    "p": "The maker was tired of having photos, tickets and notes in different places. Records are kept on a server so that changing phones does not erase them. The first feature was a simple way to follow the schedule, which changes often because of rain."
+   },
+   {
+    "h": "Does it make money?",
+    "p": "In a September 2026 interview the maker said it would need a way to earn money to survive. No sales figure was given. The app now has in-app purchases. The next plan is a space where fans share tips on seats and stadium food."
+   }
+  ],
+  "links": []
  },
  {
   "id": "korean-prompt-maker",
@@ -5452,7 +7079,36 @@
   "makerType": "other",
   "theme": "tool",
   "caveat": "공개 뒤 3주 동안의 값이에요.",
-  "caveatEn": "This covers the first three weeks."
+  "caveatEn": "This covers the first three weeks.",
+  "detail": [
+   {
+    "h": "왜 필요했나요",
+    "p": "그림이나 영상을 만드는 AI는 도구마다 잘 알아듣는 말이 달라요. 제작자는 도구마다 따로 변환기를 만들어 링크를 나눠 줬는데, 관리하기 불편했어요. 그래서 한 사이트에서 도구만 고르면 바뀌게 했어요."
+   },
+   {
+    "h": "직접 코딩할 수는 없었나요",
+    "p": "웹 디자인을 하며 코딩을 조금 배운 적이 있어 처음에는 직접 해 보려 했어요. 로그인과 기록 저장까지 만들려니 시간과 힘이 너무 들었다고 해요. 그 뒤 레플릿에 말로 부탁하는 방식으로 바꿨어요."
+   },
+   {
+    "h": "공개한 뒤 무엇이 바뀌었나요",
+    "p": "의견을 남기는 기능을 넣고, 부탁이 온 복사 버튼을 바로 달았어요. AI 도구가 바뀌면 변환 규칙을 직접 고칠 수 있는 관리 화면도 있어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Why was it needed?",
+    "p": "Each AI tool for pictures or video responds best to a different style of request. The maker had built a separate converter for each and shared the links, which was awkward to manage. The site put them in one place, where you just choose the tool."
+   },
+   {
+    "h": "Could the maker not code it by hand?",
+    "p": "The maker had learned a little coding while doing web design and tried at first. Logins and saved history took too much time and energy. The work then moved to Replit, where features are requested in plain words."
+   },
+   {
+    "h": "What changed after launch?",
+    "p": "A feedback form was added, and a copy button followed as soon as someone asked for one. There is also a control page where the maker can update the rules whenever the AI tools change."
+   }
+  ],
+  "links": []
  },
  {
   "id": "briquette-egg-tycoon",
@@ -5512,7 +7168,36 @@
   "buildSpan": "longer",
   "spreadVia": [],
   "makerType": "developer",
-  "theme": "game"
+  "theme": "game",
+  "detail": [
+   {
+    "h": "어떤 게임인가요",
+    "p": "처음에는 직접 달걀을 굽고 주문을 받아요. 가게가 크면 아르바이트를 뽑아 맡길 수 있어요. 어느 정도 되풀이하면 새로운 장소와 이야기가 열려요. 앱은 무료이고 안에서 결제하는 항목이 있어요."
+   },
+   {
+    "h": "이야기는 어디서 왔나요",
+    "p": "인기 예능 '무한도전'에서 회사원들을 다룬 '무한상사' 편에서 떠올렸다고 해요. 일본에서도 통한 이유로 제작자는 다른 삶을 꿈꾸는 마음이 비슷하다는 점을 꼽았어요."
+   },
+   {
+    "h": "다음 목표는 무엇인가요",
+    "p": "홍콩과 대만, 싱가포르로 넓히는 중이에요. 길게는 한 달에 1만 달러를 해외에서 버는 것이 목표예요. 구글과 정부가 함께하는 지원 사업에 뽑혀 첫 퍼블리셔 계약도 맺었어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "What kind of game is it?",
+    "p": "At first you fry the eggs and take the orders yourself. As the stall grows you can hire part-timers to do it. Keep going and new places and chapters open up. The app is free with in-app purchases."
+   },
+   {
+    "h": "Where did the story come from?",
+    "p": "It was inspired by an office comedy segment on Infinite Challenge, a long-running Korean TV show. Asked why it also works in Japan, the maker pointed to a shared wish to live a different life."
+   },
+   {
+    "h": "What is the next goal?",
+    "p": "It is expanding to Hong Kong, Taiwan and Singapore. The long-term aim is 10,000 dollars a month from abroad. A support programme run by Google and the Korean government helped it sign its first publishing deal."
+   }
+  ],
+  "links": []
  },
  {
   "id": "smash-the-office",
@@ -5538,7 +7223,7 @@
   },
   "buildTime": "이틀",
   "buildTimeEn": "Two days",
-  "launched": "2026-11",
+  "launched": "2026-10",
   "figures": [],
   "stores": {
    "ios": null,
@@ -5553,7 +7238,36 @@
   "buildSpan": "week",
   "spreadVia": [],
   "makerType": "developer",
-  "theme": "toy"
+  "theme": "toy",
+  "detail": [
+   {
+    "h": "어떻게 하나요",
+    "p": "회사 이름을 검색해 건물을 고르면 주변 동네까지 3D로 나타나요. 상사의 이름과 모습을 정해 옥상에 세울 수 있어요. 무기는 사직서 폭탄과 스테이플러 기관총을 비롯해 여덟 가지예요."
+   },
+   {
+    "h": "아이디어는 어디서 나왔나요",
+    "p": "대학교를 부수는 게임이 먼저 있었어요. 회사판도 있으면 좋겠다는 반응을 보고 만들었다고 해요. 두 게임은 만든 사람이 달라요."
+   },
+   {
+    "h": "걱정하는 말은 없었나요",
+    "p": "많이 부순 회사와 상사의 순위가 나와요. 중앙일보는 상사 순위에 실명으로 보이는 이름도 있었다고 전했어요. 한 심리학 교수는 가상 공간이라도 공격을 되풀이하면 그 행동을 배울 수 있다고 말했어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How do you play?",
+    "p": "Search for a company, choose the building and the streets around it appear in 3D. You can name and design a boss and put the figure on the roof. There are eight weapons, including a resignation-letter bomb and a stapler machine gun."
+   },
+   {
+    "h": "Where did the idea come from?",
+    "p": "A game about smashing universities came first. The maker saw people asking for an office version and built one. The two games were made by different people."
+   },
+   {
+    "h": "Were there any concerns?",
+    "p": "The game ranks the companies and bosses attacked most. JoongAng Ilbo, a national newspaper, noted that some of the bosses' names looked real. A psychology professor warned that repeating aggression, even in a virtual space, can teach the behaviour."
+   }
+  ],
+  "links": []
  },
  {
   "id": "photoshot-editor",
@@ -5594,7 +7308,36 @@
   "buildSpan": "week",
   "spreadVia": [],
   "makerType": "other",
-  "theme": "tool"
+  "theme": "tool",
+  "detail": [
+   {
+    "h": "포토샵 대신 써도 되나요",
+    "p": "단축키와 기능을 포토샵에 가깝게 맞췄어요. 다만 포토샵 파일을 고쳐 다시 열었을 때 그대로인지는 파일 하나로만 확인했다고 해요. 복잡한 작업 파일까지 모두 확인한 것은 아니라고 제작자는 말해요."
+   },
+   {
+    "h": "만드는 데 얼마가 들었나요",
+    "p": "첫 버전을 만든 일주일 동안 챗GPT 구독료로 약 105만 원을 썼어요. 원하던 요금제를 고를 수 없어서 15만 원짜리 구독을 하루에 하나씩 썼다고 해요."
+   },
+   {
+    "h": "계속 무료인가요",
+    "p": "제작자는 여섯 달쯤 무료로 운영한 뒤 한 달에 2천 원을 받을 계획이라고 11월에 말했어요. 누구나 비슷한 것을 만들 수 있으니, 사는 편이 싸게 하겠다는 생각이에요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Can it replace Photoshop?",
+    "p": "Shortcuts and features were matched closely to Photoshop. But the check that an edited Photoshop file opens again unchanged was done on a single file. The maker says complex professional files have not all been tested."
+   },
+   {
+    "h": "What did it cost to make?",
+    "p": "About 1.05 million won in ChatGPT subscriptions during the week it took to make the first version. The plan the maker wanted was not available, so a 150,000-won subscription was used up each day."
+   },
+   {
+    "h": "Will it stay free?",
+    "p": "In November 2026 the maker planned to run it free for about six months and then charge 2,000 won a month. Since anyone can now build something similar with AI, the idea is to make buying it cheaper than making it."
+   }
+  ],
+  "links": []
  },
  {
   "id": "ieum-office",
@@ -5635,7 +7378,42 @@
   "buildSpan": "week",
   "spreadVia": [],
   "makerType": "other",
-  "theme": "tool"
+  "theme": "tool",
+  "detail": [
+   {
+    "h": "한컴오피스 대신 써도 되나요",
+    "p": "한글 문서를 열고 고칠 수 있지만, 문서를 만든 방식에 따라 모양이 달라질 수 있어요. 제작자도 기관에 낼 문서는 한컴오피스로 한 번 더 확인한다고 해요. 한컴오피스는 한국 관공서에서 많이 쓰는 문서 프로그램이에요."
+   },
+   {
+    "h": "코딩을 모르는데 어떻게 만들었나요",
+    "p": "코드를 맡기기 전에 AI와 서로 묻고 답하며 만들 것을 정했어요. 공개된 편집기에 한글 문서를 다루는 공개 도구를 붙였고요. 비용은 월 200달러와 40달러짜리 AI 구독료가 전부였다고 해요."
+   },
+   {
+    "h": "낡은 컴퓨터에서도 되나요",
+    "p": "메모리가 적은 컴퓨터에서 느려지는 문제가 있어서, 같은 일을 메모리를 덜 쓰고 하도록 고쳤어요. 아프리카 말라위에서 대학생들에게 저사양 노트북을 나눠 주는 이용자가 잘 돌아간다는 후기를 보냈다고 해요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Can it replace Hancom Office?",
+    "p": "Hancom Office is a word processor and office suite common in Korean public offices. Ieum Office can open and edit its files, but the layout may shift depending on how a file was made. The maker still checks official documents in Hancom Office before sending them."
+   },
+   {
+    "h": "How was it built without coding skills?",
+    "p": "Before asking for code, the maker and the AI questioned each other until the plan was clear. An open document editor was then joined to an open tool that handles Korean files. The only costs were two AI subscriptions, at 200 and 40 dollars a month."
+   },
+   {
+    "h": "Does it run on old computers?",
+    "p": "It slowed down on a machine with little memory, so the maker reworked it to use less. A user in Malawi who supplies basic laptops to university students wrote to say it runs well on them."
+   }
+  ],
+  "links": [
+   {
+    "title": "이음오피스를 직접 써 본 글",
+    "titleEn": "A hands-on review of Ieum Office (Korean)",
+    "url": "https://mimmi.co.kr/이음오피스-leumoffice/"
+   }
+  ]
  },
  {
   "id": "chaenggyeo-dream",
@@ -5674,7 +7452,28 @@
   "buildSpan": null,
   "spreadVia": [],
   "makerType": "other",
-  "theme": "tool"
+  "theme": "tool",
+  "detail": [
+   {
+    "h": "무엇을 부탁할 수 있나요",
+    "p": "체육시설뿐 아니라 문화 강좌도 찾을 수 있어요. 온라인 예약이 어려운 사람을 위해 말로 쓰게 만들었어요. 파크골프는 짧은 코스에서 하는 골프로, 한국의 어르신들이 많이 즐겨요."
+   },
+   {
+    "h": "어떤 대회에서 상을 받았나요",
+    "p": "과학기술정보통신부가 연 AI 서비스 대회였고, 12월 23일 행사에서 소개됐어요. 코딩을 모르는 사람도 AI로 서비스를 만들도록 돕는 정부 사업의 하나예요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "What can you ask for?",
+    "p": "Culture classes as well as sports facilities. It works by voice, for people who find online booking hard. The idea began with park golf, a short-course version of golf popular with older Koreans."
+   },
+   {
+    "h": "Which contest did it win?",
+    "p": "A contest for AI services held by Korea's science ministry, presented at an event on 23 December 2026. It is part of a government programme that helps people without coding skills build services with AI."
+   }
+  ],
+  "links": []
  },
  {
   "id": "the-last-elevator",
