@@ -5,7 +5,7 @@
   "nameEn": "Geoji Map (Broke Map)",
   "country": "KR",
   "url": "https://거지맵.com",
-  "urlStatus": 200,
+  "urlStatus": "UnicodeEncodeError",
   "urlCheckedOn": "2026-12-25",
   "kind": "web",
   "category": "지도·생활",
@@ -240,7 +240,7 @@
   "nameEn": "Lovebug Map",
   "country": "KR",
   "url": "https://러브버그.com",
-  "urlStatus": 200,
+  "urlStatus": "UnicodeEncodeError",
   "urlCheckedOn": "2026-12-25",
   "kind": "web",
   "category": "지도·생활",
@@ -731,6 +731,15 @@
     "sourceName": "Google Play",
     "sourceUrl": "https://play.google.com/store/apps/details?id=com.therookie.game",
     "trust": "store"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 986,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6800343219",
+    "trust": "store"
    }
   ],
   "stores": {
@@ -849,6 +858,15 @@
     "asOf": "2026-12-25",
     "sourceName": "Google Play",
     "sourceUrl": "https://play.google.com/store/apps/details?id=com.slbcareer.app",
+    "trust": "store"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 183,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6819516070",
     "trust": "store"
    }
   ],
@@ -1243,7 +1261,7 @@
   "nameEn": "LoLSPI (LCK Team Stock Game)",
   "country": "KR",
   "url": "https://lolspi.kr",
-  "urlStatus": "HTTP 503",
+  "urlStatus": 503,
   "urlCheckedOn": "2026-12-25",
   "kind": "web",
   "category": "게임",
@@ -2437,6 +2455,15 @@
     "sourceName": "Rork",
     "sourceUrl": "https://rork.com/blog/alberto-flowfy-case-study",
     "trust": "maker"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 47,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/es/app/flowfy-control-de-gastos/id6754984723",
+    "trust": "store"
    }
   ],
   "stores": {
@@ -2490,7 +2517,7 @@
     "metric": "ios_ratings",
     "value": 3840,
     "approx": false,
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-25",
     "sourceName": "App Store",
     "sourceUrl": "https://apps.apple.com/us/app/wrestle-ai/id6751189075",
     "trust": "store"
@@ -2545,7 +2572,7 @@
     "metric": "ios_ratings",
     "value": 1410,
     "approx": false,
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-25",
     "sourceName": "App Store",
     "sourceUrl": "https://apps.apple.com/us/app/rewired-screen-time-blocker/id6757408525",
     "trust": "store"
@@ -2600,7 +2627,7 @@
     "metric": "ios_ratings",
     "value": 76,
     "approx": false,
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-25",
     "sourceName": "App Store",
     "sourceUrl": "https://apps.apple.com/us/app/hockey-ai-analyzer/id6756755012",
     "trust": "store"
@@ -2656,7 +2683,7 @@
     "metric": "ios_ratings",
     "value": 3544,
     "approx": false,
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-25",
     "sourceName": "App Store",
     "sourceUrl": "https://apps.apple.com/us/app/abmaxx-become-shredded/id6757769125",
     "trust": "store"
@@ -2704,7 +2731,7 @@
     "metric": "ios_ratings",
     "value": 785,
     "approx": false,
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-25",
     "sourceName": "App Store",
     "sourceUrl": "https://apps.apple.com/us/app/once-disposable-camera-event/id6754265953",
     "trust": "store"
@@ -2807,6 +2834,15 @@
     "sourceName": "Keep Building",
     "sourceUrl": "https://keepbld.substack.com/p/a-vibe-coded-app-with-112k-users",
     "trust": "maker"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 25,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/atta-womens-health-assistant/id6758871646",
+    "trust": "store"
    }
   ],
   "stores": {
@@ -2905,6 +2941,15 @@
     "value": 336,
     "approx": false,
     "asOf": "2026-12-24",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/cn/app/%E5%B0%8F%E7%8C%AB%E8%A1%A5%E5%85%89%E7%81%AF-%E8%8A%B1%E5%8F%94%E5%AE%98%E6%96%B9%E5%87%BA%E5%93%81/id6737742513",
+    "trust": "store"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 10,
+    "approx": false,
+    "asOf": "2026-12-25",
     "sourceName": "App Store",
     "sourceUrl": "https://apps.apple.com/cn/app/%E5%B0%8F%E7%8C%AB%E8%A1%A5%E5%85%89%E7%81%AF-%E8%8A%B1%E5%8F%94%E5%AE%98%E6%96%B9%E5%87%BA%E5%93%81/id6737742513",
     "trust": "store"
@@ -3094,6 +3139,15 @@
     "sourceName": "BetaKit",
     "sourceUrl": "https://betakit.com/meet-the-father-son-duo-hoping-to-turn-their-ai-side-project-into-a-gaming-company/",
     "trust": "press"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 7,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/dialed-gg-memory-games/id6791223596",
+    "trust": "store"
    }
   ],
   "stores": {
@@ -3162,6 +3216,15 @@
     "trust": "press",
     "scope": "아이폰",
     "scopeEn": "iPhone"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 117,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/gb/app/38-0-0-football-squad-draft/id6776756035",
+    "trust": "store"
    }
   ],
   "stores": {
@@ -3228,6 +3291,15 @@
     "sourceName": "Starter Story",
     "sourceUrl": "https://www.starterstory.com/stories/i-built-this-website-in-8-hours-with-claude-now-it-makes-40k-month",
     "trust": "maker"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 802,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/geogames-daily-challenges/id6783482745",
+    "trust": "store"
    }
   ],
   "stores": {
@@ -3377,7 +3449,7 @@
     "metric": "ios_ratings",
     "value": 3234,
     "approx": false,
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-25",
     "sourceName": "App Store",
     "sourceUrl": "https://apps.apple.com/us/app/toneadapt-guitar-tone-match/id6761394160",
     "trust": "store"
@@ -3434,6 +3506,15 @@
     "sourceName": "App Store",
     "sourceUrl": "https://apps.apple.com/us/app/stella-manifest-anything/id6757347283",
     "trust": "store"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 5998,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/stella-manifest-anything/id6757347283",
+    "trust": "store"
    }
   ],
   "stores": {
@@ -3484,6 +3565,15 @@
     "value": 2591,
     "approx": false,
     "asOf": "2026-12-24",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/cn/app/dooo0t/id6761915114",
+    "trust": "store"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 169,
+    "approx": false,
+    "asOf": "2026-12-25",
     "sourceName": "App Store",
     "sourceUrl": "https://apps.apple.com/cn/app/dooo0t/id6761915114",
     "trust": "store"
@@ -3636,6 +3726,15 @@
     "sourceName": "App Store",
     "sourceUrl": "https://apps.apple.com/cn/app/%E5%BD%A6%E7%81%AB/id6764761908",
     "trust": "store"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 2,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/cn/app/%E5%BD%A6%E7%81%AB/id6764761908",
+    "trust": "store"
    }
   ],
   "stores": {
@@ -3690,7 +3789,7 @@
     "metric": "ios_ratings",
     "value": 12005,
     "approx": false,
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-25",
     "sourceName": "App Store",
     "sourceUrl": "https://apps.apple.com/us/app/payout-claim-class-actions/id6748968935",
     "trust": "store"
@@ -3886,6 +3985,15 @@
     "sourceName": "TrustMRR",
     "sourceUrl": "https://trustmrr.com/startup/dial-moments-audio-guestbook",
     "trust": "maker"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 14,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/dial-moments-audio-guestbook/id6760517005",
+    "trust": "store"
    }
   ],
   "stores": {
@@ -3929,7 +4037,7 @@
     "metric": "ios_ratings",
     "value": 2068,
     "approx": false,
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-25",
     "sourceName": "App Store",
     "sourceUrl": "https://apps.apple.com/us/app/dualshot-recorder/id6761159805",
     "trust": "store"
