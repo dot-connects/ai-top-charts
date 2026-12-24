@@ -77,7 +77,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": "week",
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "map"
  },
  {
   "id": "saju-kid",
@@ -136,7 +137,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": "longer",
   "spreadVia": [],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": null
  },
  {
   "id": "sansa",
@@ -203,7 +205,8 @@
   ],
   "makerType": "other",
   "caveat": "150만은 10월 31일부터 11월 6일까지 일주일 동안의 방문자예요. 전체 누적은 이보다 많을 수 있어요.",
-  "caveatEn": "The 1.5 million visitors came in one week, 31 October to 6 November. The total since launch may be higher."
+  "caveatEn": "The 1.5 million visitors came in one week, 31 October to 6 November. The total since launch may be higher.",
+  "theme": "space"
  },
  {
   "id": "online-damta",
@@ -258,7 +261,8 @@
   "spreadVia": [
    "text"
   ],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "space"
  },
  {
   "id": "lovebug-map",
@@ -322,7 +326,8 @@
   "caveatEn": "The 700,000 total counts page views, not people.",
   "buildSpan": "day",
   "spreadVia": [],
-  "makerType": "developer"
+  "makerType": "developer",
+  "theme": "map"
  },
  {
   "id": "jensen-footprints",
@@ -387,7 +392,8 @@
   "spreadVia": [
    "text"
   ],
-  "makerType": "developer"
+  "makerType": "developer",
+  "theme": "map"
  },
  {
   "id": "geuneulro",
@@ -470,7 +476,8 @@
   "spreadVia": [
    "moment"
   ],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "map"
  },
  {
   "id": "online-gatbawi",
@@ -532,7 +539,8 @@
    "community",
    "moment"
   ],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "space"
  },
  {
   "id": "yajang-map",
@@ -615,7 +623,8 @@
   "spreadVia": [
    "video"
   ],
-  "makerType": null
+  "makerType": null,
+  "theme": "map"
  },
  {
   "id": "jeo-naeryeoyo",
@@ -686,7 +695,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": "day",
   "spreadVia": [],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "map"
  },
  {
   "id": "gazua-temple",
@@ -750,7 +760,8 @@
    "community",
    "moment"
   ],
-  "makerType": "developer"
+  "makerType": "developer",
+  "theme": "space"
  },
  {
   "id": "the-rookie",
@@ -829,7 +840,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": "longer",
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "career"
  },
  {
   "id": "cagong-map",
@@ -892,7 +904,8 @@
   "caveatEn": "This covers the first month after launch.",
   "buildSpan": "week",
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "map"
  },
  {
   "id": "second-life-baseball",
@@ -971,7 +984,8 @@
   "spreadVia": [
    "community"
   ],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "career"
  },
  {
   "id": "food-doesnt-come",
@@ -1026,7 +1040,8 @@
   "spreadVia": [
    "text"
   ],
-  "makerType": null
+  "makerType": null,
+  "theme": "toy"
  },
  {
   "id": "slotbound",
@@ -1090,7 +1105,8 @@
   "caveatEn": "The slot machine is a game mechanic. No betting is involved.",
   "buildSpan": "longer",
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "game"
  },
  {
   "id": "seokgamoney",
@@ -1148,7 +1164,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "toy"
  },
  {
   "id": "trend-widget",
@@ -1219,7 +1236,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": "developer"
+  "makerType": "developer",
+  "theme": null
  },
  {
   "id": "reincarnated-pitcher",
@@ -1289,7 +1307,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "career"
  },
  {
   "id": "kyro",
@@ -1369,7 +1388,8 @@
   "spreadVia": [
    "video"
   ],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "habit"
  },
  {
   "id": "lolspi",
@@ -1420,7 +1440,8 @@
   "spreadVia": [
    "community"
   ],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "career"
  },
  {
   "id": "bwajuma-club",
@@ -1484,7 +1505,8 @@
   "spreadVia": [
    "video"
   ],
-  "makerType": null
+  "makerType": null,
+  "theme": null
  },
  {
   "id": "daydream-intranet",
@@ -1541,7 +1563,8 @@
   "spreadVia": [
    "text"
   ],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "space"
  },
  {
   "id": "sauna-goyo",
@@ -1593,7 +1616,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": "day",
   "spreadVia": [],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "space"
  },
  {
   "id": "striker-career",
@@ -1657,7 +1681,8 @@
    "text",
    "video"
   ],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "career"
  },
  {
   "id": "direct-dating",
@@ -1706,7 +1731,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": "longer",
   "spreadVia": [],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": null
  },
  {
   "id": "suseong-rsts",
@@ -1757,7 +1783,8 @@
   "caveatEn": "This counts visits, not separate people.",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "tool"
  },
  {
   "id": "pieceful",
@@ -1806,7 +1833,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": "month",
   "spreadVia": [],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "habit"
  },
  {
   "id": "broken-soul",
@@ -1858,7 +1886,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": "longer",
   "spreadVia": [],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "game"
  },
  {
   "id": "munchae",
@@ -1916,7 +1945,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": "week",
   "spreadVia": [],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "habit"
  },
  {
   "id": "half-and-half",
@@ -1967,7 +1997,8 @@
   "caveatEn": "This is the largest daily figure the maker published.",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "quick"
  },
  {
   "id": "fever2048",
@@ -2029,7 +2060,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "quick"
  },
  {
   "id": "dubai-cookie-map",
@@ -2084,7 +2116,8 @@
   "spreadVia": [
    "text"
   ],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "map"
  },
  {
   "id": "to-do-medicine",
@@ -2134,7 +2167,8 @@
   "spreadVia": [
    "video"
   ],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "habit"
  },
  {
   "id": "soundgo",
@@ -2174,7 +2208,8 @@
   "spreadVia": [
    "video"
   ],
-  "makerType": "developer"
+  "makerType": "developer",
+  "theme": "toy"
  },
  {
   "id": "unknown-reality",
@@ -2212,7 +2247,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": "day",
   "spreadVia": [],
-  "makerType": "developer"
+  "makerType": "developer",
+  "theme": "toy"
  },
  {
   "id": "aircon-stop",
@@ -2250,7 +2286,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": "week",
   "spreadVia": [],
-  "makerType": "developer"
+  "makerType": "developer",
+  "theme": "map"
  },
  {
   "id": "lawmaker-food-map",
@@ -2288,7 +2325,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "map"
  },
  {
   "id": "ten-pm-ghost-radio",
@@ -2328,7 +2366,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "space"
  },
  {
   "id": "mallo",
@@ -2372,7 +2411,8 @@
    "text",
    "community"
   ],
-  "makerType": null
+  "makerType": null,
+  "theme": "tool"
  },
  {
   "id": "repview",
@@ -2410,7 +2450,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": null
  },
  {
   "id": "level-up-designer",
@@ -2448,7 +2489,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "game"
  },
  {
   "id": "mudi",
@@ -2486,7 +2528,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": "longer",
   "spreadVia": [],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": null
  },
  {
   "id": "fly-pieter",
@@ -2553,7 +2596,8 @@
   "spreadVia": [
    "text"
   ],
-  "makerType": null
+  "makerType": null,
+  "theme": "game"
  },
  {
   "id": "text-behind-image",
@@ -2604,7 +2648,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": "day",
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "tool"
  },
  {
   "id": "moltbook",
@@ -2651,7 +2696,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "toy"
  },
  {
   "id": "flowfy",
@@ -2711,7 +2757,8 @@
   "caveatEn": "The download count comes from a case study by the company behind the building tool.",
   "buildSpan": "week",
   "spreadVia": [],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "habit"
  },
  {
   "id": "wrestle-ai",
@@ -2771,7 +2818,8 @@
   "spreadVia": [
    "people"
   ],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "tool"
  },
  {
   "id": "rewired",
@@ -2831,7 +2879,8 @@
   "spreadVia": [
    "video"
   ],
-  "makerType": null
+  "makerType": null,
+  "theme": "habit"
  },
  {
   "id": "hockey-ai-analyzer",
@@ -2889,7 +2938,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "tool"
  },
  {
   "id": "abmaxx",
@@ -2952,7 +3002,8 @@
   "caveatEn": "The 16,000 downloads cover 28 days.",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "habit"
  },
  {
   "id": "once",
@@ -3001,7 +3052,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "tool"
  },
  {
   "id": "world-monitor",
@@ -3059,7 +3111,8 @@
   "spreadVia": [
    "moment"
   ],
-  "makerType": null
+  "makerType": null,
+  "theme": "map"
  },
  {
   "id": "atta",
@@ -3120,7 +3173,8 @@
    "text",
    "video"
   ],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "habit"
  },
  {
   "id": "stoppr",
@@ -3171,7 +3225,8 @@
   "spreadVia": [
    "people"
   ],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "habit"
  },
  {
   "id": "kitty-light",
@@ -3244,7 +3299,8 @@
    "text"
   ],
   "original": "小猫补光灯",
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "tool"
  },
  {
   "id": "codex-mortis",
@@ -3299,7 +3355,8 @@
   "caveatEn": "This counts demo players, not sales.",
   "buildSpan": "longer",
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "game"
  },
  {
   "id": "stampa",
@@ -3346,7 +3403,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": "week",
   "spreadVia": [],
-  "makerType": "developer"
+  "makerType": "developer",
+  "theme": "toy"
  },
  {
   "id": "infodrizzle",
@@ -3393,7 +3451,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": "longer",
   "spreadVia": [],
-  "makerType": "developer"
+  "makerType": "developer",
+  "theme": null
  },
  {
   "id": "dialed",
@@ -3455,7 +3514,8 @@
    "text",
    "people"
   ],
-  "makerType": null
+  "makerType": null,
+  "theme": "quick"
  },
  {
   "id": "38-0-0",
@@ -3541,7 +3601,8 @@
   "caveatEn": "The visitor count covers the first week.",
   "buildSpan": "day",
   "spreadVia": [],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "career"
  },
  {
   "id": "geosports",
@@ -3621,7 +3682,8 @@
   "spreadVia": [
    "text"
   ],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "quick"
  },
  {
   "id": "destiny-eleven",
@@ -3676,7 +3738,8 @@
   "spreadVia": [
    "people"
   ],
-  "makerType": "developer"
+  "makerType": "developer",
+  "theme": "career"
  },
  {
   "id": "prayer-lock",
@@ -3729,7 +3792,8 @@
   "spreadVia": [
    "video"
   ],
-  "makerType": null
+  "makerType": null,
+  "theme": "habit"
  },
  {
   "id": "toneadapt",
@@ -3789,7 +3853,8 @@
   "spreadVia": [
    "video"
   ],
-  "makerType": "developer"
+  "makerType": "developer",
+  "theme": "tool"
  },
  {
   "id": "stella",
@@ -3859,7 +3924,8 @@
   "spreadVia": [
    "video"
   ],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "habit"
  },
  {
   "id": "dooo0t",
@@ -3929,7 +3995,8 @@
   "spreadVia": [
    "text"
   ],
-  "makerType": null
+  "makerType": null,
+  "theme": "toy"
  },
  {
   "id": "dagou-tap",
@@ -3984,7 +4051,8 @@
    "video"
   ],
   "original": "世界上最爽的哈基米模拟器",
-  "makerType": null
+  "makerType": null,
+  "theme": "toy"
  },
  {
   "id": "zhouli-translator",
@@ -4035,7 +4103,8 @@
    "video"
   ],
   "original": "合乎周礼翻译器",
-  "makerType": null
+  "makerType": null,
+  "theme": "toy"
  },
  {
   "id": "yanhuo",
@@ -4106,7 +4175,8 @@
   "buildSpan": null,
   "spreadVia": [],
   "original": "彦火",
-  "makerType": "other"
+  "makerType": "other",
+  "theme": null
  },
  {
   "id": "payout",
@@ -4167,7 +4237,8 @@
   "spreadVia": [
    "people"
   ],
-  "makerType": "developer"
+  "makerType": "developer",
+  "theme": "tool"
  },
  {
   "id": "slapmac",
@@ -4216,7 +4287,8 @@
   "spreadVia": [
    "video"
   ],
-  "makerType": "developer"
+  "makerType": "developer",
+  "theme": "toy"
  },
  {
   "id": "chatiq",
@@ -4266,7 +4338,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "tool"
  },
  {
   "id": "wenware",
@@ -4317,7 +4390,8 @@
   "spreadVia": [
    "people"
   ],
-  "makerType": null
+  "makerType": null,
+  "theme": "quick"
  },
  {
   "id": "dial-moments",
@@ -4384,7 +4458,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "tool"
  },
  {
   "id": "dualshot-recorder",
@@ -4434,7 +4509,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": "longer",
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "tool"
  },
  {
   "id": "capybara-delivery",
@@ -4476,7 +4552,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "game"
  },
  {
   "id": "draw-a-fish",
@@ -4527,7 +4604,8 @@
   "spreadVia": [
    "community"
   ],
-  "makerType": "developer"
+  "makerType": "developer",
+  "theme": "toy"
  },
  {
   "id": "molecheck",
@@ -4578,7 +4656,8 @@
   "spreadVia": [
    "community"
   ],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "quick"
  },
  {
   "id": "wisdom-table",
@@ -4629,7 +4708,8 @@
   "spreadVia": [
    "community"
   ],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "toy"
  },
  {
   "id": "middle-earth-map",
@@ -4678,7 +4758,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "map"
  },
  {
   "id": "great-refinery-run",
@@ -4729,7 +4810,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": "other"
+  "makerType": "other",
+  "theme": "game"
  },
  {
   "id": "hackertv",
@@ -4778,7 +4860,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": "day",
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": null
  },
  {
   "id": "calquio",
@@ -4828,7 +4911,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "tool"
  },
  {
   "id": "quasar-saz",
@@ -4881,7 +4965,8 @@
   "spreadVia": [
    "community"
   ],
-  "makerType": null
+  "makerType": null,
+  "theme": "game"
  },
  {
   "id": "feed-the-cat",
@@ -4920,7 +5005,8 @@
   "spreadVia": [
    "community"
   ],
-  "makerType": "developer"
+  "makerType": "developer",
+  "theme": "toy"
  },
  {
   "id": "outbid-lol",
@@ -4969,7 +5055,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": "day",
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "toy"
  },
  {
   "id": "survive-10-waves",
@@ -5011,7 +5098,8 @@
   "checkedAt": "2026-12-25",
   "buildSpan": "month",
   "spreadVia": [],
-  "makerType": "developer"
+  "makerType": "developer",
+  "theme": "game"
  },
  {
   "id": "missile-command-remake",
@@ -5061,6 +5149,7 @@
   "checkedAt": "2026-12-25",
   "buildSpan": null,
   "spreadVia": [],
-  "makerType": null
+  "makerType": null,
+  "theme": "game"
  }
 ]

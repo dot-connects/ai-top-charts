@@ -1,10 +1,13 @@
 // Filters on the home page, and copy buttons. The page works without this file.
 const chosen = { region: "", kind: "" };
+const search = document.querySelector(".search");
 const params = new URLSearchParams(location.search);
 
 function apply() {
+  const words = search ? search.value.toLowerCase().split(/\s+/).filter(Boolean) : [];
   document.querySelectorAll(".row").forEach((row) => {
-    row.hidden = Object.entries(chosen).some(([key, value]) => value && row.dataset[key] !== value);
+    const text = `${row.querySelector("h3").textContent} ${row.querySelector(".what").textContent}`.toLowerCase();
+    row.hidden = !words.every((word) => text.includes(word)) || Object.entries(chosen).some(([key, value]) => value && row.dataset[key] !== value);
   });
   document.querySelectorAll("[data-group]").forEach((group) => {
     const shown = group.querySelectorAll(".row:not([hidden])").length;
@@ -12,6 +15,9 @@ function apply() {
     const count = group.querySelector("[data-count]");
     if (count) count.textContent = count.textContent.replace(/\d+/, shown);
   });
+  const folded = document.querySelector("details[data-group]");
+  if (folded && words.length) folded.open = true;
+  document.querySelector("#none").hidden = Boolean(document.querySelector(".row:not([hidden])"));
   document.querySelectorAll("[data-filter] button").forEach((button) => {
     button.setAttribute("aria-pressed", String(chosen[button.parentElement.dataset.filter] === button.value));
   });
@@ -21,6 +27,8 @@ if (document.querySelector("[data-filter]")) {
   for (const key of Object.keys(chosen)) {
     if (document.querySelector(`[data-filter="${key}"] button[value="${CSS.escape(params.get(key) || "")}"]`)) chosen[key] = params.get(key) || "";
   }
+  search.hidden = false;
+  search.addEventListener("input", apply);
   document.addEventListener("click", (event) => {
     const button = event.target.closest("[data-filter] button");
     if (!button) return;

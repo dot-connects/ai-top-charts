@@ -141,7 +141,7 @@ def shell(p: Page, title: str, desc: str, body: str, *, og: str = "og/home", dat
     other = "en" if p.lang == "ko" else "ko"
     alt = {"ko": SITE + p.path, "en": SITE + "en/" + p.path}
     links = "".join(f'<a href="{p.link(path)}"{" aria-current=page" if nav == key else ""}>{t["nav"][key]}</a>'
-                    for key, path in (("home", ""), ("boards", "boards/visits/"), ("stories", "makers/"), ("how", "how/")))
+                    for key, path in (("home", ""), ("boards", "boards/visits/"), ("stories", "ideas/"), ("how", "how/")))
     ld = f'<script type="application/ld+json">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>' if data else ""
     switch = Page(p.lang, p.path).up + ("en/" if other == "en" else "") + p.path or "./"
     return f"""<!doctype html>
@@ -179,7 +179,8 @@ def home(services: list[dict], p: Page) -> str:
              '<div class="filters"><div class="tabs" data-filter="region">' + "".join(
                  f'<button type="button" value="{v}" aria-pressed="{"true" if not v else "false"}">{t["region"][v]}</button>' for v in ("", "kr", "world")) + "</div>",
              '<div class="tabs" data-filter="kind">' + "".join(
-                 f'<button type="button" value="{v}" aria-pressed="{"true" if not v else "false"}">{t["kind"][v]}</button>' for v in ("", "web", "app", "game")) + "</div></div>"]
+                 f'<button type="button" value="{v}" aria-pressed="{"true" if not v else "false"}">{t["kind"][v]}</button>' for v in ("", "web", "app", "game")) + "</div></div>",
+             f'<input class="search" type="search" hidden placeholder="{t["search"]}" aria-label="{t["search"]}"><p class="aside" id="none" hidden>{t["none"]}</p>']
     for floor in core.TIERS:
         group = sorted((s for s in sized if core.tier(s) == floor), key=order_key)
         if group:
@@ -269,7 +270,7 @@ def record(s: dict, services: list[dict], boards: dict[str, list], p: Page) -> s
 
 
 def story_tabs(on: str, p: Page) -> str:
-    return tabs((p.t["story"][k], p.link(path), k == on) for k, path in (("makers", "makers/"), ("built", "build-time/"), ("spread", "spread/"), ("new", "new/")))
+    return tabs((p.t["story"][k], p.link(path), k == on) for k, path in (("ideas", "ideas/"), ("makers", "makers/"), ("built", "build-time/"), ("spread", "spread/"), ("new", "new/")))
 
 
 def findings(services: list[dict]) -> dict[str, int]:
@@ -277,6 +278,18 @@ def findings(services: list[dict]) -> dict[str, int]:
     other = [s for s in services if s.get("makerType") == "other"]
     return {"d": len(other), "e": sum((core.tier(s) or 0) >= 100_000 for s in other), "a": len(quick), "b": sum((core.tier(s) or 0) >= 1_000_000 for s in quick),
             "c": sum("text" in (s.get("spreadVia") or []) for s in services)}
+
+
+def ideas_page(services: list[dict], p: Page) -> str:
+    t = p.t
+    parts = [f'<section class="sheet"><div class="head"><h1>{t["ideah1"]}</h1><p>{t["ideanote"]}</p><p>{t["bias0"]}</p></div>{story_tabs("ideas", p)}']
+    for theme in core.THEMES:
+        group = sorted((s for s in services if s.get("theme") == theme), key=order_key)
+        big = sum((core.tier(s) or 0) >= 100_000 for s in group)
+        name, about = t["theme"][theme]
+        parts.append(f'<div class="group" id="{theme}"><h2>{name}</h2><span>{t["themecount"].format(n=len(group), k=big)}</span></div><p class="aside">{about}</p><ol class="rows">'
+                     + "".join(row(s, core.headline(s), p) for s in group) + "</ol>")
+    return shell(p, f'{t["ideah1"]} | {t["brand"]}', t["ideanote"], "".join(parts) + "</section>", nav="stories")
 
 
 def makers_page(services: list[dict], p: Page) -> str:
@@ -383,6 +396,7 @@ def main() -> int:
     for lang in LANGS:
         page(lang, "", lambda p: home(services, p))
         page(lang, "new/", lambda p: new_page(services, p))
+        page(lang, "ideas/", lambda p: ideas_page(services, p))
         page(lang, "makers/", lambda p: makers_page(services, p))
         page(lang, "build-time/", lambda p: built_page(services, p))
         page(lang, "spread/", lambda p: spread_page(services, p))
@@ -397,6 +411,8 @@ def main() -> int:
             if top:
                 write(f'badge/{s["id"]}-{lang}.svg', badge(s, top, lang))
         write(("en/" if lang == "en" else "") + "feed.xml", feed(services, lang))
+    lost = "".join(f'<div class="body" lang="{lang}"><h1>{T[lang]["lost"]}</h1><p>{T[lang]["lostnote"]}</p><p><a class="button" href="{SITE}{"en/" if lang == "en" else ""}">{T[lang]["homelink"]}</a></p></div>' for lang in LANGS)
+    write("404.html", f'<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><title>{T["ko"]["lost"]}</title><link rel="stylesheet" href="{SITE}style.css"><main class="wrap" style="padding-top:2rem"><div class="sheet">{lost}</div></main></html>')
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
           + "".join(f"<url><loc>{SITE}{x}</loc><lastmod>{TODAY}</lastmod></url>" for x in paths) + "</urlset>")
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")

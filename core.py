@@ -17,6 +17,7 @@ TRUST_ORDER = {"store": 0, "press": 1, "maker": 2, "retold": 3}
 TIERS = (1_000_000, 100_000, 10_000, 1_000, 0)
 CATEGORIES = ("지도·생활", "쉼·놀이", "게임", "운세", "도구", "정보", "기타")
 SPANS = ("day", "week", "month", "longer")
+THEMES = ("map", "space", "career", "quick", "toy", "game", "habit", "tool")
 MAKERS = ("other", "developer")
 PEOPLE = ("cumulative_visitors", "cumulative_users", "members", "daily_peak", "monthly_active")
 CHANNELS = ("text", "video", "community", "people", "moment")
@@ -115,6 +116,8 @@ def problems(services: list[dict], today: date) -> list[str]:
             bad.append(f"{who}: buildSpan needs a known value and a buildTime")
         if any(c not in CHANNELS for c in s.get("spreadVia") or []) or (s.get("spreadVia") and not s.get("spread")):
             bad.append(f"{who}: spreadVia needs known values and a spread sentence")
+        if s.get("theme") is not None and s["theme"] not in THEMES:
+            bad.append(f"{who}: unknown theme {s['theme']}")
         if s.get("makerType") is not None and (s["makerType"] not in MAKERS or not s.get("makerNote")):
             bad.append(f"{who}: makerType needs a known value and a makerNote")
         for store, host in (("ios", "apps.apple.com"), ("play", "play.google.com")):

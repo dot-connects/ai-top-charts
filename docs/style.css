@@ -115,3 +115,6 @@ summary.group::-webkit-details-marker { display: none; }
 summary.group::after { content: "+"; margin-left: auto; font-size: 1.6rem; line-height: 1; color: var(--form); }
 details[open] > summary.group::after { content: "\2212"; }
 .aside { padding: .7rem 1rem; color: var(--soft); font-size: .9rem; }
+.search { display: block; width: 100%; min-height: 3rem; padding: .6rem 1rem; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; background: none; color: var(--ink); font: 400 1rem/1.4 var(--sans); }
+.search::placeholder { color: var(--soft); opacity: 1; }
+.search:focus-visible { outline-offset: -3px; }
