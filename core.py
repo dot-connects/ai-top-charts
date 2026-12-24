@@ -66,7 +66,8 @@ def headline(service: dict) -> dict | None:
     figures = [f for f in figures if f["trust"] != "retold"] or figures
     lowest: dict[tuple[str, str, str], dict] = {}
     for f in figures:
-        key = (f["metric"], f["asOf"][:7], f.get("scope") or "")
+        month = f["asOf"] if f["metric"] == "play_installs_floor" else f["asOf"][:7]  # a new install bucket is growth
+        key = (f["metric"], month, f.get("scope") or f.get("label") or "")
         if key not in lowest or f["value"] < lowest[key]["value"]:
             lowest[key] = f
     return max(lowest.values(), key=lambda f: (floor_of(f["value"]), f["metric"] in PEOPLE, f["value"], -TRUST_ORDER[f["trust"]]), default=None)
@@ -98,7 +99,12 @@ def board(services: list[dict], metrics: tuple[str, ...]) -> list[tuple[int, dic
     for s in services:
         usable = [f for f in s["figures"] if f["metric"] in metrics and f["trust"] != "retold"]
         if usable:
-            best = headline({"figures": usable}) or max(usable, key=lambda f: f["value"])
+            best = headline({"figures": usable})
+            if best is None:  # revenue: the same rule, the smaller of two amounts for one month
+                lowest: dict[tuple[str, str], dict] = {}
+                for f in sorted(usable, key=lambda f: f["value"], reverse=True):
+                    lowest[f["asOf"][:7], f.get("label") or ""] = f
+                best = max(lowest.values(), key=lambda f: f["value"])
             rows.append((s, best))
     rows.sort(key=lambda r: -r[1]["value"])
     out: list[tuple[int, dict, dict]] = []
@@ -110,6 +116,14 @@ def board(services: list[dict], metrics: tuple[str, ...]) -> list[tuple[int, dic
 
 def is_url(value: object) -> bool:
     return isinstance(value, str) and urlparse(value).scheme in ("http", "https") and bool(urlparse(value).netloc)
+
+
+def is_date(value: object) -> bool:
+    """YYYY-MM or YYYY-MM-DD, and a day that exists."""
+    try:
+        return bool(ASOF.match(str(value)) and date.fromisoformat(f"{value}-01"[:10]))
+    except ValueError:
+        return False
 
 
 def problems(services: list[dict], today: date) -> list[str]:
@@ -128,10 +142,16 @@ def problems(services: list[dict], today: date) -> list[str]:
                 bad.append(f"{who}: {key} is empty")
         if s.get("category") not in CATEGORIES:
             bad.append(f"{who}: unknown category {s.get('category')}")
-        if s.get("closed") is not None and not ASOF.match(str(s["closed"])):
+        if s.get("closed") is not None and not is_date(s["closed"]):
             bad.append(f"{who}: closed must be YYYY-MM or YYYY-MM-DD")
-        if s.get("launched") is not None and not ASOF.match(str(s["launched"])):
-            bad.append(f"{who}: launched must be YYYY-MM or YYYY-MM-DD")
+        if s.get("launched") is not None and not (is_date(s["launched"]) and s["launched"] <= today.isoformat()[:len(s["launched"])]):
+            bad.append(f"{who}: launched must be a past YYYY-MM or YYYY-MM-DD")
+        if s.get("kind") not in ("web", "app", "game"):
+            bad.append(f"{who}: unknown kind {s.get('kind')}")
+        if len(str(s.get("addedAt"))) != 10 or not is_date(s["addedAt"]):
+            bad.append(f"{who}: addedAt must be YYYY-MM-DD")
+        if not isinstance(s.get("figures"), list):
+            bad.append(f"{who}: figures must be a list")
         if s.get("url") is not None and not is_url(s["url"]):
             bad.append(f"{who}: bad url")
         if s.get("buildSpan") is not None and (s["buildSpan"] not in SPANS or not s.get("buildTime")):
@@ -165,7 +185,7 @@ def problems(services: list[dict], today: date) -> list[str]:
             if not is_url(f.get("sourceUrl")) or not f.get("sourceName"):
                 bad.append(f"{tag}: no source")
             as_of = str(f.get("asOf"))
-            if not ASOF.match(as_of):
+            if not is_date(as_of):
                 bad.append(f"{tag}: asOf must be YYYY-MM or YYYY-MM-DD")
             elif as_of > today.isoformat()[:len(as_of)]:
                 bad.append(f"{tag}: asOf is in the future")

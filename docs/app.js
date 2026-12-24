@@ -35,7 +35,7 @@ if (document.querySelector("[data-filter]")) {
     if (!button) return;
     chosen[button.parentElement.dataset.filter] = button.value;
     const next = new URLSearchParams(Object.entries(chosen).filter(([, value]) => value));
-    history.replaceState(null, "", next.size ? `?${next}` : location.pathname);
+    history.replaceState(null, "", `${next}` ? `?${next}` : location.pathname);
     apply();
   });
   apply();

@@ -16,7 +16,7 @@ def fig(metric, value, as_of="2026-06", trust="press"):
 
 
 def service(*figures, **extra):
-    return {"id": "a", "name": "A", "oneLiner": "o", "story": "s", "category": "게임", "url": None,
+    return {"id": "a", "name": "A", "oneLiner": "o", "story": "s", "category": "게임", "kind": "game", "addedAt": "2026-12-25", "url": None,
             "aiEvidence": {"level": "full", "url": "https://example.com"}, "figures": list(figures), **extra}
 
 
@@ -67,6 +67,22 @@ class Rules(unittest.TestCase):
         for expected in ("no source", "future", "AI-made"):
             self.assertIn(expected, text)
         self.assertEqual(core.problems([service(fig("members", 5))], TODAY), [])
+
+    def test_a_week_does_not_hide_the_total(self):
+        s = service(fig("cumulative_visitors", 130_000), {**fig("cumulative_visitors", 9_000), "label": "첫 주 방문자"})
+        self.assertEqual(core.headline(s)["value"], 130_000)
+
+    def test_a_new_install_bucket_counts_at_once(self):
+        s = service(fig("play_installs_floor", 500, "2027-01-04", "store"), fig("play_installs_floor", 1_000, "2027-01-11", "store"))
+        self.assertEqual(core.headline(s)["value"], 1_000)
+
+    def test_revenue_board_uses_the_smaller_of_two_claims(self):
+        rows = core.board([service(fig("revenue_krw", 9e9), fig("revenue_krw", 1e9))], ("revenue_krw",))
+        self.assertEqual(rows[0][2]["value"], 1e9)
+
+    def test_validator_catches_records_that_would_break_the_build(self):
+        for broken in (dict(kind="site"), dict(addedAt=None), dict(launched="2026-02-30"), dict(launched="2027-03"), dict(closed="2025-13")):
+            self.assertNotEqual(core.problems([service(**broken)], TODAY), [], broken)
 
     def test_store_links_must_be_on_the_store(self):
         for link in ("javascript:alert(1)", "https://apps.apple.com.evil.example/x", "file:///etc/passwd"):

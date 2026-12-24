@@ -31,6 +31,7 @@ KOREAN_UNIT = {"천": 1_000, "만": 10_000, "억": 100_000_000}
 
 
 MAX_BYTES = 8_000_000
+RETRY_SECONDS = 30
 
 
 def fetch(url: str) -> str:
@@ -44,7 +45,8 @@ def fetch(url: str) -> str:
 def status(url: str) -> int:
     """Response code only; the body is never read. Korean domain names are sent as punycode."""
     parts = urllib.parse.urlsplit(url)
-    url = urllib.parse.urlunsplit(parts._replace(netloc=parts.netloc.encode("idna").decode("ascii"), path=urllib.parse.quote(parts.path, safe="/%")))
+    url = urllib.parse.urlunsplit(parts._replace(netloc=parts.netloc.encode("idna").decode("ascii"), path=urllib.parse.quote(parts.path, safe="/%"),
+                                                    query=urllib.parse.quote(parts.query, safe="=&%+/:?,;@")))
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=25) as r:
         return r.status
 
@@ -92,7 +94,7 @@ def update(service: dict, day: str) -> list[str]:
             value = installs(fetch(stores["play"] + ("&" if "?" in stores["play"] else "?") + "hl=ko&gl=KR"))
             if value and record(service, "play_installs_floor", value, "Google Play", stores["play"], day):
                 news.append(f"{service['name']}: Google Play {value:,}+")
-        except (urllib.error.URLError, TimeoutError) as e:
+        except Exception as e:  # one bad page must not end the run
             print(f"play failed {service['id']}: {e}", file=sys.stderr)
     app = re.search(r"/id(\d+)", stores.get("ios") or "")
     if app:
@@ -102,16 +104,22 @@ def update(service: dict, day: str) -> list[str]:
             count = found[0].get("userRatingCount") if found else None
             if count and record(service, "ios_ratings", count, "App Store", stores["ios"], day):
                 news.append(f"{service['name']}: App Store ratings {count:,}")
-        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
+        except Exception as e:  # same for the App Store
             print(f"ios failed {service['id']}: {e}", file=sys.stderr)
     if service.get("url"):
-        try:
-            service["urlStatus"] = status(service["url"])
-        except urllib.error.HTTPError as e:
-            # 401/403/429 mean the site is up but refuses robots.
-            service["urlStatus"] = 200 if e.code in (401, 403, 429) else e.code
-        except Exception as e:  # any network failure is an observation, not a crash
-            service["urlStatus"] = type(e).__name__
+        for wait in (0, RETRY_SECONDS):  # one bad moment is not an outage
+            time.sleep(wait)
+            try:
+                status(service["url"])
+                seen: int | str = 200
+            except urllib.error.HTTPError as e:
+                # Only these say the page is gone or broken. Any other refusal is aimed at robots.
+                seen = e.code if e.code in (404, 410) or 500 <= e.code < 600 else 200
+            except Exception as e:  # any network failure is an observation, not a crash
+                seen = type(e).__name__
+            if seen == 200:
+                break
+        service["urlStatus"] = seen
         service["checkedAt"] = day
     return news
 
@@ -123,7 +131,7 @@ def headlines(known: list[str]) -> list[str]:
         for q in queries:
             try:
                 feed = ET.fromstring(fetch("https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q + " when:8d", **place})))
-            except (urllib.error.URLError, TimeoutError, ET.ParseError) as e:
+            except Exception as e:  # same for the news
                 print(f"news failed {q}: {e}", file=sys.stderr)
                 continue
             for item in feed.findall(".//item")[:15]:
@@ -154,7 +162,11 @@ def main() -> int:
     print("\n".join(news) or "no store changes")
     if options.candidates:
         found = headlines([s["name"] for s in services])
-        text = "기사 제목만 모은 목록입니다. 원문에서 숫자와 AI 제작 근거를 확인한 뒤 싣습니다.\n\n" + "\n".join(found) if found else ""
+        blind = [store for store, metric in (("play", "play_installs_floor"), ("ios", "ios_ratings"))
+                 if any((s.get("stores") or {}).get(store) for s in services)
+                 and not any(f["metric"] == metric and f["asOf"] == day for s in services for f in s["figures"])]
+        warning = f"이번 주에 한 건도 읽지 못한 앱 장터: {', '.join(blind)}. refresh.py를 확인하세요.\n\n" if blind else ""
+        text = warning + ("기사 제목만 모은 목록입니다. 원문에서 숫자와 AI 제작 근거를 확인한 뒤 싣습니다.\n\n" + "\n".join(found) if found else "")
         options.candidates.write_text(text, encoding="utf-8", newline="\n")
     return 0
 

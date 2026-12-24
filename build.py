@@ -68,7 +68,9 @@ def month(as_of: str, lang: str) -> str:
 
 def day(as_of: str, lang: str) -> str:
     d = date.fromisoformat(as_of)
-    return f"{d.month}월 {d.day}일" if lang == "ko" else f"{d.day} {d:%b}"
+    if d.year == TODAY.year:
+        return f"{d.month}월 {d.day}일" if lang == "ko" else f"{d.day} {d:%b}"
+    return f"{d.year}년 {d.month}월 {d.day}일" if lang == "ko" else f"{d.day} {d:%b %Y}"
 
 
 def days_open(s: dict, f: dict) -> int | None:
@@ -320,7 +322,7 @@ def record(s: dict, services: list[dict], boards: dict[str, list], p: Page) -> s
     ev = s["aiEvidence"]
     known_tools = tool_names(services)
     family = [(x, core.TOOL_FAMILY.get(x, x)) for x in s.get("aiTools") or []]
-    tools = ", ".join(f'<a href="{p.link("tools/" + name.lower() + "/")}">{esc(x)}</a>' if name in known_tools else esc(x) for x, name in family)
+    tools = ", ".join(f'<a href="{p.link("tools/" + slug(name) + "/")}">{esc(x)}</a>' if name in known_tools else esc(x) for x, name in family)
     maker, built = pick(s, "makerNote", lang), pick(s, "buildTime", lang)
 
     def to(path: str, text: str) -> str:
@@ -345,8 +347,9 @@ def record(s: dict, services: list[dict], boards: dict[str, list], p: Page) -> s
     state = ""
     if s.get("closed"):
         state = f'<p class="note">{t["closed"].format(day=month(s["closed"], lang))}</p>'
+        acts = ""
     elif s.get("url") and s.get("urlStatus") not in (200, None):
-        state = f'<p class="note">{t["down"].format(day=day(s.get("checkedAt", TODAY.isoformat()), lang))}</p>'
+        state = f'<p class="note">{t["down"].format(day=day(s.get("checkedAt") or TODAY.isoformat(), lang))}</p>'
         acts = "".join(f'<a class="button quiet" href="{esc(u)}" rel="noopener">{text}</a>' for u, text in buttons[1:] if u)
     if not acts and not state:
         state = f'<p class="note">{esc(pick(s, "linkNote", lang)) or t["nolink"]}</p>'
@@ -414,6 +417,10 @@ def findings(services: list[dict]) -> dict[str, int]:
             "cl": sum("Claude" in core.tools(s) for s in services), "i": len(core.THEMES)}
 
 
+def slug(name: str) -> str:
+    return name.lower().replace(" ", "-")
+
+
 def tool_names(services: list[dict]) -> list[str]:
     counts = Counter(name for s in services for name in core.tools(s))
     return [name for name, n in counts.most_common() if n >= 5]
@@ -472,7 +479,7 @@ def stories(services: list[dict], p: Page) -> dict[str, dict]:
                        notes=[t["makersnote"].format(**f), t["makerrule"]], mark=lambda s: pick(s, "makerNote", lang)),
         "built": dict(path="build-time/", names=[(k, t["span"][k]) for k in core.SPANS], test=lambda s, k: s.get("buildSpan") == k,
                       notes=[t["builtnote"].format(**f), t["bias"] + " " + t["spanrule"]], mark=lambda s: pick(s, "buildTime", lang)),
-        "tools": dict(path="tools/", names=[(n.lower(), n) for n in tool_names(services)], test=lambda s, k: k in [x.lower() for x in core.tools(s)],
+        "tools": dict(path="tools/", names=[(slug(n), n) for n in tool_names(services)], test=lambda s, k: k in [slug(x) for x in core.tools(s)],
                       notes=[t["toolsnote"].format(**f), t["toolsrule"]], mark=lambda s: ", ".join(s.get("aiTools") or [])),
         "spread": dict(path="spread/", names=[(k, t["via"][k]) for k in core.CHANNELS], test=lambda s, k: k in (s.get("spreadVia") or []),
                        notes=[t["spreadnote"].format(**f)], what=lambda s: pick(s, "spread", lang)),

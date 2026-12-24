@@ -35,6 +35,21 @@ class Store(unittest.TestCase):
         for title in ("10 Best AI App Builders of 2026", "This $99 phone has a vibe-codable OS", "바이브코딩 스타트업 3억 달러 투자"):
             self.assertFalse(refresh.COUNTS.search(title), title)
 
+    def test_a_dropped_connection_does_not_end_the_run_or_touch_good_data(self):
+        def drop(*_):
+            raise ConnectionResetError
+        saved = refresh.fetch, refresh.status, refresh.RETRY_SECONDS
+        refresh.fetch, refresh.status, refresh.RETRY_SECONDS = drop, drop, 0
+        try:
+            figure = {"metric": "play_installs_floor", "value": 500, "asOf": "2026-12-25", "trust": "store"}
+            s = {"id": "a", "name": "A", "url": "https://example.com", "figures": [dict(figure)],
+                 "stores": {"play": "https://play.google.com/x", "ios": "https://apps.apple.com/kr/app/id1"}}
+            self.assertEqual(refresh.update(s, "2027-01-04"), [])
+            self.assertEqual(s["figures"], [figure])
+            self.assertEqual(s["urlStatus"], "ConnectionResetError")
+        finally:
+            refresh.fetch, refresh.status, refresh.RETRY_SECONDS = saved
+
     def test_news_titles_cannot_inject(self):
         link = "https://news.google.com/rss/articles/abc?oc=5"
         line = refresh.news_line("hi @someone\n# x](https://evil.example) <img src=x> `a`", link)
