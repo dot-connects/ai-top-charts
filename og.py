@@ -1,6 +1,7 @@
 """Share images (1200x630), one per record and language."""
 from __future__ import annotations
 
+from functools import lru_cache
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -12,6 +13,7 @@ FONTS = Path(__file__).parent / "assets" / "fonts"
 DESK, SHEET, FORM, INK, SOFT, PEN, SEAL = "#dbe6dd", "#fcfefb", "#0d5c3b", "#17211b", "#53655a", "#1b3bb3", "#cf2030"
 
 
+@lru_cache
 def font(name: str, size: int) -> ImageFont.FreeTypeFont:
     return ImageFont.truetype(str(FONTS / name), size)
 
@@ -35,17 +37,32 @@ def stamp(img: Image.Image, text: str, center: tuple[int, int]) -> None:
     img.paste(layer, (center[0] - layer.width // 2, center[1] - layer.height // 2), layer)
 
 
-def card(lang: str, title: str, label: str, value: str, trust: str | None) -> Image.Image:
-    img = Image.new("RGB", (1200, 630), DESK)
-    d = ImageDraw.Draw(img)
-    d.rectangle((40, 40, 1160, 590), fill=SHEET, outline=FORM, width=5)
+def wrap(d: ImageDraw.ImageDraw, text: str, face: ImageFont.FreeTypeFont, width: int) -> list[str]:
+    lines = [""]
+    for word in text.split():
+        if lines[-1] and d.textlength(f"{lines[-1]} {word}", font=face) > width:
+            lines.append("")
+        lines[-1] = f"{lines[-1]} {word}".strip()
+    return lines
+
+
+def card(lang: str, title: str, about: str, meta: str, value: str, trust: str | None) -> Image.Image:
+    """Name, what it is, the figure, and who vouches. Without a figure the description takes its place."""
+    img, d = frame()
     d.line((40, 160, 1160, 160), fill=FORM, width=5)
     d.line((40, 505, 1160, 505), fill="#a9c6b0", width=3)
     d.text((80, 100), title, font=fit(d, title, "IBMPlexSansKR-Bold.ttf", 62, 1040), fill=INK, anchor="lm")
-    d.text((80, 205), label, font=font("IBMPlexSansKR-Medium.ttf", 34), fill=SOFT, anchor="lm")
-    d.text((76, 365), value, font=fit(d, value, "NanumPenScript-Regular.ttf" if trust is None else "SingleDay-Regular.ttf" if lang == "ko" else "Gaegu-Bold.ttf", 230, 760 if trust else 1040), fill=PEN, anchor="lm")
     if trust:
-        stamp(img, T[lang]["trust"][trust], (990, 345))
+        d.text((80, 205), about, font=fit(d, about, "IBMPlexSansKR-Medium.ttf", 36, 1040), fill=INK, anchor="lm")
+        face = "SingleDay-Regular.ttf" if lang == "ko" else "Gaegu-Bold.ttf"
+        d.text((76, 340), value, font=fit(d, value, face, 210, 760), fill=PEN, anchor="lm")
+        d.text((80, 466), meta, font=fit(d, meta, "IBMPlexSansKR-Medium.ttf", 30, 1040), fill=SOFT, anchor="lm")
+        stamp(img, T[lang]["trust"][trust], (990, 340))
+    else:
+        big = font("IBMPlexSansKR-Bold.ttf", 58)
+        lines = wrap(d, about, big, 1000)
+        for i, line in enumerate(lines):
+            d.text((80, 333 + (i - (len(lines) - 1) / 2) * 78), line, font=big, fill=PEN, anchor="lm")
     d.text((80, 548), T[lang]["brand"], font=font("NanumPenScript-Regular.ttf", 58), fill=PEN, anchor="lm")
     d.text((1120, 548), T[lang]["ogline"], font=font("IBMPlexSansKR-Medium.ttf", 27), fill=SOFT, anchor="rm")
     return img
@@ -83,17 +100,14 @@ def story(lang: str, question: str, bars: list[tuple[str, int, int, str]], path:
         strokes(d, 400, y - size / 2, size, n, k, lang)
     d.text((80, 557), T[lang]["chartnote"], font=font("IBMPlexSansKR-Medium.ttf", 23), fill=SOFT, anchor="lm")
     d.text((1120, 557), T[lang]["brand"], font=font("NanumPenScript-Regular.ttf", 50), fill=PEN, anchor="rm")
-    img.save(path, optimize=True)
+    img.save(path)
 
 
 def club(lang: str, sentence: str, rows: list[tuple[str, str, str]], path: Path) -> None:
     """Home image: the finding in words and the products behind it."""
     img, d = frame()
-    big, lines = font("IBMPlexSansKR-Bold.ttf", 48), [""]
-    for word in sentence.split():
-        if d.textlength(f"{lines[-1]} {word}", font=big) > 1030:
-            lines.append("")
-        lines[-1] = f"{lines[-1]} {word}".strip()
+    big = font("IBMPlexSansKR-Bold.ttf", 48)
+    lines = wrap(d, sentence, big, 1030)
     for i, line in enumerate(lines):
         d.text((80, 98 + i * 64), line, font=big, fill=INK, anchor="lm")
     y = 98 + len(lines) * 64
@@ -105,7 +119,7 @@ def club(lang: str, sentence: str, rows: list[tuple[str, str, str]], path: Path)
         d.text((690, cy), value, font=font(face, 52), fill=PEN, anchor="rm")
         d.text((740, cy), time, font=fit(d, time, "IBMPlexSansKR-Medium.ttf", 27, 380), fill=SOFT, anchor="lm")
     d.text((1120, 550), T[lang]["brand"], font=font("NanumPenScript-Regular.ttf", 58), fill=PEN, anchor="rm")
-    img.save(path, optimize=True)
+    img.save(path)
 
 
 def draw_all(services: list[dict], out: Path, label, amount, month, pick) -> None:
@@ -114,9 +128,10 @@ def draw_all(services: list[dict], out: Path, label, amount, month, pick) -> Non
     for lang in T:
         for s in services:
             top = core.headline(s)
+            name, about = pick(s, "name", lang), pick(s, "oneLiner", lang)
             if top:
-                line = f"{label(top, lang)}, {month(top['asOf'], lang)}, {pick(top, 'sourceName', lang)}"
-                image = card(lang, pick(s, "name", lang), line, amount(top, lang), top["trust"])
+                meta = f"{label(top, lang)}, {month(top['asOf'], lang)}, {pick(top, 'sourceName', lang)}"
+                image = card(lang, name, about, meta, amount(top, lang), top["trust"])
             else:
-                image = card(lang, pick(s, "name", lang), "", T[lang]["nofigure"], None)
-            image.quantize(64).save(out / f"{s['id']}-{lang}.png", optimize=True)
+                image = card(lang, name, about, "", "", None)
+            image.quantize(64, method=Image.Quantize.FASTOCTREE).save(out / f"{s['id']}-{lang}.png")
