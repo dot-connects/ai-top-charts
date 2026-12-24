@@ -97,14 +97,17 @@ def when(as_of: str, p: Page) -> str:
     return f'<span><time datetime="{as_of}">{month(as_of, p.lang)}</time>{old}</span>'
 
 
-def row(s: dict, f: dict | None, p: Page, place: int | None = None, top: float | None = None) -> str:
+def row(s: dict, f: dict | None, p: Page, place: int | None = None, top: float | None = None,
+        what: str = "", mark: str = "") -> str:
     rank = f'<span class="place">{place}</span>' if place else ""
     fig = figure(f, p) if f else f'<span class="unit">{p.t["nofigure"]}</span>'
     proof = f'{seal(f["trust"], p)}{when(f["asOf"], p)}' if f else ""
+    if mark:
+        proof = f'<span class="fresh">{esc(mark)}</span>{proof}'
     bar = f'<div class="bar" style="width:{max(f["value"] / top * 100, .4):.2f}%"></div>' if f and top else ""
     region = "kr" if s.get("country") == "KR" else "world"
     return (f'<li class="row" data-kind="{s["kind"]}" data-region="{region}"><h3>{rank}<a href="{p.link("s/" + s["id"] + "/")}">'
-            f'{esc(pick(s, "name", p.lang))}</a></h3><p class="what">{esc(pick(s, "oneLiner", p.lang))}</p>'
+            f'{esc(pick(s, "name", p.lang))}</a></h3><p class="what">{esc(what or pick(s, "oneLiner", p.lang))}</p>'
             f'<p class="fig">{fig}</p><div class="proof">{proof}</div>{bar}</li>')
 
 
@@ -113,7 +116,7 @@ def shell(p: Page, title: str, desc: str, body: str, *, og: str = "og/home", dat
     other = "en" if p.lang == "ko" else "ko"
     alt = {"ko": SITE + p.path, "en": SITE + "en/" + p.path}
     links = "".join(f'<a href="{p.link(path)}"{" aria-current=page" if nav == key else ""}>{t["nav"][key]}</a>'
-                    for key, path in (("home", ""), ("boards", "boards/visits/"), ("new", "new/"), ("how", "how/")))
+                    for key, path in (("home", ""), ("boards", "boards/visits/"), ("stories", "build-time/"), ("how", "how/")))
     ld = f'<script type="application/ld+json">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>' if data else ""
     switch = Page(p.lang, p.path).up + ("en/" if other == "en" else "") + p.path or "./"
     return f"""<!doctype html>
@@ -146,7 +149,8 @@ def order_key(s: dict) -> tuple:
 def home(services: list[dict], p: Page) -> str:
     t = p.t
     sized = [s for s in services if core.headline(s)]
-    parts = [f'<section class="sheet"><div class="head"><h1>{t["h1"]}</h1><p>{t["lead"].format(n=len(services), f=sum(len(s["figures"]) for s in services))}</p></div>',
+    hooks = "".join(f'<li><a href="{p.link(path)}">{line.format(**findings(services))}</a></li>' for line, path in zip(t["hook"], ("build-time/", "spread/")))
+    parts = [f'<section class="sheet"><div class="head"><h1>{t["h1"]}</h1><p>{t["lead"].format(n=len(services), f=sum(len(s["figures"]) for s in services))}</p><ul class="hooks">{hooks}</ul></div>',
              '<div class="filters"><div class="tabs" data-filter="region">' + "".join(
                  f'<button type="button" value="{v}" aria-pressed="{"true" if not v else "false"}">{t["region"][v]}</button>' for v in ("", "kr", "world")) + "</div>",
              '<div class="tabs" data-filter="kind">' + "".join(
@@ -197,7 +201,7 @@ def record(s: dict, services: list[dict], boards: dict[str, list], p: Page) -> s
         big = f'<div class="big"><p>{t["norecord"]}</p></div>'
     ev = s["aiEvidence"]
     tools = f' ({esc(", ".join(s["aiTools"]))})' if s.get("aiTools") else ""
-    fields = [(t["f"]["kind"], t["kind"][s["kind"]]),
+    fields = [(t["f"]["original"], esc(s.get("original") or "")), (t["f"]["kind"], t["kind"][s["kind"]]),
               (t["f"]["maker"], esc(pick(s, "makerNote", lang) or (s.get("maker") or ""))),
               (t["f"]["ai"], f'<a href="{esc(ev["url"])}" rel="noopener">{t["ai"][ev["level"]]}</a>{tools}'),
               (t["f"]["time"], esc(pick(s, "buildTime", lang))),
@@ -239,6 +243,40 @@ def record(s: dict, services: list[dict], boards: dict[str, list], p: Page) -> s
     return shell(p, f'{title} | {t["brand"]}', pick(s, "story", lang)[:150], body, og=f"og/{s['id']}")
 
 
+def story_tabs(on: str, p: Page) -> str:
+    return tabs((p.t["story"][k], p.link(path), k == on) for k, path in (("built", "build-time/"), ("spread", "spread/"), ("new", "new/")))
+
+
+def findings(services: list[dict]) -> dict[str, int]:
+    quick = [s for s in services if s.get("buildSpan") == "day"]
+    return {"a": len(quick), "b": sum((core.tier(s) or 0) >= 1_000_000 for s in quick),
+            "c": sum("text" in (s.get("spreadVia") or []) for s in services)}
+
+
+def built_page(services: list[dict], p: Page) -> str:
+    t = p.t
+    known = [s for s in services if s.get("buildSpan")]
+    note = t["builtnote"].format(n=len(known), **findings(services))
+    parts = [f'<section class="sheet"><div class="head"><h1>{t["builth1"]}</h1><p>{note}</p><p>{t["bias"]}</p></div>{story_tabs("built", p)}']
+    for span in core.SPANS:
+        group = sorted((s for s in known if s["buildSpan"] == span), key=order_key)
+        parts.append(f'<div class="group"><h2>{t["span"][span]}</h2><span>{t["count"].format(n=len(group))}</span></div><ol class="rows">'
+                     + "".join(row(s, core.headline(s), p, mark=pick(s, "buildTime", p.lang)) for s in group) + "</ol>")
+    return shell(p, f'{t["builth1"]} | {t["brand"]}', note, "".join(parts) + "</section>", nav="stories")
+
+
+def spread_page(services: list[dict], p: Page) -> str:
+    t = p.t
+    known = [s for s in services if s.get("spreadVia")]
+    note = t["spreadnote"].format(n=len(known), a=findings(services)["c"])
+    parts = [f'<section class="sheet"><div class="head"><h1>{t["spreadh1"]}</h1><p>{note}</p></div>{story_tabs("spread", p)}']
+    for via in core.CHANNELS:
+        group = sorted((s for s in known if via in s["spreadVia"]), key=order_key)
+        parts.append(f'<div class="group"><h2>{t["via"][via]}</h2><span>{t["count"].format(n=len(group))}</span></div><ol class="rows">'
+                     + "".join(row(s, core.headline(s), p, what=pick(s, "spread", p.lang)) for s in group) + "</ol>")
+    return shell(p, f'{t["spreadh1"]} | {t["brand"]}', note, "".join(parts) + "</section>", nav="stories")
+
+
 def new_page(services: list[dict], p: Page) -> str:
     """Every record in the order it happened, newest month first."""
     t = p.t
@@ -246,11 +284,11 @@ def new_page(services: list[dict], p: Page) -> str:
     for s in services:
         for f in s["figures"]:
             months.setdefault(f["asOf"][:7], []).append((s, f))
-    parts = [f'<section class="sheet"><div class="head"><h1>{t["newh1"]}</h1><p>{t["newnote"]}</p></div>']
+    parts = [f'<section class="sheet"><div class="head"><h1>{t["newh1"]}</h1><p>{t["newnote"]}</p></div>{story_tabs("new", p)}']
     for m in sorted(months, reverse=True):
         items = sorted(months[m], key=lambda r: (r[1]["metric"] not in core.SIZE, -r[1]["value"]))
         parts.append(f'<div class="group"><h2>{month(m, p.lang)}</h2></div><ol class="rows">' + "".join(row(s, f, p) for s, f in items) + "</ol>")
-    return shell(p, f'{t["newh1"]} | {t["brand"]}', t["newnote"], "".join(parts) + "</section>", nav="new")
+    return shell(p, f'{t["newh1"]} | {t["brand"]}', t["newnote"], "".join(parts) + "</section>", nav="stories")
 
 
 def how_page(p: Page) -> str:
@@ -305,6 +343,8 @@ def main() -> int:
     for lang in LANGS:
         page(lang, "", lambda p: home(services, p))
         page(lang, "new/", lambda p: new_page(services, p))
+        page(lang, "build-time/", lambda p: built_page(services, p))
+        page(lang, "spread/", lambda p: spread_page(services, p))
         page(lang, "how/", how_page)
         for k in boards:
             page(lang, f"boards/{k}/", lambda p: board_page(k, services, boards, p))

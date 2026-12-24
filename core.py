@@ -16,6 +16,8 @@ METRICS = SIZE + ("visits", "pageviews", "ios_ratings", "revenue_krw", "revenue_
 TRUST_ORDER = {"store": 0, "press": 1, "maker": 2, "retold": 3}
 TIERS = (1_000_000, 100_000, 10_000, 1_000, 0)
 CATEGORIES = ("지도·생활", "쉼·놀이", "게임", "운세", "도구", "정보", "기타")
+SPANS = ("day", "week", "month", "longer")
+CHANNELS = ("text", "video", "community", "people", "moment")
 ASOF = re.compile(r"^\d{4}-\d{2}(-\d{2})?$")
 
 
@@ -105,6 +107,10 @@ def problems(services: list[dict], today: date) -> list[str]:
             bad.append(f"{who}: unknown category {s.get('category')}")
         if s.get("url") is not None and not is_url(s["url"]):
             bad.append(f"{who}: bad url")
+        if s.get("buildSpan") is not None and (s["buildSpan"] not in SPANS or not s.get("buildTime")):
+            bad.append(f"{who}: buildSpan needs a known value and a buildTime")
+        if any(c not in CHANNELS for c in s.get("spreadVia") or []) or (s.get("spreadVia") and not s.get("spread")):
+            bad.append(f"{who}: spreadVia needs known values and a spread sentence")
         for store, host in (("ios", "apps.apple.com"), ("play", "play.google.com")):
             link = (s.get("stores") or {}).get(store)
             if link is not None and not (is_url(link) and urlparse(link).scheme == "https" and urlparse(link).netloc == host):
