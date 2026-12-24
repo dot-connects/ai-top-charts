@@ -12,6 +12,10 @@ class Store(unittest.TestCase):
             self.assertEqual(refresh.installs(f'<div class="a">{text}</div><div class="b">다운로드 횟수</div>'), value)
         self.assertIsNone(refresh.installs("<div>4.5</div>"))
 
+    def test_ratings_come_from_the_linked_store(self):
+        self.assertEqual(refresh.store_country("https://apps.apple.com/cn/app/x/id1"), "cn")
+        self.assertEqual(refresh.store_country("https://apps.apple.com/app/x/id1"), "us")
+
     def test_same_value_moves_the_date_and_new_value_adds_a_row(self):
         s = {"figures": []}
         self.assertTrue(refresh.record(s, "ios_ratings", 5, "App Store", "u", "2026-12-25"))

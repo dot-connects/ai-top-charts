@@ -77,6 +77,12 @@ def record(service: dict, metric: str, value: int, source: str, url: str, day: s
     return True
 
 
+def store_country(link: str) -> str:
+    """Rating counts differ by country, so read the same store the page links to."""
+    m = re.match(r"https://apps\.apple\.com/([a-z]{2})/", link)
+    return m[1] if m else "us"
+
+
 def update(service: dict, day: str) -> list[str]:
     news: list[str] = []
     stores = service.get("stores") or {}
@@ -90,7 +96,7 @@ def update(service: dict, day: str) -> list[str]:
     app = re.search(r"/id(\d+)", stores.get("ios") or "")
     if app:
         try:
-            country = "kr" if service.get("country") == "KR" else "us"
+            country = store_country(stores["ios"])
             found = json.loads(fetch(f"https://itunes.apple.com/lookup?id={app[1]}&country={country}"))["results"]
             count = found[0].get("userRatingCount") if found else None
             if count and record(service, "ios_ratings", count, "App Store", stores["ios"], day):
