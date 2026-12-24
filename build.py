@@ -65,6 +65,19 @@ def month(as_of: str, lang: str) -> str:
     return f"{date(int(y), int(m), 1):%b} {y}"
 
 
+def day(as_of: str, lang: str) -> str:
+    d = date.fromisoformat(as_of)
+    return f"{d.month}월 {d.day}일" if lang == "ko" else f"{d.day} {d:%b}"
+
+
+def days_open(s: dict, f: dict) -> int | None:
+    """Days from launch to the figure, only when both dates are exact."""
+    if len(s.get("launched") or "") != 10 or len(f["asOf"]) != 10 or f["trust"] == "store":
+        return None
+    n = (date.fromisoformat(f["asOf"]) - date.fromisoformat(s["launched"])).days
+    return n if 0 < n <= 365 else None
+
+
 def is_old(as_of: str) -> bool:
     y, m = map(int, as_of[:7].split("-"))
     return (TODAY.year - y) * 12 + TODAY.month - m > 6
@@ -224,6 +237,23 @@ def million_club(services: list[dict]) -> list[dict]:
     return sorted((s for s in services if core.people(s) >= 1_000_000), key=lambda s: -core.people(s))
 
 
+def recent(services: list[dict], p: Page) -> str:
+    """Newest figures in the press, so a returning visitor sees what changed."""
+    t = p.t
+    found = [(f, s) for s in services for f in s["figures"] if f["trust"] == "press" and f["metric"] in core.SIZE and len(f["asOf"]) == 10]
+    found.sort(key=lambda r: (r[0]["asOf"], r[0]["value"]), reverse=True)
+    seen: set[str] = set()
+    rows = ""
+    for f, s in found:
+        if s["id"] in seen or len(seen) == 5:
+            continue
+        seen.add(s["id"])
+        rows += (f'<li><a href="{p.link("s/" + s["id"] + "/")}">{esc(pick(s, "name", p.lang))}</a><b>{amount(f, p.lang)}</b>'
+                 f'<span>{esc(label(f, p.lang))}, {day(f["asOf"], p.lang)}</span></li>')
+    return (f'<section class="sheet"><div class="finding"><h2>{t["recent"]}</h2><ol class="club">{rows}</ol>'
+            f'<p class="tallynote"><a href="{p.link("new/")}">{t["seenew"]}</a></p></div></section>')
+
+
 def home(services: list[dict], p: Page) -> str:
     t, f = p.t, findings(services)
     sized = [s for s in services if core.headline(s)]
@@ -234,7 +264,7 @@ def home(services: list[dict], p: Page) -> str:
     parts = [f'<section class="sheet"><div class="head"><h1>{t["h1"]}</h1><p>{t["lead"].format(n=len(services), f=len(sized))}</p></div>'
              f'<div class="finding"><p class="say">{t["say"].format(**f)}</p><ol class="club">{top}</ol>'
              f'<p class="tallynote">{t["bias"]} <a href="{p.link("build-time/")}">{t["seeall"]}</a></p></div>'
-             f'<ul class="doors">{doors}</ul></section><section class="sheet" id="list">'
+             f'<ul class="doors">{doors}</ul></section>{recent(services, p)}<section class="sheet" id="list">'
              f'<div class="filters">{filter_tabs("region", ("", "kr", "world"), p)}{filter_tabs("kind", ("", "web", "app", "game"), p)}</div>'
              f'<input class="search" type="search" hidden placeholder="{t["search"]}" aria-label="{t["search"]}"><p class="aside" id="none" hidden>{t["none"]}</p>']
     groups = [(t["tier"][floor], [s for s in sized if core.tier(s) == floor], floor >= 100_000) for floor in core.TIERS]
@@ -275,7 +305,7 @@ def record(s: dict, services: list[dict], boards: dict[str, list], p: Page) -> s
     name = pick(s, "name", lang)
     if top:
         big = (f'<div class="big">{figure(top, p)}<div class="proof">{seal(top["trust"], p)}{when(top["asOf"], p, True)}'
-               f'<a href="{esc(top["sourceUrl"])}" rel="noopener">{esc(pick(top, "sourceName", lang))}</a></div>{tally(top["value"], p)}</div>')
+               f'<a href="{esc(top["sourceUrl"])}" rel="noopener">{esc(pick(top, "sourceName", lang))}</a>{f"<span>{t['dayno'].format(n=n)}</span>" if (n := days_open(s, top)) else ""}</div>{tally(top["value"], p)}</div>')
     else:
         big = f'<div class="big"><p>{t["norecord"]}</p></div>'
     ev = s["aiEvidence"]
@@ -431,7 +461,11 @@ def new_page(services: list[dict], p: Page) -> str:
 def how_page(services: list[dict], p: Page) -> str:
     seals = Counter(f["trust"] for s in services if (f := core.headline(s)))
     mix = ", ".join(p.t["sealcount"].format(name=p.t["trust"][k], n=seals[k]) for k in core.TRUST_ORDER if seals[k])
-    body = f'<article class="sheet"><div class="head"><h1>{p.t["howh1"]}</h1></div><div class="body">{p.t["how"].format(mix=mix, issue=REPO + "/issues/new?template=fix.yml", add=REPO + "/issues/new?template=add.yml")}</div></article>'
+    f = findings(services)
+    facts = "".join(f'<textarea class="quote" rows="3" readonly aria-label="{p.t["facts"]}">{esc(x.format(**f, n=len(services), day=TODAY.isoformat(), url=SITE + p.full))}</textarea>'
+                    f'<button class="button quiet" type="button" data-copy>{p.t["copy"]}</button>' for x in p.t["factlist"])
+    press = f'<section class="sheet"><div class="body"><h2 id="facts">{p.t["facts"]}</h2><p>{p.t["factnote"]}</p>{facts}</div></section>'
+    body = f'<article class="sheet"><div class="head"><h1>{p.t["howh1"]}</h1></div><div class="body">{p.t["how"].format(mix=mix, issue=REPO + "/issues/new?template=fix.yml", add=REPO + "/issues/new?template=add.yml")}</div></article>{press}'
     return shell(p, f'{p.t["howh1"]} | {p.t["brand"]}', p.t["howdesc"], body, nav="how")
 
 
