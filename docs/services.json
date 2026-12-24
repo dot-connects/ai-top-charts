@@ -13669,5 +13669,1633 @@
   ],
   "caveat": "이용자 수가 공개되지 않아 해커뉴스 추천 수만 실었어요.",
   "caveatEn": "No player count is public, so only the Hacker News score is shown."
+ },
+ {
+  "id": "unfollow-checker",
+  "name": "인스타 언팔한 사람 찾기",
+  "nameEn": "Who Unfollowed Me (Toss mini app)",
+  "country": "KR",
+  "url": null,
+  "urlStatus": null,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "app",
+  "category": "도구",
+  "oneLiner": "내 인스타 목록 파일로 맞팔을 비교해 주는 미니앱",
+  "oneLinerEn": "Compares your own Instagram follower lists",
+  "maker": null,
+  "makerNote": "퇴근 뒤 혼자 만든 현직 앱 개발자",
+  "makerNoteEn": "A working app developer, building alone after hours",
+  "aiTools": [
+   "Claude",
+   "Codex"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://toss.im/apps-in-toss/blog/monetize-webinar-2608"
+  },
+  "buildTime": "사흘에 걸쳐 약 10시간",
+  "buildTimeEn": "About 10 hours over three days",
+  "launched": "2026-04",
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 1471165,
+    "approx": false,
+    "asOf": "2026-08-20",
+    "sourceName": "앱인토스 웨비나",
+    "sourceUrl": "https://www.youtube.com/watch?v=3-fFCssCYmA",
+    "trust": "maker",
+    "sourceNameEn": "Apps in Toss webinar"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "내가 팔로우하지만 나를 팔로우하지 않는 계정을 찾아 줘요. 현직 앱 개발자가 주말과 퇴근 뒤 시간에 혼자 만들어 토스 안에 냈어요. 코드는 한 줄도 직접 쓰지 않았다고 해요.",
+  "storyEn": "It shows which accounts you follow that do not follow you back. A working app developer made it alone on evenings and weekends and released it inside Toss, a Korean finance app. By the maker's account, not one line of code was written by hand.",
+  "spread": "이용자가 올린 소개 글이 크게 퍼졌어요.",
+  "spreadEn": "A post by someone else about the app spread widely.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "buildSpan": "week",
+  "spreadVia": [
+   "text"
+  ],
+  "makerType": "developer",
+  "theme": "tool",
+  "detail": [
+   {
+    "h": "남의 계정도 볼 수 있나요?",
+    "p": "아니요. 인스타그램에서 내 정보를 직접 내려받아 그 파일을 올리면 비교해 주는 방식이에요. 앱에서 따로 로그인하지 않아요."
+   },
+   {
+    "h": "처음부터 인기였나요?",
+    "p": "아니에요. 4월 말에는 하루 10명에서 15명이 썼어요. 5월에는 많은 날이 816명이었어요. 6월 30일에 누군가 올린 소개 글이 크게 퍼지면서 달라졌어요."
+   },
+   {
+    "h": "만드는 데 얼마나 걸렸나요?",
+    "p": "쓴 시간만 치면 10시간쯤이고, 날짜로는 사흘 정도였다고 해요. 그 뒤 화면의 문구를 고치는 데 훨씬 오래 걸렸대요."
+   },
+   {
+    "h": "돈은 버나요?",
+    "p": "광고와 결제로 벌어요. 토스는 이 앱이 하루에 최대 150만 원을 벌었다고 소개했어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Can it look at other people's accounts?",
+    "p": "No. You download your own data from Instagram and give the file to the mini app, which compares the two lists. It never asks you to log in."
+   },
+   {
+    "h": "Was it popular from the start?",
+    "p": "No. In late April 2026 it had 10 to 15 users a day, and its best day in May brought 816. Things changed on 30 June, when someone else's post about it spread widely."
+   },
+   {
+    "h": "How long did it take to build?",
+    "p": "About ten hours of work spread over roughly three days, the maker said. Rewording the screens afterwards took far longer."
+   },
+   {
+    "h": "Does it make money?",
+    "p": "Yes, from ads and payments. Toss says it earned up to 1.5 million won in a single day."
+   }
+  ],
+  "links": [
+   {
+    "title": "미니앱을 만든 과정 (웨비나 영상)",
+    "titleEn": "How it was made and grown (Korean webinar)",
+    "url": "https://www.youtube.com/watch?v=3-fFCssCYmA"
+   },
+   {
+    "title": "웨비나 소개",
+    "titleEn": "About the webinar (Korean)",
+    "url": "https://toss.im/apps-in-toss/blog/monetize-webinar-2608"
+   }
+  ],
+  "linkNote": "토스 앱 안에서만 열려요.",
+  "linkNoteEn": "It opens only inside Toss, a Korean finance app.",
+  "caveat": "토스가 연 행사에서 제작자가 보여 준 이용자 통계의 합계예요. 결과까지 본 사람 수는 아니에요. 8월 11일 자료를 보면 분석을 시작한 뒤 결과까지 간 비율은 14%였어요.",
+  "caveatEn": "This is the user total from a Toss statistics screen, shown by the maker at an event run by Toss. It is not the number who got a result: as of 11 August 2026, 14% of the checks people started reached the result page."
+ },
+ {
+  "id": "sowonary-thai-astrology",
+  "name": "소워너리 태국 점성술",
+  "nameEn": "Sowonary Thai Astrology",
+  "country": "KR",
+  "url": "https://horasat.sowonary.com/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "운세",
+  "oneLiner": "생년월일로 보는 태국식 수호동물 테스트",
+  "oneLinerEn": "A Thai-style birth chart test with 24 guardian animals",
+  "maker": null,
+  "makerNote": "현업 UX 리서처",
+  "makerNoteEn": "A working UX researcher",
+  "aiTools": [
+   "Lovable"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.youtube.com/watch?v=y9Dwq9ldMu8"
+  },
+  "buildTime": "2시간",
+  "buildTimeEn": "2 hours",
+  "launched": null,
+  "figures": [
+   {
+    "metric": "cumulative_visitors",
+    "value": 1200000,
+    "approx": true,
+    "asOf": "2026-09",
+    "sourceName": "인프런 유튜브",
+    "sourceUrl": "https://www.youtube.com/watch?v=y9Dwq9ldMu8",
+    "trust": "maker",
+    "sourceNameEn": "Inflearn on YouTube",
+    "label": "2주 방문자",
+    "labelEn": "visitors in two weeks"
+   },
+   {
+    "metric": "cumulative_users",
+    "value": 1300000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "소워너리",
+    "sourceUrl": "https://horasat.sowonary.com/",
+    "trust": "maker",
+    "sourceNameEn": "Sowonary"
+   },
+   {
+    "metric": "revenue_krw",
+    "value": 8000000,
+    "approx": true,
+    "asOf": "2026-11-03",
+    "sourceName": "인프런 유튜브",
+    "sourceUrl": "https://www.youtube.com/watch?v=y9Dwq9ldMu8",
+    "trust": "maker",
+    "sourceNameEn": "Inflearn on YouTube",
+    "label": "2주 궁합 매출",
+    "labelEn": "from couple readings in two weeks"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "생년월일과 태어난 요일로 내 수호동물을 알려 주는 무료 테스트예요. 사용자 조사를 하는 직장인이 러버블로 2시간 만에 만들었어요. 광고 없이 2주 만에 120만 명이 찾아왔다고 해요.",
+  "storyEn": "Enter your date of birth and it matches you with one of 24 guardian animals, using the date and the day of the week it fell on. A UX researcher made it in two hours with Lovable. The maker says 1.2 million people came in two weeks without any advertising.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "buildSpan": "day",
+  "spreadVia": [],
+  "makerType": "other",
+  "theme": "quick",
+  "detail": [
+   {
+    "h": "태어난 시간을 몰라도 되나요?",
+    "p": "네. 생년월일과 요일만으로 봐요. 가입하지 않아도 되고 기본 결과는 무료예요. 실제 점성술이 아니라 재미로 즐기는 콘텐츠라고 사이트에 적혀 있어요."
+   },
+   {
+    "h": "돈은 어떻게 벌었나요?",
+    "p": "내 결과는 무료로 열고 연인 궁합만 유료로 팔았어요. 2주 동안 약 800만 원이 들어왔대요. 만드는 데 쓴 돈은 월 25달러짜리 러버블 요금제였어요."
+   },
+   {
+    "h": "사람이 몰려도 괜찮았나요?",
+    "p": "러버블 안에서 그대로 운영해서 서버 비용이 따로 나오지 않았다고 해요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Do you need your time of birth?",
+    "p": "No, only the date. There is no sign-up and the basic result is free. The site itself says it is entertainment, not real astrology."
+   },
+   {
+    "h": "How did it earn money?",
+    "p": "Personal results were free and only the couple compatibility reading was paid. It brought in about 8 million won in two weeks, against a $25-a-month Lovable plan."
+   },
+   {
+    "h": "Could it handle the crowd?",
+    "p": "It ran on Lovable's own hosting, and the maker says there was no separate server bill."
+   }
+  ],
+  "links": [
+   {
+    "title": "러버블로 만든 과정과 비용",
+    "titleEn": "How it was built with Lovable, and what it cost (Korean video)",
+    "url": "https://www.youtube.com/watch?v=y9Dwq9ldMu8"
+   },
+   {
+    "title": "제작자의 강의 소개",
+    "titleEn": "The maker's course page (Korean)",
+    "url": "https://www.inflearn.com/course/thai-astrology-virality"
+   }
+  ],
+  "caveat": "120만 명과 130만 명 모두 만든 쪽이 밝힌 숫자예요. 제작자는 2주라고 말하지만, 공개한 통계 화면에는 120만이 최근 90일 방문자로 나와요. 비슷한 태국 점성술 사이트가 여럿 있어요.",
+  "caveatEn": "Both figures come from the makers. The maker speaks of two weeks, but the statistics screen shown in the course lists 1.2 million visitors over the last 90 days. There are several similar Thai astrology sites."
+ },
+ {
+  "id": "ranggu-volleyball",
+  "name": "랭구랭구",
+  "nameEn": "Ranggu Ranggu (Amateur Volleyball)",
+  "country": "KR",
+  "url": "https://rank9.vercel.app/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "app",
+  "category": "정보",
+  "oneLiner": "동네 배구팀 순위와 대회 일정을 모은 앱",
+  "oneLinerEn": "Rankings and fixtures for amateur volleyball clubs",
+  "maker": null,
+  "makerNote": "코딩을 모르던 비개발자",
+  "makerNoteEn": "Not a developer, with no coding knowledge",
+  "aiTools": [
+   "Gemini",
+   "v0"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.youtube.com/watch?v=LTDyjdRRu2k"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": null,
+  "figures": [
+   {
+    "metric": "monthly_active",
+    "value": 10000,
+    "approx": true,
+    "asOf": "2026-06-12",
+    "sourceName": "제작자 유튜브",
+    "sourceUrl": "https://www.youtube.com/watch?v=LTDyjdRRu2k",
+    "trust": "maker",
+    "sourceNameEn": "Maker's YouTube",
+    "label": "월 방문자",
+    "labelEn": "visitors in a month"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 1000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.ranggu.rank9",
+    "trust": "store",
+    "sourceNameEn": "Google Play"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/kr/app/id6756976580",
+   "play": "https://play.google.com/store/apps/details?id=com.ranggu.rank9"
+  },
+  "story": "전국 아마추어 배구팀의 순위와 대회 일정, 연습 상대를 찾는 앱이에요. 코딩을 모르던 비개발자가 웹사이트로 먼저 만든 뒤 앱으로 옮겼어요. 한 달에 1만 명 넘게 찾아온다고 해요.",
+  "storyEn": "Amateur volleyball clubs in Korea can look up their ranking, find practice opponents and check tournament dates. Someone with no coding knowledge made it first as a website and then as an app. More than 10,000 people a month visit, the maker says.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "buildSpan": null,
+  "spreadVia": [],
+  "makerType": "other",
+  "theme": "tool",
+  "detail": [
+   {
+    "h": "순위는 어떻게 매기나요?",
+    "p": "경기 기록으로 점수를 매겨요. 전국 순위뿐 아니라 시와 도, 구와 군 순위도 나와요. 점수가 비슷한 팀을 연습 상대로 추천해 주기도 해요."
+   },
+   {
+    "h": "비개발자가 앱을 어떻게 냈나요?",
+    "p": "웹사이트를 먼저 만들고 그 위에 앱 껍데기를 씌웠어요. 앱으로 옮기는 코드는 제미나이에게 물어 가며 고쳤어요."
+   },
+   {
+    "h": "어려웠던 점은요?",
+    "p": "애플 심사에서 세 번 거절됐어요. 구글은 시험해 볼 사람 12명을 2주 동안 유지해야 했어요. 서로 앱을 써 주는 카페나 지인에게 부탁하면 사람을 구할 수 있다고 알려 줘요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How are clubs ranked?",
+    "p": "By points from match results, for the whole country and for each city or district. It also suggests practice opponents with a similar score."
+   },
+   {
+    "h": "How did a non-developer release an app?",
+    "p": "The maker built a website first and then wrapped it as a phone app, asking Gemini how to change the code at each step."
+   },
+   {
+    "h": "What was difficult?",
+    "p": "Apple turned it down three times. Google required 12 testers for two weeks. The maker's tip is to ask friends or join an online group whose members test each other's apps."
+   }
+  ],
+  "links": [
+   {
+    "title": "한 달 만에 앱으로 옮긴 과정",
+    "titleEn": "Turning the site into an app (Korean video)",
+    "url": "https://www.youtube.com/watch?v=LTDyjdRRu2k"
+   }
+  ],
+  "caveat": "가입자는 1천 명이 넘고, 1만 명은 한 달 방문자 수예요. 둘 다 제작자가 밝힌 숫자예요.",
+  "caveatEn": "More than 1,000 people have signed up; the 10,000 is monthly visitors. Both are the maker's own figures."
+ },
+ {
+  "id": "one-person-exhibition",
+  "name": "한사람전시회",
+  "nameEn": "An Exhibition for One Person",
+  "country": "KR",
+  "url": "https://hansaramgift.com",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "여럿의 글과 사진을 모아 선물하는 온라인 전시",
+  "oneLinerEn": "Turn friends' messages into an online exhibition as a gift",
+  "maker": null,
+  "makerNote": "인테리어 일을 하던 1인 창업자",
+  "makerNoteEn": "A solo founder from interior design",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://www.startupn.kr/news/articleView.html?idxno=60559"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-09",
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 5000,
+    "approx": true,
+    "asOf": "2026-11-02",
+    "sourceName": "스타트업엔",
+    "sourceUrl": "https://www.startupn.kr/news/articleView.html?idxno=60559",
+    "trust": "press",
+    "sourceNameEn": "StartupN",
+    "label": "한 달 이용자",
+    "labelEn": "users in one month"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "단체 채팅방에 흩어지는 축하 글, 사진, 목소리를 모아 한 사람을 위한 전시로 꾸며 줘요. 인테리어 일을 하던 사람이 개발팀 없이 AI 도구로 혼자 만들었어요. 한 달 동안 약 5천 명이 썼어요.",
+  "storyEn": "Friends each leave a note, a photo or a voice message, and the site arranges them as an online exhibition for one person. Its founder came from interior design and built it with AI tools instead of a development team. About 5,000 people used it in a month.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "buildSpan": null,
+  "spreadVia": [],
+  "makerType": "other",
+  "theme": "tool",
+  "detail": [
+   {
+    "h": "언제 쓰나요?",
+    "p": "생일이나 퇴직, 송별 같은 날에 써요. 만든 사람이 링크를 보내면 다른 사람은 가입하지 않고 글이나 목소리를 남겨요. 받은 사람은 PDF로 간직할 수 있어요."
+   },
+   {
+    "h": "돈을 내야 하나요?",
+    "p": "전시를 만들고 글을 모으는 데까지는 무료예요. 선물로 보낼 때 한 번 결제해요. 기억이 다섯 개 이하면 무료로 보내는 행사를 11월 11일까지 했어요."
+   },
+   {
+    "h": "다음 계획은요?",
+    "p": "복지관이나 요양시설과 함께 어르신의 삶을 전시로 만드는 일을 준비한다고 해요. 글쓰기가 어려운 분도 목소리로 남길 수 있어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "When do people use it?",
+    "p": "For birthdays, retirements and farewells. The organiser shares a link, and others add notes or voice messages without signing up. The recipient can keep everything as a PDF."
+   },
+   {
+    "h": "Does it cost money?",
+    "p": "Making the exhibition and collecting messages is free. You pay once when you send it. Until 11 November 2026, exhibitions with five or fewer messages could be sent free."
+   },
+   {
+    "h": "What comes next?",
+    "p": "The founder is preparing life-story exhibitions for older people with welfare centres and care homes. Those who find writing hard can leave their voice instead."
+   }
+  ],
+  "links": [
+   {
+    "title": "6주 만에 토스 미니앱까지",
+    "titleEn": "From website to Toss mini app in six weeks (Korean)",
+    "url": "https://www.startupn.kr/news/articleView.html?idxno=60559"
+   },
+   {
+    "title": "수익 모델을 짚은 기사",
+    "titleEn": "A closer look at the business model (Korean)",
+    "url": "https://www.dhilbo.co.kr/news/articleView.html?idxno=2278"
+   }
+  ],
+  "caveat": "토스에서 센 한 달 치 숫자예요. 미니앱이 나오기 전 19일이 들어 있어요.",
+  "caveatEn": "Toss counted this over one month, which includes the 19 days before the mini app opened."
+ },
+ {
+  "id": "legend-smith",
+  "name": "전설의 대장간 후예",
+  "nameEn": "Legend Smith Descendant",
+  "country": "KR",
+  "url": "https://play.google.com/store/apps/details?id=com.patrick.legendsmith",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "망치질 세 번으로 용사의 검을 만드는 게임",
+  "oneLinerEn": "Three hammer blows decide the hero's sword",
+  "maker": null,
+  "makerNote": "조선소와 식당에서 일하던 비개발자",
+  "makerNoteEn": "A former shipyard and restaurant worker",
+  "aiTools": [
+   "Claude"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.youtube.com/watch?v=sTIcEsz2ays"
+  },
+  "buildTime": "6월에 시작해 8월 17일 출시",
+  "buildTimeEn": "Begun in June, released on 17 August",
+  "launched": "2026-08-17",
+  "figures": [
+   {
+    "metric": "downloads",
+    "value": 10732,
+    "approx": false,
+    "asOf": "2026-10-15",
+    "sourceName": "제작자 유튜브",
+    "sourceUrl": "https://www.youtube.com/watch?v=RUS-HGgcKZE",
+    "trust": "maker",
+    "sourceNameEn": "Maker's YouTube",
+    "label": "60일 동안 설치한 기기",
+    "labelEn": "devices installed in 60 days"
+   },
+   {
+    "metric": "daily_peak",
+    "value": 1335,
+    "approx": false,
+    "asOf": "2026-09-13",
+    "sourceName": "제작자 유튜브",
+    "sourceUrl": "https://www.youtube.com/watch?v=RUS-HGgcKZE",
+    "trust": "maker",
+    "sourceNameEn": "Maker's YouTube"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 10000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.patrick.legendsmith",
+    "trust": "store",
+    "sourceNameEn": "Google Play"
+   },
+   {
+    "metric": "revenue_krw",
+    "value": 24490000,
+    "approx": true,
+    "asOf": "2026-11-30",
+    "sourceName": "제작자 유튜브",
+    "sourceUrl": "https://www.youtube.com/watch?v=xfJZEGoCikM",
+    "trust": "maker",
+    "sourceNameEn": "Maker's YouTube",
+    "label": "석 달 반 매출",
+    "labelEn": "revenue in three and a half months"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": "https://play.google.com/store/apps/details?id=com.patrick.legendsmith"
+  },
+  "story": "망치를 세 번 두드려 검을 만들면 용사가 그 검을 들고 떠나는 한 손 게임이에요. 조선소와 부모님 식당에서 일하던 사람이 클로드에게 말로 시켜 만들었어요. 매출과 광고비까지 영상으로 공개해요.",
+  "storyEn": "Tap three times to forge a sword, then a hero carries it into the dungeon and writes home about it. The maker had worked in a shipyard and a family restaurant, and built the game by telling Claude what to do. Every won earned and spent is shown in videos.",
+  "spread": "구글 광고로 이용자를 모았어요.",
+  "spreadEn": "Most players came through Google ads.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "buildSpan": "longer",
+  "spreadVia": [],
+  "makerType": "other",
+  "theme": "game",
+  "detail": [
+   {
+    "h": "정말 돈이 남았나요?",
+    "p": "석 달 반 동안 2,449만 원이 들어왔어요. 광고비, AI 요금, 수수료를 빼고 남은 돈은 964만 원이라고 밝혔어요. 소득세를 내기 전 금액이에요."
+   },
+   {
+    "h": "이용자는 어떻게 모았나요?",
+    "p": "출시 첫 주에는 아무도 없었대요. 구글 광고를 켜고 나서 늘었고, 60일 동안 새로 온 사람 넷 중 셋은 광고를 보고 왔어요."
+   },
+   {
+    "h": "사람들이 오래 했나요?",
+    "p": "첫 달에는 하루 평균 51분을 했어요. 두 달째에는 35분으로 줄었어요. 60일 동안 열 명 중 여섯 명은 게임을 지웠다고도 공개했어요."
+   },
+   {
+    "h": "뽑기가 있나요?",
+    "p": "없어요. 광고는 보고 싶을 때만 보고, 광고 제거를 살 수 있어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Did it really make a profit?",
+    "p": "It took in 24.49 million won in three and a half months. After advertising, AI subscriptions and fees, 9.64 million won was left before income tax, the maker says."
+   },
+   {
+    "h": "How did players find it?",
+    "p": "Nobody came in the first week. Numbers rose once Google ads were switched on, and three in four new players over 60 days came through them."
+   },
+   {
+    "h": "Did people keep playing?",
+    "p": "They averaged 51 minutes a day in the first month and 35 in the second. The maker also disclosed that six in ten uninstalled it within 60 days."
+   },
+   {
+    "h": "Are there loot boxes?",
+    "p": "No. Ads are optional, and you can pay to remove them."
+   }
+  ],
+  "links": [
+   {
+    "title": "석 달 반 수익 공개",
+    "titleEn": "Three and a half months of income and costs (Korean video)",
+    "url": "https://www.youtube.com/watch?v=xfJZEGoCikM"
+   },
+   {
+    "title": "출시 60일의 기록",
+    "titleEn": "The first 60 days in numbers (Korean video)",
+    "url": "https://www.youtube.com/watch?v=RUS-HGgcKZE"
+   },
+   {
+    "title": "코딩 없이 출시한 과정",
+    "titleEn": "Releasing a game without coding (Korean video)",
+    "url": "https://www.youtube.com/watch?v=sTIcEsz2ays"
+   }
+  ]
+ },
+ {
+  "id": "easycut-shorts",
+  "name": "이지컷",
+  "nameEn": "Easycut (Shorts Maker)",
+  "country": "KR",
+  "url": "https://www.easycut.co.kr/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "긴 영상을 넣으면 짧은 영상 초안을 만들어 줘요",
+  "oneLinerEn": "Turns a long video into draft short clips",
+  "maker": null,
+  "makerNote": "1인 창업자",
+  "makerNoteEn": "A solo founder",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://www.mt.co.kr/future/2026/09/14/2026091410393553556"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-07-25",
+  "figures": [
+   {
+    "metric": "members",
+    "value": 15000,
+    "approx": true,
+    "asOf": "2026-09-14",
+    "sourceName": "머니투데이",
+    "sourceUrl": "https://www.mt.co.kr/future/2026/09/14/2026091410393553556",
+    "trust": "press",
+    "sourceNameEn": "Money Today"
+   },
+   {
+    "metric": "revenue_krw",
+    "value": 100000000,
+    "approx": true,
+    "asOf": "2026-09-14",
+    "sourceName": "머니투데이",
+    "sourceUrl": "https://www.mt.co.kr/future/2026/09/14/2026091410393553556",
+    "trust": "press",
+    "sourceNameEn": "Money Today",
+    "label": "7주 매출",
+    "labelEn": "revenue in seven weeks"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "영상 링크를 넣으면 AI가 볼만한 장면을 고르고 제목과 자막을 붙여 줘요. 기획부터 개발, 홍보까지 한 사람이 AI를 써서 해요. 7주 만에 회원 1만 5천 명, 매출 1억 원을 기록했어요.",
+  "storyEn": "Paste a video link and it picks the best moments, then adds a title and subtitles. One person handles planning, development and marketing with the help of AI. In seven weeks it reached 15,000 members and 100 million won in sales.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "buildSpan": null,
+  "spreadVia": [],
+  "makerType": null,
+  "theme": "tool",
+  "detail": [
+   {
+    "h": "돈을 내는 사람이 많나요?",
+    "p": "영상을 만들어 본 회원 가운데 40.6%가 결제했다고 해요. 첫 영상을 만든 뒤 한 달 안에 또 만든 비율은 54.2%였어요."
+   },
+   {
+    "h": "남의 영상을 써도 되나요?",
+    "p": "출처를 밝히면 다시 편집하고 돈을 벌어도 되는 영상을 찾아 주는 기능이 있어요. 다른 사람의 권리나 플랫폼의 수익 규정은 이용자가 따로 확인해야 해요. 직접 가진 파일을 올려도 돼요."
+   },
+   {
+    "h": "회사도 쓰나요?",
+    "p": "8월에 국내 방송사와 계약하고 기업용 서비스를 시작했어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How many people pay?",
+    "p": "Of the members who had made a video, 40.6% paid. Within a month of the first video, 54.2% made another."
+   },
+   {
+    "h": "Can you use other people's videos?",
+    "p": "It includes a search for videos whose licence allows editing and commercial use as long as you credit the creator. Users still have to check other people's rights and each platform's rules on earning money. You can also upload your own files."
+   },
+   {
+    "h": "Do companies use it?",
+    "p": "In August 2026 it signed a Korean broadcaster and opened a service for businesses."
+   }
+  ],
+  "links": [
+   {
+    "title": "7주 만에 회원 1만 5천 명",
+    "titleEn": "15,000 members in seven weeks (Korean)",
+    "url": "https://www.mt.co.kr/future/2026/09/14/2026091410393553556"
+   },
+   {
+    "title": "출시 7주의 숫자",
+    "titleEn": "The first seven weeks in numbers (Korean)",
+    "url": "https://platum.kr/archives/294545"
+   }
+  ],
+  "caveat": "회사가 발표한 숫자예요.",
+  "caveatEn": "These are the company's own figures."
+ },
+ {
+  "id": "zendi-fortune-chat",
+  "name": "젠디",
+  "nameEn": "Zendi (AI Fortune Chat)",
+  "country": "KR",
+  "url": "https://play.google.com/store/apps/details?id=io.abovetech.zendi.app",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "app",
+  "category": "운세",
+  "oneLiner": "사주와 연애 고민을 채팅으로 상담하는 앱",
+  "oneLinerEn": "Chat with an AI about your birth chart and love life",
+  "maker": null,
+  "makerNote": "여러 AI 서비스를 만들어 온 창업팀",
+  "makerNoteEn": "A startup team that had built many AI products",
+  "aiTools": [
+   "ChatGPT",
+   "Cursor"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://maily.so/unsexybusinesskr/posts/92zew8j7zep"
+  },
+  "buildTime": "약 한 달",
+  "buildTimeEn": "About a month",
+  "launched": "2024-09",
+  "figures": [
+   {
+    "metric": "members",
+    "value": 40000,
+    "approx": true,
+    "asOf": "2025-04-15",
+    "sourceName": "안 섹시한 비즈니스",
+    "sourceUrl": "https://maily.so/unsexybusinesskr/posts/92zew8j7zep",
+    "trust": "maker",
+    "sourceNameEn": "Unsexy Business newsletter"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 10000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=io.abovetech.zendi.app",
+    "trust": "store",
+    "sourceNameEn": "Google Play"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 554,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6740840101",
+    "trust": "store",
+    "sourceNameEn": "App Store Korea"
+   },
+   {
+    "metric": "revenue_krw",
+    "value": 50000000,
+    "approx": true,
+    "asOf": "2024-12",
+    "sourceName": "안 섹시한 비즈니스",
+    "sourceUrl": "https://maily.so/unsexybusinesskr/posts/92zew8j7zep",
+    "trust": "maker",
+    "sourceNameEn": "Unsexy Business newsletter",
+    "label": "한 달 매출",
+    "labelEn": "revenue in one month"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/kr/app/id6740840101",
+   "play": "https://play.google.com/store/apps/details?id=io.abovetech.zendi.app"
+  },
+  "story": "사주, 타로, 연애 고민을 AI와 채팅으로 상담하는 앱이에요. 여러 AI 서비스에 실패한 창업팀이 한 달쯤 걸려 만들었어요. 출시 석 달 만에 한 달 매출이 5천만 원이 됐다고 해요.",
+  "storyEn": "You chat with an AI about your Korean birth chart, tarot cards or love life. A startup team made it in about a month after several failed AI products. Three months after launch it was taking 50 million won a month, the team said.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "buildSpan": "month",
+  "spreadVia": [],
+  "makerType": null,
+  "theme": "quick",
+  "detail": [
+   {
+    "h": "왜 사주를 골랐나요?",
+    "p": "이미 사람들이 돈을 내는 상담 분야를 찾았대요. 사주는 전혀 몰랐던 터라 챗GPT와 블로그, 나무위키로 공부하며 계산 방법을 만들었다고 해요."
+   },
+   {
+    "h": "AI로 어떻게 개발했나요?",
+    "p": "챗GPT에게 개발 안내서를 쓰게 하고, 커서가 그 안내서대로 코드를 쓰게 했어요. 창업자는 코드를 거의 쓰지 않아도 됐다고 말했어요."
+   },
+   {
+    "h": "얼마나 결제하나요?",
+    "p": "2025년 봄 인터뷰에서 회원 4만 명 가운데 30%쯤이 돈을 냈다고 했어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Why fortune telling?",
+    "p": "The founders looked for advice people already pay for. Knowing nothing about it, they studied with ChatGPT, blogs and a Korean wiki to work out the calculations."
+   },
+   {
+    "h": "How did they build it with AI?",
+    "p": "ChatGPT wrote a development guide and Cursor wrote the code from it. One founder said there was hardly any code left to write by hand."
+   },
+   {
+    "h": "How many people pay?",
+    "p": "In a spring 2025 interview they said about 30% of 40,000 members had paid."
+   }
+  ],
+  "links": [
+   {
+    "title": "창업팀 인터뷰",
+    "titleEn": "Interview with the team (Korean)",
+    "url": "https://maily.so/unsexybusinesskr/posts/92zew8j7zep"
+   }
+  ],
+  "caveat": "회원 수는 2025년 봄 인터뷰에서 밝힌 숫자예요.",
+  "caveatEn": "The member count is from a spring 2025 interview."
+ },
+ {
+  "id": "wolyeongsa",
+  "name": "월영사",
+  "nameEn": "Wolyeongsa (Moonlit Temple)",
+  "country": "KR",
+  "url": "https://wolyeongsa.com/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "달밤의 절에서 동자승이 되어 절하고 쉬어요",
+  "oneLinerEn": "Become a little monk and rest at a moonlit temple",
+  "maker": null,
+  "makerNote": "혼자 만든 게임 개발자",
+  "makerNoteEn": "A game developer working alone",
+  "aiTools": [
+   "Claude"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://metamoa.com/moazine/wolyeongsa"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": null,
+  "figures": [
+   {
+    "metric": "visits",
+    "value": 20000,
+    "approx": true,
+    "asOf": "2026-11-28",
+    "sourceName": "모아진",
+    "sourceUrl": "https://metamoa.com/moazine/wolyeongsa",
+    "trust": "maker",
+    "sourceNameEn": "Moazine"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "귀여운 동자승이 되어 절하고 명상하는 온라인 절이에요. 어릴 때 다니던 여름밤 절의 풀벌레 소리와 연등을 담았어요. 업무나 공부를 하는 동안 켜 두어도 돼요.",
+  "storyEn": "An online Buddhist temple where you are a small monk who bows, meditates and lights lanterns. The maker wanted to bring back summer nights at temples visited in childhood. You can leave it running while you work or study.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "buildSpan": null,
+  "spreadVia": [],
+  "makerType": "developer",
+  "theme": "space",
+  "detail": [
+   {
+    "h": "처음 가면 무엇을 하나요?",
+    "p": "제작자는 큰절 108번을 권해요. 한 번 절할 때마다 공덕이 쌓이고, 108번을 채우면 새싹에서 동자승이 돼요. 그때부터 연등에 소원을 적을 수 있어요."
+   },
+   {
+    "h": "다른 사람과 이야기할 수 있나요?",
+    "p": "처음에는 정해진 인사만 할 수 있었어요. 어울릴 곳이 있으면 좋겠다고 느껴서, 자유롭게 대화하는 호수를 나중에 만들었어요."
+   },
+   {
+    "h": "산사와 같은 곳인가요?",
+    "p": "아니에요. 산사가 크게 알려진 뒤 그 유행에 함께해 보고 싶어서 만든 다른 절이에요. 모은 공덕으로 나만의 작은 절을 꾸미는 기능이 있어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "What should a first-time visitor do?",
+    "p": "The maker suggests 108 full bows. Each one earns merit, and after 108 you rise from sprout to novice monk and can write a wish on a lantern."
+   },
+   {
+    "h": "Can you talk to other people?",
+    "p": "At first only set greetings were allowed. A lakeside area for free conversation was added later, because the maker felt people wanted somewhere to meet."
+   },
+   {
+    "h": "Is it the same as Sansa?",
+    "p": "No. It was inspired by that hugely popular online temple but is a separate place. Here you can spend merit on decorating a small temple of your own."
+   }
+  ],
+  "links": [
+   {
+    "title": "월영사 제작자 인터뷰",
+    "titleEn": "Interview with the maker (Korean)",
+    "url": "https://metamoa.com/moazine/wolyeongsa"
+   }
+  ],
+  "caveat": "사람 수가 아니라 방문 횟수예요.",
+  "caveatEn": "This counts visits, not separate people."
+ },
+ {
+  "id": "bukangi-shark-map",
+  "name": "부캉이 지금 있나",
+  "nameEn": "Is Bukang-i There Now?",
+  "country": "KR",
+  "url": "https://bukangi.com/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "부산 북항에 나타난 상어를 봤는지 알려 주는 지도",
+  "oneLinerEn": "A live map of sightings of a harbour shark in Busan",
+  "maker": null,
+  "makerNote": "대학원생",
+  "makerNoteEn": "A graduate student",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "http://www.ikld.kr/news/articleView.html?idxno=341792"
+  },
+  "buildTime": "하루",
+  "buildTimeEn": "One day",
+  "launched": "2026-09-22",
+  "figures": [
+   {
+    "metric": "visits",
+    "value": 20000,
+    "approx": true,
+    "asOf": "2026-10-06",
+    "sourceName": "국토일보",
+    "sourceUrl": "http://www.ikld.kr/news/articleView.html?idxno=341792",
+    "trust": "press",
+    "sourceNameEn": "Gukto Ilbo",
+    "label": "2주 방문",
+    "labelEn": "visits in two weeks"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "부산 북항 공원 물길에 상어가 나타나 부캉이라는 별명을 얻었어요. 지금 가면 볼 수 있는지 시민들이 버튼이나 사진으로 서로 알려 주는 지도예요. 대학원생이 AI로 하루 만에 만들었어요.",
+  "storyEn": "A shark turned up in a waterway at a harbour park in Busan and was nicknamed Bukang-i. On this map, visitors tell each other whether it can be seen right now, by tapping a button or adding a photo. A graduate student built it in one day with AI.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "buildSpan": "day",
+  "spreadVia": [],
+  "makerType": null,
+  "theme": "map",
+  "detail": [
+   {
+    "h": "처음부터 시민이 제보했나요?",
+    "p": "아니에요. 처음에는 제작자가 스레드에 올라온 목격 글을 직접 찾아 지도에 옮겼어요. 글이 많아져 감당하기 어려워지자 현장에서 바로 알리는 방식으로 바꿨어요."
+   },
+   {
+    "h": "가짜 사진은 어떻게 막나요?",
+    "p": "방송 화면이나 인터넷 사진을 AI가 먼저 걸러 내요. 애매한 사진은 사람이 보고 정해요. 사진 없이 누르는 제보는 공원 근처에서만 할 수 있어요."
+   },
+   {
+    "h": "만든 뒤에 바꾼 것이 있나요?",
+    "p": "사진을 가려내는 AI를 바꿨어요. 처음 쓰던 유료 도구는 비용이 들고 가끔 오류가 났대요. 무료로 공개된 기술로 바꾼 뒤 5배 넘게 빨라졌다고 해요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Did visitors report sightings from the start?",
+    "p": "No. At first the maker searched Threads for posts about the shark and copied them onto the map by hand. When there were too many, people at the park were given a button to press."
+   },
+   {
+    "h": "How are fake photos kept out?",
+    "p": "AI first filters out TV screenshots and pictures taken from the web. A person decides the unclear cases. Reports without a photo only work close to the park."
+   },
+   {
+    "h": "Did anything change later?",
+    "p": "Yes, the AI that checks the photos. The first one was a paid tool that cost money and sometimes failed. Its open-source replacement is more than five times faster, the maker says."
+   }
+  ],
+  "links": [
+   {
+    "title": "하루 만에 만든 상어 지도 기사",
+    "titleEn": "News report on the one-day shark map (Korean)",
+    "url": "https://v.daum.net/v/20261006112234075"
+   },
+   {
+    "title": "방문 수와 AI 사용을 전한 기사",
+    "titleEn": "Report on visits and the use of AI (Korean)",
+    "url": "http://www.ikld.kr/news/articleView.html?idxno=341792"
+   }
+  ],
+  "caveat": "방문 2만은 사람 수가 아니라 드나든 횟수로 발표된 숫자예요. 대학이 알린 내용을 언론이 전했어요.",
+  "caveatEn": "The 20,000 counts visits, not people. It was announced by the maker's university and reported by the press."
+ },
+ {
+  "id": "imacoco-navi",
+  "name": "이마코코 나비",
+  "nameEn": "Imacoco Navi",
+  "country": "JP",
+  "url": "https://imacoco-navi.netlify.app/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "정보",
+  "oneLiner": "지진 뒤 물과 가게 정보를 이웃끼리 나눈 게시판",
+  "oneLinerEn": "A board where quake survivors shared where to find essentials",
+  "maker": null,
+  "makerNote": "대피소에 머물던 지역 사업가",
+  "makerNoteEn": "A local business owner staying in a shelter",
+  "aiTools": [
+   "Claude"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://camp-fire.jp/projects/972486/view"
+  },
+  "buildTime": "하룻밤",
+  "buildTimeEn": "One night",
+  "launched": "2026-07-29",
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 160000,
+    "approx": true,
+    "asOf": "2026-08-08",
+    "sourceName": "지지통신",
+    "sourceUrl": "https://www.jiji.com/jc/article?k=2026080800071&g=soc",
+    "trust": "press",
+    "sourceNameEn": "Jiji Press"
+   },
+   {
+    "metric": "cumulative_users",
+    "value": 527823,
+    "approx": false,
+    "asOf": "2026-08-07",
+    "sourceName": "제작자 노트",
+    "sourceUrl": "https://note.com/misato0229/n/ncc017252565d",
+    "trust": "maker",
+    "sourceNameEn": "Maker's post on note"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "2026년 7월 일본 구마모토에 큰 지진이 난 밤, 대피소에 있던 사람이 휴대전화로 AI에게 부탁해 만들었어요. 문을 연 가게와 물을 받는 곳을 누구나 올리고 볼 수 있었어요. 제 역할을 마치고 9월 30일에 문을 닫았어요.",
+  "storyEn": "On the night of a major earthquake in Kumamoto, Japan, in July 2026, someone in a shelter built this on a phone by asking AI. Anyone could post or look up open shops and places to get water. It closed on 30 September, its job done.",
+  "spread": "스레드에서 도움을 찾는 사람들에게 댓글로 직접 알렸어요.",
+  "spreadEn": "The maker told people about it directly in comments on Threads.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "buildSpan": "day",
+  "spreadVia": [
+   "text",
+   "moment"
+  ],
+  "makerType": "other",
+  "theme": "map",
+  "detail": [
+   {
+    "h": "어떻게 하룻밤 만에 만들었나요?",
+    "p": "밤 10시에 시작해 새벽 1시에 열었어요. 말로 부탁하고, 나온 화면을 확인하고, 고치기를 20번쯤 되풀이해 큰 틀을 잡았다고 해요."
+   },
+   {
+    "h": "사람들은 어떻게 알게 됐나요?",
+    "p": "스레드에서 물과 기름을 찾는 글을 보고 댓글로 사이트를 하나씩 알려 줬어요. 첫날에만 1,881건의 정보가 올라왔어요."
+   },
+   {
+    "h": "어려움은 없었나요?",
+    "p": "사람이 몰리자 서버 비용이 빠르게 늘었어요. 처음에는 혼자 냈고, 뒤에는 후원을 받고 지역 IT 회사의 도움도 받아 고쳤어요."
+   },
+   {
+    "h": "왜 문을 닫았나요?",
+    "p": "두 달이 지나 공공 지원과 정보가 자리를 잡았기 때문이에요. 모인 기록은 다음 재난을 준비하는 데 쓰겠다고 해요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How was it built overnight?",
+    "p": "Work began at 10 pm and the site opened at 1 am. The maker asked in plain words, checked the screen that came back and corrected it. About 20 rounds of that produced the basic site."
+   },
+   {
+    "h": "How did people find it?",
+    "p": "The maker looked on Threads for people searching for water or fuel and told them about the site in the comments. On the first day 1,881 pieces of information were posted."
+   },
+   {
+    "h": "Were there problems?",
+    "p": "Server costs rose fast as people poured in. The maker paid at first. Later came donations, and a local IT company helped to rework the site."
+   },
+   {
+    "h": "Why did it close?",
+    "p": "After two months, public support and official information were in place. The records will be used to prepare for future disasters."
+   }
+  ],
+  "links": [
+   {
+    "title": "두 달 동안의 기록과 숫자",
+    "titleEn": "The full record, on the site itself (Japanese)",
+    "url": "https://imacoco-navi.netlify.app/"
+   },
+   {
+    "title": "만들고 퍼진 과정",
+    "titleEn": "How it was made and spread (Japanese)",
+    "url": "https://kumamotodx.jp/case/post-15679/"
+   }
+  ],
+  "caveat": "이용자 수는 출처마다 달라요. 지지통신은 8월 8일에 16만 명이 넘는다고 했고, 제작자가 공개한 통계에는 8월 7일까지 52만 7,823명으로 나와요. 여기서는 작은 숫자를 앞에 두었어요. 처음 틀은 AI로 혼자 만들었고, 뒤에는 회사가 기술을 도왔어요.",
+  "caveatEn": "Sources disagree on the number of users. Jiji Press reported more than 160,000 on 8 August 2026, while the maker's published analytics show 527,823 by 7 August. The smaller figure is used here. One person built the first version with AI, and a company later helped with the technology.",
+  "linkNote": "지금은 문을 닫았고, 기록만 남아 있어요.",
+  "linkNoteEn": "The service has closed. The page now shows a record of it.",
+  "original": "イマココナビ",
+  "closed": "2026-09-30"
+ },
+ {
+  "id": "guess-your-hometown",
+  "name": "출신지 맞히기",
+  "nameEn": "Guess Your Hometown",
+  "country": "JP",
+  "url": "https://nkworks-games.com/games/shusshin-ken/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "질문에 답하면 일본 어디 출신인지 맞히는 게임",
+  "oneLinerEn": "Answer quick questions and it guesses your home region",
+  "maker": null,
+  "makerNote": "혼자 게임을 만드는 개인 제작자",
+  "makerNoteEn": "A solo maker of browser games",
+  "aiTools": [
+   "Claude"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://note.com/alert_eider4177/n/naca9bcaa7762"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-10",
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 1500000,
+    "approx": true,
+    "asOf": "2026-11-19",
+    "sourceName": "제작자 노트",
+    "sourceUrl": "https://note.com/alert_eider4177/n/naca9bcaa7762",
+    "trust": "maker",
+    "sourceNameEn": "Maker's post on note",
+    "label": "약 이틀 이용자",
+    "labelEn": "players in about two days"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "둘 중 하나를 고르는 질문에 답하면 일본 어느 지역 출신인지 맞혀요. 혼자서 거의 매일 브라우저 게임을 하나씩 내던 사람이 클로드와 함께 만들었어요. 이틀 만에 150만 명쯤이 했다고 해요.",
+  "storyEn": "Answer a series of either-or questions and it guesses which part of Japan you come from. A solo maker who was releasing nearly one browser game a day built it with Claude. About 1.5 million people played it in two days, by the maker's count.",
+  "spread": "다른 사람들이 결과를 인용해 올리면서 X에서 퍼졌고 일본 실시간 트렌드 1위에 올랐어요.",
+  "spreadEn": "It spread on X as people quoted it with their results, and it topped the trending list in Japan.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "buildSpan": null,
+  "spreadVia": [
+   "text"
+  ],
+  "makerType": "other",
+  "theme": "quick",
+  "detail": [
+   {
+    "h": "150만 명은 어떻게 셌나요?",
+    "p": "맞히는 정확도를 높이려고 모은 답변 자료에서 셌다고 해요. 제작자 글의 링크가 눌린 횟수는 15만 번쯤이라, 많은 사람이 다른 사람의 글을 보고 들어온 셈이에요."
+   },
+   {
+    "h": "왜 하필 출신지였나요?",
+    "p": "누구나 답할 수 있고 모두에게 있는 것이 무엇일까 고민하다 골랐대요. 맞았다, 틀렸다를 말하고 싶어지는 점이 잘 퍼진 이유 같다고 했어요."
+   },
+   {
+    "h": "다른 게임도 만들었나요?",
+    "p": "50일 동안 52개를 냈어요. 같은 방식으로 어울리는 동네를 맞히는 후속작은 소개 글이 359만 번 노출돼 더 멀리 퍼졌어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "How were 1.5 million players counted?",
+    "p": "From the answers saved to make the guesses more accurate. The link in the maker's own post was clicked about 150,000 times, so many players must have come through other people's posts."
+   },
+   {
+    "h": "Why hometowns?",
+    "p": "The maker wanted something everyone has and anyone can answer. People enjoy announcing whether the guess was right, which may be why it travelled."
+   },
+   {
+    "h": "Were there other games?",
+    "p": "Yes, 52 of them in 50 days. A follow-up that guesses which town suits you went further, with its post shown 3.59 million times."
+   }
+  ],
+  "links": [
+   {
+    "title": "50일 동안 게임 52개를 낸 기록",
+    "titleEn": "52 games in 50 days, with all the numbers (Japanese)",
+    "url": "https://note.com/alert_eider4177/n/naca9bcaa7762"
+   }
+  ],
+  "caveat": "제작자가 저장된 답변 자료에서 센 숫자예요. 같은 사람이 여러 번 한 것을 뺐는지는 밝히지 않았어요. 12월 24일에 크게 다시 만들어서 지금 게임은 그때와 달라요.",
+  "caveatEn": "The maker counted players from saved answers and does not say whether repeat plays were removed. The game was largely rebuilt on 24 December 2026, so it now differs from the one those people played.",
+  "linkNote": "일본어로만 할 수 있어요.",
+  "linkNoteEn": "It is in Japanese only.",
+  "original": "出身地、当てます"
+ },
+ {
+  "id": "tategaki-for-docs",
+  "name": "다테가키",
+  "nameEn": "TateGaki",
+  "country": "JP",
+  "url": "https://workspace.google.com/marketplace/app/tategaki_%E7%B8%A6%E6%9B%B8%E3%81%8D%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF/351112416478",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "app",
+  "category": "도구",
+  "oneLiner": "구글 문서에서 일본어를 세로로 쓰게 해 주는 도구",
+  "oneLinerEn": "Lets you write Japanese vertically in Google Docs",
+  "maker": null,
+  "makerNote": "코드를 쓸 줄 몰랐던 직장인",
+  "makerNoteEn": "An office worker who could not write code",
+  "aiTools": [
+   "Claude",
+   "Claude Code"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://note.com/tategaki_dev/n/n72262d247671"
+  },
+  "buildTime": "3주",
+  "buildTimeEn": "Three weeks",
+  "launched": "2026-04",
+  "figures": [
+   {
+    "metric": "downloads",
+    "value": 70000,
+    "approx": true,
+    "asOf": "2026-12-09",
+    "sourceName": "제작자 노트",
+    "sourceUrl": "https://note.com/tategaki_dev/n/nabac9c54068f",
+    "trust": "maker",
+    "sourceNameEn": "Maker's post on note",
+    "label": "설치된 계정 수",
+    "labelEn": "accounts it is installed for"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "구글 문서에 없는 세로쓰기와 원고지 모양을 더해 줘요. 코드를 한 줄도 못 쓰던 사람이 클로드와 3주 동안 조금씩 만들었어요. 학교와 교육 기관에서도 쓰고 있어요.",
+  "storyEn": "Google Docs has no vertical writing, which Japanese essays and novels often need. This add-on brings it, along with squared manuscript paper. Its maker could not write a line of code and built it with Claude, a little each day for three weeks.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "buildSpan": "month",
+  "spreadVia": [],
+  "makerType": "other",
+  "theme": "tool",
+  "detail": [
+   {
+    "h": "왜 만들었나요?",
+    "p": "집에서 국어 숙제 문제지를 다시 만들어 보려다 세로쓰기가 안 되는 것을 알았대요. 찾아보니 같은 불편을 겪는 사람이 많았어요."
+   },
+   {
+    "h": "클로드와는 어떻게 일했나요?",
+    "p": "하루에 할 일을 한 개에서 세 개만 하고, 그날 한 일을 정리한 글을 클로드에게 쓰게 했어요. 다음 날 새 대화에 그 글을 붙여 이어 갔고, 그런 글이 19개 쌓였어요."
+   },
+   {
+    "h": "구글 심사는 어려웠나요?",
+    "p": "두 번 되돌아왔어요. 하나는 필요한 권한을 줄이라는 것이었고, 하나는 상표 표기였어요. 영어로 온 지적을 클로드와 하나씩 풀었고, 신청한 지 1주일 만에 통과했어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Why was it made?",
+    "p": "While redoing a school worksheet at home, the maker found that Google Docs could not set text vertically. A search showed that many others had the same trouble."
+   },
+   {
+    "h": "How did the work with Claude go?",
+    "p": "One to three small tasks a day. Claude then wrote a handover note, which was pasted into a new chat the next morning. There were 19 notes by the end."
+   },
+   {
+    "h": "Was Google's review hard?",
+    "p": "It was sent back twice, once to ask for fewer permissions and once over how a trademark was written. The maker worked through the English comments with Claude, and it was approved a week after applying."
+   }
+  ],
+  "links": [
+   {
+    "title": "클로드와 만든 이야기",
+    "titleEn": "How it was made with Claude (Japanese)",
+    "url": "https://note.com/tategaki_dev/n/n72262d247671"
+   },
+   {
+    "title": "5만 설치까지의 기록",
+    "titleEn": "The road to 50,000 installs (Japanese)",
+    "url": "https://note.com/tategaki_dev/n/nabac9c54068f"
+   }
+  ],
+  "caveat": "학교 등이 한꺼번에 설치한 계정까지 모두 센 숫자예요. 실제로 쓰는 사람 수와는 달라요.",
+  "caveatEn": "The figure includes accounts covered when a school installs it for everyone, so it is not the number of people using it.",
+  "linkNote": "구글 문서에 더해 쓰는 도구예요.",
+  "linkNoteEn": "It works as an add-on inside Google Docs.",
+  "original": "TateGaki"
+ },
+ {
+  "id": "anyplanner",
+  "name": "애니플래너",
+  "nameEn": "AnyPlanner",
+  "country": "JP",
+  "url": "https://any-planner.com/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "app",
+  "category": "도구",
+  "oneLiner": "빈 시간에 맞는 할 일을 골라 넣는 계획 앱",
+  "oneLinerEn": "A planner that fits tasks into your free time",
+  "maker": null,
+  "makerNote": "혼자 앱을 만드는 엔지니어",
+  "makerNoteEn": "An engineer building alone",
+  "aiTools": [
+   "Claude Code"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://note.com/natsumican63/n/n3852d4d24da6"
+  },
+  "buildTime": "1월 9일 첫 모습, 2월 13일 출시",
+  "buildTimeEn": "First version on 9 January, release on 13 February",
+  "launched": "2026-02",
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 20000,
+    "approx": true,
+    "asOf": "2026-02",
+    "sourceName": "제작자 노트",
+    "sourceUrl": "https://note.com/natsumican63/n/n3852d4d24da6",
+    "trust": "maker",
+    "sourceNameEn": "Maker's post on note",
+    "label": "출시 2주 이용자",
+    "labelEn": "users in the first two weeks"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 675,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/jp/app/id6758033935",
+    "trust": "store",
+    "sourceNameEn": "App Store Japan"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 10000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.anyplanner.app",
+    "trust": "store",
+    "sourceNameEn": "Google Play"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/jp/app/id6758033935",
+   "play": "https://play.google.com/store/apps/details?id=com.anyplanner.app"
+  },
+  "story": "떠오르는 일을 모두 적어 두고, 오늘 비는 시간에 하나씩 끌어다 놓는 계획 앱이에요. 제작자가 종이에 그린 화면을 클로드 코드에 건네 두 시간 만에 첫 모습을 만들었어요. 출시 2주 만에 2만 명이 썼다고 해요.",
+  "storyEn": "You jot down everything you have to do, then drop tasks into the gaps in your day. The maker sketched the screens on paper, handed them to Claude Code and had a working version in two hours. It passed 20,000 users in two weeks, the maker says.",
+  "spread": "출시 전에 X에 올린 소개 글이 크게 퍼졌어요.",
+  "spreadEn": "A post on X before release spread widely.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "buildSpan": "month",
+  "spreadVia": [
+   "text"
+  ],
+  "makerType": "developer",
+  "theme": "habit",
+  "detail": [
+   {
+    "h": "왜 만들었나요?",
+    "p": "수많은 할 일 앱을 써 봤지만 관리할 일이 오히려 늘었대요. 결국 메모장으로 돌아갔는데, 적어 둔 일을 오늘 안에 다 할 수 있는지는 알 수 없었어요."
+   },
+   {
+    "h": "출시 전부터 화제였나요?",
+    "p": "네. 내려받을 수도 없던 때 X에 올린 소개 글이 약 315만 번 노출됐어요. 조용히 내려던 계획을 바꿔 서둘러 출시했다고 해요."
+   },
+   {
+    "h": "돈은 얼마나 벌었나요?",
+    "p": "한 달 만에 매출 250만 엔, 석 달쯤에 600만 엔을 넘었대요. 한 번만 사면 되는 요금제는 이용자 말을 듣고 급히 넣은 것이에요."
+   },
+   {
+    "h": "순위는 어땠나요?",
+    "p": "2월 14일 아침 일본 앱스토어 업무 앱 무료 순위에서 4위였어요. 바로 위 세 자리는 챗GPT, 제미나이, 지메일이었어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Why was it made?",
+    "p": "Other to-do apps left the maker with more to manage, not less, so it was back to a plain notes app. That could not show whether everything would fit into one day."
+   },
+   {
+    "h": "Was it popular before release?",
+    "p": "Yes. A post on X was shown about 3.15 million times while the app could not even be downloaded. A quiet launch turned into a rushed one."
+   },
+   {
+    "h": "How much has it earned?",
+    "p": "Sales passed 2.5 million yen in the first month and 6 million yen in about three. The pay-once option was added in a hurry after a user asked for it."
+   },
+   {
+    "h": "How high did it rank?",
+    "p": "On the morning of 14 February it was fourth among free productivity apps in Japan's App Store, just behind ChatGPT, Google Gemini and Gmail."
+   }
+  ],
+  "links": [
+   {
+    "title": "출시부터 석 달까지의 기록",
+    "titleEn": "From first sketch to three months after launch (Japanese)",
+    "url": "https://note.com/natsumican63/n/n3852d4d24da6"
+   }
+  ],
+  "caveat": "이용자와 매출은 제작자가 밝힌 숫자이고, 이용자 수는 2월 기준이에요.",
+  "caveatEn": "Users and sales are the maker's own figures, and the user count dates from February 2026.",
+  "original": "AnyPlanner"
+ },
+ {
+  "id": "shikaku-anki",
+  "name": "시카쿠 안키",
+  "nameEn": "Shikaku Anki (Exam Practice)",
+  "country": "JP",
+  "url": "https://shikaku-anki.com/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "일본 IT 자격증 기출문제를 푸는 무료 사이트",
+  "oneLinerEn": "Free practice with past papers for Japanese IT exams",
+  "maker": null,
+  "makerNote": "혼자 만드는 개인 개발자",
+  "makerNoteEn": "A solo developer",
+  "aiTools": [
+   "Claude"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://note.com/long_ruff9873/n/nafcd48c29ce7"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": null,
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 25731,
+    "approx": false,
+    "asOf": "2026-11-27",
+    "sourceName": "제작자 노트",
+    "sourceUrl": "https://note.com/long_ruff9873/n/nafcd48c29ce7",
+    "trust": "maker",
+    "sourceNameEn": "Maker's post on note"
+   },
+   {
+    "metric": "monthly_active",
+    "value": 12215,
+    "approx": false,
+    "asOf": "2026-09",
+    "sourceName": "제작자 노트",
+    "sourceUrl": "https://note.com/long_ruff9873/n/nafcd48c29ce7",
+    "trust": "maker",
+    "sourceNameEn": "Maker's post on note",
+    "label": "가장 많았던 달",
+    "labelEn": "best month"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "일본 IT 자격시험의 지난 문제를 풀고 해설을 읽는 무료 사이트예요. 자기 시험공부가 귀찮아서 만든 것을 공개했어요. 코드는 AI가 쓰고 제작자는 무엇을 만들지 정하고 검토했어요.",
+  "storyEn": "Work through past questions from Japanese IT exams and read an explanation for each. It began as a study aid for the maker, who found studying a chore. AI wrote the code while the maker decided what to build and reviewed it.",
+  "spread": "X에 올린 글 하나가 크게 퍼졌어요.",
+  "spreadEn": "One post on X spread widely.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "buildSpan": null,
+  "spreadVia": [
+   "text"
+  ],
+  "makerType": null,
+  "theme": "tool",
+  "detail": [
+   {
+    "h": "돈은 버나요?",
+    "p": "아직 0엔이에요. 넉 달 동안 비용은 15만 엔쯤 들었대요. 구글 광고 심사에는 두 번 떨어졌어요."
+   },
+   {
+    "h": "광고 심사에는 왜 떨어졌나요?",
+    "p": "AI로 페이지를 너무 많이 늘린 것이 원인이었다고 제작자는 봤어요."
+   },
+   {
+    "h": "AI가 만든 코드를 어떻게 믿나요?",
+    "p": "하루에 수십 건씩 바뀌어 사람이 다 볼 수 없었대요. 그래서 자동 검사를 먼저 갖추고, 통과한 것만 사이트에 올렸어요."
+   },
+   {
+    "h": "사람들은 어떻게 알고 왔나요?",
+    "p": "가장 큰 통로는 X였어요. 글을 448개 올렸는데 링크가 눌린 횟수의 58%가 글 하나에서 나왔어요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "Does it make money?",
+    "p": "Not yet: income so far is zero yen, against about 150,000 yen in costs over four months. Google turned down its application to show ads twice."
+   },
+   {
+    "h": "Why were the ads refused?",
+    "p": "The maker's own reading is that AI had been used to add too many pages."
+   },
+   {
+    "h": "How can AI-written code be trusted?",
+    "p": "Dozens of changes arrived each day, more than one person could read. So automatic tests were set up first, and only changes that pass them go live."
+   },
+   {
+    "h": "How did people find it?",
+    "p": "X was the main channel. The maker posted 448 times, yet a single post brought 58% of the link clicks."
+   }
+  ],
+  "links": [
+   {
+    "title": "넉 달 동안의 숫자 공개",
+    "titleEn": "Four months of numbers, all disclosed (Japanese)",
+    "url": "https://note.com/long_ruff9873/n/nafcd48c29ce7"
+   }
+  ],
+  "caveat": "이용자 수는 제작자가 방문 분석 도구에서 옮긴 숫자예요. 11월에는 27일까지 3,306명으로 줄었어요.",
+  "caveatEn": "The figures come from the maker's site analytics. Users fell to 3,306 in November, counted up to the 27th.",
+  "linkNote": "일본어로만 볼 수 있어요.",
+  "linkNoteEn": "It is in Japanese only.",
+  "original": "資格暗記"
+ },
+ {
+  "id": "subsc-box",
+  "name": "서브스크 박스",
+  "nameEn": "Subsc Box",
+  "country": "JP",
+  "url": "https://apps.apple.com/jp/app/id6763571602",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "app",
+  "category": "도구",
+  "oneLiner": "매달 나가는 구독료를 한곳에 모아 보는 앱",
+  "oneLinerEn": "Keeps all your subscriptions in one place",
+  "maker": null,
+  "makerNote": "개발 강의 유튜브를 하는 엔지니어",
+  "makerNoteEn": "An engineer who teaches coding on YouTube",
+  "aiTools": [
+   "Claude Code"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.youtube.com/watch?v=r59VWUegxW4"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-05",
+  "figures": [
+   {
+    "metric": "downloads",
+    "value": 31000,
+    "approx": true,
+    "asOf": "2026-05-13",
+    "sourceName": "제작자 유튜브",
+    "sourceUrl": "https://www.youtube.com/watch?v=r59VWUegxW4",
+    "trust": "maker",
+    "sourceNameEn": "Maker's YouTube"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 315,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/jp/app/id6763571602",
+    "trust": "store",
+    "sourceNameEn": "App Store Japan"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/jp/app/id6763571602",
+   "play": null
+  },
+  "story": "여러 서비스에 매달 내는 구독료를 모아서 보여 줘요. 구독이 늘어 관리가 귀찮아진 엔지니어가 클로드 코드만으로 만들었어요. 일본 앱스토어 금융 분야 1위에 올랐어요.",
+  "storyEn": "See every subscription you pay for in one list. An engineer whose own subscriptions had become a nuisance built it using only Claude Code. It reached number one in the finance section of Japan's App Store.",
+  "spread": "완성 화면을 X에 먼저 올려 관심을 모았고, 본인 유튜브 채널에서도 소개했어요.",
+  "spreadEn": "Preview images on X drew interest first, and the maker's own YouTube channel covered it too.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "buildSpan": null,
+  "spreadVia": [
+   "text",
+   "video"
+  ],
+  "makerType": "developer",
+  "theme": "tool",
+  "detail": [
+   {
+    "h": "만들기 전에 무엇을 했나요?",
+    "p": "아직 없는 앱의 완성 화면을 그림 AI로 먼저 만들어 X에 올렸어요. 5만 번쯤 노출되고 반응이 좋아서 그때부터 제대로 만들기 시작했대요."
+   },
+   {
+    "h": "돈은 얼마나 벌었나요?",
+    "p": "첫날 10만 엔, 1주일쯤에 18만 엔이었다고 소개됐어요."
+   },
+   {
+    "h": "누구나 이렇게 될 수 있나요?",
+    "p": "이 제작자는 구독자가 12만 명이 넘는 유튜브 채널을 갖고 있었어요. 알릴 곳이 이미 있었다는 점은 함께 봐야 해요."
+   }
+  ],
+  "detailEn": [
+   {
+    "h": "What came before the app?",
+    "p": "Pictures of it. The maker used an image AI to draw finished screens for an app that did not exist and posted them on X. They were shown about 50,000 times, and the response was good enough to start building."
+   },
+   {
+    "h": "How much did it earn?",
+    "p": "About 100,000 yen on the first day and 180,000 yen in roughly a week, according to the magazine."
+   },
+   {
+    "h": "Could anyone do the same?",
+    "p": "This maker already had a YouTube channel with more than 120,000 subscribers, so there was an audience to tell from day one."
+   }
+  ],
+  "links": [
+   {
+    "title": "만들기 전에 수요를 확인한 방법",
+    "titleEn": "Checking demand before building (Japanese)",
+    "url": "https://mag.minkabu.jp/money/41988/?membership=1"
+   },
+   {
+    "title": "클로드 코드만으로 만든 과정",
+    "titleEn": "Building it with only Claude Code (Japanese video)",
+    "url": "https://www.youtube.com/watch?v=r59VWUegxW4"
+   }
+  ],
+  "linkNote": "일본 앱스토어에서 받는 앱이에요.",
+  "linkNoteEn": "It is offered in Japan's App Store.",
+  "original": "サブスクBox"
  }
 ]

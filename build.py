@@ -133,7 +133,7 @@ def strokes(count: int, lang: str, dark: int | None = None) -> str:
 def tally(value: float, p: Page) -> str:
     """The figure counted by hand in fives. One stroke is a power of ten; leftovers are not drawn."""
     unit = 1
-    while value / (unit * 10) >= 15:
+    while value / (unit * 10) >= 10:
         unit *= 10
     count = int(value // unit)
     if count < 5:
