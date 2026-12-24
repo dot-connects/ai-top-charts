@@ -583,8 +583,8 @@
   "name": "젠슨 황의 발자취",
   "nameEn": "Jensen Huang's Footprints",
   "country": "KR",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://junresearch.com/jensenHuangKRTracker",
+  "urlStatus": 200,
   "urlCheckedOn": null,
   "kind": "web",
   "category": "정보",
@@ -811,8 +811,8 @@
   "name": "온라인 갓바위",
   "nameEn": "Online Gatbawi (Wish-Granting Buddha)",
   "country": "KR",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://gatbawi.photovim.com/",
+  "urlStatus": 200,
   "urlCheckedOn": null,
   "kind": "web",
   "category": "쉼·놀이",
@@ -909,8 +909,8 @@
   "name": "야장맵",
   "nameEn": "Yajang Map (Outdoor Drinking Map)",
   "country": "KR",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://야장맵.kr",
+  "urlStatus": 200,
   "urlCheckedOn": null,
   "kind": "web",
   "category": "지도·생활",
@@ -1424,7 +1424,7 @@
   },
   "buildTime": "3일",
   "buildTimeEn": "Three days",
-  "launched": null,
+  "launched": "2026-09-07",
   "figures": [
    {
     "metric": "cumulative_users",
@@ -2043,8 +2043,8 @@
   "name": "키로",
   "nameEn": "KYRO",
   "country": "KR",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://kyro.team",
+  "urlStatus": 200,
   "urlCheckedOn": null,
   "kind": "app",
   "category": "쉼·놀이",
@@ -2349,7 +2349,7 @@
   },
   "buildTime": "한 달 남짓",
   "buildTimeEn": "A little over a month",
-  "launched": null,
+  "launched": "2025-12-20",
   "figures": [
    {
     "metric": "cumulative_visitors",
@@ -2699,7 +2699,7 @@
   },
   "buildTime": "약 넉 달",
   "buildTimeEn": "About four months",
-  "launched": null,
+  "launched": "2026-08",
   "figures": [
    {
     "metric": "visits",
@@ -2879,7 +2879,7 @@
   },
   "buildTime": "약 1.5개월",
   "buildTimeEn": "About six weeks",
-  "launched": null,
+  "launched": "2025-06",
   "figures": [
    {
     "metric": "play_installs_floor",
@@ -3117,7 +3117,9 @@
     "p": "By 12 November daily players had fallen to somewhere in the 100s. The maker thinks a game that repeats one action gives people little reason to return. It was first called 'Watermelon Half and Half'."
    }
   ],
-  "links": []
+  "links": [],
+  "linkNote": "토스 앱 안에서만 열려요.",
+  "linkNoteEn": "It opens only inside Toss, a Korean finance app."
  },
  {
   "id": "fever2048",
@@ -3239,7 +3241,7 @@
   },
   "buildTime": "토스 앱 버전은 하루",
   "buildTimeEn": "One day for the Toss version",
-  "launched": null,
+  "launched": "2026-01",
   "figures": [
    {
     "metric": "monthly_active",
@@ -3637,7 +3639,8 @@
     "titleEn": "A similar map covering 735 lawmakers (Korean)",
     "url": "https://www.segye.com/newsView/20260618513863"
    }
-  ]
+  ],
+  "closed": "2026-05"
  },
  {
   "id": "ten-pm-ghost-radio",
@@ -3713,7 +3716,9 @@
     "titleEn": "The maker's post about the ghost radio (Korean)",
     "url": "https://www.clien.net/service/board/park/19224747"
    }
-  ]
+  ],
+  "linkNote": "토스 앱 안에서만 열려요.",
+  "linkNoteEn": "It opens only inside Toss, a Korean finance app."
  },
  {
   "id": "mallo",
@@ -3740,7 +3745,7 @@
   },
   "buildTime": "약 2주",
   "buildTimeEn": "About two weeks",
-  "launched": null,
+  "launched": "2026-02",
   "figures": [],
   "stores": {
    "ios": null,
@@ -3816,7 +3821,7 @@
   },
   "buildTime": null,
   "buildTimeEn": null,
-  "launched": null,
+  "launched": "2026-04",
   "figures": [],
   "stores": {
    "ios": null,
@@ -3937,7 +3942,9 @@
     "titleEn": "Interview with the design teacher who made it (Korean)",
     "url": "https://toss.im/apps-in-toss/blog/designprep"
    }
-  ]
+  ],
+  "linkNote": "토스 앱 안에서만 열려요.",
+  "linkNoteEn": "It opens only inside Toss, a Korean finance app."
  },
  {
   "id": "mudi",
@@ -4011,7 +4018,9 @@
     "titleEn": "The three-year story behind Mudi (Korean)",
     "url": "https://toss.im/apps-in-toss/blog/mudi"
    }
-  ]
+  ],
+  "linkNote": "토스 앱 안에서만 열려요.",
+  "linkNoteEn": "It opens only inside Toss, a Korean finance app."
  },
  {
   "id": "fly-pieter",
@@ -4145,7 +4154,7 @@
   },
   "buildTime": "3시간",
   "buildTimeEn": "3 hours",
-  "launched": null,
+  "launched": "2024-10",
   "figures": [
    {
     "metric": "cumulative_users",
@@ -4398,8 +4407,8 @@
   "id": "wrestle-ai",
   "name": "Wrestle AI",
   "nameEn": "Wrestle AI",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://www.wrestleai.app",
+  "urlStatus": 200,
   "kind": "app",
   "category": "기타",
   "oneLiner": "레슬링 영상을 올리면 동작을 봐 주는 앱",
@@ -4440,7 +4449,7 @@
   ],
   "stores": {
    "ios": "https://apps.apple.com/us/app/wrestle-ai/id6751189075",
-   "play": null
+   "play": "https://play.google.com/store/apps/details?id=app.rork.wrestleai"
   },
   "story": "코딩을 모르던 제작자가 만든 앱이에요. 레슬링 영상을 올리면 AI가 동작을 살펴보고 연습 방법을 알려 줘요.",
   "storyEn": "The maker built the app without knowing how to code. Wrestlers upload a clip and get a breakdown with practice drills.",
@@ -5086,8 +5095,8 @@
   "id": "stoppr",
   "name": "Stoppr",
   "nameEn": "Stoppr",
-  "url": "https://www.stoppr.app",
-  "urlStatus": 200,
+  "url": null,
+  "urlStatus": null,
   "kind": "app",
   "category": "지도·생활",
   "oneLiner": "설탕 끊기를 도와주는 습관 앱",
@@ -5105,7 +5114,7 @@
   },
   "buildTime": "약 한 달",
   "buildTimeEn": "About a month",
-  "launched": null,
+  "launched": "2025-04",
   "figures": [
    {
     "metric": "downloads",
@@ -5119,7 +5128,7 @@
   ],
   "stores": {
    "ios": null,
-   "play": null
+   "play": "https://play.google.com/store/apps/details?id=com.stoppr.sugar.app"
   },
   "story": "8년 동안 주식 거래 알고리즘을 다뤘다는 다비드 아티아스가 잘되는 습관 앱을 보고 주제를 설탕 끊기로 바꿔 만들었어요. 다섯 달 만에 6만 번 내려받았다고 해요.",
   "storyEn": "David Attias, a former quant trader, took the format of a successful habit app and applied it to quitting sugar. He reported 60,000 downloads in five months.",
@@ -5172,7 +5181,9 @@
     "titleEn": "His post about building the app with Cursor",
     "url": "https://forum.cursor.com/t/i-100-vibecoded-my-first-mobile-ios-app-with-cursor/75477"
    }
-  ]
+  ],
+  "caveat": "아이폰 앱은 지금 앱스토어에서 찾을 수 없어요.",
+  "caveatEn": "The iPhone app can no longer be found on the App Store."
  },
  {
   "id": "kitty-light",
@@ -5429,7 +5440,7 @@
    }
   ],
   "stores": {
-   "ios": null,
+   "ios": "https://apps.apple.com/us/app/id6762463647",
    "play": null
   },
   "story": "제작자가 두 번째로 만든 앱이에요. 일주일 만에 완성했고 첫 앱보다 훨씬 많은 2만 번의 다운로드를 기록했어요.",
@@ -6100,7 +6111,7 @@
   },
   "buildTime": "약 1주",
   "buildTimeEn": "About a week",
-  "launched": null,
+  "launched": "2026-04-10",
   "figures": [
    {
     "metric": "cumulative_users",
@@ -6171,8 +6182,8 @@
   "id": "stella",
   "name": "Stella",
   "nameEn": "Stella",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://downloadstella.com/",
+  "urlStatus": 200,
   "kind": "app",
   "category": "기타",
   "oneLiner": "이루고 싶은 일을 매일 되새기는 앱",
@@ -6191,7 +6202,7 @@
   },
   "buildTime": null,
   "buildTimeEn": null,
-  "launched": null,
+  "launched": "2026-01-28",
   "figures": [
    {
     "metric": "downloads",
@@ -6223,7 +6234,7 @@
   ],
   "stores": {
    "ios": "https://apps.apple.com/us/app/stella-manifest-anything/id6757347283",
-   "play": null
+   "play": "https://play.google.com/store/apps/details?id=com.priestess.manifestation"
   },
   "story": "세라 펄이 처음 내놓은 앱이에요. 이미 영상을 보는 팬이 많았고, 다운로드가 20만 번을 넘은 것 같다고 말했어요.",
   "storyEn": "Stella is Sarah Pearl's first app. She already had an audience for her videos, and says she believes the app has passed 200,000 downloads.",
@@ -6445,8 +6456,8 @@
   "id": "zhouli-translator",
   "name": "주례 번역기",
   "nameEn": "Zhou Rites Translator",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://hehuzhouli.com/",
+  "urlStatus": 200,
   "kind": "web",
   "category": "쉼·놀이",
   "oneLiner": "평범한 말을 옛 예법 문체로 바꿔 주는 번역기",
@@ -6462,7 +6473,7 @@
   },
   "buildTime": null,
   "buildTimeEn": null,
-  "launched": null,
+  "launched": "2026-06",
   "figures": [
    {
     "metric": "plays",
@@ -6913,7 +6924,9 @@
     "titleEn": "Indie Hackers: what he built after ChatIQ",
     "url": "https://www.indiehackers.com/post/HxoUuTymcPNvhCNe8b6A"
    }
-  ]
+  ],
+  "linkNote": "2026년 12월 25일에는 사이트가 열리지 않았어요.",
+  "linkNoteEn": "The site did not respond on 25 December 2026."
  },
  {
   "id": "wenware",
@@ -8284,8 +8297,8 @@
   "name": "SMASH 대학교",
   "nameEn": "SMASH University",
   "country": "KR",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://smash-univ.app",
+  "urlStatus": 200,
   "urlCheckedOn": "2026-12-25",
   "kind": "game",
   "category": "쉼·놀이",
@@ -8578,8 +8591,8 @@
   "name": "하루 1루",
   "nameEn": "Haru Ilru (Ballpark Diary)",
   "country": "KR",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://one-base-a-day.web.app",
+  "urlStatus": 200,
   "urlCheckedOn": "2026-12-25",
   "kind": "app",
   "category": "지도·생활",
@@ -8595,7 +8608,7 @@
   },
   "buildTime": null,
   "buildTimeEn": null,
-  "launched": null,
+  "launched": "2026-03-17",
   "figures": [
    {
     "metric": "cumulative_users",
@@ -8630,7 +8643,7 @@
   ],
   "stores": {
    "ios": "https://apps.apple.com/kr/app/id6760472941",
-   "play": null
+   "play": "https://play.google.com/store/apps/details?id=com.randori.oneBaseADay"
   },
   "story": "사진, 좌석, 쓴 돈까지 경기별로 모아 줘요. 내가 간 날 우리 팀이 얼마나 이겼는지도 계산해요. 한 야구팬이 자기 기록을 남기려고 혼자 만들었어요.",
   "storyEn": "It keeps photos, seats and spending for each game, and works out how often your team wins when you are there. A fan of Korean pro baseball built it alone, to keep a record of their own.",
@@ -8766,8 +8779,8 @@
   "name": "연탄후라이 키우기",
   "nameEn": "Briquette Egg Tycoon",
   "country": "KR",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://www.stairs-studio.com/",
+  "urlStatus": 200,
   "urlCheckedOn": "2026-12-25",
   "kind": "game",
   "category": "게임",
@@ -8783,7 +8796,7 @@
   },
   "buildTime": "첫 버전 2개월",
   "buildTimeEn": "First version in two months",
-  "launched": null,
+  "launched": "2025-07-28",
   "figures": [
    {
     "metric": "downloads",
@@ -8808,7 +8821,7 @@
   ],
   "stores": {
    "ios": "https://apps.apple.com/kr/app/id6745242463",
-   "play": null
+   "play": "https://play.google.com/store/apps/details?id=com.stairs.friedegg"
   },
   "story": "회사에서 잘린 주인공이 연탄불에 음식을 구워 팔아요. 포장마차가 커질수록 옛 동료들이 하나씩 합류해요. 한국 이야기인데 매일 하는 사람의 약 20%가 일본에 있어요.",
   "storyEn": "The hero loses an office job and grills food over a coal briquette. As the stall grows, former colleagues join one by one. The story is very Korean, yet about 20% of daily players are in Japan.",
@@ -8855,8 +8868,8 @@
   "name": "가족같은 회사 부수기 3D",
   "nameEn": "Smash the Family-Like Company 3D",
   "country": "KR",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://game.binaryworld.kr/smash",
+  "urlStatus": 200,
   "urlCheckedOn": "2026-12-25",
   "kind": "game",
   "category": "쉼·놀이",
@@ -8925,8 +8938,8 @@
   "name": "포토샷",
   "nameEn": "Photoshot",
   "country": "KR",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://slohero.com/photoshot/",
+  "urlStatus": 200,
   "urlCheckedOn": "2026-12-25",
   "kind": "app",
   "category": "도구",
@@ -8995,8 +9008,8 @@
   "name": "이음오피스",
   "nameEn": "Ieum Office",
   "country": "KR",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://ieumoffice.com",
+  "urlStatus": 200,
   "urlCheckedOn": "2026-12-25",
   "kind": "app",
   "category": "도구",
@@ -9017,8 +9030,8 @@
   "launched": "2026-10",
   "figures": [],
   "stores": {
-   "ios": null,
-   "play": null
+   "ios": "https://apps.apple.com/kr/app/id6840882729",
+   "play": "https://play.google.com/store/apps/details?id=com.ieumoffice.mobile"
   },
   "story": "AI가 써 준 활동지를 바로 고칠 편집기가 필요해서 만들었어요. 1년 가까이 막혀 있다가 공개된 편집기를 바탕으로 삼으면서 나흘 만에 풀렸어요. 아이를 돌볼 때는 휴대전화로 작업을 시켰어요.",
   "storyEn": "A teacher wanted to edit AI-written worksheets on the spot. After nearly a year of dead ends, starting from an open-source editor solved it in about four days. Some of the work was directed by phone while looking after a child.",
@@ -9314,8 +9327,8 @@
   "name": "20-0",
   "nameEn": "20-0",
   "country": "US",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://www.20-0.com",
+  "urlStatus": 200,
   "urlCheckedOn": "2026-12-25",
   "kind": "game",
   "category": "게임",
@@ -9368,8 +9381,8 @@
    }
   ],
   "stores": {
-   "ios": null,
-   "play": null
+   "ios": "https://apps.apple.com/us/app/id6778259127",
+   "play": "https://play.google.com/store/apps/details?id=com.twentyzero.app"
   },
   "story": "농구 게임 82-0이 유행한 뒤 미식축구로 만든 비슷한 게임이에요. 첫날에만 약 28만 명이 들어와 100만 번 했어요. 번 돈은 25만 달러를 넘었고 대부분 광고 수입이에요.",
   "storyEn": "It takes the idea behind the basketball hit 82-0 to American football. On its first day about 280,000 people played a million games, and it has since made more than $250,000, largely from adverts.",
@@ -9637,8 +9650,8 @@
   "name": "이에케이 라멘 마니아",
   "nameEn": "Iekei Ramen Mania (家系ラーメンマニア)",
   "country": "JP",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://iekei.jp/",
+  "urlStatus": 200,
   "urlCheckedOn": "2026-12-25",
   "kind": "app",
   "category": "지도·생활",
@@ -9841,7 +9854,7 @@
   },
   "buildTime": null,
   "buildTimeEn": null,
-  "launched": null,
+  "launched": "2026-03",
   "figures": [
    {
     "metric": "cumulative_users",
@@ -10117,8 +10130,8 @@
    }
   ],
   "stores": {
-   "ios": null,
-   "play": null
+   "ios": "https://apps.apple.com/us/app/id6760223007",
+   "play": "https://play.google.com/store/apps/details?id=com.voicyiosapp"
   },
   "story": "이메일 한 통에 며칠이 걸리는 아버지를 보고 만들었어요. 말로 쓰는 앱은 이미 많았지만, 컴퓨터가 어려운 사람에게 맞췄어요. 장애가 있는 이용자에게는 값을 깎아 줘요.",
   "storyEn": "The maker’s father could take days to write a single email. Dictation apps were already plentiful, so this one was aimed at people who find computers hard, with a discount for users with disabilities.",
@@ -10175,8 +10188,8 @@
   "name": "왓섭",
   "nameEn": "What'Sub",
   "country": "TW",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://whatsub.equal2.app/",
+  "urlStatus": 200,
   "urlCheckedOn": "2026-12-25",
   "kind": "web",
   "category": "도구",
@@ -10293,7 +10306,7 @@
   },
   "buildTime": "7개월 이내",
   "buildTimeEn": "Under seven months",
-  "launched": null,
+  "launched": "2025-12",
   "figures": [
    {
     "metric": "cumulative_users",
@@ -10317,7 +10330,7 @@
   ],
   "stores": {
    "ios": "https://apps.apple.com/us/app/id6752038389",
-   "play": null
+   "play": "https://play.google.com/store/apps/details?id=com.curveclash.game"
   },
   "story": "1990년대 컴퓨터 게임에서 영감을 받아 휴대폰과 웹으로 옮겼어요. AI는 개발팀이었지만 무엇을 만들지는 직접 정했다고 해요. 출시한 주말에는 노르웨이 가족 게임 순위 4위에 올랐어요.",
   "storyEn": "It is inspired by a 1990s computer game. AI was the engineering team, the maker says, but not the creative director. It reached fourth in Norway’s family games chart on launch weekend.",
@@ -10372,8 +10385,8 @@
   "name": "TeraFree",
   "nameEn": "TeraFree",
   "country": "AT",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://terafree.app/en/",
+  "urlStatus": 200,
   "urlCheckedOn": "2026-12-25",
   "kind": "app",
   "category": "도구",
@@ -10630,8 +10643,8 @@
   "name": "HEXSTORM: Tears of Arcadia",
   "nameEn": "HEXSTORM: Tears of Arcadia",
   "country": null,
-  "url": null,
-  "urlStatus": null,
+  "url": "http://tearevo.com/",
+  "urlStatus": 200,
   "urlCheckedOn": "2026-12-25",
   "kind": "game",
   "category": "게임",
@@ -10676,7 +10689,8 @@
   ],
   "stores": {
    "ios": null,
-   "play": null
+   "play": null,
+   "steam": "https://store.steampowered.com/app/4402950"
   },
   "story": "AI로 혼자서 제대로 된 전략 게임을 만들 수 있는지 1,000시간을 정해 두고 시험했어요. 출시 뒤 AI 사용을 비판하는 평가가 몰려 점수가 55%까지 떨어졌어요. 고치고 값을 내린 뒤에는 평가가 다시 좋아졌어요.",
   "storyEn": "The developer set aside 1,000 hours to find out whether one person with AI could make a full strategy game. After launch, critics of AI pushed its rating down to 55%. Reviews recovered after patches and a price cut.",
@@ -10885,8 +10899,8 @@
   "name": "Truffle",
   "nameEn": "Truffle",
   "country": "AT",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://truffle-app.com/",
+  "urlStatus": 200,
   "urlCheckedOn": "2026-12-25",
   "kind": "app",
   "category": "도구",
@@ -10904,10 +10918,10 @@
   },
   "buildTime": "4~5개월",
   "buildTimeEn": "Four to five months",
-  "launched": null,
+  "launched": "2026-09-29",
   "figures": [],
   "stores": {
-   "ios": null,
+   "ios": "https://apps.apple.com/us/app/truffle-music-tag-editor/id6806763735?mt=12",
    "play": null
   },
   "story": "오래 모은 음악 파일의 엉킨 제목과 표지, 겹친 곡을 정리해요. 남의 음악을 건드리는 앱이라 고칠 때마다 검사를 3,900개 가까이 돌려요.",
@@ -10961,8 +10975,8 @@
   "name": "State Shift",
   "nameEn": "State Shift",
   "country": null,
-  "url": null,
-  "urlStatus": null,
+  "url": "https://stateshift.app/",
+  "urlStatus": 200,
   "urlCheckedOn": "2026-12-25",
   "kind": "app",
   "category": "기타",
@@ -10981,11 +10995,11 @@
   },
   "buildTime": "다시 만드는 데 2주쯤",
   "buildTimeEn": "About two weeks to rebuild",
-  "launched": null,
+  "launched": "2024-10",
   "figures": [],
   "stores": {
-   "ios": null,
-   "play": null
+   "ios": "https://apps.apple.com/us/app/id6639612800",
+   "play": "https://play.google.com/store/apps/details?id=com.stateshift.app"
   },
   "story": "개발을 맡았던 친구가 다른 일로 떠난 뒤, 코드를 모르는 동료가 AI로 앱을 통째로 다시 만들었어요.",
   "storyEn": "When the friend who built it moved on to another project, the one who could not code took over and rebuilt the whole app with AI.",
@@ -11032,8 +11046,8 @@
   "name": "Wave AI",
   "nameEn": "Wave AI",
   "country": null,
-  "url": null,
-  "urlStatus": null,
+  "url": "https://wave.co",
+  "urlStatus": 200,
   "urlCheckedOn": "2026-12-25",
   "kind": "app",
   "category": "도구",
@@ -11052,11 +11066,11 @@
   },
   "buildTime": null,
   "buildTimeEn": null,
-  "launched": null,
+  "launched": "2023-07-26",
   "figures": [],
   "stores": {
-   "ios": null,
-   "play": null
+   "ios": "https://apps.apple.com/us/app/id6451491556",
+   "play": "https://play.google.com/store/apps/details?id=com.ma.waveapp"
   },
   "story": "개발자가 아닌 창업자가 혼자 운영해요. 첫 버전은 ChatGPT에 물어 가며 직접 코드를 썼고, 지금은 AI가 대부분 써요. 연 매출이 약 700만 달러 규모라고 밝혔어요.",
   "storyEn": "A founder with no engineering background runs this alone. He wrote the first version himself with help from ChatGPT, and AI now does most of the coding. Sales are running at about $7 million a year, by the founder’s own account.",

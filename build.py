@@ -308,6 +308,8 @@ def record(s: dict, services: list[dict], boards: dict[str, list], p: Page) -> s
         state = f'<p class="note">{t["closed"].format(day=month(s["closed"], lang))}</p>'
     elif s.get("url") and s.get("urlStatus") not in (200, None):
         state = f'<p class="note">{t["down"].format(day=s.get("checkedAt", TODAY.isoformat()))}</p>'
+    if not acts and not state:
+        state = f'<p class="note">{esc(pick(s, "linkNote", lang)) or t["nolink"]}</p>'
     page_url = SITE + p.full
     cite = ""
     if top:
@@ -323,7 +325,7 @@ def record(s: dict, services: list[dict], boards: dict[str, list], p: Page) -> s
     links = "".join(f'<li><a href="{esc(x["url"])}" rel="noopener">{esc(pick(x, "title", lang))}</a></li>' for x in s.get("links") or [])
     issue = f"{REPO}/issues/new?template=fix.yml&title={esc(s['id'])}"
     body = (f'<article class="sheet record"><div class="head"><h1>{esc(name)}</h1><p>{esc(pick(s, "oneLiner", lang))}</p></div><div class="pair">{big}{table}</div>'
-            f'<div class="body">{state}<div class="actions">{acts}</div><p>{esc(pick(s, "story", lang))}</p>'
+            f'<div class="body">{state}{f"""<div class="actions">{acts}</div>""" if acts else ""}<p>{esc(pick(s, "story", lang))}</p>'
             + (f'<p class="note">{esc(pick(s, "caveat", lang))}</p>' if s.get("caveat") else "")
             + "".join(f'<h2>{esc(x["h"])}</h2><p>{esc(x["p"])}</p>' for x in detail)
             + (f'<h2>{t["log"]}</h2><ol class="log">{log}</ol>' if log else "")
