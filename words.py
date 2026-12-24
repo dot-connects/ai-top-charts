@@ -62,7 +62,7 @@ T: dict[str, dict] = {
         "span": {"day": "하루 안에", "week": "일주일 안에", "month": "한 달 안팎", "longer": "한 달 넘게"},
         "spreadh1": "처음에 어떻게 퍼졌을까?", "spreadnote": "퍼진 계기가 알려진 {n}곳을 모았어요. 가장 많은 건 SNS에 올린 글이에요. {a}곳이 그렇게 시작했어요.",
         "via": {"text": "SNS에 올린 글", "video": "짧은 영상", "community": "커뮤니티", "people": "다른 사람의 소개", "moment": "때를 잘 만남"},
-        "count": "{n}곳", "data": "데이터 내려받기", "hook": ["개발자가 아닌 사람이 만든 {d}곳 중 {e}곳이 10만 규모를 넘었어요", "하루 안에 만든 {a}곳 중 {b}곳이 100만 규모를 넘었어요", "SNS에 올린 글로 알려진 곳이 {c}곳이에요"],
+        "count": "{n}곳", "tally": "한 획에 {n}씩 셌어요", "data": "데이터 내려받기", "hook": ["개발자가 아닌 사람이 만든 {d}곳 중 {e}곳이 10만 규모를 넘었어요", "하루 안에 만든 {a}곳 중 {b}곳이 100만 규모를 넘었어요", "SNS에 올린 글로 알려진 곳이 {c}곳이에요"],
         "newh1": "언제 무엇이 떴나", "newnote": "언론과 만든 사람이 발표한 숫자를 달마다 모았어요. 앱 장터에서 우리가 확인한 숫자는 뺐어요.",
         "howh1": "숫자를 싣는 기준", "howdesc": "왔다감이 이용 수치를 고르고 순서를 정하는 방법",
         "how": """<h2>우리가 잰 숫자가 아니에요</h2><p>언론, 만든 사람, 앱 장터가 공개한 숫자를 모아 출처와 함께 적어요. 추정하거나 계산해서 만든 숫자는 싣지 않아요.</p>
@@ -119,7 +119,7 @@ T: dict[str, dict] = {
         "span": {"day": "Within a day", "week": "Within a week", "month": "About a month", "longer": "Longer"},
         "spreadh1": "How did people find it?", "spreadnote": "{n} products whose first break is known. The most common start was a social post: {a} of them began that way.",
         "via": {"text": "A social post", "video": "Short video", "community": "A community", "people": "Someone else's audience", "moment": "Good timing"},
-        "count": "{n}", "data": "Download the data", "hook": ["{e} of {d} products made by non-developers passed 100,000", "{b} of the {a} products built within a day passed the million mark", "{c} products took off from a social post"],
+        "count": "{n}", "tally": "Each stroke stands for {n}", "data": "Download the data", "hook": ["{e} of {d} products made by non-developers passed 100,000", "{b} of the {a} products built within a day passed the million mark", "{c} products took off from a social post"],
         "newh1": "What took off, and when", "newnote": "Figures announced by the press and by makers, month by month. App store numbers we checked ourselves are left out.",
         "howh1": "How numbers get in", "howdesc": "How Were Here chooses usage figures and decides the order",
         "how": """<h2>We did not measure these</h2><p>We collect figures published by the press, by makers and by app stores, and show the source for each. We never estimate a number.</p>

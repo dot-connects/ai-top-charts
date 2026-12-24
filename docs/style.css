@@ -107,3 +107,11 @@ footer a { color: var(--form); }
 .hooks a:hover { background: var(--mark); }
 .tabs :focus-visible { outline-offset: -5px; }
 .tabs [aria-current]:focus-visible, .tabs [aria-pressed="true"]:focus-visible { outline-color: var(--mark); }
+.tally { display: flex; flex-wrap: wrap; gap: .55rem .7rem; margin-top: 1.3rem; }
+.tally svg { width: 1.9rem; height: 1.95rem; fill: none; stroke: var(--pen); stroke-width: 2.6; stroke-linecap: round; }
+.tallynote { margin-top: .4rem; font-size: .84rem; color: var(--soft); }
+summary.group { cursor: pointer; list-style: none; justify-content: flex-start; padding-bottom: 1.1rem; }
+summary.group::-webkit-details-marker { display: none; }
+summary.group::after { content: "+"; margin-left: auto; font-size: 1.6rem; line-height: 1; color: var(--form); }
+details[open] > summary.group::after { content: "\2212"; }
+.aside { padding: .7rem 1rem; color: var(--soft); font-size: .9rem; }

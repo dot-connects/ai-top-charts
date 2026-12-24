@@ -88,12 +88,33 @@ def amount(f: dict, lang: str) -> str:
     return number(f["value"], lang) + UNIT[lang][f["metric"]][1]
 
 
+JEONG = ("M3 4H29", "M16 4V29", "M16 16H26", "M8 15V29", "M2 29H30")  # stroke order of the character used for counting
+GATE = ("M5 3V29", "M12 4V30", "M19 3V29", "M26 4V30", "M1 24L31 9")
+
+
+def tally(value: float, p: Page) -> str:
+    """The figure counted by hand in fives. One stroke is a power of ten; leftovers are not drawn."""
+    unit = 1
+    while value / (unit * 10) >= 15:
+        unit *= 10
+    strokes = int(value // unit)
+    if strokes < 5:
+        return ""
+    paths = JEONG if p.lang == "ko" else GATE
+    marks = []
+    for i in range(0, strokes, 5):
+        tilt = (i * 7 % 11) - 5
+        marks.append(f'<svg viewBox="0 0 32 33" style="transform:rotate({tilt * .7:.1f}deg)"><path d="{"".join(paths[:min(5, strokes - i)])}"/></svg>')
+    return (f'<div class="tally" aria-hidden="true">{"".join(marks)}</div>'
+            f'<p class="tallynote">{p.t["tally"].format(n=number(unit, p.lang))}</p>')
+
+
 def label(f: dict, lang: str) -> str:
     return pick(f, "label", lang) or UNIT[lang][f["metric"]][0]
 
 
 def figure(f: dict, p: Page) -> str:
-    return f'<span class="num">{amount(f, p.lang)}</span><span class="unit">{label(f, p.lang)}</span>'
+    return f'<span class="num">{amount(f, p.lang)}</span><span class="unit">{esc(label(f, p.lang))}</span>'
 
 
 def when(as_of: str, p: Page) -> str:
@@ -166,8 +187,8 @@ def home(services: list[dict], p: Page) -> str:
                          + "".join(row(s, core.headline(s), p) for s in group) + "</ol></div>")
     rest = [s for s in services if not core.headline(s)]
     if rest:
-        parts.append(f'<div data-group><div class="group"><h2>{t["waiting"]}</h2><span>{t["waitingnote"]}</span></div><ol class="rows">'
-                     + "".join(row(s, None, p) for s in rest) + "</ol></div>")
+        parts.append(f'<details data-group><summary class="group"><h2>{t["waiting"]}</h2><span data-count>{t["count"].format(n=len(rest))}</span></summary><p class="aside">{t["waitingnote"]}</p><ol class="rows">'
+                     + "".join(row(s, None, p) for s in rest) + "</ol></details>")
     parts.append("</section>")
     data = {"@context": "https://schema.org", "@type": "Dataset", "name": t["title"], "description": t["desc"],
             "url": SITE + p.full, "dateModified": TODAY.isoformat(), "isAccessibleForFree": True,
@@ -200,7 +221,7 @@ def record(s: dict, services: list[dict], boards: dict[str, list], p: Page) -> s
     name = pick(s, "name", lang)
     if top:
         big = (f'<div class="big">{figure(top, p)}<div class="proof">{seal(top["trust"], p)}{when(top["asOf"], p)}'
-               f'<a href="{esc(top["sourceUrl"])}" rel="noopener">{esc(pick(top, "sourceName", lang))}</a></div></div>')
+               f'<a href="{esc(top["sourceUrl"])}" rel="noopener">{esc(pick(top, "sourceName", lang))}</a></div>{tally(top["value"], p)}</div>')
     else:
         big = f'<div class="big"><p>{t["norecord"]}</p></div>'
     ev = s["aiEvidence"]
@@ -216,7 +237,7 @@ def record(s: dict, services: list[dict], boards: dict[str, list], p: Page) -> s
     fields.append((t["f"]["place"], ", ".join(places)))
     table = '<table class="form">' + "".join(f"<tr><th scope=row>{k}</th><td>{v}</td></tr>" for k, v in fields if v) + "</table>"
     log = "".join(f'<li><time datetime="{f["asOf"]}">{month(f["asOf"], lang)}</time><div><b>{amount(f, lang)}</b>'
-                  f'<small>{label(f, lang)}{" (" + esc(pick(f, "scope", lang)) + ")" if f.get("scope") else ""}, <a href="{esc(f["sourceUrl"])}" rel="noopener">{esc(pick(f, "sourceName", lang))}</a></small></div>{seal(f["trust"], p)}</li>'
+                  f'<small>{esc(label(f, lang))}{" (" + esc(pick(f, "scope", lang)) + ")" if f.get("scope") else ""}, <a href="{esc(f["sourceUrl"])}" rel="noopener">{esc(pick(f, "sourceName", lang))}</a></small></div>{seal(f["trust"], p)}</li>'
                   for f in sorted(s["figures"], key=lambda f: f["asOf"], reverse=True))
     buttons = [(s.get("url"), t["visit"]), ((s.get("stores") or {}).get("ios"), "App Store"), ((s.get("stores") or {}).get("play"), "Google Play")]
     acts = "".join(f'<a class="button{" quiet" if i else ""}" href="{esc(u)}" rel="noopener">{label}</a>' for i, (u, label) in enumerate(b for b in buttons if b[0]))
