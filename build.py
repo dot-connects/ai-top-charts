@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import html
 import json
+import re
 import shutil
 import sys
 from collections import Counter
@@ -149,7 +150,7 @@ def bars_for(services: list[dict], p: Page, names: list[tuple[str, str]], test, 
     out = []
     for key, name in names:
         group = [s for s in services if test(s, key)]
-        out.append((name, len(group), sum(core.people(s) >= 100_000 for s in group), f"{p.link(path)}#{key}"))
+        out.append((name, len(group), sum(core.people(s) >= 100_000 for s in group), p.link(f"{path}{key}/")))
     return out
 
 
@@ -316,19 +317,19 @@ def record(s: dict, services: list[dict], boards: dict[str, list], p: Page) -> s
     ev = s["aiEvidence"]
     known_tools = tool_names(services)
     family = [(x, core.TOOL_FAMILY.get(x, x)) for x in s.get("aiTools") or []]
-    tools = ", ".join(f'<a href="{p.link("tools/")}#{name.lower()}">{esc(x)}</a>' if name in known_tools else esc(x) for x, name in family)
+    tools = ", ".join(f'<a href="{p.link("tools/" + name.lower() + "/")}">{esc(x)}</a>' if name in known_tools else esc(x) for x, name in family)
     maker, built = pick(s, "makerNote", lang), pick(s, "buildTime", lang)
 
     def to(path: str, text: str) -> str:
         return f'<a href="{p.link(path)}">{esc(text)}</a>' if text else ""
 
     fields = [(t["f"]["original"], esc(s.get("original") or "")), (t["f"]["kind"], to(KINDS[s["kind"]] + "/", t["kind1"][s["kind"]])),
-              (t["f"]["idea"], to(f"ideas/#{s['theme']}", t["theme"][s["theme"]][0]) if s.get("theme") else ""),
-              (t["f"]["maker"], to(f"makers/#{s['makerType']}", maker) if s.get("makerType") else esc(maker)),
+              (t["f"]["idea"], to(f"ideas/{s['theme']}/", t["theme"][s["theme"]][0]) if s.get("theme") else ""),
+              (t["f"]["maker"], to(f"makers/{s['makerType']}/", maker) if s.get("makerType") else esc(maker)),
               (t["f"]["ai"], f'<a href="{esc(ev["url"])}" rel="noopener">{t["ai"][ev["level"]]}</a>'), (t["f"]["tools"], tools),
-              (t["f"]["time"], to(f"build-time/#{s['buildSpan']}", built) if s.get("buildSpan") else esc(built)),
+              (t["f"]["time"], to(f"build-time/{s['buildSpan']}/", built) if s.get("buildSpan") else esc(built)),
               (t["f"]["open"], month(s["launched"], lang) if s.get("launched") else ""),
-              (t["f"]["spread"], to(f"spread/#{s['spreadVia'][0]}", pick(s, "spread", lang)) if s.get("spreadVia") else esc(pick(s, "spread", lang)))]
+              (t["f"]["spread"], to(f"spread/{s['spreadVia'][0]}/", pick(s, "spread", lang)) if s.get("spreadVia") else esc(pick(s, "spread", lang)))]
     places = [f'<a href="{p.link(f"boards/{k}/")}">{t["placed"].format(board=t["board"][k], n=place)}</a>'
               for k, rows in boards.items() for place, other, _ in rows if other["id"] == s["id"]]
     fields.append((t["f"]["place"], ", ".join(places)))
@@ -412,21 +413,46 @@ def tool_names(services: list[dict]) -> list[str]:
     return [name for name, n in counts.most_common() if n >= 5]
 
 
+def story_rows(group: list[dict], p: Page, mark, what, limit: int | None = None) -> str:
+    group = sorted(group, key=order_key)[:limit]
+    if what:
+        return '<ol class="rows">' + "".join(row(s, core.headline(s), p, what=what(s)) for s in group) + "</ol>"
+    return ledger(group, p, mark)
+
+
 def story_page(key: str, services: list[dict], p: Page, path: str, names: list[tuple[str, str]], test, notes: list[str],
                about: dict[str, str] | None = None, mark=None, what=None) -> str:
-    """A question, one chart, then the products behind each stroke."""
+    """A question, one chart, and the three largest products behind each bar."""
     t = p.t
     intro = "".join(f"<p>{n}</p>" for n in notes)
     parts = [f'<section class="sheet"><div class="head"><h1>{t[key + "h1"]}</h1>{intro}</div>{story_tabs(key, p)}{chart(bars_for(services, p, names, test, path), p)}']
     for k, name in names:
         group = [s for s in services if test(s, k)]
         extra = f'<p class="aside">{about[k]}</p>' if about else ""
-        if what:
-            rows = '<ol class="rows">' + "".join(row(s, core.headline(s), p, what=what(s)) for s in sorted(group, key=order_key)) + "</ol>"
-        else:
-            rows = ledger(group, p, mark)
-        parts.append(f'<div class="group" id="{k}"><h2>{esc(name)}</h2><span>{t["count"].format(n=len(group))}</span></div>{extra}{rows}')
+        more = f'<p class="more"><a href="{p.link(f"{path}{k}/")}">{t["allof"].format(name=esc(name), n=len(group))}</a></p>' if len(group) > 3 else ""
+        parts.append(f'<div class="group" id="{k}"><h2><a href="{p.link(f"{path}{k}/")}">{esc(name)}</a></h2><span>{t["count"].format(n=len(group))}</span></div>{extra}{story_rows(group, p, mark, what, 3)}{more}')
     return shell(p, f'{t[key + "title"]} | {t["brand"]}', notes[0], "".join(parts) + "</section>", nav="stories", og=f"og/{path.strip('/')}")
+
+
+def story_part(key: str, k: str, services: list[dict], p: Page, path: str, names: list[tuple[str, str]], test, notes: list[str],
+               about: dict[str, str] | None = None, mark=None, what=None) -> str:
+    """Every product behind one bar."""
+    t, lang = p.t, p.lang
+    name = dict(names)[k]
+    group = sorted((s for s in services if test(s, k)), key=order_key)
+    title = t["part"][key].format(name=name, n=len(group))
+    big = sum(core.people(s) >= 100_000 for s in group)
+    facts = [about[k]] if about else []
+    facts.append(t["partbig"].format(n=len(group), k=big))
+    top = next((s for s in group if core.people(s)), None)
+    if top:
+        facts.append(t["parttop"].format(name=esc(pick(top, "name", lang)), label=esc(label(crowd(top), lang)), value=amount(crowd(top), lang)))
+    others = tabs((n, p.link(f"{path}{x}/"), x == k) for x, n in names)
+    body = (f'<section class="sheet"><div class="head"><p class="back"><a href="{p.link(path)}">{t[key + "h1"]}</a></p><h1>{esc(title)}</h1><p>{" ".join(facts)}</p></div>'
+            f'{others}{story_rows(group, p, mark, what)}</section>')
+    data = {"@context": "https://schema.org", "@type": "ItemList", "name": title, "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": pick(s, "name", lang), "url": SITE + ("en/" if lang == "en" else "") + f's/{s["id"]}/'} for i, s in enumerate(group)]}
+    return shell(p, f'{title} | {t["brand"]}', re.sub("<[^>]+>", "", " ".join(facts)), body, nav="stories", og=f"og/{path.strip('/')}", data=data)
 
 
 def stories(services: list[dict], p: Page) -> dict[str, dict]:
@@ -524,6 +550,8 @@ def main() -> int:
         page(lang, "new/", lambda p: new_page(services, p))
         for key, args in stories(services, Page(lang, "ideas/")).items():
             page(lang, args["path"], lambda p: story_page(key, services, p, **stories(services, p)[key]))
+            for k, _ in args["names"]:
+                page(lang, f"{args['path']}{k}/", lambda p: story_part(key, k, services, p, **stories(services, p)[key]))
         page(lang, "how/", lambda p: how_page(services, p))
         for k in boards:
             page(lang, f"boards/{k}/", lambda p: board_page(k, services, boards, p))

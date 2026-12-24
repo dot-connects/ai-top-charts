@@ -3248,7 +3248,7 @@
   "checkedAt": "2026-12-25",
   "caveat": "토스 앱 안에서 쓴 사람만 센 값이에요.",
   "caveatEn": "This counts use inside the Toss finance app only.",
-  "buildSpan": "day",
+  "buildSpan": null,
   "spreadVia": [
    "text"
   ],
@@ -5796,8 +5796,8 @@
    "level": "full",
    "url": "https://fmsnewsletter.beehiiv.com/p/geosports"
   },
-  "buildTime": "12시간",
-  "buildTimeEn": "12 hours",
+  "buildTime": "이틀에 걸쳐 약 12시간",
+  "buildTimeEn": "About 12 hours over two days",
   "launched": "2026-05",
   "figures": [
    {
@@ -5849,7 +5849,7 @@
   "checkedAt": "2026-12-25",
   "caveat": "한 달 이용자 수는 같은 팀의 다른 게임까지 더한 값이에요.",
   "caveatEn": "The monthly figure includes the team's sister games.",
-  "buildSpan": "day",
+  "buildSpan": "week",
   "spreadVia": [
    "text"
   ],
@@ -6038,11 +6038,21 @@
     "sourceName": "Starter Story",
     "sourceUrl": "https://www.starterstory.com/mou",
     "trust": "maker"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 100000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.maubaron.prayerlock",
+    "trust": "store",
+    "sourceNameEn": "Google Play"
    }
   ],
   "stores": {
    "ios": null,
-   "play": null
+   "play": "https://play.google.com/store/apps/details?id=com.maubaron.prayerlock"
   },
   "story": "마우 바론이 사흘 만에 코드를 완성했고, 앱스토어 승인에는 일주일이 넘게 걸렸어요. 여섯 달 동안 5만 8천 번 내려받았어요.",
   "storyEn": "Mau Baron finished the code in three days, while App Store approval took more than a week. It had 58,000 downloads after six months.",
@@ -6084,7 +6094,9 @@
     "p": "He made the sign-up steps longer, from five minutes to 15, and says the share of people who paid more than tripled. TikTok ads made from his best videos also worked. He reported $21,000 in sales for December 2025."
    }
   ],
-  "links": []
+  "links": [],
+  "caveat": "제작자들은 2026년 10월 애플 앱스토어에서 앱이 내려갔다고 밝혔어요. 이유는 확인하지 못했어요. 안드로이드 앱은 구글플레이에 있어요. 내려받기 5만 8천 번은 그 전에 밝힌 값이에요.",
+  "caveatEn": "The founders said in October 2026 that the app had been removed from Apple’s App Store. We could not confirm the reason. The Android app is still on Google Play. The 58,000 downloads were reported before the removal."
  },
  {
   "id": "toneadapt",
@@ -9611,8 +9623,8 @@
    "level": "full",
    "url": "https://newsletter.pragmaticengineer.com/p/the-creator-of-clawd-i-ship-code"
   },
-  "buildTime": null,
-  "buildTimeEn": null,
+  "buildTime": "첫 버전 주말 한 번",
+  "buildTimeEn": "First version in a weekend",
   "launched": "2025-11",
   "figures": [
    {
@@ -9638,7 +9650,7 @@
   "spreadEn": null,
   "addedAt": "2026-12-25",
   "checkedAt": "2026-12-25",
-  "buildSpan": null,
+  "buildSpan": "week",
   "spreadVia": [],
   "makerType": "developer",
   "theme": "tool",
@@ -11381,7 +11393,7 @@
    "Claude"
   ],
   "aiEvidence": {
-   "level": "full",
+   "level": "assisted",
    "url": "https://metamoa.com/moazine/koreabath"
   },
   "buildTime": null,
@@ -11503,7 +11515,7 @@
   "detail": [
    {
     "h": "캠스터디와 무엇이 다른가요?",
-    "p": "얼굴이 나오지 않고 말도 걸 수 없어요. 도서관, 카페, 한옥, 눈 내리는 산장 중에 골라 앉고, 창밖은 실제 시간대를 따라가요. 옆 사람에게는 꾸벅 인사만 할 수 있어요."
+    "p": "얼굴이 나오지 않고 말도 걸 수 없어요. 도서관, 카페, 한옥, 눈 내리는 산장 중에 골라 앉고, 창밖은 실제 시간대를 따라가요. 말 대신 꾸벅 인사하거나, 다음에 앉을 사람에게 한마디를 남길 수 있어요."
    },
    {
     "h": "아이디어는 누가 냈나요?",
@@ -11521,11 +11533,11 @@
   "detailEn": [
    {
     "h": "How is it different from a study livestream?",
-    "p": "Nobody sees your face and nobody can talk to you. You choose a library, a café, a traditional Korean house or a snowy lodge, and the light outside follows the real time of day. A small bow is the only greeting."
+    "p": "Nobody sees your face and nobody can talk to you. You choose a library, a café, a traditional Korean house or a snowy lodge, and the light outside follows the real time of day. Instead of talking you can bow, or leave a short note for whoever sits there next."
    },
    {
     "h": "Whose idea was it?",
-    "p": "After seeing the online temple Sansa, the maker asked AI for candidates. It suggested group exercises, but he wanted somewhere people could stay for a long time every day, so he chose a reading room. It opened the same day."
+    "p": "After seeing the online temple Sansa, the maker asked AI for candidates. It suggested group exercises, but the maker wanted somewhere people could stay for a long time every day, and chose a reading room. It opened the same day."
    },
    {
     "h": "Do people actually study?",
@@ -11533,7 +11545,7 @@
    },
    {
     "h": "What did not work?",
-    "p": "It ran badly on low-powered laptops, which the maker learned only after posting it on Reddit. He was still looking for a lighter version at the time of the interview."
+    "p": "It ran badly on low-powered laptops, which the maker learned only after posting it on Reddit. A lighter version was still in the works at the time of the interview."
    }
   ],
   "links": [
@@ -11585,8 +11597,8 @@
    "ios": null,
    "play": null
   },
-  "story": "마음에 드는 동물이 되어 여러 노천탕을 옮겨 다니는 3D 마을이에요. 말없이 물을 보고 있어도 되고, 말풍선으로 한마디 건네도 돼요. 거창한 가입 없이 들르는 곳으로 만들었어요.",
-  "storyEn": "Pick an animal and drift between open-air baths in a small 3D village. You can stare at the water in silence or say something in a speech bubble. It was made as a place to drop into without a lengthy sign-up.",
+  "story": "마음에 드는 동물이 되어 여러 노천탕을 옮겨 다니는 3D 마을이에요. 말없이 물을 보고 있어도 되고, 말풍선으로 한마디 건네도 돼요. 가입 없이 들르는 곳으로 만들었어요.",
+  "storyEn": "Pick an animal and drift between open-air baths in a small 3D village. You can stare at the water in silence or say something in a speech bubble. It was made as a place to drop into without signing up.",
   "spread": null,
   "spreadEn": null,
   "addedAt": "2026-12-25",
@@ -11799,7 +11811,7 @@
    },
    {
     "h": "아쉬웠던 점은요?",
-    "p": "검색으로 들어온 방문이 전체의 1.5%뿐이었어요. 그래서 검색 엔진에 종목 화면을 알리고 블로그를 열었어요."
+    "p": "검색으로 들어온 방문이 전체의 1.5%뿐이었어요. 그래서 종목 화면과 새 글을 검색 엔진에 알리기 시작했어요. 인기 글이 없는 날에도 사람이 오도록 블로그도 열었어요."
    }
   ],
   "detailEn": [
@@ -11813,7 +11825,7 @@
    },
    {
     "h": "What fell short?",
-    "p": "Search brought only 1.5% of visits. The maker responded by submitting stock pages to search engines and starting a blog."
+    "p": "Search brought only 1.5% of visits. The maker began submitting stock pages and new posts to search engines, and opened a blog to bring people in on days without a popular post."
    }
   ],
   "links": [
@@ -11876,7 +11888,7 @@
   "detail": [
    {
     "h": "누가 쓰나요?",
-    "p": "한글 문서를 많이 다루는 공공기관과 개발자가 써요. 전자신문은 인천시교육청과 경기도의회 등으로 쓰임이 퍼지고 있다고 전했어요."
+    "p": "한글 문서를 많이 다루는 공공기관과 개발자가 써요. 전자신문은 코닥을 비롯한 구청의 도구들이 인천시교육청과 경기도의회 등으로 퍼지고 있다고 전했어요."
    },
    {
     "h": "만든 사람은 어떻게 됐나요?",
@@ -11890,7 +11902,7 @@
   "detailEn": [
    {
     "h": "Who uses it?",
-    "p": "Public bodies and developers who deal with a lot of Korean documents. The newspaper ETNews reports that use is spreading to bodies such as the Incheon education office and the Gyeonggi provincial council."
+    "p": "Public bodies and developers who deal with a lot of Korean documents. The newspaper ETNews reports that the district’s tools, kordoc among them, are spreading to bodies such as the Incheon education office and the Gyeonggi provincial council."
    },
    {
     "h": "What happened to the maker?",
@@ -11972,7 +11984,7 @@
    },
    {
     "h": "왜 인용을 따로 확인하나요?",
-    "p": "만든 공무원은 AI가 잘못된 법령 정보를 내놓는 일을 겪었어요. 그래서 답에 나온 조문을 법제처 원문과 견줘 봐요. 끝까지 확인하지 못하면 그렇다고 표시해요."
+    "p": "AI가 없는 조문을 지어내는 일이 있기 때문이에요. 그래서 답에 나온 조문을 법제처 원문과 견줘 봐요. 끝까지 확인하지 못하면 그렇다고 표시해요."
    },
    {
     "h": "같은 사람이 만든 다른 도구도 있나요?",
@@ -11986,7 +11998,7 @@
    },
    {
     "h": "Why does it check citations?",
-    "p": "The maker had seen AI give wrong information about the law. The tool compares each cited article with the official text and says so when it could not confirm something."
+    "p": "Because AI can cite articles that do not exist. The tool compares each cited article with the official text and says so when it could not confirm something."
    },
    {
     "h": "Has the same person made anything else?",
@@ -12021,8 +12033,8 @@
   "oneLiner": "용병을 모아 999층 탑에 보내는 게임",
   "oneLinerEn": "Run a mercenary guild and send it up a 999-floor tower",
   "maker": null,
-  "makerNote": "게임 개발을 배운 적 없는 서버 개발자",
-  "makerNoteEn": "A back-end developer with no game training",
+  "makerNote": "게임 개발을 배운 적 없는 경력 개발자",
+  "makerNoteEn": "An experienced developer with no game training",
   "aiTools": [
    "Claude Code",
    "Codex"
@@ -12060,8 +12072,8 @@
    "ios": "https://apps.apple.com/kr/app/id6801980968",
    "play": "https://play.google.com/store/apps/details?id=com.givepro.towerguild"
   },
-  "story": "용병을 뽑고 키워 탑에 올려 보내면 알아서 싸우는 유료 게임이에요. 서버 개발자가 6월에 혼자 시작해 8월에 냈어요. 제작자는 한국과 대만에서 유료 게임 1위에 올랐다고 밝혔어요.",
-  "storyEn": "You recruit and train mercenaries, then watch them fight their way up a tower. A server developer began it alone in June and released it in August as a paid game. He says it reached number one among paid games in Korea and Taiwan.",
+  "story": "용병을 뽑고 키워 탑에 올려 보내면 알아서 싸우는 유료 게임이에요. 게임 개발을 배운 적 없는 개발자가 6월에 혼자 시작해 8월에 냈어요. 제작자는 한국과 대만에서 유료 게임 1위에 올랐다고 밝혔어요.",
+  "storyEn": "You recruit and train mercenaries, then watch them fight their way up a tower. A developer with no game training began it alone in June and released it in August as a paid game. He says it reached number one among paid games in Korea and Taiwan.",
   "spread": null,
   "spreadEn": null,
   "addedAt": "2026-12-25",
@@ -12073,11 +12085,11 @@
   "detail": [
    {
     "h": "광고가 있나요?",
-    "p": "없어요. 앱스토어에서 1,600원을 내고 받으면 광고도 구독도 없이 할 수 있어요."
+    "p": "없어요. 한 번 사면 광고도 구독도 없이 할 수 있어요. 12월에 확인했을 때 앱스토어 값은 반값 할인 중인 1,600원이었어요. 꾸미기나 유료 캐릭터는 원하면 따로 살 수 있어요."
    },
    {
     "h": "출시 뒤 가장 큰 문제는요?",
-    "p": "휴대폰이 뜨거워진다는 리뷰가 이어졌어요. 제작자는 같은 전투를 두 가지 게임 엔진에서 돌려 비교했고, 결국 게임 전체를 새 엔진으로 옮겼어요. 휴대폰이 하는 계산이 55%쯤 줄었다고 해요."
+    "p": "휴대폰이 뜨거워진다는 리뷰가 이어졌어요. 제작자는 같은 전투를 두 가지 게임 엔진에서 돌려 비교했고, 결국 게임 전체를 새 엔진으로 옮겼어요. 휴대폰이 하는 계산이 절반 아래로 줄었다고 해요."
    },
    {
     "h": "심사는 한 번에 통과했나요?",
@@ -12087,11 +12099,11 @@
   "detailEn": [
    {
     "h": "Are there ads?",
-    "p": "No. It costs 1,600 won on the Korean App Store, with no advertising and no subscription."
+    "p": "No. You buy it once, with no advertising and no subscription. It cost 1,600 won on the Korean App Store in December, during a half-price sale. Cosmetic items and extra characters are sold separately and are optional."
    },
    {
     "h": "What went wrong after launch?",
-    "p": "Reviewers kept saying their phones ran hot. The maker ran the same battle on two game engines to compare them, then moved the whole game across. He says processor use fell by about 55%."
+    "p": "Reviewers kept saying their phones ran hot. The maker ran the same battle on two game engines to compare them, then moved the whole game across. He says processor use fell by more than half."
    },
    {
     "h": "Did it pass review first time?",
@@ -12103,10 +12115,15 @@
     "title": "제작 후기 영상",
     "titleEn": "The maker’s video diary (Korean)",
     "url": "https://www.youtube.com/watch?v=j2nw3vt-RcI"
+   },
+   {
+    "title": "유료 1위 한 달 뒤, 판매량 공개",
+    "titleEn": "One month after number one, with sales figures (Korean video)",
+    "url": "https://www.youtube.com/watch?v=CWbn3iPFqLU"
    }
   ],
-  "caveat": "판매량은 공개되지 않았어요. 앱스토어 평가 수와 구글플레이 설치 구간만 실었어요.",
-  "caveatEn": "Sales are not public. Only the App Store rating count and the Google Play install range are shown."
+  "caveat": "제작자는 영상에서 판매량을 달과 장터별로 나눠 밝혔어요. 합친 값은 발표하지 않아 싣지 않았어요.",
+  "caveatEn": "The maker gave sales by month and by store in a video. No total was published, so we do not list one."
  },
  {
   "id": "dspot-discount-codes",
@@ -12131,8 +12148,8 @@
    "level": "full",
    "url": "https://www.joongang.co.kr/article/25394898"
   },
-  "buildTime": "5일",
-  "buildTimeEn": "5 days",
+  "buildTime": "토스 미니앱은 5일",
+  "buildTimeEn": "5 days for the Toss mini app",
   "launched": null,
   "figures": [
    {
@@ -12152,13 +12169,13 @@
    "ios": null,
    "play": null
   },
-  "story": "여행, 명품, 직구 할인코드를 모아 소개하는 서비스예요. 개발자가 아닌 두 사람이 5일 만에 토스 안의 미니앱으로 냈어요. 앞서 외주와 채용에 큰돈을 쓰고 두 번 실패한 뒤였어요.",
-  "storyEn": "Dspot collects discount codes for travel, luxury goods and overseas shopping. Two non-developers launched it as a mini app inside Toss, a Korean finance app, in five days. They had already lost money on two earlier apps built by hired developers.",
+  "story": "여행, 명품, 직구 할인코드를 모아 소개하는 서비스예요. 개발자가 아닌 두 사람이 웹에서 먼저 열었고, 토스 안의 미니앱은 5일 만에 냈어요. 앞서 외주와 채용에 큰돈을 쓰고 두 번 실패한 뒤였어요.",
+  "storyEn": "Dspot collects discount codes for travel, luxury goods and overseas shopping. Two non-developers first opened it on the web, then took five days to launch it as a mini app inside Toss, a Korean finance app. They had already lost money on two earlier apps built by hired developers.",
   "spread": null,
   "spreadEn": null,
   "addedAt": "2026-12-25",
   "checkedAt": "2026-12-25",
-  "buildSpan": "week",
+  "buildSpan": null,
   "spreadVia": [],
   "makerType": "other",
   "theme": "tool",
@@ -12332,15 +12349,15 @@
   "figures": [
    {
     "metric": "cumulative_users",
-    "value": 140000,
+    "value": 219000,
     "approx": true,
     "asOf": "2026-10",
     "sourceName": "Charge Africa",
     "sourceUrl": "https://charge.africa/danfo-run-nigeria-browser-games/",
     "trust": "press",
     "sourceNameEn": "Charge Africa",
-    "label": "첫 주 플레이어",
-    "labelEn": "players in the first week"
+    "label": "첫 달 플레이어",
+    "labelEn": "players in the first month"
    }
   ],
   "stores": {
@@ -12399,8 +12416,8 @@
     "url": "https://technext24.com/reviews/lagos-run-danfo-game-review-nigeria/"
    }
   ],
-  "caveat": "제작자가 밝힌 첫 주 숫자이고, 외부에서 확인한 값은 아니에요.",
-  "caveatEn": "A first-week figure given by the maker and not checked by anyone outside."
+  "caveat": "제작자가 밝힌 첫 달 숫자이고, 외부에서 확인한 값은 아니에요.",
+  "caveatEn": "A first-month figure given by the maker and not checked by anyone outside."
  },
  {
   "id": "seats-movie",
@@ -12463,8 +12480,8 @@
    "ios": "https://apps.apple.com/in/app/id6835963598",
    "play": "https://play.google.com/store/apps/details?id=com.seats.movie"
   },
-  "story": "인도 영화관의 빈자리 가운데 좋은 자리를 골라 주고, 그 자리에서 보이는 화면을 3D로 보여줘요. 새벽 3시에 떠올려 6시에 첫 버전을 냈어요. 예매는 원래 예매 사이트에서 해요.",
-  "storyEn": "The service finds the best free seats at Indian cinemas and shows the screen from each one in 3D. The idea came at 3 am and the first version was live by 6. You still book on the original ticket site.",
+  "story": "인도 영화관의 빈자리 가운데 좋은 자리를 골라 주고, 그 자리에서 보이는 화면을 3D로 보여줘요. 새벽 3시에 떠올려 6시에 첫 버전을 냈는데, 그때는 화면만 보여 주는 크롬 확장이었어요. 예매는 원래 예매 사이트에서 해요.",
+  "storyEn": "The service finds the best free seats at Indian cinemas and shows the screen from each one in 3D. The idea came at 3 am and the first version, a Chrome extension showing just the 3D view, was live by 6. You still book on the original ticket site.",
   "spread": "공개 30시간 만에 10만 명이 써 봤고, 휴대폰에서도 쓰게 해 달라는 요청이 이어졌어요.",
   "spreadEn": "100,000 people tried it within 30 hours, and many asked for a phone version.",
   "addedAt": "2026-12-25",
@@ -12538,10 +12555,10 @@
     "value": 1000000,
     "approx": true,
     "asOf": "2026-12-21",
-    "sourceName": "Dan Kulkov (YouTube)",
+    "sourceName": "제작자 유튜브",
     "sourceUrl": "https://www.youtube.com/watch?v=W2XcqMgKtOk",
     "trust": "maker",
-    "sourceNameEn": "Dan Kulkov (YouTube)",
+    "sourceNameEn": "Maker's YouTube",
     "label": "첫 사흘 방문자",
     "labelEn": "visitors in the first three days"
    }
@@ -12569,7 +12586,7 @@
    },
    {
     "h": "같은 방식으로 또 만들었나요?",
-    "p": "비슷한 사이트를 두 개 더 냈어요. 연봉을 견주는 사이트는 X에서 150만 번 보였고, 집값 사이트는 20만 번에 그쳤어요. 세 번째는 자기가 낸 아이디어였는데 반응이 가장 적었다고 해요."
+    "p": "비슷한 사이트를 두 개 더 냈어요. 연봉을 견주는 사이트는 X에서 150만 번 보였고, 언제 집을 살 수 있는지 셈하는 사이트는 20만 번에 그쳤어요. 세 번째는 자기가 낸 아이디어였는데 반응이 가장 적었다고 해요."
    },
    {
     "h": "오래갈까요?",
@@ -12631,10 +12648,10 @@
     "value": 2500000,
     "approx": true,
     "asOf": "2026-11-06",
-    "sourceName": "mert düzgün",
+    "sourceName": "제작자 사이트",
     "sourceUrl": "https://mertduzgun.com",
     "trust": "maker",
-    "sourceNameEn": "mert düzgün",
+    "sourceNameEn": "Maker's site",
     "label": "1년 방문자",
     "labelEn": "visitors in one year"
    },
@@ -12643,10 +12660,10 @@
     "value": 550000,
     "approx": true,
     "asOf": "2026-11-06",
-    "sourceName": "mert düzgün",
+    "sourceName": "제작자 사이트",
     "sourceUrl": "https://mertduzgun.com",
     "trust": "maker",
-    "sourceNameEn": "mert düzgün",
+    "sourceNameEn": "Maker's site",
     "label": "가장 많았던 달",
     "labelEn": "visitors in the busiest month"
    },
@@ -12655,10 +12672,10 @@
     "value": 67000,
     "approx": true,
     "asOf": "2026-11-06",
-    "sourceName": "mert düzgün",
+    "sourceName": "제작자 사이트",
     "sourceUrl": "https://mertduzgun.com",
     "trust": "maker",
-    "sourceNameEn": "mert düzgün",
+    "sourceNameEn": "Maker's site",
     "label": "1년 광고 매출",
     "labelEn": "ad revenue in one year"
    }
@@ -12728,8 +12745,8 @@
   "oneLiner": "AI가 사람에게 심부름을 맡기는 일자리 사이트",
   "oneLinerEn": "A job board where AI agents hire people for errands",
   "maker": null,
-  "makerNote": "대학에서 만난 두 사람",
-  "makerNoteEn": "Two people who met at university",
+  "makerNote": "공동 창업자 두 명",
+  "makerNoteEn": "Two co-founders",
   "aiTools": [],
   "aiEvidence": {
    "level": "full",
@@ -12762,7 +12779,7 @@
   "spreadEn": "The idea of AI hiring humans was widely covered in the press.",
   "addedAt": "2026-12-25",
   "checkedAt": "2026-12-25",
-  "buildSpan": "day",
+  "buildSpan": "week",
   "spreadVia": [],
   "makerType": "developer",
   "theme": "tool",
@@ -12873,7 +12890,7 @@
    },
    {
     "h": "광고 없이 어떻게 알렸나요?",
-    "p": "검색으로 알렸어요. 안내 글을 하루에 하나쯤 올렸고, 글을 읽은 사람이 앱을 받았어요."
+    "p": "검색으로 알렸어요. AI가 쓴 안내 글을 하루에 하나쯤 올렸고, 글을 읽은 사람이 앱을 받았어요."
    },
    {
     "h": "받자마자 돈을 내나요?",
@@ -12887,7 +12904,7 @@
    },
    {
     "h": "How did it grow without ads?",
-    "p": "Through search. He publishes about one guide a day, and readers go on to download the app."
+    "p": "Through search. He publishes about one guide a day, written by an AI agent, and readers go on to download the app."
    },
    {
     "h": "Do people pay straight away?",
@@ -12924,8 +12941,8 @@
    "level": "assisted",
    "url": "https://www.starterstory.com/stories/i-turned-a-viral-idea-into-a-25k-month-app"
   },
-  "buildTime": "첫 버전 약 한 달",
-  "buildTimeEn": "First version in about a month",
+  "buildTime": null,
+  "buildTimeEn": null,
   "launched": "2025-07",
   "figures": [
    {
@@ -12963,13 +12980,13 @@
    "ios": "https://apps.apple.com/us/app/id6744040636",
    "play": "https://play.google.com/store/apps/details?id=com.singwithcanary.client"
   },
-  "story": "노래 가사와 번역을 보며 따라 부르고 단어를 익히는 앱이에요. 프랑스어로 노래하며 가사와 번역을 띄운 영상이 뜨자 앱으로 만들었어요. 출시하고 몇 달 뒤부터는 AI로 직접 기능을 만들고 있어요.",
-  "storyEn": "Follow the lyrics and translation, sing along and pick up words as you go. The idea came from a video of the founder singing in French with subtitles, which people kept sharing. Some months after launch he began building features himself with AI.",
+  "story": "노래 가사와 번역을 보며 따라 부르고 단어를 익히는 앱이에요. 프랑스어로 노래하며 가사와 번역을 띄운 영상이 뜨자 개발자를 고용해 앱으로 만들었어요. 출시하고 몇 달 뒤부터는 AI로 직접 기능을 만들고 있어요.",
+  "storyEn": "Follow the lyrics and translation, sing along and pick up words as you go. The idea came from a video of the founder singing in French with subtitles, which people kept sharing. He hired a developer for the first version, and some months after launch began building features himself with AI.",
   "spread": "노래로 배우는 영상을 인스타그램과 틱톡에 올렸어요.",
   "spreadEn": "Singing videos on Instagram and TikTok brought people in.",
   "addedAt": "2026-12-25",
   "checkedAt": "2026-12-25",
-  "buildSpan": "month",
+  "buildSpan": null,
   "spreadVia": [
    "video"
   ],
@@ -12986,7 +13003,7 @@
    },
    {
     "h": "돈은 버나요?",
-    "p": "11월 인터뷰에서 최근 28일 매출이 약 2만 5천 달러라고 했어요. 유료 구독자는 2천 명이에요."
+    "p": "11월에 공개된 인터뷰에서 최근 28일 매출이 약 2만 5천 달러라고 했어요. 유료 구독자는 2천 명이에요."
    }
   ],
   "detailEn": [
@@ -13000,7 +13017,7 @@
    },
    {
     "h": "Does it make money?",
-    "p": "In a November interview he reported about $25,000 over the previous 28 days, with 2,000 paying subscribers."
+    "p": "In an interview published in November he reported about $25,000 over the previous 28 days, with 2,000 paying subscribers."
    }
   ],
   "links": [
@@ -13010,8 +13027,8 @@
     "url": "https://www.starterstory.com/stories/i-turned-a-viral-idea-into-a-25k-month-app"
    }
   ],
-  "caveat": "출시하고 몇 달 뒤부터 직접 AI로 만들기 시작했다고 해요. 첫 버전을 어떻게 만들었는지는 자세히 밝히지 않았어요.",
-  "caveatEn": "The founder says he began building with AI some months after launch. He did not say in detail how the first version was made."
+  "caveat": "첫 버전은 개발자를 고용해 만들었어요. 제작자가 AI로 직접 만들기 시작한 건 출시하고 몇 달 뒤예요.",
+  "caveatEn": "A hired developer made the first version. The founder began building with AI himself some months after launch."
  },
  {
   "id": "coherence-breathwork",
@@ -13152,7 +13169,7 @@
   },
   "buildTime": null,
   "buildTimeEn": null,
-  "launched": null,
+  "launched": "2025-11-21",
   "figures": [
    {
     "metric": "cumulative_users",
@@ -13209,7 +13226,7 @@
    },
    {
     "h": "어떻게 알렸나요?",
-    "p": "크리에이터에게 짧은 영상을 맡기고, 반응이 좋은 영상은 광고로 돌렸다고 해요. 조회수 10만 번에 천에서 2천 달러쯤 벌린대요."
+    "p": "크리에이터에게 짧은 영상을 맡기고, 반응이 좋은 영상은 광고로 돌렸다고 해요. 조회수 10만 번마다 1천~2천 달러쯤 번다고 해요."
    },
    {
     "h": "앞선 앱들은 어떻게 됐나요?",
@@ -13269,20 +13286,20 @@
     "value": 28000,
     "approx": true,
     "asOf": "2026-11-05",
-    "sourceName": "Rennie Haylock",
+    "sourceName": "제작자 사이트",
     "sourceUrl": "https://renniehaylock.com/posts/software-isnt-dead",
     "trust": "maker",
-    "sourceNameEn": "Rennie Haylock"
+    "sourceNameEn": "Maker's site"
    },
    {
     "metric": "revenue_usd",
     "value": 12000,
     "approx": true,
     "asOf": "2026-11-05",
-    "sourceName": "Rennie Haylock",
+    "sourceName": "제작자 사이트",
     "sourceUrl": "https://renniehaylock.com/posts/software-isnt-dead",
     "trust": "maker",
-    "sourceNameEn": "Rennie Haylock"
+    "sourceNameEn": "Maker's site"
    }
   ],
   "stores": {
@@ -13356,8 +13373,8 @@
   "oneLiner": "학교 상담 선생님의 기록과 통계를 줄여 주는 프로그램",
   "oneLinerEn": "Cuts paperwork for school counsellors in Korea",
   "maker": null,
-  "makerNote": "초등학교 교사 출신 1인 창업자",
-  "makerNoteEn": "A solo founder who used to teach primary school",
+  "makerNote": "교사로 일하다 개발자로 1년쯤 일한 1인 창업자",
+  "makerNoteEn": "A former teacher who then worked as a developer for about a year",
   "aiTools": [
    "Replit",
    "Claude Code"
@@ -13397,7 +13414,7 @@
   "spreadVia": [
    "text"
   ],
-  "makerType": "other",
+  "makerType": "developer",
   "theme": "tool",
   "detail": [
    {
@@ -13406,11 +13423,11 @@
    },
    {
     "h": "이름에서 왜 AI를 뺐나요?",
-    "p": "원래 이름은 ‘위노트 AI’였어요. 그런데 상담에 AI가 끼어드는 것이 싫어 설치하지 않는다는 말을 듣고 두 글자를 뺐다고 해요."
+    "p": "원래 이름은 ‘위노트 AI’였어요. 그런데 상담에 AI가 끼어드는 것이 싫어 설치하지 않는다는 말을 듣고 두 글자를 뺐다고 해요. 지금은 학교 컴퓨터 안에서만 돌아가는 AI 기능을 따로 소개해요."
    },
    {
     "h": "몇 곳이 쓰나요?",
-    "p": "봄 인터뷰를 정리한 글에 따르면 학교 200곳쯤이 쓰고 그 가운데 100곳 가까이가 돈을 내요. 이용권은 1년에 30만 원에서 96만 원이에요."
+    "p": "제작자 인터뷰를 정리한 글에 따르면 학교 200곳쯤이 쓰고 그 가운데 100곳 가까이가 돈을 내요. 이용권은 1년에 30만 원에서 96만 원이에요."
    }
   ],
   "detailEn": [
@@ -13420,11 +13437,11 @@
    },
    {
     "h": "Why drop “AI” from the name?",
-    "p": "It was first called WeeNote AI. Counsellors told him they would not install it because they did not want AI near their work, so he removed the two letters."
+    "p": "It was first called WeeNote AI. Counsellors told him they would not install it because they did not want AI near their work, so he removed the two letters. The site now advertises AI features that run only on the school’s own computer."
    },
    {
     "h": "How many schools use it?",
-    "p": "An account of a spring interview puts it at about 200 schools, with just under 100 of them paying. A licence costs 300,000 to 960,000 won a year."
+    "p": "An account of an interview with the founder puts it at about 200 schools, with just under 100 of them paying. A licence costs 300,000 to 960,000 won a year."
    }
   ],
   "links": [
@@ -13460,8 +13477,8 @@
    "level": "full",
    "url": "https://www.showcaseme.today/post/comnyang-simon-interview"
   },
-  "buildTime": "4~5일",
-  "buildTimeEn": "4 to 5 days",
+  "buildTime": "작업 시간 4~5일, 출시까지 약 한 달",
+  "buildTimeEn": "4 to 5 days of work over about a month",
   "launched": "2026-06-01",
   "figures": [
    {
@@ -13491,13 +13508,13 @@
    "ios": null,
    "play": null
   },
-  "story": "타자를 치면 같이 꾹꾹이를 하고 마우스를 따라 눈을 움직이는 고양이예요. 정한 시간마다 스트레칭도 권해요. 광고 없이 짧은 영상만으로 알려 석 달 남짓 만에 약 1,700명이 샀어요.",
-  "storyEn": "The cat kneads along as you type and follows the mouse with its eyes. It also reminds you to stretch. With no paid ads, short videos brought it about 1,700 buyers in a little over three months.",
+  "story": "타자를 치면 같이 꾹꾹이를 하고 마우스를 따라 눈을 움직이는 고양이예요. 정한 시간마다 스트레칭도 권해요. 유료 광고 없이 영상과 글로 알려 석 달 남짓 만에 약 1,700명이 샀어요.",
+  "storyEn": "The cat kneads along as you type and follows the mouse with its eyes. It also reminds you to stretch. With no paid ads, videos and posts brought it about 1,700 buyers in a little over three months.",
   "spread": "스레드와 틱톡, 레딧에 올린 영상과 글이 해외 크리에이터에게까지 퍼졌어요.",
   "spreadEn": "Clips and posts on Threads, TikTok and Reddit reached creators abroad.",
   "addedAt": "2026-12-25",
   "checkedAt": "2026-12-25",
-  "buildSpan": "week",
+  "buildSpan": "month",
   "spreadVia": [
    "video",
    "text",
