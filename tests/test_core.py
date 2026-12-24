@@ -1,0 +1,62 @@
+"""Run: python -m unittest discover tests"""
+import sys
+import unittest
+from datetime import date
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent.parent))
+import core
+
+TODAY = date(2026, 12, 25)
+
+
+def fig(metric, value, as_of="2026-06", trust="press"):
+    return {"metric": metric, "value": value, "asOf": as_of, "trust": trust,
+            "sourceName": "x", "sourceUrl": "https://example.com/a"}
+
+
+def service(*figures, **extra):
+    return {"id": "a", "name": "A", "oneLiner": "o", "story": "s", "category": "게임", "url": None,
+            "aiEvidence": {"level": "full", "url": "https://example.com"}, "figures": list(figures), **extra}
+
+
+class Rules(unittest.TestCase):
+    def test_korean_number_never_rounds(self):
+        for n, text in [(18_529, "1만 8,529"), (2_460_000, "246만"), (125_000, "12만 5천"),
+                        (9_999, "9,999"), (5_000_000_000, "50억"), (100_010_001, "1억 1만 1")]:
+            self.assertEqual(core.korean_number(n), text)
+
+    def test_english_number_never_rounds(self):
+        for n, text in [(2_460_000, "2.46M"), (125_000, "125K"), (32_179, "32,179"), (9_000, "9,000"),
+                        (1_332_409, "1,332,409"), (5_000_000_000, "5B")]:
+            self.assertEqual(core.english_number(n), text)
+
+    def test_disagreeing_sources_use_the_smaller(self):
+        s = service(fig("cumulative_visitors", 35_000, "2026-11-18"), fig("cumulative_visitors", 15_000, "2026-11-09"))
+        self.assertEqual(core.headline(s)["value"], 15_000)
+
+    def test_later_growth_is_not_a_disagreement(self):
+        s = service(fig("cumulative_visitors", 50_000, "2026-05"), fig("cumulative_visitors", 125_000, "2026-06"))
+        self.assertEqual(core.headline(s)["value"], 125_000)
+
+    def test_views_and_money_never_set_the_tier(self):
+        self.assertIsNone(core.tier(service(fig("pageviews", 5_000_000), fig("revenue_krw", 9e9))))
+
+    def test_retold_loses_to_any_better_source(self):
+        s = service(fig("cumulative_users", 900_000, trust="retold"), fig("downloads", 20_000))
+        self.assertEqual(core.tier(s), 10_000)
+
+    def test_board_ties_share_a_place(self):
+        a, b, c = (service(fig("members", v), id=i) for i, v in [("a", 5), ("b", 9), ("c", 9)])
+        self.assertEqual([(p, s["id"]) for p, s, _ in core.board([a, b, c], ("members",))], [(1, "b"), (1, "c"), (3, "a")])
+
+    def test_validator_stops_unsourced_and_future(self):
+        broken = service({**fig("members", 5), "sourceUrl": ""}, fig("members", 5, "2027-01"), aiEvidence={})
+        text = " ".join(core.problems([broken], TODAY))
+        for expected in ("no source", "future", "AI-made"):
+            self.assertIn(expected, text)
+        self.assertEqual(core.problems([service(fig("members", 5))], TODAY), [])
+
+
+if __name__ == "__main__":
+    unittest.main()

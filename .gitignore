@@ -1,0 +1,6 @@
+research/
+notes/PLAN.md
+__pycache__/
+*.tmp
+shots/
+candidates.md

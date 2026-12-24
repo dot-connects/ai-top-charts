@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dot-connects.github.io/watdagam/sitemap.xml

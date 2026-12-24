@@ -1,0 +1,130 @@
+"""Rules that decide what may be published and how it is ordered. No design here."""
+from __future__ import annotations
+
+import json
+import re
+from datetime import date
+from pathlib import Path
+from urllib.parse import urlparse
+
+DATA = Path(__file__).parent / "data" / "services.json"
+
+# Each of these proves "at least N people/visits/installs". Page views, ratings and money do not.
+SIZE = ("cumulative_visitors", "cumulative_users", "members", "daily_peak",
+        "monthly_active", "downloads", "play_installs_floor", "copies_sold", "plays")
+METRICS = SIZE + ("visits", "pageviews", "ios_ratings", "revenue_krw", "revenue_usd", "hn_points")
+TRUST_ORDER = {"store": 0, "press": 1, "maker": 2, "retold": 3}
+TIERS = (1_000_000, 100_000, 10_000, 1_000, 0)
+CATEGORIES = ("지도·생활", "쉼·놀이", "게임", "운세", "도구", "정보", "기타")
+ASOF = re.compile(r"^\d{4}-\d{2}(-\d{2})?$")
+
+
+def korean_number(value: float) -> str:
+    """2460000 -> 246만, 125000 -> 12만 5천, 32179 -> 3만 2,179. Never rounds."""
+    n = int(value)
+    if n < 10_000:
+        return f"{n:,}"
+    eok, rest = divmod(n, 100_000_000)
+    man, low = divmod(rest, 10_000)
+    parts = [f"{eok:,}억"] if eok else []
+    if man:
+        parts.append(f"{man:,}만")
+    if low:
+        parts.append(f"{low // 1000}천" if low % 1000 == 0 else f"{low:,}")
+    return " ".join(parts)
+
+
+def english_number(value: float) -> str:
+    """2460000 -> 2.46M, 125000 -> 125K, 32179 -> 32,179. Shortens only when exact."""
+    n = int(value)
+    for size, letter in ((1_000_000_000, "B"), (1_000_000, "M"), (1_000, "K")):
+        if n >= max(size, 10_000) and n * 100 % size == 0:
+            return f"{n / size:.2f}".rstrip("0").rstrip(".") + letter
+    return f"{n:,}"
+
+
+def headline(service: dict) -> dict | None:
+    """The figure that proves the largest minimum size.
+
+    When two sources disagree about the same metric for the same month, only the smaller counts.
+    Figures with a different `scope` (say Android and iOS) measure different things, so they do not disagree.
+    Retold figures are used only if nothing better exists.
+    """
+    figures = [f for f in service["figures"] if f["metric"] in SIZE]
+    figures = [f for f in figures if f["trust"] != "retold"] or figures
+    lowest: dict[tuple[str, str, str], dict] = {}
+    for f in figures:
+        key = (f["metric"], f["asOf"][:7], f.get("scope") or "")
+        if key not in lowest or f["value"] < lowest[key]["value"]:
+            lowest[key] = f
+    return max(lowest.values(), key=lambda f: (f["value"], -TRUST_ORDER[f["trust"]]), default=None)
+
+
+def tier(service: dict) -> int | None:
+    top = headline(service)
+    if top is None:
+        return None
+    return next(floor for floor in TIERS if top["value"] >= floor)
+
+
+def board(services: list[dict], metrics: tuple[str, ...]) -> list[tuple[int, dict, dict]]:
+    """(place, service, figure) for services sharing a metric. Ties share a place."""
+    rows = []
+    for s in services:
+        usable = [f for f in s["figures"] if f["metric"] in metrics and f["trust"] != "retold"]
+        if usable:
+            best = headline({"figures": usable}) or max(usable, key=lambda f: f["value"])
+            rows.append((s, best))
+    rows.sort(key=lambda r: -r[1]["value"])
+    out: list[tuple[int, dict, dict]] = []
+    for i, (s, f) in enumerate(rows):
+        place = out[-1][0] if out and out[-1][2]["value"] == f["value"] else i + 1
+        out.append((place, s, f))
+    return out
+
+
+def is_url(value: object) -> bool:
+    return isinstance(value, str) and urlparse(value).scheme in ("http", "https") and bool(urlparse(value).netloc)
+
+
+def problems(services: list[dict], today: date) -> list[str]:
+    """Everything that must stop a build. An empty list means publishable."""
+    bad: list[str] = []
+    seen: set[str] = set()
+    for s in services:
+        who = s.get("id", "?")
+        if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", who):
+            bad.append(f"{who}: id is not kebab-case ascii")
+        if who in seen:
+            bad.append(f"{who}: duplicate id")
+        seen.add(who)
+        for key in ("name", "oneLiner", "story"):
+            if not str(s.get(key) or "").strip():
+                bad.append(f"{who}: {key} is empty")
+        if s.get("category") not in CATEGORIES:
+            bad.append(f"{who}: unknown category {s.get('category')}")
+        if s.get("url") is not None and not is_url(s["url"]):
+            bad.append(f"{who}: bad url")
+        evidence = s.get("aiEvidence") or {}
+        if evidence.get("level") not in ("full", "assisted") or not is_url(evidence.get("url")):
+            bad.append(f"{who}: no source for the AI-made claim")
+        for f in s.get("figures", []):
+            tag = f"{who}/{f.get('metric')}"
+            if f.get("metric") not in METRICS:
+                bad.append(f"{tag}: unknown metric")
+            if isinstance(f.get("value"), bool) or not isinstance(f.get("value"), (int, float)) or f["value"] <= 0:
+                bad.append(f"{tag}: value must be a positive number")
+            if f.get("trust") not in TRUST_ORDER:
+                bad.append(f"{tag}: unknown trust")
+            if not is_url(f.get("sourceUrl")) or not f.get("sourceName"):
+                bad.append(f"{tag}: no source")
+            as_of = str(f.get("asOf"))
+            if not ASOF.match(as_of):
+                bad.append(f"{tag}: asOf must be YYYY-MM or YYYY-MM-DD")
+            elif as_of > today.isoformat()[:len(as_of)]:
+                bad.append(f"{tag}: asOf is in the future")
+    return bad
+
+
+def load() -> list[dict]:
+    return json.loads(DATA.read_text(encoding="utf-8"))

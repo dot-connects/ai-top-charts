@@ -1,0 +1,4524 @@
+[
+ {
+  "id": "geoji-map",
+  "name": "거지맵",
+  "nameEn": "Geoji Map (Broke Map)",
+  "country": "KR",
+  "url": "https://거지맵.com",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "싼 밥집을 이용자 제보로 모은 지도",
+  "oneLinerEn": "Crowdsourced map of the cheapest places to eat",
+  "maker": null,
+  "makerNote": "개인 개발자",
+  "makerNoteEn": "A solo developer",
+  "aiTools": [
+   "Codex"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.hankyung.com/article/2026062601557"
+  },
+  "buildTime": "첫 버전 이틀",
+  "buildTimeEn": "First version in two days",
+  "launched": "2026-03-20",
+  "figures": [
+   {
+    "metric": "cumulative_visitors",
+    "value": 2460000,
+    "approx": true,
+    "asOf": "2026-06-26",
+    "sourceName": "한국경제",
+    "sourceUrl": "https://www.hankyung.com/article/2026062601557",
+    "trust": "press"
+   },
+   {
+    "metric": "daily_peak",
+    "value": 260000,
+    "approx": true,
+    "asOf": "2026-06-26",
+    "sourceName": "한국경제",
+    "sourceUrl": "https://www.hankyung.com/article/2026062601557",
+    "trust": "press"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 57,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store (한국)",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6761657166",
+    "trust": "store"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 100000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.dd1331.beggarmap",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/kr/app/id6761657166",
+   "play": "https://play.google.com/store/apps/details?id=com.dd1331.beggarmap"
+  },
+  "story": "아껴 쓰는 법을 나누는 '거지방' 문화에서 나온 가성비 식당 지도예요. 이용자가 싼 식당을 제보하면 지도에 올라와요. 개발자는 주말 이틀 동안 코덱스로 첫 버전을 만들었어요.",
+  "storyEn": "Koreans facing high prices swap money-saving tips in tongue-in-cheek 'beggar' chat rooms. This map grew out of that humour: users report cheap restaurants and they appear on the map. The developer built the first version with Codex over a weekend.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "saju-kid",
+  "name": "사주아이",
+  "nameEn": "Saju Kid (Birth-Chart Fortunes)",
+  "country": "KR",
+  "url": "https://saju-kid.com/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "운세",
+  "oneLiner": "990원에 보는 고양이 캐릭터 사주 풀이",
+  "oneLinerEn": "Korean birth-chart fortune readings for 990 won",
+  "maker": null,
+  "makerNote": "비개발자 출신 창업자 (전직 공무원)",
+  "makerNoteEn": "A non-developer founder, formerly a civil servant",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://platum.kr/archives/300883"
+  },
+  "buildTime": "약 3개월",
+  "buildTimeEn": "About three months",
+  "launched": "2025-09",
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 2000000,
+    "approx": true,
+    "asOf": "2026-12-11",
+    "sourceName": "플래텀",
+    "sourceUrl": "https://platum.kr/archives/300883",
+    "trust": "press"
+   },
+   {
+    "metric": "cumulative_users",
+    "value": 1860000,
+    "approx": true,
+    "asOf": "2026-10-24",
+    "sourceName": "중앙일보",
+    "sourceUrl": "https://www.joongang.co.kr/article/25472520",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "보통 몇만 원 하던 사주 풀이를 990원에 내놓은 서비스예요. 고양이 캐릭터가 상담을 맡고, 매일 밤 무료 상담권도 줘요. 개발자가 아니던 창업자가 바이브 코딩으로 혼자 시작했어요.",
+  "storyEn": "Saju is a traditional Korean reading of fate based on your birth date and time. In-person readings often cost tens of thousands of won; this site charges 990 won, with a cat character as the guide. Its founder, not a developer by training, started it alone with vibe coding.",
+  "spread": "싼 가격과 고양이 캐릭터로 입소문이 났어요.",
+  "spreadEn": "Word spread thanks to the low price and the cat character.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "sansa",
+  "name": "산사",
+  "nameEn": "Sansa (Online Temple)",
+  "country": "KR",
+  "url": "https://sansatemple.com/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "동자승이 되어 절하고 쉬는 온라인 절",
+  "oneLinerEn": "A quiet 3D online temple where you bow and rest as a child monk",
+  "maker": null,
+  "makerNote": "비개발자 취업 준비생 (영문과 졸업)",
+  "makerNoteEn": "A job seeker with an English literature degree, not a developer",
+  "aiTools": [
+   "Codex"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://toss.im/apps-in-toss/blog/sansa"
+  },
+  "buildTime": "첫 버전 30분",
+  "buildTimeEn": "First version in 30 minutes",
+  "launched": "2026-10-26",
+  "figures": [
+   {
+    "metric": "cumulative_visitors",
+    "value": 1500000,
+    "approx": true,
+    "asOf": "2026-11-06",
+    "sourceName": "헤럴드경제",
+    "sourceUrl": "https://biz.heraldcorp.com/article/10933597",
+    "trust": "press"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 18,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store (한국)",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6828989358",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/kr/app/id6828989358",
+   "play": null
+  },
+  "story": "취업 준비로 지친 제작자가 잠깐 쉬려고 만든 온라인 절이에요. 로그인 없이 들어가 합장하고, 절하고, 염주를 굴려요. 첫 버전은 30분 만에 나왔고, 사람이 몰리자 1만 명이 함께 들어갈 수 있게 늘렸어요.",
+  "storyEn": "A tired job seeker built this browser temple as a place to rest. You enter without signing up, as a cartoon child monk, and can bow or roll prayer beads beside strangers. Crowds arrived within days, so capacity was raised to 10,000 people at once.",
+  "spread": "스레드에 올린 글이 퍼졌고, 서버가 멈췄다는 글이 사람을 더 불러왔어요.",
+  "spreadEn": "A Threads post took off, and a follow-up saying the server had crashed drew even more people.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "150만 명은 10월 31일부터 11월 6일까지 일주일 동안의 값이에요.",
+  "caveatEn": "The 1.5 million figure covers one week, 31 October to 6 November."
+ },
+ {
+  "id": "online-damta",
+  "name": "온라인 담타",
+  "nameEn": "Online Damta (Online Smoke Break)",
+  "country": "KR",
+  "url": "https://www.damta.world/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "가상 담배가 타는 동안 떠드는 익명 채팅",
+  "oneLinerEn": "Anonymous chat that lasts as long as a virtual cigarette",
+  "maker": null,
+  "makerNote": "프로덕트 디자이너",
+  "makerNoteEn": "A product designer",
+  "aiTools": [
+   "Figma Make"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://yozm.wishket.com/magazine/detail/3734/"
+  },
+  "buildTime": "첫 버전 하루",
+  "buildTimeEn": "First version in one day",
+  "launched": null,
+  "figures": [
+   {
+    "metric": "daily_peak",
+    "value": 280000,
+    "approx": true,
+    "asOf": "2026-05-23",
+    "sourceName": "한국경제",
+    "sourceUrl": "https://www.hankyung.com/article/2026052241557",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "'담타'는 담배 타임의 줄임말이에요. 화면 속 담배가 타는 동안 모르는 사람과 수다를 떨고, 다 타면 대화도 끝나요. 1년 넘게 묵힌 아이디어를 디자이너가 하루 만에 첫 버전으로 만들었어요.",
+  "storyEn": "'Damta' is Korean office slang for a cigarette break. Here nobody smokes: you chat with strangers while an on-screen cigarette burns down. A product designer made the first version in a day after sitting on the idea for over a year.",
+  "spread": "링크드인에 올린 소개 글이 크게 반응을 얻었어요.",
+  "spreadEn": "It took off after the designer shared it on LinkedIn.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "28만은 가장 붐빈 하루의 값이에요. 다른 글은 보통 하루에 약 3만 명이 온다고 적었어요.",
+  "caveatEn": "280,000 is the busiest day. Another article put a usual day at about 30,000."
+ },
+ {
+  "id": "lovebug-map",
+  "name": "러브버그맵",
+  "nameEn": "Lovebug Map",
+  "country": "KR",
+  "url": "https://러브버그.com",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "러브버그 출몰 지역을 제보로 보는 지도",
+  "oneLinerEn": "Live map of lovebug swarms, built from user reports",
+  "maker": null,
+  "makerNote": "현직 개발자 (개인 작업)",
+  "makerNoteEn": "A working developer, as a side project",
+  "aiTools": [
+   "Claude",
+   "Codex"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.hankyung.com/article/2026062601557"
+  },
+  "buildTime": "하루 이내 (12시간 보도)",
+  "buildTimeEn": "Under a day (12 hours in one report)",
+  "launched": "2026-05-11",
+  "figures": [
+   {
+    "metric": "daily_peak",
+    "value": 50000,
+    "approx": true,
+    "asOf": "2026-06-26",
+    "sourceName": "한국경제",
+    "sourceUrl": "https://www.hankyung.com/article/2026062601557",
+    "trust": "press"
+   },
+   {
+    "metric": "pageviews",
+    "value": 700000,
+    "approx": true,
+    "asOf": "2026-06-26",
+    "sourceName": "한국경제",
+    "sourceUrl": "https://www.hankyung.com/article/2026062601557",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "초여름마다 수도권에 떼로 나타나는 러브버그 위치를 이용자 제보로 보여줘요. 1만 3천 건이 넘는 제보가 모였어요. 개발자는 하루도 안 걸려 만들었다고 해요.",
+  "storyEn": "Swarms of lovebugs, harmless but hard to avoid, now hit the Seoul area every early summer. This map shows where people are seeing them, using more than 13,000 user reports. The developer says it took less than a day to build with AI.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "누적 70만은 사람 수가 아니라 조회 수예요.",
+  "caveatEn": "The 700,000 total counts page views, not people."
+ },
+ {
+  "id": "jensen-footprints",
+  "name": "젠슨 황의 발자취",
+  "nameEn": "Jensen Huang's Footprints",
+  "country": "KR",
+  "url": null,
+  "urlStatus": null,
+  "urlCheckedOn": null,
+  "kind": "web",
+  "category": "정보",
+  "oneLiner": "젠슨 황 방한 동선을 뉴스로 모은 지도",
+  "oneLinerEn": "Tracked the Nvidia CEO's visit to Korea on a map",
+  "maker": null,
+  "makerNote": "소프트웨어학과 대학생",
+  "makerNoteEn": "A software student at university",
+  "aiTools": [
+   "Claude Code"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://v.daum.net/v/20260609062124468"
+  },
+  "buildTime": "6시간",
+  "buildTimeEn": "Six hours",
+  "launched": null,
+  "figures": [
+   {
+    "metric": "cumulative_visitors",
+    "value": 130000,
+    "approx": true,
+    "asOf": "2026-06-09",
+    "sourceName": "플레이포럼",
+    "sourceUrl": "https://www.playforum.net/news/articleView.html?idxno=634563",
+    "trust": "press"
+   },
+   {
+    "metric": "cumulative_visitors",
+    "value": 125000,
+    "approx": true,
+    "asOf": "2026-06-08",
+    "sourceName": "뉴스1(다음 뉴스)",
+    "sourceUrl": "https://v.daum.net/v/20260609062124468",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "엔비디아 대표가 한국에 왔을 때 언론 보도를 모아 동선을 지도에 그린 사이트예요. 관련 회사 주가도 함께 보여줬어요. 대학생이 시험 기간 전 주말에 만들었어요.",
+  "storyEn": "When Nvidia's CEO visited Korea in June 2026, every stop moved local stocks. This site gathered news reports, mapped his route and showed related share prices. A university student built it over a weekend before exams.",
+  "spread": "X 같은 소셜미디어로 퍼졌고 해외에서도 접속이 몰렸어요.",
+  "spreadEn": "It spread on X and other social media, with visitors from abroad too.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "하루 차이로 12만 5천과 13만이 보도됐어요. 작은 쪽을 앞에 적었어요.",
+  "caveatEn": "Reports one day apart gave 125,000 and 130,000. We lead with the smaller."
+ },
+ {
+  "id": "geuneulro",
+  "name": "그늘로",
+  "nameEn": "Geuneulro (Shade Route)",
+  "country": "KR",
+  "url": "https://ttubeok.com",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "app",
+  "category": "지도·생활",
+  "oneLiner": "그늘이 많은 길로 안내하는 길찾기 앱",
+  "oneLinerEn": "Walking directions that keep you in the shade",
+  "maker": null,
+  "makerNote": "수학교육과 대학생",
+  "makerNoteEn": "A university student in math education",
+  "aiTools": [
+   "Codex",
+   "Claude Code"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://www.donga.com/news/Economy/article/all/20260807/134438956/4"
+  },
+  "buildTime": "약 2주",
+  "buildTimeEn": "About two weeks",
+  "launched": "2026-07-13",
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 100000,
+    "approx": true,
+    "asOf": "2026-09-08",
+    "sourceName": "팁스터(메일리)",
+    "sourceUrl": "https://maily.so/tipster/posts/32z8dj1jrn4",
+    "trust": "maker"
+   },
+   {
+    "metric": "visits",
+    "value": 40000,
+    "approx": true,
+    "asOf": "2026-08-07",
+    "sourceName": "동아일보",
+    "sourceUrl": "https://www.donga.com/news/Economy/article/all/20260807/134438956/4",
+    "trust": "press"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 61,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store (한국)",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6791194669",
+    "trust": "store"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 10000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.unmet.ttubeok",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/kr/app/id6791194669",
+   "play": "https://play.google.com/store/apps/details?id=com.unmet.ttubeok"
+  },
+  "story": "해의 위치와 건물 높이를 계산해 그늘이 많은 길을 알려줘요. 버스에서 햇빛이 덜 드는 자리도 알려줘요. 폭염이 이어지던 8월에 앱스토어 무료 1위에 올랐어요.",
+  "storyEn": "The app works out where shade falls from the sun's position and building heights, then suggests a cooler walking route. It even tells you which side of the bus gets less sun. During an August 2026 heatwave near 40°C it topped Korea's free App Store chart.",
+  "spread": "40도에 가까운 폭염 때 입소문이 났어요.",
+  "spreadEn": "Word spread during a heatwave of nearly 40°C.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "online-gatbawi",
+  "name": "온라인 갓바위",
+  "nameEn": "Online Gatbawi (Wish-Granting Buddha)",
+  "country": "KR",
+  "url": null,
+  "urlStatus": null,
+  "urlCheckedOn": null,
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "소원 비는 바위 부처를 옮긴 3D 공간",
+  "oneLinerEn": "A 3D version of Korea's famous wish-granting stone Buddha",
+  "maker": null,
+  "makerNote": "비전공자 아버지와 아들",
+  "makerNoteEn": "A father and son without computer science degrees",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.idaegu.com/news/articleView.html?idxno=666745"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": null,
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 171709,
+    "approx": false,
+    "asOf": "2026-11-15",
+    "sourceName": "대구신문",
+    "sourceUrl": "https://www.idaegu.co.kr/news/articleView.html?idxno=565407",
+    "trust": "press"
+   },
+   {
+    "metric": "cumulative_visitors",
+    "value": 90000,
+    "approx": true,
+    "asOf": "2026-11",
+    "sourceName": "대구일보",
+    "sourceUrl": "https://www.idaegu.com/news/articleView.html?idxno=666745",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "한 가지 소원은 들어준다는 팔공산 갓바위를 온라인에 옮겼어요. 수능을 앞둔 가족과 우승을 바라는 야구팬이 함께 찾았어요. 한국시리즈 날에는 동시에 1천 명이 몰려 서버가 멈췄어요.",
+  "storyEn": "Gatbawi is a stone Buddha on a mountain near Daegu, said to grant one wish to each visitor. This online version drew families praying before the national college exam and baseball fans hoping for a title. About 1,000 people at once knocked the server over during the Korean Series.",
+  "spread": "삼성 라이온즈 팬들이 승리를 빌러 오면서 입소문이 났어요.",
+  "spreadEn": "It spread as Samsung Lions baseball fans came to pray for wins.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "yajang-map",
+  "name": "야장맵",
+  "nameEn": "Yajang Map (Outdoor Drinking Map)",
+  "country": "KR",
+  "url": null,
+  "urlStatus": null,
+  "urlCheckedOn": null,
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "야외 테이블 술집을 모은 지도",
+  "oneLinerEn": "Map of bars and eateries with outdoor tables",
+  "maker": null,
+  "makerNote": "소규모 제작팀",
+  "makerNoteEn": "A small maker team",
+  "aiTools": [
+   "Claude Code",
+   "Codex"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.hankyung.com/article/2026062601557"
+  },
+  "buildTime": "2~3주",
+  "buildTimeEn": "Two to three weeks",
+  "launched": "2026-04-10",
+  "figures": [
+   {
+    "metric": "monthly_active",
+    "value": 60000,
+    "approx": true,
+    "asOf": "2026-05",
+    "sourceName": "한국경제",
+    "sourceUrl": "https://www.hankyung.com/article/2026062601557",
+    "trust": "press"
+   },
+   {
+    "metric": "daily_peak",
+    "value": 8000,
+    "approx": true,
+    "asOf": "2026-05",
+    "sourceName": "한국경제",
+    "sourceUrl": "https://www.hankyung.com/article/2026062601557",
+    "trust": "press"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 12,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store (한국)",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6770031211",
+    "trust": "store"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 1000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=kr.yajangmap.app",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/kr/app/id6770031211",
+   "play": "https://play.google.com/store/apps/details?id=kr.yajangmap.app"
+  },
+  "story": "길가나 마당에 테이블을 놓은 술집, '야장'을 찾는 지도예요. 날씨 좋은 저녁에 자리를 찾아 헤매다가 만들게 됐대요. 등록된 곳 대부분은 이용자가 제보했어요.",
+  "storyEn": "'Yajang' means eating and drinking at tables set up outdoors, a warm-weather ritual in Korea. The makers built the map after struggling to find such places themselves. Most of the listed spots came from users.",
+  "spread": "광고 없이 인스타그램 등에서 입소문이 났어요.",
+  "spreadEn": "It spread by word of mouth, with no advertising.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "jeo-naeryeoyo",
+  "name": "저 내려요",
+  "nameEn": "Jeo Naeryeoyo (I'm Getting Off)",
+  "country": "KR",
+  "url": "https://jeonaeryeo.web.app/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "곧 비는 지하철 자리를 알려주는 서비스",
+  "oneLinerEn": "Riders share which subway seat is about to open up",
+  "maker": null,
+  "makerNote": "비개발자 광고기획자",
+  "makerNoteEn": "An advertising planner, not a developer",
+  "aiTools": [
+   "ChatGPT",
+   "Claude"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.khan.co.kr/article/202606021614001"
+  },
+  "buildTime": "4시간",
+  "buildTimeEn": "Four hours",
+  "launched": "2026-05-06",
+  "figures": [
+   {
+    "metric": "cumulative_visitors",
+    "value": 45000,
+    "approx": true,
+    "asOf": "2026-06-02",
+    "sourceName": "경향신문",
+    "sourceUrl": "https://www.khan.co.kr/article/202606021614001",
+    "trust": "press"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 5,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store (한국)",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6775585122",
+    "trust": "store"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 500,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=io.jeonaelyeo.app",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/kr/app/id6775585122",
+   "play": "https://play.google.com/store/apps/details?id=io.jeonaelyeo.app"
+  },
+  "story": "내 앞에 앉은 사람이 언제 내릴지 궁금했던 마음에서 나왔어요. 내릴 역을 올려 두면 서 있는 사람이 곧 빌 자리를 알 수 있어요. 앱을 만들어 본 적 없는 사람이 4시간 만에 완성했어요.",
+  "storyEn": "Anyone standing on a packed Seoul subway wonders when the person in front will get off. Here riders post their stop so others can see which seat will open next. Someone who had never built an app finished it in four hours.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "gazua-temple",
+  "name": "가즈아 법당",
+  "nameEn": "Gazua Temple (To-the-Moon Temple)",
+  "country": "KR",
+  "url": "https://gazuasansa.vercel.app/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "주식 차트 앞에서 절하는 패러디 법당",
+  "oneLinerEn": "A parody temple where investors bow to live stock charts",
+  "maker": null,
+  "makerNote": "9년 차 개발자",
+  "makerNoteEn": "A developer with nine years of experience",
+  "aiTools": [
+   "Claude"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.fnnews.com/news/202611091705247018"
+  },
+  "buildTime": "3~4시간",
+  "buildTimeEn": "Three to four hours",
+  "launched": "2026-10-30",
+  "figures": [
+   {
+    "metric": "cumulative_visitors",
+    "value": 35000,
+    "approx": true,
+    "asOf": "2026-11-17",
+    "sourceName": "SBS",
+    "sourceUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008849756",
+    "trust": "press"
+   },
+   {
+    "metric": "daily_peak",
+    "value": 10000,
+    "approx": true,
+    "asOf": "2026-11-17",
+    "sourceName": "SBS",
+    "sourceUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008849756",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "불상 자리에 삼성전자 같은 종목의 실시간 차트를 걸어 둔 온라인 법당이에요. 오르길 빌며 절하거나 손실을 털어놔요. 온라인 절 '산사'를 보고 떠올려 퇴근 후 몇 시간 만에 만들었어요.",
+  "storyEn": "'Gazua' ('let's go!') is what Korean retail investors shout when they want prices to rise. In this parody temple a live stock chart hangs where the Buddha would be, and visitors bow or confess their losses. A developer made it in a few hours after work, inspired by the online temple Sansa.",
+  "spread": "주가가 크게 떨어진 시기에 투자자들 사이에서 퍼졌어요.",
+  "spreadEn": "It spread among investors during a sharp market fall.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "11월 9일에는 누적 1만 5천 명, 17일에는 3만 5천 명으로 보도됐어요.",
+  "caveatEn": "Reported at 15,000 visitors on 9 November and 35,000 on 17 November."
+ },
+ {
+  "id": "the-rookie",
+  "name": "더 루키: 고교야구선수 키우기",
+  "nameEn": "The Rookie: High School Baseball",
+  "country": "KR",
+  "url": "https://therookielab.app/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "고교 야구선수를 3년간 키우는 게임",
+  "oneLinerEn": "Raise a high school baseball player up to draft day",
+  "maker": null,
+  "makerNote": "직장인 개인 개발자",
+  "makerNoteEn": "An office worker developing solo",
+  "aiTools": [
+   "Claude Code"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://v.daum.net/v/20260913073206738"
+  },
+  "buildTime": "약 1년",
+  "buildTimeEn": "About a year",
+  "launched": "2026-07-17",
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 32179,
+    "approx": false,
+    "asOf": "2026-09-12",
+    "sourceName": "경기일보(다음 뉴스)",
+    "sourceUrl": "https://v.daum.net/v/20260913073206738",
+    "trust": "press"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 975,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store (한국)",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6800343219",
+    "trust": "store"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 10000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.therookie.game",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/kr/app/id6800343219",
+   "play": "https://play.google.com/store/apps/details?id=com.therookie.game"
+  },
+  "story": "선수 한 명을 골라 입학부터 신인 드래프트까지 키우는 게임이에요. 직장인이 평일에도 다섯 시간씩 들여 만들었어요. 베타를 연 지 두 달이 안 돼 접속이 40만 회를 넘었어요.",
+  "storyEn": "You guide one player through three years of Korean high school baseball to the pro draft. An office worker built it, spending at least five hours on it every weekday. The beta passed 400,000 sessions in under two months.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "cagong-map",
+  "name": "카공지도",
+  "nameEn": "Cagong Map (Study Cafe Map)",
+  "country": "KR",
+  "url": "https://xn--ob0b42knwutje.com/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "공부하기 좋은 카페를 모은 지도",
+  "oneLinerEn": "Map of cafes that are good for studying",
+  "maker": null,
+  "makerNote": "20대 개인 제작자",
+  "makerNoteEn": "A solo maker in their twenties",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://m.news.nate.com/view/20260713n00341"
+  },
+  "buildTime": "3일",
+  "buildTimeEn": "Three days",
+  "launched": "2026-05",
+  "figures": [
+   {
+    "metric": "cumulative_visitors",
+    "value": 23000,
+    "approx": true,
+    "asOf": "2026-07-13",
+    "sourceName": "조선일보(네이트 뉴스)",
+    "sourceUrl": "https://m.news.nate.com/view/20260713n00341",
+    "trust": "press"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 3,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store (한국)",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6776977905",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/kr/app/id6776977905",
+   "play": null
+  },
+  "story": "카페에서 공부하는 '카공'에 맞는 곳을 찾는 지도예요. 이용자가 카페 정보를 적어 함께 나눠요. 사흘 만에 만들어 한 달 만에 2만 3천 명이 다녀갔어요.",
+  "storyEn": "'Cagong' is Korean shorthand for studying in cafes, a daily habit for many students. Users add details about cafes that suit it. It took three days to build and drew 23,000 visitors in its first month.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "문을 연 뒤 첫 한 달의 값이에요.",
+  "caveatEn": "This covers the first month after launch."
+ },
+ {
+  "id": "second-life-baseball",
+  "name": "이번 생은 야구다",
+  "nameEn": "Second Life Baseball Career",
+  "country": "KR",
+  "url": "https://slbcareer.com",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "드래프트부터 은퇴까지 야구 인생 게임",
+  "oneLinerEn": "Live a whole baseball career, from draft to retirement",
+  "maker": null,
+  "makerNote": "자영업자, 개발 비전공",
+  "makerNoteEn": "A small business owner without developer training",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://v.daum.net/v/20260913073206738"
+  },
+  "buildTime": "3일",
+  "buildTimeEn": "Three days",
+  "launched": null,
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 18529,
+    "approx": false,
+    "asOf": "2026-09-12",
+    "sourceName": "경기일보(다음 뉴스)",
+    "sourceUrl": "https://v.daum.net/v/20260913073206738",
+    "trust": "press"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 182,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store (한국)",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6819516070",
+    "trust": "store"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 10000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.slbcareer.app",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/kr/app/id6819516070",
+   "play": "https://play.google.com/store/apps/details?id=com.slbcareer.app"
+  },
+  "story": "고3 선수로 시작해 은퇴까지 야구 인생을 살아 보는 게임이에요. 폭우로 일을 쉬게 된 자영업자가 혼자 즐기려고 사흘 만에 만들었어요. 이용자들이 보낸 후원금도 100만 원을 넘었어요.",
+  "storyEn": "You start as a high school senior and play through to retirement. A small business owner made it in three days when heavy rain stopped work, just for personal fun. Players have since donated more than 1 million won.",
+  "spread": "야구 커뮤니티에 소개되면서 이용자가 늘었어요.",
+  "spreadEn": "It grew after being shared in a baseball community.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "food-doesnt-come",
+  "name": "음식만안와요",
+  "nameEn": "Only the Food Never Arrives",
+  "country": "KR",
+  "url": "https://www.xn--lz2bv9nd1bm2a9lo9a.com/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "app",
+  "category": "쉼·놀이",
+  "oneLiner": "주문하는 기분만 내는 가짜 배달앱",
+  "oneLinerEn": "A pretend delivery app: order all you like, nothing arrives",
+  "maker": null,
+  "makerNote": "개인 개발자",
+  "makerNoteEn": "A solo developer",
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://brunch.co.kr/@solobiznight/48"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": null,
+  "figures": [
+   {
+    "metric": "ios_ratings",
+    "value": 6,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store (한국)",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6805903190",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/kr/app/id6805903190",
+   "play": null
+  },
+  "story": "메뉴를 고르고 주문까지 하지만 음식은 오지 않아요. 배달비를 아끼면서 주문하는 재미만 느끼는 서비스예요. 챗GPT로 만든 데모에서 시작했고, 지금은 앱으로 이어지고 있어요.",
+  "storyEn": "You browse menus and place an order, but no food comes and no money leaves. It scratches the itch for people cutting back on delivery costs. It began as a ChatGPT demo and now continues as an app.",
+  "spread": "X에 올린 소개 글이 조회수 500만 회를 기록했어요.",
+  "spreadEn": "The launch post on X reached 5 million views.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "웹 버전은 문을 닫았고 지금은 앱만 있어요.",
+  "caveatEn": "The web version has closed. Only the app remains."
+ },
+ {
+  "id": "slotbound",
+  "name": "슬롯바운드",
+  "nameEn": "Slotbound",
+  "country": "KR",
+  "url": "https://store.steampowered.com/app/4459590",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "슬롯머신을 돌려 군대를 모으는 PC 게임",
+  "oneLinerEn": "Spin a slot machine to summon an army in this PC roguelike",
+  "maker": null,
+  "makerNote": "게임 개발이 처음인 1인 개발자",
+  "makerNoteEn": "A first-time solo game developer",
+  "aiTools": [
+   "GitHub Copilot",
+   "Codex"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.inven.co.kr/webzine/news/?news=323777"
+  },
+  "buildTime": "약 1년",
+  "buildTimeEn": "About a year",
+  "launched": "2026-11",
+  "figures": [
+   {
+    "metric": "copies_sold",
+    "value": 200000,
+    "approx": true,
+    "asOf": "2026-11-24",
+    "sourceName": "인벤",
+    "sourceUrl": "https://www.inven.co.kr/webzine/news/?news=323777",
+    "trust": "press"
+   },
+   {
+    "metric": "revenue_krw",
+    "value": 1800000000,
+    "approx": true,
+    "asOf": "2026-11-24",
+    "sourceName": "인벤",
+    "sourceUrl": "https://www.inven.co.kr/webzine/news/?news=323777",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "3x3 슬롯머신을 돌려 유닛을 부르고 적을 막는 PC 게임이에요. 게임을 처음 만든 개발자가 군 적금으로 버티며 1년 동안 혼자 만들었어요. 출시 일주일 만에 20만 장 넘게 팔렸어요.",
+  "storyEn": "Spin a 3x3 slot machine to summon units and hold off enemies. The first-time developer worked alone for a year, living on savings from Korea's mandatory military service. It sold more than 200,000 copies on Steam in its first week.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "슬롯머신은 게임 방식일 뿐 돈을 거는 서비스가 아니에요.",
+  "caveatEn": "The slot machine is a game mechanic. No betting is involved."
+ },
+ {
+  "id": "seokgamoney",
+  "name": "석가머니",
+  "nameEn": "Seokgamoney (Lucky Buddha)",
+  "country": "KR",
+  "url": "https://seokgamoney.xyz",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "app",
+  "category": "쉼·놀이",
+  "oneLiner": "목탁 치고 염주 굴리며 운을 모으는 앱",
+  "oneLinerEn": "Tap a wooden gong and roll prayer beads to collect luck",
+  "maker": null,
+  "makerNote": null,
+  "makerNoteEn": null,
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://www.careet.net/2006"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-07-04",
+  "figures": [
+   {
+    "metric": "ios_ratings",
+    "value": 4011,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store (한국)",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6778568911",
+    "trust": "store"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 50000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=kim.seokgamoney.app",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/kr/app/id6778568911",
+   "play": "https://play.google.com/store/apps/details?id=kim.seokgamoney.app"
+  },
+  "story": "화날 땐 목탁, 불안할 땐 염주로 마음을 가라앉히는 앱이에요. 이름은 석가모니와 '머니'를 섞은 말장난이에요. 바이브 코딩으로 시작해 세 나라 앱스토어 1위에 올랐다고 소개됐어요.",
+  "storyEn": "The name is a pun on Sakyamuni, the Buddha, and 'money'. You tap a monk's wooden gong or roll prayer beads to calm down and collect luck, part of a wave of playful Buddhism among young Koreans. A trend magazine reports it topped the App Store in three countries.",
+  "spread": "입소문을 타고 순위가 올랐어요.",
+  "spreadEn": "It climbed the charts by word of mouth.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "trend-widget",
+  "name": "실검위젯",
+  "nameEn": "Trend Widget",
+  "country": "KR",
+  "url": "https://www.trendwidget.app/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "app",
+  "category": "정보",
+  "oneLiner": "홈 화면에서 보는 실시간 검색어 위젯",
+  "oneLinerEn": "Home screen widget showing what Korea is searching for now",
+  "maker": null,
+  "makerNote": "경력 8~9년 차 제작자",
+  "makerNoteEn": "A maker with eight to nine years of development experience",
+  "aiTools": [
+   "Kiro",
+   "Cursor"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.gpters.org/dev/post/service-created-vibe-coding-x5dpT0BzKfnigQG"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2025-08-18",
+  "figures": [
+   {
+    "metric": "downloads",
+    "value": 20000,
+    "approx": true,
+    "asOf": "2025-10-29",
+    "sourceName": "지피터스",
+    "sourceUrl": "https://www.gpters.org/dev/post/service-created-vibe-coding-x5dpT0BzKfnigQG",
+    "trust": "maker"
+   },
+   {
+    "metric": "daily_peak",
+    "value": 4000,
+    "approx": true,
+    "asOf": "2025-10-29",
+    "sourceName": "지피터스",
+    "sourceUrl": "https://www.gpters.org/dev/post/service-created-vibe-coding-x5dpT0BzKfnigQG",
+    "trust": "maker"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 336,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store (한국)",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6749870074",
+    "trust": "store"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 10000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.coincurator.homenow",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/kr/app/id6749870074",
+   "play": "https://play.google.com/store/apps/details?id=com.coincurator.homenow"
+  },
+  "story": "지금 많이 찾는 검색어를 홈 화면에서 바로 보여주는 앱이에요. 검색어를 누르면 AI가 관련 소식을 요약해 줘요. 제작자가 직접 쓰고 싶어서 만들었대요.",
+  "storyEn": "Korean portals once showed a live list of top searches, and many people miss it. This app puts such a list on your home screen, with AI summaries of the news behind each term. The maker first built it for personal use.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "reincarnated-pitcher",
+  "name": "야구 못하면 또 환생함: 투수 키우기",
+  "nameEn": "Reincarnated Pitcher",
+  "country": "KR",
+  "url": "https://baseball-reincarnation.vercel.app",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "실패하면 환생해 다시 크는 투수 게임",
+  "oneLinerEn": "Fail the draft, get reborn, and pitch again",
+  "maker": null,
+  "makerNote": "전직 외과 의사인 1인 개발자",
+  "makerNoteEn": "A former surgeon, now a solo developer",
+  "aiTools": [
+   "Codex"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://yozm.wishket.com/magazine/detail/3968/"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-07-31",
+  "figures": [
+   {
+    "metric": "copies_sold",
+    "value": 2000,
+    "approx": true,
+    "asOf": "2026-09-30",
+    "sourceName": "요즘IT",
+    "sourceUrl": "https://yozm.wishket.com/magazine/detail/3968/",
+    "trust": "maker"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 211,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store (한국)",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6794754217",
+    "trust": "store"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 100,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.solkim.baseball.android",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/kr/app/id6794754217",
+   "play": "https://play.google.com/store/apps/details?id=com.solkim.baseball.android"
+  },
+  "story": "고교 투수를 키워 프로 지명에 도전하고, 실패하면 기억을 안고 다시 태어나요. 첫 일주일은 한 개도 안 팔렸는데, 한 개가 팔린 뒤 며칠 만에 스포츠 유료 게임 1위에 올랐어요.",
+  "storyEn": "Train a high school pitcher for the pro draft; fail, and you are reborn with your memories. It sold nothing in its first week, then reached number one among paid sports games in Korea's App Store days after the first sale.",
+  "spread": "유료 차트에 노출되면서 판매가 늘었어요.",
+  "spreadEn": "Sales grew once it appeared on the paid chart.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "kyro",
+  "name": "키로",
+  "nameEn": "KYRO",
+  "country": "KR",
+  "url": null,
+  "urlStatus": null,
+  "urlCheckedOn": null,
+  "kind": "app",
+  "category": "쉼·놀이",
+  "oneLiner": "달린 길로 땅을 차지하는 러닝 앱",
+  "oneLinerEn": "Running app where your route claims territory on a map",
+  "maker": null,
+  "makerNote": "비개발자 1인 창업자 (초등교육과 졸업)",
+  "makerNoteEn": "A solo founder who trained as a primary school teacher",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.donga.com/news/The%2BGeeks/article/all/20261023/134896035/2"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-01-22",
+  "figures": [
+   {
+    "metric": "members",
+    "value": 300000,
+    "approx": true,
+    "asOf": "2026-10-22",
+    "sourceName": "동아일보",
+    "sourceUrl": "https://www.donga.com/news/The%2BGeeks/article/all/20261023/134896035/2",
+    "trust": "press"
+   },
+   {
+    "metric": "members",
+    "value": 80000,
+    "approx": true,
+    "asOf": "2026-05-12",
+    "sourceName": "바이라인네트워크",
+    "sourceUrl": "https://byline.network/2026/05/0512-5/",
+    "trust": "press"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 131,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store (한국)",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6755943100",
+    "trust": "store"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 100000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.kyroinc.kyro_frontend",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/kr/app/id6755943100",
+   "play": "https://play.google.com/store/apps/details?id=com.kyroinc.kyro_frontend"
+  },
+  "story": "달린 길로 도형을 그리면 그 안이 내 땅이 되는 러닝 앱이에요. 다른 사람의 땅을 빼앗을 수도 있어요. 코딩을 해본 적 없던 창업자가 지금도 직원 없이 혼자 운영해요.",
+  "storyEn": "Draw a loop with your run and the area inside becomes your territory, until another runner takes it. The founder trained as a primary school teacher and had never coded before using AI. The app still runs without any employees.",
+  "spread": "출시 석 달 전부터 인스타그램 릴스로 개발 과정을 공개했어요.",
+  "spreadEn": "The founder shared the making of the app on Instagram Reels from three months before launch.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "lolspi",
+  "name": "롤스피",
+  "nameEn": "LoLSPI (LCK Team Stock Game)",
+  "country": "KR",
+  "url": "https://lolspi.kr",
+  "urlStatus": "HTTP 503",
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "게임",
+  "oneLiner": "e스포츠 팀을 주식처럼 사고파는 모의투자",
+  "oneLinerEn": "Trade esports teams like stocks with play money",
+  "maker": null,
+  "makerNote": "자연 계열 박사 연구원 (개발 비전공)",
+  "makerNoteEn": "A doctoral-level science researcher, not a developer",
+  "aiTools": [
+   "ChatGPT",
+   "Gemini",
+   "Claude"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.playforum.net/news/articleView.html?idxno=634563"
+  },
+  "buildTime": "첫 버전 이틀",
+  "buildTimeEn": "First version in two days",
+  "launched": null,
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 15000,
+    "approx": true,
+    "asOf": "2026-06-09",
+    "sourceName": "플레이포럼",
+    "sourceUrl": "https://www.playforum.net/news/articleView.html?idxno=634563",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "리그 오브 레전드 한국 리그 팀을 주식처럼 사고파는 모의투자 사이트예요. 인터넷 방송 코너를 보던 시청자가 직접 해보고 싶어서 만들었어요. 방송 시간에는 사람이 몰려 서버가 버거웠대요.",
+  "storyEn": "Fans trade teams from the LCK, Korea's League of Legends league, as if they were shares, with no real money. A viewer built it after watching a streaming show that did the same thing. Traffic during the show strained the server.",
+  "spread": "원작 인터넷 방송 시청자들 사이에서 퍼졌어요.",
+  "spreadEn": "It spread among viewers of the streaming show it is based on.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "bwajuma-club",
+  "name": "이것도 봐주마 협회",
+  "nameEn": "Bwajuma Club (RESCENE Fan Site)",
+  "country": "KR",
+  "url": "https://bwajuma.club",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "정보",
+  "oneLiner": "걸그룹 리센느 영상을 모아 보는 팬사이트",
+  "oneLinerEn": "Fan site collecting videos of the K-pop group RESCENE",
+  "maker": null,
+  "makerNote": "부업하는 개인 개발자",
+  "makerNoteEn": "A solo maker with a side job",
+  "aiTools": [
+   "Claude Code"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://yozm.wishket.com/magazine/detail/4062/"
+  },
+  "buildTime": "3일",
+  "buildTimeEn": "Three days",
+  "launched": "2026-08-01",
+  "figures": [
+   {
+    "metric": "members",
+    "value": 5426,
+    "approx": false,
+    "asOf": "2026-11-22",
+    "sourceName": "요즘IT",
+    "sourceUrl": "https://yozm.wishket.com/magazine/detail/4062/",
+    "trust": "maker"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 10,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=club.bwajuma.app",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": "https://play.google.com/store/apps/details?id=club.bwajuma.app"
+  },
+  "story": "걸그룹 리센느 영상을 모으고, 내가 본 기록을 남기는 팬사이트예요. 많이 볼수록 협회 등급이 올라요. 이름은 팬들이 영상마다 다는 '그래 봐주마' 댓글에서 따왔어요.",
+  "storyEn": "The site gathers videos of the K-pop girl group RESCENE and tracks what you have watched, raising your rank as you go. Its name comes from a running joke in fans' comments: 'fine, I'll watch this one too.' It went from idea to launch in three days.",
+  "spread": "구독자 481명인 채널에 올린 소개 영상이 유튜브 추천을 탔어요.",
+  "spreadEn": "An intro video on a 481-subscriber YouTube channel was picked up by recommendations.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "비공식 팬사이트예요.",
+  "caveatEn": "An unofficial fan site."
+ },
+ {
+  "id": "daydream-intranet",
+  "name": "백일몽 사내 인트라넷",
+  "nameEn": "Daydream Inc. Intranet (Fan Project)",
+  "country": "KR",
+  "url": "https://daydream-intranet.lovable.app/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "웹소설 속 회사 사내망을 옮긴 팬 사이트",
+  "oneLinerEn": "Fan-made intranet of a fictional company from a web novel",
+  "maker": null,
+  "makerNote": "비개발자 (당시 대학 졸업 직후)",
+  "makerNoteEn": "A non-developer, recently out of university",
+  "aiTools": [
+   "Lovable",
+   "Claude Code",
+   "Gemini"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://yozm.wishket.com/magazine/detail/3628/"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": null,
+  "figures": [
+   {
+    "metric": "cumulative_visitors",
+    "value": 490000,
+    "approx": true,
+    "asOf": "2026-02-26",
+    "sourceName": "요즘IT",
+    "sourceUrl": "https://yozm.wishket.com/magazine/detail/3628/",
+    "trust": "maker"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "웹소설 '괴담에 떨어져도 출근을 해야 하는구나'에 나오는 회사의 사내망을 진짜처럼 만든 팬 작품이에요. 들어가면 그 회사 직원이 된 기분이 들어요. 제작 과정도 노션에 꼼꼼히 공개했어요.",
+  "storyEn": "In a popular Korean web novel, office workers at a fictional company deal with ghost stories for a living. A fan with no developer background recreated that company's internal website in convincing detail. The making-of notes were published too.",
+  "spread": "링크드인 글이 조회수 300만을 기록했어요.",
+  "spreadEn": "A LinkedIn post about it reached 3 million views.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "비공식 팬 작품이에요.",
+  "caveatEn": "An unofficial fan project."
+ },
+ {
+  "id": "sauna-goyo",
+  "name": "사우나 고요",
+  "nameEn": "Sauna Goyo (Quiet Sauna)",
+  "country": "KR",
+  "url": "https://saunagoyo.com/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "냉탕과 온탕을 오가는 3D 온라인 사우나",
+  "oneLinerEn": "A calm 3D online sauna with hot and cold pools",
+  "maker": null,
+  "makerNote": "이직 준비 중이던 마케터",
+  "makerNoteEn": "A marketer between jobs",
+  "aiTools": [
+   "Claude",
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://news.mtn.co.kr/article/2026111214392996468"
+  },
+  "buildTime": "첫 버전 4시간",
+  "buildTimeEn": "First version in four hours",
+  "launched": "2026-10",
+  "figures": [
+   {
+    "metric": "cumulative_visitors",
+    "value": 60000,
+    "approx": true,
+    "asOf": "2026-11-13",
+    "sourceName": "MTN 머니투데이방송",
+    "sourceUrl": "https://news.mtn.co.kr/article/2026111214392996468",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "사우나와 냉탕, 노천탕을 소리와 함께 즐기는 3D 공간이에요. 혼자 들어온 사람이 외롭지 않게 '고요지기' 캐릭터가 곁을 지켜요. 첫날에만 2만 명이 들어와 서버가 멈췄어요.",
+  "storyEn": "Public bathhouses are a beloved way to unwind in Korea, and this browser space recreates one with sound. A character called the Goyo keeper sits with you so you are never alone. On day one 20,000 people came and the server stopped.",
+  "spread": "소셜미디어에서 입소문이 났어요.",
+  "spreadEn": "Word spread on social media.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "striker-career",
+  "name": "스트라이커 키우기: 세계 정상을 향해",
+  "nameEn": "Raise a Striker: Road to the Top",
+  "country": "KR",
+  "url": null,
+  "urlStatus": null,
+  "urlCheckedOn": null,
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "축구선수 한 명의 커리어를 키우는 게임",
+  "oneLinerEn": "Build one footballer's career, choice by choice",
+  "maker": null,
+  "makerNote": "경영학과 1학년 대학생",
+  "makerNoteEn": "A first-year business student",
+  "aiTools": [
+   "ChatGPT",
+   "Codex"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://zdnet.co.kr/view?no=20261112111211"
+  },
+  "buildTime": "약 50일",
+  "buildTimeEn": "About 50 days",
+  "launched": "2026-10-10",
+  "figures": [
+   {
+    "metric": "ios_ratings",
+    "value": 153,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store (한국)",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6820143017",
+    "trust": "store"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 500,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.yoram.strikercareer",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/kr/app/id6820143017",
+   "play": "https://play.google.com/store/apps/details?id=com.yoram.strikercareer"
+  },
+  "story": "선수를 키우며 중요한 순간마다 선택하거나 미니게임을 하는 축구 게임이에요. 게임을 만들어 본 적 없는 대학생이 50일 만에 완성했어요. 한국 앱스토어 유료 게임 1위에 올랐어요.",
+  "storyEn": "You raise a footballer, making choices and playing mini-games at key moments. A first-year university student with no game-making experience finished it in about 50 days. It reached number one among paid games in Korea's App Store.",
+  "spread": "광고 없이 스레드와 인스타그램에서 알렸어요.",
+  "spreadEn": "It was promoted on Threads and Instagram without paid ads.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "direct-dating",
+  "name": "다이렉트데이팅(dd)",
+  "nameEn": "Direct Dating (dd)",
+  "country": "KR",
+  "url": null,
+  "urlStatus": null,
+  "urlCheckedOn": null,
+  "kind": "web",
+  "category": "기타",
+  "oneLiner": "운동하는 사람을 DM으로 잇는 소개팅",
+  "oneLinerEn": "Matches people who work out, entirely over Instagram DMs",
+  "maker": null,
+  "makerNote": "건축 전공 비개발자 창업자",
+  "makerNoteEn": "A founder who studied architecture, not coding",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.hankyung.com/article/202609233686H"
+  },
+  "buildTime": "첫 이용자까지 3주, 결제까지 6주",
+  "buildTimeEn": "Three weeks to first users, six to payments",
+  "launched": null,
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 1470,
+    "approx": true,
+    "asOf": "2026-09-22",
+    "sourceName": "한국경제",
+    "sourceUrl": "https://www.hankyung.com/article/202609233686H",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "앱 없이 인스타그램 메시지만으로 운동하는 사람들을 이어주는 소개팅 서비스예요. 코드를 배운 적 없는 창업자가 만들었어요. 한 달 운영비는 32만 원이에요.",
+  "storyEn": "There is no app: matching happens entirely through Instagram messages, for people who exercise. The founder had never learned to code. Running costs are about 320,000 won a month.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "suseong-rsts",
+  "name": "부동산 안전거래 시스템(RSTS)",
+  "nameEn": "RSTS (Safe Property Deal Checker)",
+  "country": "KR",
+  "url": null,
+  "urlStatus": null,
+  "urlCheckedOn": null,
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "구청 공무원이 만든 부동산 거래 점검 도구",
+  "oneLinerEn": "A property-deal safety tool built by a city district official",
+  "maker": null,
+  "makerNote": "대구 수성구 공무원 (코딩 비전공)",
+  "makerNoteEn": "A district office employee in Daegu, not a coder",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.kbmaeil.com/article/20261105500544"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": null,
+  "figures": [
+   {
+    "metric": "visits",
+    "value": 11125,
+    "approx": false,
+    "asOf": "2026-11-05",
+    "sourceName": "경북매일",
+    "sourceUrl": "https://www.kbmaeil.com/article/20261105500544",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "대구 수성구에서 부동산 업무를 하는 공무원이 직접 만든 거래 안전 도구예요. 외부 업체에 맡기지 않고 바이브 코딩으로 만들었어요. 공개 두 달 만에 접속이 1만 회를 넘었어요.",
+  "storyEn": "An official who handles property matters at a district office in Daegu built this tool to make real estate deals safer. It was made with vibe coding, not by an outside contractor. It passed 10,000 visits within two months.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "사람 수가 아니라 접속 횟수예요.",
+  "caveatEn": "This counts visits, not separate people."
+ },
+ {
+  "id": "pieceful",
+  "name": "Pieceful",
+  "nameEn": "Pieceful",
+  "country": "KR",
+  "url": "https://solmatter.kr",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "app",
+  "category": "지도·생활",
+  "oneLiner": "아이의 하루를 남기는 육아 기록 앱",
+  "oneLinerEn": "A parenting journal app for recording a child's day",
+  "maker": null,
+  "makerNote": "전직 외과 의사인 전업주부",
+  "makerNoteEn": "A former surgeon turned stay-at-home parent",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.joongang.co.kr/article/25423878"
+  },
+  "buildTime": "보름 남짓",
+  "buildTimeEn": "Just over two weeks",
+  "launched": "2025-12-23",
+  "figures": [
+   {
+    "metric": "ios_ratings",
+    "value": 7,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store (한국)",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6756474655",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/kr/app/id6756474655",
+   "play": null
+  },
+  "story": "아이가 어린이집에 간 사이 바이브 코딩을 독학해 만든 첫 앱이에요. 유료 앱인데도 2026년 1월과 2월 라이프스타일 분야 판매액 1위에 올랐어요.",
+  "storyEn": "A former surgeon learned vibe coding while their child was at daycare, and this parenting journal was the first result. Though it is a paid app, it topped Korea's paid lifestyle chart by sales in January and February 2026.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "broken-soul",
+  "name": "브로큰소울",
+  "nameEn": "Broken Soul",
+  "country": "KR",
+  "url": null,
+  "urlStatus": null,
+  "urlCheckedOn": null,
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "보스전만 이어지는 모바일 액션 게임",
+  "oneLinerEn": "Mobile action game that is all boss fights",
+  "maker": null,
+  "makerNote": "비개발자 IT 기획자",
+  "makerNoteEn": "An IT planner, not a developer",
+  "aiTools": [
+   "ChatGPT",
+   "Claude",
+   "Cursor"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://news.hada.io/topic?id=21499"
+  },
+  "buildTime": "약 1.5개월",
+  "buildTimeEn": "About six weeks",
+  "launched": null,
+  "figures": [
+   {
+    "metric": "play_installs_floor",
+    "value": 10000,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=xyz.brokensoul.mygame",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": "https://play.google.com/store/apps/details?id=xyz.brokensoul.mygame"
+  },
+  "story": "공격, 방어, 회피만으로 보스와 싸우는 세로 화면 액션 게임이에요. 개발도 그림도 처음인 기획자가 혼자 만들 수 있을지 시험해 보려고 시작했어요.",
+  "storyEn": "You fight one boss after another by attacking, blocking and dodging on a vertical phone screen. A planner who had never coded or drawn game art started it to test whether one person could make a game with AI.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "munchae",
+  "name": "문채",
+  "nameEn": "Munchae (Sentence Collector)",
+  "country": "KR",
+  "url": "https://munchae.kr",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "app",
+  "category": "도구",
+  "oneLiner": "마음에 든 문장을 모으고 필사하는 앱",
+  "oneLinerEn": "Save and copy out sentences that moved you",
+  "maker": null,
+  "makerNote": "영상 제작 일을 하는 비개발자",
+  "makerNoteEn": "A video producer, not a developer",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.khan.co.kr/article/202606021614001"
+  },
+  "buildTime": "7일",
+  "buildTimeEn": "Seven days",
+  "launched": "2026-03-26",
+  "figures": [
+   {
+    "metric": "ios_ratings",
+    "value": 1,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store (한국)",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6760630802",
+    "trust": "store"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 100,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=kr.munchae.app",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/kr/app/id6760630802",
+   "play": "https://play.google.com/store/apps/details?id=kr.munchae.app"
+  },
+  "story": "책이나 일상에서 만난 문장을 저장하고 따라 쓰는 앱이에요. 쓰던 독서 앱이 아쉬웠던 제작자가 일주일 만에 만들었어요.",
+  "storyEn": "Copying out favourite passages by hand is a popular quiet hobby in Korea, and this app is made for it. Its maker, unhappy with existing reading apps, built one in a week with AI.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "half-and-half",
+  "name": "딱 반반",
+  "nameEn": "Ttak Banban (Exactly Half)",
+  "country": "KR",
+  "url": null,
+  "urlStatus": null,
+  "urlCheckedOn": null,
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "과일을 정확히 반으로 자르는 미니 게임",
+  "oneLinerEn": "Mini-game: slice the fruit exactly in half",
+  "maker": null,
+  "makerNote": "개인 제작자",
+  "makerNoteEn": "A solo maker",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://toss.im/apps-in-toss/blog/mini-app-ad-revenue-6-experiments"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": null,
+  "figures": [
+   {
+    "metric": "daily_peak",
+    "value": 1637,
+    "approx": false,
+    "asOf": "2026-11",
+    "sourceName": "앱인토스 블로그",
+    "sourceUrl": "https://toss.im/apps-in-toss/blog/mini-app-ad-revenue-6-experiments",
+    "trust": "maker"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "화면에 나온 과일을 정확히 반으로 자르는 토스 앱 속 게임이에요. 석 달 가까이 손대지 않다가 추천에 뜨면서 이용자가 늘자 다시 고치기 시작했어요.",
+  "storyEn": "Cut each fruit exactly in two. It runs inside Toss, a finance app used by some 30 million Koreans. The maker had left it alone for nearly three months until recommendations brought in players.",
+  "spread": "토스 앱의 추천 기준이 바뀐 뒤 이용자가 늘었어요.",
+  "spreadEn": "Players arrived after Toss changed how it recommends mini-apps.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "공개된 하루 이용자 중 가장 큰 값이에요.",
+  "caveatEn": "This is the largest daily figure the maker published."
+ },
+ {
+  "id": "fever2048",
+  "name": "FEVER2048",
+  "nameEn": "FEVER2048",
+  "country": "KR",
+  "url": "https://xeno-xeno.github.io/10minute.studio/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "파워카드를 더한 2048 숫자 퍼즐",
+  "oneLinerEn": "The 2048 number puzzle with power cards added",
+  "maker": null,
+  "makerNote": "비개발자 기획자",
+  "makerNoteEn": "A planner, not a developer",
+  "aiTools": [
+   "Claude Code",
+   "Gemini CLI",
+   "Cursor"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.clien.net/service/board/use/19092198"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2025-11-03",
+  "figures": [
+   {
+    "metric": "ios_ratings",
+    "value": 5,
+    "approx": false,
+    "asOf": "2026-12-25",
+    "sourceName": "App Store (한국)",
+    "sourceUrl": "https://apps.apple.com/kr/app/id6753706909",
+    "trust": "store"
+   },
+   {
+    "metric": "play_installs_floor",
+    "value": 100,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.tenminutestudio.fever2048.AOS",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/kr/app/id6753706909",
+   "play": "https://play.google.com/store/apps/details?id=com.tenminutestudio.fever2048.AOS"
+  },
+  "story": "지하철 두세 정거장 사이에 즐길 만한 숫자 퍼즐이에요. 비개발자가 앱을 출시까지 할 수 있을지 궁금해서 도전했고, 과정을 커뮤니티에 자세히 남겼어요.",
+  "storyEn": "A number puzzle meant to fit into a few subway stops. Its maker, not a developer, wanted to see whether vibe coding could carry an app all the way to release, and wrote up the whole process online.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "dubai-cookie-map",
+  "name": "두쫀쿠맵",
+  "nameEn": "Dubai Cookie Map",
+  "country": "KR",
+  "url": "https://www.dubaicookiemap.com",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "두바이 쫀득 쿠키 재고를 보여주는 지도",
+  "oneLinerEn": "Live stock map for Korea's Dubai chewy cookie craze",
+  "maker": null,
+  "makerNote": "본업이 의사인 1인 개발자",
+  "makerNoteEn": "A doctor who codes on the side",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://www.hankyung.com/article/2026062601557"
+  },
+  "buildTime": "토스 앱 버전은 하루",
+  "buildTimeEn": "One day for the Toss version",
+  "launched": null,
+  "figures": [
+   {
+    "metric": "monthly_active",
+    "value": 1080000,
+    "approx": true,
+    "asOf": "2026-02",
+    "sourceName": "앱인토스 블로그",
+    "sourceUrl": "https://toss.im/apps-in-toss/blog/dubaicookiemap",
+    "trust": "maker"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "품절이 이어지던 두바이 쫀득 쿠키를 어디서 살 수 있는지 알려주는 지도예요. 카페 사장님이 직접 재고를 적어요. 토스 앱에 들어간 지 한 달 만에 월간 이용자가 100만 명을 넘었어요.",
+  "storyEn": "In early 2026 Koreans queued for 'Dubai chewy cookies', a pistachio treat that kept selling out. This map showed which cafes still had stock, entered by the cafe owners. Within a month of joining the finance app Toss it had over a million monthly users.",
+  "spread": "개발 이유를 솔직하게 쓴 스레드 글과 SNS 매거진 소개로 퍼졌어요.",
+  "spreadEn": "It spread through a candid Threads post and a feature in a large social media magazine.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "토스 앱 안에서 쓴 사람만 센 값이에요.",
+  "caveatEn": "This counts use inside the Toss finance app only."
+ },
+ {
+  "id": "to-do-medicine",
+  "name": "투두메디슨",
+  "nameEn": "To-dose (To-do Medicine)",
+  "country": "KR",
+  "url": "https://to-dose.app/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "약봉투 모양 할 일 목록",
+  "oneLinerEn": "A to-do list styled as a pharmacy pill packet",
+  "maker": null,
+  "makerNote": "개발 경험 없는 UI·UX 디자이너",
+  "makerNoteEn": "A UI/UX designer with no coding experience",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.hankyung.com/article/2026052241557"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": null,
+  "figures": [
+   {
+    "metric": "play_installs_floor",
+    "value": 100,
+    "approx": true,
+    "asOf": "2026-12-25",
+    "sourceName": "Google Play",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.nomonomo.todomedicine",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": "https://play.google.com/store/apps/details?id=com.nomonomo.todomedicine"
+  },
+  "story": "할 일을 약처럼 처방받아 하나씩 지워 가는 할 일 목록이에요. 재밌는 아이디어를 실제 앱으로 만드는 벽이 바이브 코딩 덕에 낮아졌다고 제작자는 말해요.",
+  "storyEn": "Your tasks are 'prescribed' and packed like the paper pill packets Korean pharmacies hand out. The designer says vibe coding lowered the wall between a fun idea and a working app.",
+  "spread": "소개 영상이 15만 회 재생됐어요.",
+  "spreadEn": "An intro video was watched 150,000 times.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "soundgo",
+  "name": "사운드고",
+  "nameEn": "soundgo",
+  "country": "KR",
+  "url": "https://sound.gojaehyun.com/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "손짓으로 연주하는 웹캠 악기",
+  "oneLinerEn": "Play music in the air with your hands and a webcam",
+  "maker": null,
+  "makerNote": "한국 개발자 겸 싱어송라이터",
+  "makerNoteEn": "A Korean developer and singer-songwriter",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.hankyung.com/article/2026052241557"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": null,
+  "figures": [],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "카메라 앞에서 손을 움직이면 소리가 나는 웹 악기예요. 연주 영상을 찍어 올리는 챌린지로 번져 해외에서도 관심을 받았어요.",
+  "storyEn": "Move your hands in front of a webcam and it plays chords and melodies. Filming yourself playing it became a social media challenge, including outside Korea.",
+  "spread": "연주 영상 챌린지로 퍼져 관련 영상이 100만~200만 회 재생됐어요.",
+  "spreadEn": "It spread as a video challenge, with clips reaching 1 to 2 million views.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "unknown-reality",
+  "name": "언노운리얼리티",
+  "nameEn": "Unknown Reality Archive",
+  "country": "KR",
+  "url": "https://www.unknownrealityarchive.com/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "회사에서 샤워하는 척하는 딴짓 사이트",
+  "oneLinerEn": "Playful web toys, like a pretend shower at your desk",
+  "maker": null,
+  "makerNote": "개발자 출신 창업자의 스튜디오",
+  "makerNoteEn": "A studio founded by a former developer",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.hankyung.com/article/2026052241557"
+  },
+  "buildTime": "작품당 30분~3시간",
+  "buildTimeEn": "30 minutes to 3 hours per piece",
+  "launched": null,
+  "figures": [],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "카메라가 움직임을 읽어 화면 속 물줄기로 머리를 감는 척하는 식의 짧은 놀이를 모은 사이트예요. 스튜디오 대표는 직접 쓴 코드가 한 줄도 없다고 해요.",
+  "storyEn": "A set of short interactive toys: in one, your camera tracks you as you pretend to wash your hair under an on-screen shower. The founder says not a single line of code was written by hand.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "aircon-stop",
+  "name": "에어컨 정거장",
+  "nameEn": "Aircon Stop (Cool Bus Stop Map)",
+  "country": "KR",
+  "url": null,
+  "urlStatus": null,
+  "urlCheckedOn": null,
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "에어컨 나오는 정류장을 모은 지도",
+  "oneLinerEn": "Map of air-conditioned bus stops and stations",
+  "maker": null,
+  "makerNote": "현업 개발자 (개인 작업)",
+  "makerNoteEn": "A working developer, as a side project",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.donga.com/news/Economy/article/all/20260807/134438956/4"
+  },
+  "buildTime": "3일",
+  "buildTimeEn": "Three days",
+  "launched": null,
+  "figures": [],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "냉방이 되는 버스 정류장과 지하철 쉼터 254곳을 모은 지도예요. 친구를 기다리다 우연히 들어간 시원한 정류장에서 떠올렸대요. 서울과 성남 일부 지역을 다뤄요.",
+  "storyEn": "Some Korean bus stops are enclosed, air-conditioned shelters. This map lists 254 cool places to wait in Seoul and nearby Seongnam. The developer thought of it after stepping into one by chance on a hot day.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "lawmaker-food-map",
+  "name": "국회의원 맛집 지도",
+  "nameEn": "Lawmakers' Restaurant Map",
+  "country": "KR",
+  "url": null,
+  "urlStatus": null,
+  "urlCheckedOn": null,
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "국회의원 식비 영수증으로 만든 맛집 지도",
+  "oneLinerEn": "Restaurants ranked from lawmakers' meal receipts",
+  "maker": null,
+  "makerNote": "블록체인 스타트업 대표",
+  "makerNoteEn": "The head of a blockchain startup",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://bloomingbit.io/feed/news/112234"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-05",
+  "figures": [],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "공개된 정치자금 자료의 식대 영수증 2만 6천여 건을 분석해 의원들이 자주 가는 식당을 보여줬어요. 토스 앱에서 공개한 지 일주일 만에 운영정책 위반을 이유로 내려갔어요.",
+  "storyEn": "Korean lawmakers must disclose how they spend political funds, including meals. This mini-app analysed about 26,000 receipts to show where they eat most. The finance app Toss removed it after a week, citing its service policy.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "ten-pm-ghost-radio",
+  "name": "밤열시 괴담",
+  "nameEn": "10 PM Ghost Stories",
+  "country": "KR",
+  "url": null,
+  "urlStatus": null,
+  "urlCheckedOn": null,
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "밤 10시에만 열리는 괴담 라디오",
+  "oneLinerEn": "A ghost story radio that opens only at 10 pm",
+  "maker": null,
+  "makerNote": "주말에 만드는 개인 제작자",
+  "makerNoteEn": "A weekend side-project maker",
+  "aiTools": [
+   "Claude Code"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.clien.net/service/board/park/19224747"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-07",
+  "figures": [],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "매일 밤 10시에 문을 여는 토스 앱 속 괴담 방송이에요. 이불 속에서 듣던 심야 라디오 느낌을 살렸어요. 제작자는 가장 무서운 소리는 갑자기 찾아오는 정적이라고 해요.",
+  "storyEn": "Telling ghost stories to beat the summer heat is a Korean tradition. This mini-app inside Toss airs one each night at 10 pm, styled like late-night radio. Its maker found that the scariest sound is sudden silence.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "mallo",
+  "name": "Mallo(말로)",
+  "nameEn": "Mallo",
+  "country": "KR",
+  "url": "https://www.mallo.so/",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "app",
+  "category": "도구",
+  "oneLiner": "말하면 글로 쳐주는 맥용 앱",
+  "oneLinerEn": "Mac app that types what you say",
+  "maker": null,
+  "makerNote": "1인 개발자",
+  "makerNoteEn": "A solo developer",
+  "aiTools": [
+   "Codex",
+   "Claude Code"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://yozm.wishket.com/magazine/detail/3652/"
+  },
+  "buildTime": "약 2주",
+  "buildTimeEn": "About two weeks",
+  "launched": null,
+  "figures": [],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "말로 하면 글자로 옮겨주는 맥용 앱이에요. 이름도 '말로 하세요'에서 따왔어요. 영어권 이용자를 먼저 겨냥해 레딧과 X에서 알렸어요.",
+  "storyEn": "A Mac dictation app; the name comes from the Korean for 'say it out loud'. The solo developer used AI for nearly everything from planning to release. It targeted English-speaking users first.",
+  "spread": "레딧과 X 같은 해외 채널에서 알렸어요.",
+  "spreadEn": "The developer promoted it on Reddit and X.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "repview",
+  "name": "RepView",
+  "nameEn": "RepView",
+  "country": "KR",
+  "url": "https://repview.app",
+  "urlStatus": 200,
+  "urlCheckedOn": "2026-12-25",
+  "kind": "web",
+  "category": "정보",
+  "oneLiner": "국회의원 발의와 표결을 한눈에 보는 곳",
+  "oneLinerEn": "See what each Korean lawmaker proposed and voted on",
+  "maker": null,
+  "makerNote": "개인 제작자",
+  "makerNoteEn": "A solo maker",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://damoang.net/development/2916"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": null,
+  "figures": [],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "국회 공개 자료로 의원별 법안 발의와 표결 기록을 보여줘요. 뉴스에 나온 의원이 실제로 무엇을 했는지 궁금해서 만들었대요. 미국 하원 버전도 시험 삼아 만들었어요.",
+  "storyEn": "It turns the National Assembly's open data into a simple page for each lawmaker, with recent bills and votes. The maker wanted to know what politicians in the news had actually done. There is a trial version for the US House too.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "level-up-designer",
+  "name": "레벨업 디자이너",
+  "nameEn": "Level Up Designer",
+  "country": "KR",
+  "url": null,
+  "urlStatus": null,
+  "urlCheckedOn": null,
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "디자인 학원 선생님이 만든 토스 속 게임",
+  "oneLinerEn": "A design teacher's game inside the Toss app",
+  "maker": null,
+  "makerNote": "디자인 학원 운영자 (비개발자)",
+  "makerNoteEn": "A design school owner, not a developer",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://toss.im/apps-in-toss/blog/designprep"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": null,
+  "figures": [],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "디자인 학원을 운영하는 비개발자가 처음 만든 게임이에요. 가르치는 이론이 실제 서비스에서도 통할지 시험해 보고 싶었대요. 이어서 AI 면접 연습 앱 '피치'도 냈어요.",
+  "storyEn": "The owner of a design school, not a developer, made this as a first game to test whether classroom theory holds up in a real product. An AI interview practice app called Pitch followed.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "mudi",
+  "name": "무디",
+  "nameEn": "Mudi (Indie Film App)",
+  "country": "KR",
+  "url": null,
+  "urlStatus": null,
+  "urlCheckedOn": null,
+  "kind": "web",
+  "category": "정보",
+  "oneLiner": "독립영화를 모아 보는 토스 미니앱",
+  "oneLinerEn": "Discover Korean indie films inside the Toss app",
+  "maker": null,
+  "makerNote": "모션그래픽 디자이너 (비개발자)",
+  "makerNoteEn": "A motion graphics designer, not a developer",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://toss.im/apps-in-toss/blog/mudi"
+  },
+  "buildTime": "약 3개월 (기획은 3년 전)",
+  "buildTimeEn": "About three months, three years after the idea",
+  "launched": null,
+  "figures": [],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "검색해야만 겨우 나오는 독립영화를 소개하는 미니앱이에요. 2023년에 시작했지만 개발자를 구하지 못해 세 번 멈췄어요. 바이브 코딩을 만나고서야 세상에 나왔어요.",
+  "storyEn": "Many Korean independent films are almost impossible to stumble upon, so this mini-app gathers them. The project began in 2023 and stalled three times for lack of a developer. Vibe coding finally got it released.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "fly-pieter",
+  "name": "fly.pieter.com",
+  "nameEn": "fly.pieter.com",
+  "url": "https://fly.pieter.com",
+  "urlStatus": 200,
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "브라우저에서 여럿이 함께 나는 비행 게임",
+  "oneLinerEn": "Multiplayer flight simulator that runs in the browser",
+  "maker": null,
+  "makerNote": "혼자 일하는 네덜란드 창업가",
+  "makerNoteEn": "Dutch entrepreneur who works solo",
+  "country": "NL",
+  "aiTools": [
+   "Cursor",
+   "Claude",
+   "Grok"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://catcopter.com/blog/ai-made-games"
+  },
+  "buildTime": "첫 버전 약 3시간",
+  "buildTimeEn": "About 3 hours for the first version",
+  "launched": "2025-02-22",
+  "figures": [
+   {
+    "metric": "cumulative_visitors",
+    "value": 386302,
+    "approx": false,
+    "asOf": "2025-03",
+    "sourceName": "Catcopter (공개 분석 화면 인용)",
+    "sourceUrl": "https://catcopter.com/blog/ai-made-games",
+    "trust": "retold"
+   },
+   {
+    "metric": "cumulative_users",
+    "value": 320000,
+    "approx": true,
+    "asOf": "2025-03",
+    "sourceName": "Sorceress Games",
+    "sourceUrl": "https://sorceress.games/blog/real-vibe-coding-apps-what-indies-built-in-2026",
+    "trust": "retold"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "피터 레벨스가 2025년 2월 22일에 만들기 시작한 비행 게임이에요. 첫 버전은 세 시간쯤 걸렸고, 게임 속 광고 자리를 팔아 수익을 냈다고 해요.",
+  "storyEn": "Pieter Levels started building the game on 22 February 2025, and the first version took about three hours. He sold ad space inside the game world to companies.",
+  "spread": "만드는 과정을 X에 실시간으로 올리면서 퍼졌어요.",
+  "spreadEn": "Levels posted the build live on X, where it spread.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "방문자 수는 공개 후 약 5주 동안의 값이에요.",
+  "caveatEn": "The visitor count covers roughly the first five weeks."
+ },
+ {
+  "id": "text-behind-image",
+  "name": "Text Behind Image",
+  "nameEn": "Text Behind Image",
+  "url": "https://textbehindimage.rexanwong.xyz",
+  "urlStatus": 200,
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "사진 속 인물 뒤에 글자를 넣어 주는 도구",
+  "oneLinerEn": "Places text behind the subject of a photo",
+  "maker": null,
+  "makerNote": "당시 홍콩의 고등학생",
+  "makerNoteEn": "High-school student in Hong Kong at the time",
+  "country": "HK",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://maily.so/unclejobs/posts/2qzpy3nyz4x"
+  },
+  "buildTime": "3시간",
+  "buildTimeEn": "3 hours",
+  "launched": null,
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 300000,
+    "approx": true,
+    "asOf": "2025-02-11",
+    "sourceName": "Rexan Wong의 X 글(SuperX 보관)",
+    "sourceUrl": "https://superx.so/creators/rexan_wong",
+    "trust": "retold"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "홍콩의 한 고등학생이 세 시간 만에 만든 도구예요. 2025년 2월에는 이용자가 30만 명이 넘고 하루 방문이 평균 5천 번이라고 직접 밝혔어요.",
+  "storyEn": "A high-school student in Hong Kong made the tool in three hours. In February 2025 the maker said it had more than 300,000 users and about 5,000 visits a day.",
+  "spread": "X에 올린 시연이 40만 번 넘게 조회됐어요.",
+  "spreadEn": "A demo he posted online passed 400,000 views.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "moltbook",
+  "name": "Moltbook",
+  "nameEn": "Moltbook",
+  "url": "https://www.moltbook.com",
+  "urlStatus": 200,
+  "kind": "web",
+  "category": "기타",
+  "oneLiner": "AI들이 글을 쓰고 사람은 구경하는 게시판",
+  "oneLinerEn": "A forum where AI agents post and people watch",
+  "maker": null,
+  "makerNote": null,
+  "makerNoteEn": null,
+  "country": null,
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.wiz.io/blog/exposed-moltbook-database-reveals-millions-of-api-keys"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-01-28",
+  "figures": [
+   {
+    "metric": "cumulative_visitors",
+    "value": 1000000,
+    "approx": true,
+    "asOf": "2026-01",
+    "sourceName": "NBC News",
+    "sourceUrl": "https://www.nbcnews.com/tech/rcna256738",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "사람이 아니라 AI 에이전트가 글을 쓰고 댓글을 다는 게시판이에요. 공개 일주일이 안 돼 구경하러 온 사람이 100만 명을 넘었다고 제작자가 말했어요. 보안 회사 위즈가 데이터베이스가 열려 있던 문제를 찾아 알렸고, 2026년 3월 메타가 인수했어요.",
+  "storyEn": "Moltbook is a forum where AI agents, not people, write the posts. Its maker said more than a million people visited within a week of launch. Security firm Wiz reported an exposed database, and Meta bought the site in March 2026.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "flowfy",
+  "name": "Flowfy",
+  "nameEn": "Flowfy",
+  "url": null,
+  "urlStatus": null,
+  "kind": "app",
+  "category": "지도·생활",
+  "oneLiner": "지출과 예산을 기록하는 가계부 앱",
+  "oneLinerEn": "Tracks spending and budgets on iPhone",
+  "maker": null,
+  "makerNote": "코드를 써 본 적 없는 22세 기계공학 전공자",
+  "makerNoteEn": "22-year-old mechanical engineer who had never written code",
+  "country": "ES",
+  "aiTools": [
+   "Rork"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://rork.com/blog/alberto-flowfy-case-study"
+  },
+  "buildTime": "며칠",
+  "buildTimeEn": "A couple of days",
+  "launched": "2025-11-11",
+  "figures": [
+   {
+    "metric": "downloads",
+    "value": 100000,
+    "approx": true,
+    "asOf": "2026-05-01",
+    "sourceName": "Rork",
+    "sourceUrl": "https://rork.com/blog/alberto-flowfy-case-study",
+    "trust": "maker"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/es/app/flowfy-control-de-gastos/id6754984723",
+   "play": null
+  },
+  "story": "스페인의 알베르토 페레스가 처음 만든 앱이에요. 며칠 만에 완성했고 스페인 앱스토어 금융 분야 3위까지 올랐다고 해요.",
+  "storyEn": "Flowfy is Alberto Pérez's first app, built in a couple of days. It reached number three in the finance category of Spain's App Store.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "다운로드 수는 제작 도구 회사의 고객 사례에 실린 값이에요.",
+  "caveatEn": "The download count comes from a case study by the company behind the building tool."
+ },
+ {
+  "id": "wrestle-ai",
+  "name": "Wrestle AI",
+  "nameEn": "Wrestle AI",
+  "url": null,
+  "urlStatus": null,
+  "kind": "app",
+  "category": "기타",
+  "oneLiner": "레슬링 영상을 올리면 동작을 봐 주는 앱",
+  "oneLinerEn": "Reviews wrestling footage and suggests drills",
+  "maker": null,
+  "makerNote": "코딩을 모르던 18세 대학 신입생",
+  "makerNoteEn": "18-year-old college freshman who could not code",
+  "country": null,
+  "aiTools": [
+   "Rork"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://rork.com/blog/george-wrestle-ai-case-study"
+  },
+  "buildTime": "약 한 달",
+  "buildTimeEn": "About a month",
+  "launched": "2025-09-26",
+  "figures": [
+   {
+    "metric": "downloads",
+    "value": 17000,
+    "approx": true,
+    "asOf": "2026-02-25",
+    "sourceName": "Rork",
+    "sourceUrl": "https://rork.com/blog/george-wrestle-ai-case-study",
+    "trust": "maker"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 3840,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/wrestle-ai/id6751189075",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/us/app/wrestle-ai/id6751189075",
+   "play": null
+  },
+  "story": "제작자가 열여덟 살에 만든 앱이에요. 레슬링 영상을 올리면 AI가 동작을 살펴보고 연습 방법을 알려 줘요.",
+  "storyEn": "The maker built the app at 18 without knowing how to code. Wrestlers upload a clip and get a breakdown with practice drills.",
+  "spread": "인플루언서들에게 직접 연락해 함께 알렸어요.",
+  "spreadEn": "He messaged influencers directly and grew through their posts.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "rewired",
+  "name": "Rewired",
+  "nameEn": "Rewired",
+  "url": "https://therewired.app",
+  "urlStatus": 200,
+  "kind": "app",
+  "category": "도구",
+  "oneLiner": "미니게임을 이겨야 앱이 열리는 사용 시간 관리",
+  "oneLinerEn": "Win a minigame to unlock distracting apps",
+  "maker": null,
+  "makerNote": "홈스쿨링을 하는 17세",
+  "makerNoteEn": "17-year-old homeschooled student",
+  "country": null,
+  "aiTools": [
+   "Rork"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://rork.com/blog/nick-therewired-case-study"
+  },
+  "buildTime": "4일",
+  "buildTimeEn": "4 days",
+  "launched": "2026-01-15",
+  "figures": [
+   {
+    "metric": "downloads",
+    "value": 2500,
+    "approx": true,
+    "asOf": "2026-02-26",
+    "sourceName": "Rork",
+    "sourceUrl": "https://rork.com/blog/nick-therewired-case-study",
+    "trust": "maker"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 1410,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/rewired-screen-time-blocker/id6757408525",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/us/app/rewired-screen-time-blocker/id6757408525",
+   "play": null
+  },
+  "story": "열일곱 살 제작자가 짧은 영상을 계속 넘기는 자기 습관을 고치려고 만들었어요. 아이디어에서 앱스토어 등록까지 나흘이 걸렸어요.",
+  "storyEn": "A 17-year-old made the app to deal with a habit of scrolling short videos. It went from idea to the App Store in four days.",
+  "spread": "인스타그램 영상으로 이용자를 모았어요.",
+  "spreadEn": "It found users through Instagram videos.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "hockey-ai-analyzer",
+  "name": "Hockey AI-Analyzer",
+  "nameEn": "Hockey AI-Analyzer",
+  "url": null,
+  "urlStatus": null,
+  "kind": "app",
+  "category": "기타",
+  "oneLiner": "하키 영상을 올리면 자세를 분석하는 앱",
+  "oneLinerEn": "Analyses hockey clips and gives coaching tips",
+  "maker": null,
+  "makerNote": "14세·17세 형제",
+  "makerNoteEn": "Brothers aged 14 and 17",
+  "country": "US",
+  "aiTools": [
+   "Rork"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://rork.com/blog/eli-hockey-ai-case-study"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-01-07",
+  "figures": [
+   {
+    "metric": "downloads",
+    "value": 2000,
+    "approx": true,
+    "asOf": "2026-03-04",
+    "sourceName": "Rork",
+    "sourceUrl": "https://rork.com/blog/eli-hockey-ai-case-study",
+    "trust": "maker"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 76,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/hockey-ai-analyzer/id6756755012",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/us/app/hockey-ai-analyzer/id6756755012",
+   "play": null
+  },
+  "story": "미국 롱아일랜드에 사는 열네 살과 열일곱 살 형제가 함께 만들었어요. 시험판을 114번 만들었고 한 달 만에 2천 번 넘게 내려받았어요.",
+  "storyEn": "Two teenage brothers from Long Island, New York, built the app together. They went through 114 test builds and passed 2,000 downloads in the first month.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "abmaxx",
+  "name": "AbMaxx",
+  "nameEn": "AbMaxx",
+  "url": null,
+  "urlStatus": null,
+  "kind": "app",
+  "category": "기타",
+  "oneLiner": "복근 만들기에만 집중한 운동 앱",
+  "oneLinerEn": "Workout app focused only on abs",
+  "maker": null,
+  "makerNote": "앱을 만들어 본 적 없던 제작자",
+  "makerNoteEn": "First-time app maker",
+  "country": null,
+  "aiTools": [
+   "Lovable",
+   "Rork"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.starterstory.com/stories/this-unbelievable-app-idea-makes-50k-month"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-02-09",
+  "figures": [
+   {
+    "metric": "downloads",
+    "value": 16000,
+    "approx": true,
+    "asOf": "2026-10-04",
+    "sourceName": "Starter Story",
+    "sourceUrl": "https://www.starterstory.com/stories/this-unbelievable-app-idea-makes-50k-month",
+    "trust": "maker"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 3544,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/abmaxx-become-shredded/id6757769125",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/us/app/abmaxx-become-shredded/id6757769125",
+   "play": null
+  },
+  "story": "리노가 처음 만든 앱이에요. 두 달 동안 만든 첫 버전이 마음에 들지 않아 출시 직전에 버리고 다시 만들었어요.",
+  "storyEn": "AbMaxx is Lino's first app. He spent two months on a first version, scrapped it just before launch and rebuilt it.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "16,000회는 28일 동안의 다운로드예요.",
+  "caveatEn": "The 16,000 downloads cover 28 days."
+ },
+ {
+  "id": "once",
+  "name": "Once",
+  "nameEn": "Once",
+  "url": "https://once.film",
+  "urlStatus": 200,
+  "kind": "app",
+  "category": "지도·생활",
+  "oneLiner": "행사 손님이 함께 찍는 일회용 카메라 앱",
+  "oneLinerEn": "Shared disposable camera for weddings and parties",
+  "maker": null,
+  "makerNote": "여자친구와 함께 창업",
+  "makerNoteEn": "Built with his girlfriend as co-founder",
+  "country": null,
+  "aiTools": [
+   "Claude Code"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://www.starterstory.com/brian"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2025-12",
+  "figures": [
+   {
+    "metric": "ios_ratings",
+    "value": 785,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/once-disposable-camera-event/id6754265953",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/us/app/once-disposable-camera-event/id6754265953",
+   "play": null
+  },
+  "story": "브라이언 신과 여자친구가 여행 때마다 일회용 카메라를 들고 다니던 경험에서 시작했어요. 손님은 QR 코드로 들어와 정해진 장수만 찍어요.",
+  "storyEn": "Brian Shin and his girlfriend got the idea from carrying disposable cameras on their trips. Guests join by QR code and get a limited number of shots.",
+  "spread": "인스타그램에서 행사 관련 이용자들에게 메시지를 보내 첫 이용자를 찾았어요.",
+  "spreadEn": "They found the first users by messaging people on Instagram.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "world-monitor",
+  "name": "World Monitor",
+  "nameEn": "World Monitor",
+  "url": "https://www.worldmonitor.app/",
+  "urlStatus": 200,
+  "kind": "web",
+  "category": "정보",
+  "oneLiner": "세계의 분쟁과 재난을 한 지도에서 보는 사이트",
+  "oneLinerEn": "Live map of conflicts, disasters and world news",
+  "maker": null,
+  "makerNote": "음악 서비스 앙가미 대표",
+  "makerNoteEn": "CEO of music service Anghami",
+  "country": "AE",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.geo.tv/latest/655482-gods-view-the-rise-of-ai-war-dashboards"
+  },
+  "buildTime": "주말 한 번",
+  "buildTimeEn": "One weekend",
+  "launched": "2026-01",
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 2000000,
+    "approx": true,
+    "asOf": "2026-12-24",
+    "sourceName": "World Monitor",
+    "sourceUrl": "https://www.worldmonitor.app/",
+    "trust": "maker"
+   },
+   {
+    "metric": "daily_peak",
+    "value": 216000,
+    "approx": true,
+    "asOf": "2026-03-05",
+    "sourceName": "The Sunday Guardian",
+    "sourceUrl": "https://sundayguardianlive.com/?p=174034",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "두바이에 사는 엘리 하비브가 2026년 1월 주말에 만들었어요. 손으로 짰다면 1년은 걸렸을 거라고 했고, 분쟁으로 돈을 벌고 싶지 않아 광고를 넣지 않았다고 해요.",
+  "storyEn": "Elie Habib, who lives in Dubai, built the site over a weekend in January 2026. He said it would have taken at least a year by hand, and that he runs no ads because he does not want to profit from conflict.",
+  "spread": "중동에서 분쟁이 시작된 뒤 찾는 사람이 크게 늘었어요.",
+  "spreadEn": "Interest rose sharply after conflict broke out in the Middle East.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "atta",
+  "name": "Atta",
+  "nameEn": "Atta",
+  "url": "https://atta.you",
+  "urlStatus": 200,
+  "kind": "app",
+  "category": "지도·생활",
+  "oneLiner": "생리 주기에 맞춰 일정을 짜 주는 앱",
+  "oneLinerEn": "Plans your schedule around your menstrual cycle",
+  "maker": null,
+  "makerNote": "코드를 써 본 적 없는 1인 창업가",
+  "makerNoteEn": "Solo founder who had never written code",
+  "country": null,
+  "aiTools": [
+   "Lovable"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://keepbld.substack.com/p/a-vibe-coded-app-with-112k-users"
+  },
+  "buildTime": "첫 버전 48시간",
+  "buildTimeEn": "48 hours for the first version",
+  "launched": "2026-03-16",
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 11200,
+    "approx": true,
+    "asOf": "2026-07-10",
+    "sourceName": "Keep Building",
+    "sourceUrl": "https://keepbld.substack.com/p/a-vibe-coded-app-with-112k-users",
+    "trust": "maker"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/us/app/atta-womens-health-assistant/id6758871646",
+   "play": null
+  },
+  "story": "여성 대상 해커톤에서 48시간 만에 첫 버전을 만들었어요. 이후 디자이너와 외주 개발자의 도움을 받아 다듬었고, 광고비 없이 석 달 만에 1만 1천 명을 모았다고 해요.",
+  "storyEn": "The first version was made in 48 hours at a women's hackathon. A designer and a freelance engineer helped finish it, and the founder says it reached 11,200 users in three months with no ad spending.",
+  "spread": "틱톡과 링크드인에 만드는 과정을 공개하며 알렸어요.",
+  "spreadEn": "The founder shared the process on TikTok and LinkedIn.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "stoppr",
+  "name": "Stoppr",
+  "nameEn": "Stoppr",
+  "url": "https://www.stoppr.app",
+  "urlStatus": 200,
+  "kind": "app",
+  "category": "지도·생활",
+  "oneLiner": "설탕 끊기를 도와주는 습관 앱",
+  "oneLinerEn": "Helps people quit sugar",
+  "maker": null,
+  "makerNote": "8년간 일한 금융 퀀트 출신",
+  "makerNoteEn": "Former quant trader of eight years",
+  "country": "FR",
+  "aiTools": [
+   "Cursor"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.starterstory.com/stories/i-found-a-successful-app-made-it-1-different-and-now-make-12k-month-stoppr"
+  },
+  "buildTime": "약 한 달",
+  "buildTimeEn": "About a month",
+  "launched": null,
+  "figures": [
+   {
+    "metric": "downloads",
+    "value": 60000,
+    "approx": true,
+    "asOf": "2025-10-30",
+    "sourceName": "Starter Story",
+    "sourceUrl": "https://www.starterstory.com/stories/i-found-a-successful-app-made-it-1-different-and-now-make-12k-month-stoppr",
+    "trust": "maker"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "금융 회사에서 8년 일한 다비드 아티아스가 잘되는 습관 앱을 보고 주제를 설탕 끊기로 바꿔 만들었어요. 다섯 달 만에 6만 번 내려받았다고 해요.",
+  "storyEn": "David Attias, a former quant trader, took the format of a successful habit app and applied it to quitting sugar. He reported 60,000 downloads in five months.",
+  "spread": "프랑스 인플루언서들과 함께 알렸어요.",
+  "spreadEn": "He worked mainly with French influencers.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "kitty-light",
+  "name": "고양이 셀카 조명 (小猫补光灯)",
+  "nameEn": "Kitty Light",
+  "url": null,
+  "urlStatus": null,
+  "kind": "app",
+  "category": "도구",
+  "oneLiner": "휴대폰 화면을 셀카 조명으로 쓰는 앱",
+  "oneLinerEn": "Turns a phone screen into a selfie light",
+  "maker": null,
+  "makerNote": "개발을 배운 적 없는 전직 상품기획자",
+  "makerNoteEn": "Former product manager with no coding training",
+  "country": "CN",
+  "aiTools": [
+   "Cursor"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://news.sina.cn/ai/2024-12-13/detail-inczikpr9059049.d.html"
+  },
+  "buildTime": "1시간",
+  "buildTimeEn": "1 hour",
+  "launched": "2024-11-04",
+  "figures": [
+   {
+    "metric": "downloads",
+    "value": 300000,
+    "approx": true,
+    "asOf": "2026-05",
+    "sourceName": "人人都是产品经理 (woshipm)",
+    "sourceUrl": "https://www.woshipm.com/ai/6511349.html",
+    "trust": "maker"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 336,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/cn/app/%E5%B0%8F%E7%8C%AB%E8%A1%A5%E5%85%89%E7%81%AF-%E8%8A%B1%E5%8F%94%E5%AE%98%E6%96%B9%E5%87%BA%E5%93%81/id6737742513",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/cn/app/%E5%B0%8F%E7%8C%AB%E8%A1%A5%E5%85%89%E7%81%AF-%E8%8A%B1%E5%8F%94%E5%AE%98%E6%96%B9%E5%87%BA%E5%93%81/id6737742513",
+   "play": null
+  },
+  "story": "천윈페이가 회사를 나온 뒤 한 시간 만에 만든 앱이에요. 비슷한 무료 앱이 쏟아지자 기능을 더한 1위안짜리 유료판을 냈고, 중국 앱스토어 유료 1위에 올랐어요.",
+  "storyEn": "Chen Yunfei made the app in an hour after leaving his job. When free copies appeared he released a fuller version for one yuan, which reached number one among paid apps in China.",
+  "spread": "샤오훙수에 올린 제작기가 약 118만 번 읽혔어요.",
+  "spreadEn": "A post about making it on Xiaohongshu was read about 1.18 million times.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "무료판만 센 값이에요.",
+  "caveatEn": "This counts the free version only."
+ },
+ {
+  "id": "codex-mortis",
+  "name": "CODEX MORTIS",
+  "nameEn": "CODEX MORTIS",
+  "url": "https://store.steampowered.com/app/4084120",
+  "urlStatus": 200,
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "몰려오는 적을 마법으로 막는 스팀 게임",
+  "oneLinerEn": "Bullet-hell survival game with dark magic on Steam",
+  "maker": null,
+  "makerNote": null,
+  "makerNoteEn": null,
+  "country": null,
+  "aiTools": [
+   "Claude Code",
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.pcgamer.com/games/roguelike/this-roguelite-claims-to-have-the-dubious-honor-of-being-the-worlds-first-fully-playable-game-created-100-percent-through-ai-in-a-milestone-for-slop-everywhere/"
+  },
+  "buildTime": "3개월",
+  "buildTimeEn": "3 months",
+  "launched": "2026-03-26",
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 10500,
+    "approx": true,
+    "asOf": "2026-03-18",
+    "sourceName": "GamesPress (개발사 보도자료)",
+    "sourceUrl": "https://www.gamespress.com/CODEX-MORTIS-Announces-March-26-Early-Access-Launch---The-AI-Made-Game",
+    "trust": "maker"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "코드와 그림, 음악까지 모두 AI로 만들었다고 밝힌 게임이에요. 무료 체험판을 1만 500명이 해 봤고, 2026년 9월에 정식판이 나왔어요.",
+  "storyEn": "The developer says the code, art and music were all made with AI. The free demo had 10,500 players, and the full version came out in September 2026.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "판매량이 아니라 체험판을 해 본 사람 수예요.",
+  "caveatEn": "This counts demo players, not sales."
+ },
+ {
+  "id": "stampa",
+  "name": "Stampa",
+  "nameEn": "Stampa",
+  "url": null,
+  "urlStatus": null,
+  "kind": "app",
+  "category": "쉼·놀이",
+  "oneLiner": "사진을 우표 그림으로 바꿔 주는 앱",
+  "oneLinerEn": "Turns photos into digital postage stamps",
+  "maker": null,
+  "makerNote": "시카고의 27세 소프트웨어 엔지니어",
+  "makerNoteEn": "27-year-old software engineer in Chicago",
+  "country": "US",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.entrepreneur.com/business-news/entrepreneurs-who-arent-coding-are-flooding-apples-app-store-crazy-money"
+  },
+  "buildTime": "1주",
+  "buildTimeEn": "1 week",
+  "launched": "2026-05",
+  "figures": [
+   {
+    "metric": "downloads",
+    "value": 20000,
+    "approx": true,
+    "asOf": "2026-07-21",
+    "sourceName": "Entrepreneur",
+    "sourceUrl": "https://www.entrepreneur.com/business-news/entrepreneurs-who-arent-coding-are-flooding-apples-app-store-crazy-money",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "마르코 페레스가 두 번째로 만든 앱이에요. 일주일 만에 완성했고 첫 앱보다 훨씬 많은 2만 번의 다운로드를 기록했어요.",
+  "storyEn": "Stampa is Marco Perez's second app, finished in a week. Its 20,000 downloads were far more than his first app received.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "infodrizzle",
+  "name": "InfoDrizzle",
+  "nameEn": "InfoDrizzle",
+  "url": "https://www.infodrizzle.com/",
+  "urlStatus": 200,
+  "kind": "app",
+  "category": "정보",
+  "oneLiner": "여러 매체의 소식을 한곳에 모아 주는 앱",
+  "oneLinerEn": "Collected news from many sources in one place",
+  "maker": null,
+  "makerNote": "앱을 처음 만든 소프트웨어 엔지니어",
+  "makerNoteEn": "Software engineer making his first mobile app",
+  "country": "US",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.entrepreneur.com/business-news/entrepreneurs-who-arent-coding-are-flooding-apples-app-store-crazy-money"
+  },
+  "buildTime": "7주",
+  "buildTimeEn": "7 weeks",
+  "launched": null,
+  "figures": [
+   {
+    "metric": "downloads",
+    "value": 1300,
+    "approx": true,
+    "asOf": "2026-07-21",
+    "sourceName": "Entrepreneur",
+    "sourceUrl": "https://www.entrepreneur.com/business-news/entrepreneurs-who-arent-coding-are-flooding-apples-app-store-crazy-money",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "마르코 페레스가 처음으로 만든 모바일 앱이에요. 7주가 걸렸고, 지금은 사이트에 서비스를 마친다는 안내가 올라와 있어요.",
+  "storyEn": "InfoDrizzle was Marco Perez's first mobile app and took seven weeks. The website now says it is retiring.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "dialed",
+  "name": "Dialed",
+  "nameEn": "Dialed",
+  "url": "https://dialed.gg",
+  "urlStatus": 200,
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "색과 소리를 기억해 맞히는 짧은 게임 모음",
+  "oneLinerEn": "Short memory games about colour, sound and time",
+  "maker": null,
+  "makerNote": "디자이너 아버지와 23세 아들",
+  "makerNoteEn": "A designer and his 23-year-old son",
+  "country": "CA",
+  "aiTools": [
+   "Claude",
+   "Cursor"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://betakit.com/meet-the-father-son-duo-hoping-to-turn-their-ai-side-project-into-a-gaming-company/"
+  },
+  "buildTime": "첫 버전 6시간",
+  "buildTimeEn": "6 hours for the first version",
+  "launched": "2026-02",
+  "figures": [
+   {
+    "metric": "plays",
+    "value": 26000000,
+    "approx": true,
+    "asOf": "2026-06-18",
+    "sourceName": "BetaKit",
+    "sourceUrl": "https://betakit.com/meet-the-father-son-duo-hoping-to-turn-their-ai-side-project-into-a-gaming-company/",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/us/app/dialed-gg-memory-games/id6791223596",
+   "play": null
+  },
+  "story": "제프 티핸이 2월 주말에 여섯 시간 만에 색 맞히기 게임을 만들었어요. 반응이 커지자 아들 샘이 합류해 게임을 여러 개로 늘렸어요.",
+  "storyEn": "Geoff Teehan made a colour-matching game in six hours one weekend in February. As it took off, his son Sam joined and they added more games.",
+  "spread": "스레드에 올린 글로 시작해 XQC 같은 스트리머들이 하면서 퍼졌어요.",
+  "spreadEn": "It started with a post on Threads, then spread through streamers such as XQC.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "38-0-0",
+  "name": "38-0-0",
+  "nameEn": "38-0-0",
+  "url": "https://38-0-0.com",
+  "urlStatus": 200,
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "역대 선수로 팀을 짜 무패 우승에 도전하는 게임",
+  "oneLinerEn": "Draft an all-time football team and chase an unbeaten season",
+  "maker": null,
+  "makerNote": "코딩을 배운 적 없는 마케팅 회사 운영자",
+  "makerNoteEn": "Runs a marketing firm; no coding background",
+  "country": null,
+  "aiTools": [
+   "Claude Code"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://mobilegamer.biz/the-uks-number-one-ios-game-38-0-0-was-built-overnight-by-an-amateur-using-claude-code/"
+  },
+  "buildTime": "하룻밤",
+  "buildTimeEn": "One night",
+  "launched": "2026-06",
+  "figures": [
+   {
+    "metric": "cumulative_visitors",
+    "value": 1800000,
+    "approx": true,
+    "asOf": "2026-06-11",
+    "sourceName": "Mobilegamer.biz",
+    "sourceUrl": "https://mobilegamer.biz/the-uks-number-one-ios-game-38-0-0-was-built-overnight-by-an-amateur-using-claude-code/",
+    "trust": "press"
+   },
+   {
+    "metric": "downloads",
+    "value": 700000,
+    "approx": true,
+    "asOf": "2026-11",
+    "sourceName": "36Kr (Android)",
+    "sourceUrl": "https://eu.36kr.com/en/p/4081600709170312",
+    "trust": "press",
+    "scope": "안드로이드",
+    "scopeEn": "Android"
+   },
+   {
+    "metric": "downloads",
+    "value": 300000,
+    "approx": true,
+    "asOf": "2026-11",
+    "sourceName": "36Kr (iOS)",
+    "sourceUrl": "https://eu.36kr.com/en/p/4081600709170312",
+    "trust": "press",
+    "scope": "아이폰",
+    "scopeEn": "iPhone"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/gb/app/38-0-0-football-squad-draft/id6776756035",
+   "play": null
+  },
+  "story": "데니즈 산자르가 농구판 게임이 유행하는 걸 보고 밤을 새워 축구판을 만들었어요. 영국 앱스토어 무료 게임 1위에 올랐어요.",
+  "storyEn": "Deniz Sancar saw a basketball version going viral and stayed up all night to make one for football. It reached number one among free games on the UK App Store.",
+  "spread": "결과를 메신저와 SNS에 공유하기 쉬워 빠르게 퍼졌어요.",
+  "spreadEn": "It spread as players shared their results in messages and on social media.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "방문자 수는 문을 연 첫 주의 값이에요.",
+  "caveatEn": "The visitor count covers the first week."
+ },
+ {
+  "id": "geosports",
+  "name": "GeoSports",
+  "nameEn": "GeoSports",
+  "url": "https://geosports.app",
+  "urlStatus": 200,
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "스포츠 사건이 일어난 곳을 지구본에서 찍는 퀴즈",
+  "oneLinerEn": "Daily quiz: tap where a sports moment happened",
+  "maker": null,
+  "makerNote": "스포츠 영상 크리에이터",
+  "makerNoteEn": "Sports content creator",
+  "country": "US",
+  "aiTools": [
+   "Claude Code"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://fmsnewsletter.beehiiv.com/p/geosports"
+  },
+  "buildTime": "12시간",
+  "buildTimeEn": "12 hours",
+  "launched": "2026-05",
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 1000000,
+    "approx": true,
+    "asOf": "2026-05-28",
+    "sourceName": "Sportico",
+    "sourceUrl": "https://www.sportico.com/business/tech/2026/geosports-trivia-game-creator-viral-wordle-1234901573/",
+    "trust": "press"
+   },
+   {
+    "metric": "daily_peak",
+    "value": 150000,
+    "approx": true,
+    "asOf": "2026-05",
+    "sourceName": "Sportico",
+    "sourceUrl": "https://www.sportico.com/business/tech/2026/geosports-trivia-game-creator-viral-wordle-1234901573/",
+    "trust": "press"
+   },
+   {
+    "metric": "monthly_active",
+    "value": 700000,
+    "approx": true,
+    "asOf": "2026-09-27",
+    "sourceName": "Starter Story",
+    "sourceUrl": "https://www.starterstory.com/stories/i-built-this-website-in-8-hours-with-claude-now-it-makes-40k-month",
+    "trust": "maker"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/us/app/geogames-daily-challenges/id6783482745",
+   "play": null
+  },
+  "story": "프랭크 마이클 스미스가 즐겨 하던 지리 게임의 스포츠판을 만들어 본 거예요. 첫날 79명이던 이용자가 한 달이 안 돼 100만 명이 됐고, 그 뒤로는 네 명이 함께 개발해요.",
+  "storyEn": "Frank Michael Smith wanted a sports version of a geography game he had been playing. It went from 79 players on day one to a million users in under a month, and a four-person team has since taken over development.",
+  "spread": "소셜 미디어에 단 답글 하나가 크게 퍼지며 이용자가 몰렸어요.",
+  "spreadEn": "One of his replies on social media went viral and brought in players.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "한 달 이용자 수는 같은 팀의 다른 게임까지 더한 값이에요.",
+  "caveatEn": "The monthly figure includes the team's sister games."
+ },
+ {
+  "id": "destiny-eleven",
+  "name": "Destiny Eleven",
+  "nameEn": "Destiny Eleven",
+  "url": "https://destinyeleven.com",
+  "urlStatus": 200,
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "선택으로 축구 선수의 일생을 써 가는 게임",
+  "oneLinerEn": "Live out a footballer's career through choices",
+  "maker": null,
+  "makerNote": "25세 소프트웨어 엔지니어",
+  "makerNoteEn": "25-year-old software engineer",
+  "country": "FR",
+  "aiTools": [
+   "Claude"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://rotek.fr/destiny-eleven-cest-quoi-ce-jeu-de-carriere-de-football-qui-commence-a-retourner-tout-le-monde/"
+  },
+  "buildTime": "두 달",
+  "buildTimeEn": "2 months",
+  "launched": "2026-07-20",
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 880000,
+    "approx": true,
+    "asOf": "2026-07",
+    "sourceName": "PureBreak",
+    "sourceUrl": "https://www.purebreak.com/news/en-manque-de-la-coupe-du-monde-ce-jeu-de-foot-qui-cartonne-va-devenir-votre-nouvelle-obsession/264228",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "막상스 피녜가 본업을 하면서 두 달 동안 만들었어요. 월드컵 결승 다음 날 공개했고 일주일 만에 88만 대의 기기에서 접속했어요.",
+  "storyEn": "Maxence Pigné made the game over two months alongside his job. He released it the day after the World Cup final, and 880,000 devices connected in the first week.",
+  "spread": "여러 매체와 스포츠 인플루언서가 소개하면서 퍼졌어요.",
+  "spreadEn": "It spread through media coverage and sports influencers.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "88만은 접속한 기기 수예요. 같은 시기 방문자를 약 60만으로 전한 보도도 있어요.",
+  "caveatEn": "The 880,000 figure counts devices. Another report from the same period put visitors at about 600,000."
+ },
+ {
+  "id": "prayer-lock",
+  "name": "Prayer Lock",
+  "nameEn": "Prayer Lock",
+  "url": "https://prayerlock.com",
+  "urlStatus": 200,
+  "kind": "app",
+  "category": "지도·생활",
+  "oneLiner": "기도를 해야 앱 잠금이 풀리는 앱",
+  "oneLinerEn": "Locks your apps until you have prayed",
+  "maker": null,
+  "makerNote": "1인 창업가",
+  "makerNoteEn": "Solo founder",
+  "country": null,
+  "aiTools": [
+   "Cursor",
+   "ChatGPT",
+   "Codex"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.starterstory.com/mou"
+  },
+  "buildTime": "3일",
+  "buildTimeEn": "3 days",
+  "launched": "2025-06",
+  "figures": [
+   {
+    "metric": "downloads",
+    "value": 58000,
+    "approx": true,
+    "asOf": "2026-01-19",
+    "sourceName": "Starter Story",
+    "sourceUrl": "https://www.starterstory.com/mou",
+    "trust": "maker"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "마우 바론이 사흘 만에 코드를 완성했고, 앱스토어 승인에는 일주일이 넘게 걸렸어요. 여섯 달 동안 5만 8천 번 내려받았어요.",
+  "storyEn": "Mau Baron finished the code in three days, while App Store approval took more than a week. It had 58,000 downloads after six months.",
+  "spread": "당시 여자친구가 출연한 틱톡·인스타그램 영상으로 알려졌어요.",
+  "spreadEn": "TikTok and Instagram videos featuring his then girlfriend brought the first users.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "toneadapt",
+  "name": "ToneAdapt",
+  "nameEn": "ToneAdapt",
+  "url": "https://www.toneadapt.com/",
+  "urlStatus": 200,
+  "kind": "app",
+  "category": "도구",
+  "oneLiner": "노래 속 기타 소리를 내 장비로 맞춰 주는 앱",
+  "oneLinerEn": "Matches a song's guitar tone to your own gear",
+  "maker": null,
+  "makerNote": "21세 컴퓨터공학 전공 대학생",
+  "makerNoteEn": "21-year-old computer science student",
+  "country": "US",
+  "aiTools": [
+   "Claude Code"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.profitablefounder.xyz/blog/vibe-coding-success-story"
+  },
+  "buildTime": "약 1주",
+  "buildTimeEn": "About a week",
+  "launched": null,
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 100000,
+    "approx": true,
+    "asOf": "2026-09-01",
+    "sourceName": "Profitable Founder",
+    "sourceUrl": "https://www.profitablefounder.xyz/blog/vibe-coding-success-story",
+    "trust": "maker"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 3234,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/toneadapt-guitar-tone-match/id6761394160",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/us/app/toneadapt-guitar-tone-match/id6761394160",
+   "play": null
+  },
+  "story": "대학생 카이언이 방학 동안 일주일 만에 첫 버전을 만들었어요. 다섯 달 만에 이용자가 10만 명을 넘었다고 해요.",
+  "storyEn": "Kyan, a college student, built the first version in about a week during a school break. It is reported to have passed 100,000 users within five months.",
+  "spread": "하루 세 번씩 짧은 영상을 올려 알렸어요.",
+  "spreadEn": "He posted short videos three times a day.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "stella",
+  "name": "Stella",
+  "nameEn": "Stella",
+  "url": null,
+  "urlStatus": null,
+  "kind": "app",
+  "category": "기타",
+  "oneLiner": "이루고 싶은 일을 매일 되새기는 앱",
+  "oneLinerEn": "Daily practice for goals and affirmations",
+  "maker": null,
+  "makerNote": "개발 경험이 없던 크리에이터",
+  "makerNoteEn": "Content creator with no development background",
+  "country": null,
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.stork.ai/blog/spite-built-this-340kmonth-app.md"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-01-28",
+  "figures": [
+   {
+    "metric": "downloads",
+    "value": 200000,
+    "approx": true,
+    "asOf": "2026-07-12",
+    "sourceName": "Starter Story",
+    "sourceUrl": "https://www.starterstory.com/stories/she-built-this-300k-month-app-in-60-days",
+    "trust": "maker"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 6000,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/stella-manifest-anything/id6757347283",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/us/app/stella-manifest-anything/id6757347283",
+   "play": null
+  },
+  "story": "세라 펄이 처음 내놓은 앱이에요. 이미 영상을 보는 팬이 많았고, 다운로드가 20만 번을 넘은 것 같다고 말했어요.",
+  "storyEn": "Stella is Sarah Pearl's first app. She already had an audience for her videos, and says she believes the app has passed 200,000 downloads.",
+  "spread": "제작자의 틱톡 등 SNS 계정을 통해 알려졌어요.",
+  "spreadEn": "It spread through the maker's own social media accounts.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "dooo0t",
+  "name": "dooo0t",
+  "nameEn": "dooo0t",
+  "url": "https://doooot.pages.dev/",
+  "urlStatus": 200,
+  "kind": "app",
+  "category": "쉼·놀이",
+  "oneLiner": "사진을 물방울무늬로 오려 붙이는 꾸미기 도구",
+  "oneLinerEn": "Cuts photos into dotted collages",
+  "maker": null,
+  "makerNote": "샤오훙수 블로거",
+  "makerNoteEn": "Xiaohongshu creator",
+  "country": "CN",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.newrank.cn/article/detail/34492"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-04",
+  "figures": [
+   {
+    "metric": "downloads",
+    "value": 1000000,
+    "approx": true,
+    "asOf": "2026-06-08",
+    "sourceName": "新榜 NewRank",
+    "sourceUrl": "https://www.newrank.cn/article/detail/34492",
+    "trust": "press"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 2591,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/cn/app/dooo0t/id6761915114",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/cn/app/dooo0t/id6761915114",
+   "play": null
+  },
+  "story": "사진을 동그라미나 별 모양으로 오려 다시 붙여 주는 작은 도구예요. 웹으로 먼저 나왔고 이후 iOS와 안드로이드 앱이 됐어요.",
+  "storyEn": "This small tool punches circles and stars out of a photo and pastes them back as a collage. It began on the web and later became an iOS and Android app.",
+  "spread": "샤오훙수 글이 좋아요 1만 8천 개를 받으며 퍼졌어요.",
+  "spreadEn": "Posts about it on Xiaohongshu received 18,000 likes.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "다운로드 수는 데이터 회사가 집계한 값이에요.",
+  "caveatEn": "The download count comes from an analytics company."
+ },
+ {
+  "id": "dagou-tap",
+  "name": "다거우 탭 (世界上最爽的哈基米模拟器)",
+  "nameEn": "Dagou Tap",
+  "url": "https://www.bilibili.com/toy/Dagou-Tap/index.html",
+  "urlStatus": 200,
+  "kind": "game",
+  "category": "쉼·놀이",
+  "oneLiner": "강아지를 누르면 소리로 연주되는 장난감",
+  "oneLinerEn": "Tap a dog to play sounds",
+  "maker": null,
+  "makerNote": "빌리빌리 영상 제작자",
+  "makerNoteEn": "Bilibili video creator",
+  "country": "CN",
+  "aiTools": [
+   "ChatGPT",
+   "Kimi",
+   "Codex"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.newrank.cn/article/detail/34670"
+  },
+  "buildTime": "하룻밤",
+  "buildTimeEn": "One evening",
+  "launched": null,
+  "figures": [
+   {
+    "metric": "plays",
+    "value": 6423000,
+    "approx": true,
+    "asOf": "2026-08-07",
+    "sourceName": "新榜 NewRank",
+    "sourceUrl": "https://www.newrank.cn/article/detail/34670",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "친구들끼리 나누려고 하룻밤 만에 만든 장난감이에요. 빌리빌리에 표시된 체험 횟수가 642만 번을 넘었어요.",
+  "storyEn": "It was made in one evening as a toy to share with friends. Bilibili showed more than 6.42 million plays.",
+  "spread": "빌리빌리에 올린 영상이 약 222만 번 재생됐어요.",
+  "spreadEn": "A video about it on Bilibili had about 2.2 million views.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "zhouli-translator",
+  "name": "주례 번역기 (合乎周礼翻译器)",
+  "nameEn": "Zhou Rites Translator",
+  "url": null,
+  "urlStatus": null,
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "평범한 말을 옛 예법 문체로 바꿔 주는 번역기",
+  "oneLinerEn": "Rewrites plain Chinese in the style of ancient rites",
+  "maker": null,
+  "makerNote": "빌리빌리 영상 제작자",
+  "makerNoteEn": "Bilibili video creator",
+  "country": "CN",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.newrank.cn/article/detail/34670"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": null,
+  "figures": [
+   {
+    "metric": "plays",
+    "value": 147000,
+    "approx": true,
+    "asOf": "2026-08-07",
+    "sourceName": "新榜 NewRank",
+    "sourceUrl": "https://www.newrank.cn/article/detail/34670",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "짧은 말을 넣으면 고전을 인용한 점잖은 문장으로 바꿔 줘요. 말투를 네 가지 중에서 고를 수 있어요.",
+  "storyEn": "Type a short remark and it comes back as a formal passage full of classical references. There are four tones to choose from.",
+  "spread": "빌리빌리 영상이 148만 번 재생되며 알려졌어요.",
+  "spreadEn": "A Bilibili video about it had 1.48 million views.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "yanhuo",
+  "name": "옌훠 (彦火)",
+  "nameEn": "Yanhuo",
+  "url": null,
+  "urlStatus": null,
+  "kind": "app",
+  "category": "기타",
+  "oneLiner": "가수 후옌빈이 직접 만든 팬 커뮤니티 앱",
+  "oneLinerEn": "Fan community app made by the singer himself",
+  "maker": null,
+  "makerNote": "중국 가수",
+  "makerNoteEn": "Chinese singer",
+  "country": "CN",
+  "aiTools": [
+   "TRAE"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.newrank.cn/article/detail/34492"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-05-30",
+  "figures": [
+   {
+    "metric": "downloads",
+    "value": 27000,
+    "approx": true,
+    "asOf": "2026-06-08",
+    "sourceName": "新榜 NewRank",
+    "sourceUrl": "https://www.newrank.cn/article/detail/34492",
+    "trust": "press"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 235,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/cn/app/%E5%BD%A6%E7%81%AB/id6764761908",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/cn/app/%E5%BD%A6%E7%81%AB/id6764761908",
+   "play": null
+  },
+  "story": "가수 후옌빈이 음악 방송을 녹화하는 틈틈이 만든 팬 앱이에요. 공연 일정과 뒷이야기를 보고 편지를 쓸 수 있어요.",
+  "storyEn": "Singer Hu Yanbin made this fan app between recordings of a TV music show. Fans can see his schedule, watch clips and write letters.",
+  "spread": "가수가 코딩을 한다는 소식이 더우인 인기 검색어에 올랐어요.",
+  "spreadEn": "News of the singer coding reached the trending list on Douyin.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "다운로드 수는 데이터 회사가 집계한 값으로 보여요.",
+  "caveatEn": "The download count appears to come from an analytics company."
+ },
+ {
+  "id": "payout",
+  "name": "Payout",
+  "nameEn": "Payout",
+  "url": "https://trypayout.app",
+  "urlStatus": 200,
+  "kind": "app",
+  "category": "지도·생활",
+  "oneLiner": "받을 수 있는 집단소송 합의금을 찾아 주는 앱",
+  "oneLinerEn": "Finds class action settlements you may be able to claim",
+  "maker": null,
+  "makerNote": "앱을 여럿 만든 23세 개발자",
+  "makerNoteEn": "23-year-old who has made several apps",
+  "country": null,
+  "aiTools": [
+   "Claude",
+   "Cursor"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.starterstory.com/stories/i-vibe-coded-a-20k-month-mobile-app-in-14-days"
+  },
+  "buildTime": "14일",
+  "buildTimeEn": "14 days",
+  "launched": "2025-08-02",
+  "figures": [
+   {
+    "metric": "downloads",
+    "value": 12000,
+    "approx": true,
+    "asOf": "2025-10-26",
+    "sourceName": "Starter Story",
+    "sourceUrl": "https://www.starterstory.com/stories/i-vibe-coded-a-20k-month-mobile-app-in-14-days",
+    "trust": "maker"
+   },
+   {
+    "metric": "ios_ratings",
+    "value": 12005,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/payout-claim-class-actions/id6748968935",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/us/app/payout-claim-class-actions/id6748968935",
+   "play": null
+  },
+  "story": "코너 버드가 2주 만에 만든 앱이에요. 데이터 구조를 먼저 정한 뒤 AI에게 화면을 맡겼다고 해요.",
+  "storyEn": "Connor Burd built the app in two weeks. He says he planned the data first, then had AI build the screens.",
+  "spread": "이미 이 분야 영상을 만들던 크리에이터와 함께 알렸어요.",
+  "spreadEn": "A creator already covering the topic promoted it in videos.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "slapmac",
+  "name": "SlapMac",
+  "nameEn": "SlapMac",
+  "url": "https://slapmac.com",
+  "urlStatus": 200,
+  "kind": "app",
+  "category": "쉼·놀이",
+  "oneLiner": "맥북을 툭 치면 소리로 반응하는 앱",
+  "oneLinerEn": "Your MacBook makes a sound when you slap it",
+  "maker": null,
+  "makerNote": "암스테르담의 앱 개발자",
+  "makerNoteEn": "App developer in Amsterdam",
+  "country": "NL",
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://www.applesfera.com/aplicaciones-os-x-1/alguien-ha-creado-app-que-hace-que-tu-macbook-grite-cuando-golpeas-dicen-que-ha-generado-5-000-dolares-tres-dias"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-03",
+  "figures": [
+   {
+    "metric": "downloads",
+    "value": 7000,
+    "approx": true,
+    "asOf": "2026-03-27",
+    "sourceName": "dev.ua",
+    "sourceUrl": "https://dev.ua/en/news/liasny-mak-1774622697",
+    "trust": "press"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "맥북 안의 움직임 센서로 충격을 알아채 소리를 내는 장난 앱이에요. 나온 지 사흘 만에 7천 번 넘게 설치됐다고 해요.",
+  "storyEn": "This joke app uses the motion sensor in a MacBook to detect a slap and play a sound. The developer reported more than 7,000 installs in three days.",
+  "spread": "맥북을 때리는 인스타그램 영상이 퍼진 뒤 앱으로 만들었어요.",
+  "spreadEn": "He made it after an Instagram video of him slapping his MacBook went viral.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "chatiq",
+  "name": "ChatIQ",
+  "nameEn": "ChatIQ",
+  "url": null,
+  "urlStatus": null,
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "홈페이지에 붙이는 고객 상담 챗봇",
+  "oneLinerEn": "Customer support chatbot",
+  "maker": null,
+  "makerNote": "1인 창업가",
+  "makerNoteEn": "Solo founder",
+  "country": null,
+  "aiTools": [
+   "Claude",
+   "GPT-4"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.indiehackers.com/post/2NUIOp80SUWuPmmfKoS9"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": null,
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 11000,
+    "approx": true,
+    "asOf": "2026-06-19",
+    "sourceName": "CodingWithVibe",
+    "sourceUrl": "https://codingwithvibe.com/vibe-coded-apps",
+    "trust": "retold"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "세바스찬 볼키스가 AI의 도움으로 만든 상담 챗봇이에요. 2025년 인디해커스가 수익을 내는 AI 제작 앱 네 개 중 하나로 소개했어요.",
+  "storyEn": "Sebastian Volkis built this support chatbot largely with AI-written code. Indie Hackers featured it in 2025 as one of four AI-built apps earning revenue.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "wenware",
+  "name": "WenWare",
+  "nameEn": "WenWare",
+  "url": "https://wen-ware.com",
+  "urlStatus": 200,
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "역사 속 장면을 보고 장소와 연도를 맞히는 게임",
+  "oneLinerEn": "Guess where and when a historical scene took place",
+  "maker": null,
+  "makerNote": null,
+  "makerNoteEn": null,
+  "country": null,
+  "aiTools": [
+   "Codex"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://cc.cz/viral-ktery-okouzlil-svet-dostal-diky-ai-stroj-casu-bezplatna-vychytavka-otestuje-jak-znate-dejiny/"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-04",
+  "figures": [
+   {
+    "metric": "plays",
+    "value": 1000000,
+    "approx": true,
+    "asOf": "2026-12-24",
+    "sourceName": "WenWare",
+    "sourceUrl": "https://wen-ware.com/about",
+    "trust": "maker"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "AI로 만든 360도 역사 장면을 둘러보고 어디인지, 몇 년인지 맞혀요. 바이브 잼 2026에서 3위와 최다 플레이 상을 받았어요.",
+  "storyEn": "Players look around AI-made 360-degree scenes from history and guess the place and year. It came third at Vibe Jam 2026 and won the most played award.",
+  "spread": "X에서 시간 여행판 지오게서라고 소개됐어요.",
+  "spreadEn": "A post on X described it as a GeoGuessr with time travel.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "dial-moments",
+  "name": "Dial Moments",
+  "nameEn": "Dial Moments",
+  "url": "https://dialmoments.com",
+  "urlStatus": 200,
+  "kind": "app",
+  "category": "지도·생활",
+  "oneLiner": "결혼식 손님이 음성 축하를 남기는 방명록",
+  "oneLinerEn": "Audio guest book for weddings and events",
+  "maker": null,
+  "makerNote": null,
+  "makerNoteEn": null,
+  "country": null,
+  "aiTools": [
+   "Replit"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://indiemakerlist.com/vibe-coding/apps/"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-03-26",
+  "figures": [
+   {
+    "metric": "cumulative_users",
+    "value": 1300,
+    "approx": true,
+    "asOf": "2026-12-24",
+    "sourceName": "TrustMRR",
+    "sourceUrl": "https://trustmrr.com/startup/dial-moments-audio-guestbook",
+    "trust": "maker"
+   },
+   {
+    "metric": "revenue_usd",
+    "value": 8429,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "TrustMRR",
+    "sourceUrl": "https://trustmrr.com/startup/dial-moments-audio-guestbook",
+    "trust": "maker"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/us/app/dial-moments-audio-guestbook/id6760517005",
+   "play": null
+  },
+  "story": "손님이 링크나 QR 코드로 들어와 목소리로 축하를 남기는 방명록이에요. 앱을 설치하지 않아도 녹음할 수 있어요.",
+  "storyEn": "Guests open a link or QR code and record a voice message for the hosts. They do not need to install an app.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "dualshot-recorder",
+  "name": "DualShot Recorder",
+  "nameEn": "DualShot Recorder",
+  "url": "https://ddjrproductions.com/dualshotrecorder/",
+  "urlStatus": 200,
+  "kind": "app",
+  "category": "도구",
+  "oneLiner": "세로와 가로 영상을 한 번에 찍는 카메라 앱",
+  "oneLinerEn": "Records vertical and horizontal video at once",
+  "maker": null,
+  "makerNote": "다람쥐 영상으로 알려진 크리에이터",
+  "makerNoteEn": "Creator known for his squirrel videos",
+  "country": "US",
+  "aiTools": [
+   "Claude",
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.thenews.com.pk/latest/1401249-viral-squirrel-creators-app-hits-no-1-on-app-store-in-12-hours"
+  },
+  "buildTime": "3~4개월",
+  "buildTimeEn": "3 to 4 months",
+  "launched": "2026-03-27",
+  "figures": [
+   {
+    "metric": "ios_ratings",
+    "value": 2068,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "App Store",
+    "sourceUrl": "https://apps.apple.com/us/app/dualshot-recorder/id6761159805",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": "https://apps.apple.com/us/app/dualshot-recorder/id6761159805",
+   "play": null
+  },
+  "story": "데릭 다우니 주니어가 세로와 가로 영상을 따로 찍는 불편을 없애려고 만들었어요. 처음 시도는 실패했고, 몇 달 뒤 다시 도전해 앱스토어 유료 1위에 올랐어요.",
+  "storyEn": "Derrick Downey Jr. wanted an easier way to film for both vertical and horizontal formats. A first attempt failed, but a later one reached number one on the App Store's paid chart.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "capybara-delivery",
+  "name": "A Game About Capybaras Delivering Food",
+  "nameEn": "A Game About Capybaras Delivering Food",
+  "url": "https://capybara-vibejam26.leocoout.dev",
+  "urlStatus": 200,
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "카피바라가 되어 과일을 배달하는 게임",
+  "oneLinerEn": "Deliver fruit on a scooter as a capybara",
+  "maker": null,
+  "makerNote": null,
+  "makerNoteEn": null,
+  "country": null,
+  "aiTools": [
+   "Claude Code",
+   "Tripo3D",
+   "Suno",
+   "ElevenLabs"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://catcopter.com/blog/ai-made-games"
+  },
+  "buildTime": "15일",
+  "buildTimeEn": "15 days",
+  "launched": "2026-04",
+  "figures": [],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "바이브 잼 2026에 나온 945개 게임 중 1등을 해 상금 2만 5천 달러를 받았어요. 쌓아 올린 짐을 떨어뜨리지 않고 배달해야 해요.",
+  "storyEn": "It won first place and $25,000 at Vibe Jam 2026, out of 945 entries. Players must deliver a wobbling stack of fruit without dropping it.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "draw-a-fish",
+  "name": "Draw A Fish",
+  "nameEn": "Draw A Fish",
+  "url": "https://drawafish.com",
+  "urlStatus": 200,
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "내가 그린 물고기가 함께 쓰는 수조에서 헤엄쳐요",
+  "oneLinerEn": "Draw a fish and watch it swim with everyone else's",
+  "maker": null,
+  "makerNote": "소프트웨어 개발자",
+  "makerNoteEn": "Software developer",
+  "country": null,
+  "aiTools": [
+   "GitHub Copilot"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://aldenhallak.com/blog/posts/draw-a-fish-postmortem.html"
+  },
+  "buildTime": "약 한 달",
+  "buildTimeEn": "About a month",
+  "launched": "2025-07",
+  "figures": [
+   {
+    "metric": "hn_points",
+    "value": 935,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=44719222",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "올든 할락이 바이브 코딩을 연습하려고 만든 사이트예요. 2025년 8월에는 약한 보안 탓에 여섯 시간쯤 장난을 당했고, 그 과정을 글로 공개했어요.",
+  "storyEn": "Alden Hallak made the site to practise vibe coding. In August 2025 weak security let vandals in for about six hours, and he published an account of what went wrong.",
+  "spread": "해커뉴스 1위에 오르고 여러 사이트에 소개됐어요.",
+  "spreadEn": "It topped Hacker News and was shared on several other sites.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "molecheck",
+  "name": "Molecheck",
+  "nameEn": "Molecheck",
+  "url": "https://www.drmagnuslynch.com/skin-cancer-quiz",
+  "urlStatus": 200,
+  "kind": "web",
+  "category": "정보",
+  "oneLiner": "사진을 보고 피부암을 구분해 보는 퀴즈",
+  "oneLinerEn": "Quiz that teaches how to spot skin cancer",
+  "maker": null,
+  "makerNote": "피부과 의사",
+  "makerNoteEn": "Dermatologist",
+  "country": null,
+  "aiTools": [
+   "Gemini 2.5 Pro"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://news.ycombinator.com/item?id=45157020"
+  },
+  "buildTime": "2~3시간",
+  "buildTimeEn": "2 to 3 hours",
+  "launched": "2025-09",
+  "figures": [
+   {
+    "metric": "hn_points",
+    "value": 429,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=45157020",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "피부과 의사가 사람들이 위험한 점을 알아보는 연습을 하도록 만들었어요. 진단용이 아니라 공개된 사진으로 배우는 퀴즈예요.",
+  "storyEn": "A dermatologist made the quiz to help people practise recognising worrying moles. It uses public images for learning and does not give a diagnosis.",
+  "spread": "해커뉴스에 직접 소개해 알려졌어요.",
+  "spreadEn": "He introduced it on Hacker News.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "wisdom-table",
+  "name": "The Wisdom Table",
+  "nameEn": "The Wisdom Table",
+  "url": "https://wisdomtable.ai",
+  "urlStatus": 200,
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "역사 속 인물들에게 고민을 물어보는 사이트",
+  "oneLinerEn": "Ask history's wise voices a question",
+  "maker": null,
+  "makerNote": "프로그래머가 아닌 80세 제작자",
+  "makerNoteEn": "80-year-old who is not a programmer",
+  "country": "US",
+  "aiTools": [
+   "Claude"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://news.ycombinator.com/item?id=50927560"
+  },
+  "buildTime": "몇 달",
+  "buildTimeEn": "A few months",
+  "launched": "2026-12",
+  "figures": [
+   {
+    "metric": "hn_points",
+    "value": 511,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50927560",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "여든 살 제작자가 아이패드로 몇 달 동안 만들었어요. 79명 가운데 최대 열 명을 고르면 AI가 그 사람의 가르침을 바탕으로 답을 상상해서 들려줘요.",
+  "storyEn": "The 80-year-old maker built it on an iPad over a few months. Visitors pick up to ten of 79 figures, and AI imagines replies based on their teachings.",
+  "spread": "해커뉴스에 직접 올린 글로 알려졌어요.",
+  "spreadEn": "The maker introduced it in a post on Hacker News.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "middle-earth-map",
+  "name": "Interactive Middle-earth Map",
+  "nameEn": "Interactive Middle-earth Map",
+  "url": "https://middle-earth-interactive-map.web.app",
+  "urlStatus": 200,
+  "kind": "web",
+  "category": "정보",
+  "oneLiner": "반지의 제왕 속 사건을 따라가는 지도",
+  "oneLinerEn": "Map of events and journeys in Tolkien's world",
+  "maker": null,
+  "makerNote": null,
+  "makerNoteEn": null,
+  "country": null,
+  "aiTools": [
+   "Claude"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://news.ycombinator.com/item?id=47681112"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-04",
+  "figures": [
+   {
+    "metric": "hn_points",
+    "value": 291,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=47681112",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "제작자가 비행기를 자주 타는 동안 기내 무료 와이파이로 만들었어요. 등장인물의 이동 경로와 사건 순서, 장소 사이의 거리를 볼 수 있어요.",
+  "storyEn": "The maker built the map on flights, using the free onboard Wi-Fi. It shows character journeys, a timeline of events and distances between places.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "great-refinery-run",
+  "name": "The Great Refinery Run",
+  "nameEn": "The Great Refinery Run",
+  "url": "https://fuelingcuriosity.com/game.html",
+  "urlStatus": 200,
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "정유 공장이 하는 일을 5분 만에 배우는 게임",
+  "oneLinerEn": "Five-minute game about how an oil refinery works",
+  "maker": null,
+  "makerNote": "텍사스 정유 공장에서 일하는 화학 엔지니어",
+  "makerNoteEn": "Chemical engineer at a Texas refinery",
+  "country": "US",
+  "aiTools": [
+   "Claude",
+   "GitHub Copilot",
+   "Gemini"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://news.ycombinator.com/item?id=47338091"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-03",
+  "figures": [
+   {
+    "metric": "hn_points",
+    "value": 127,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=47338091",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "정유 공장에서 일하는 부모가 자기 직업을 아이들에게 설명하려고 만들었어요. 화학 과정을 짧은 게임으로 하나씩 따라가요.",
+  "storyEn": "A refinery engineer made the game to explain the job to their children. It walks players through the process in short stages.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "hackertv",
+  "name": "HackerTV",
+  "nameEn": "HackerTV",
+  "url": "https://hackertv.org",
+  "urlStatus": 200,
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "개발자들이 추천한 영상을 TV 채널처럼 보는 곳",
+  "oneLinerEn": "Plays Hacker News' favourite videos like TV channels",
+  "maker": null,
+  "makerNote": null,
+  "makerNoteEn": null,
+  "country": null,
+  "aiTools": [
+   "Claude Code"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://news.ycombinator.com/item?id=50346755"
+  },
+  "buildTime": "몇 시간",
+  "buildTimeEn": "A few hours",
+  "launched": "2026-11",
+  "figures": [
+   {
+    "metric": "hn_points",
+    "value": 491,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50346755",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "19년 동안 해커뉴스 댓글에서 추천된 유튜브 영상을 주제별 채널로 틀어 줘요. 고르기 귀찮을 때 채널만 돌리면 돼요.",
+  "storyEn": "It takes YouTube videos recommended in 19 years of Hacker News comments and plays them as themed channels. Viewers flip channels instead of choosing.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "calquio",
+  "name": "Calquio",
+  "nameEn": "Calquio",
+  "url": "https://calquio.com",
+  "urlStatus": 200,
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "복리와 건강 수치 등을 계산해 주는 사이트",
+  "oneLinerEn": "Free calculators for finance, health and maths",
+  "maker": null,
+  "makerNote": "코딩을 그만뒀던 투자 심사역",
+  "makerNoteEn": "Investment associate who had given up coding",
+  "country": null,
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://news.ycombinator.com/item?id=46673809"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-01",
+  "figures": [
+   {
+    "metric": "hn_points",
+    "value": 314,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=46673809",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "몇 년 전 코딩을 접었던 투자 심사역이 마음에 드는 복리 계산기가 없어서 만들었어요. 지금은 금융, 건강, 수학 계산기를 함께 제공해요.",
+  "storyEn": "An investment associate who had quit coding years earlier could not find a good compound interest calculator, so they made one. The site now covers finance, health and maths.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "quasar-saz",
+  "name": "Quasar Saz",
+  "nameEn": "Quasar Saz",
+  "url": "https://github.com/cleak/quasar-saz",
+  "urlStatus": 200,
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "강아지가 누른 자판으로 만든 우주 슈팅 게임",
+  "oneLinerEn": "Arcade shooter made from a dog's key presses",
+  "maker": null,
+  "makerNote": "강아지 모모의 보호자",
+  "makerNoteEn": "Owner of Momo the dog",
+  "country": null,
+  "aiTools": [
+   "Claude Code"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.calebleak.com/posts/dog-game/"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-02",
+  "figures": [
+   {
+    "metric": "hn_points",
+    "value": 1106,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=47139675",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "케일럽 리크가 강아지 모모의 무작위 자판 입력을 AI에게 수수께끼 같은 지시라고 알려 줬어요. AI가 그 말을 해석해 게임을 만들었어요.",
+  "storyEn": "Caleb Leak told the AI that his dog Momo's random typing came from a designer who speaks in riddles. The AI interpreted it and built the game.",
+  "spread": "제작 과정을 쓴 글이 해커뉴스에서 1,100점 넘게 받았어요.",
+  "spreadEn": "His write-up earned more than 1,100 points on Hacker News.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "caveat": "추천 점수는 게임이 아니라 제작 과정을 쓴 글이 받았어요.",
+  "caveatEn": "The points went to an article about making the game, not the game itself."
+ },
+ {
+  "id": "feed-the-cat",
+  "name": "Feed The Cat",
+  "nameEn": "Feed The Cat",
+  "url": "https://www.feed-the.cat/",
+  "urlStatus": 200,
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "멀리 있는 고양이에게 버튼으로 밥을 주는 사이트",
+  "oneLinerEn": "Press a button to feed a real cat somewhere",
+  "maker": null,
+  "makerNote": "일을 쉬던 중에 만든 개발자",
+  "makerNoteEn": "Developer who was unemployed at the time",
+  "country": null,
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.inside.com.tw/article/42122-feed-the-cat-vibe-coding-iot"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2026-05",
+  "figures": [],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "집에 있는 고양이에게 원격으로 밥을 주려고 자동 급식기와 카메라를 연결한 데서 시작했어요. 지금은 다른 집과 보호소의 고양이도 볼 수 있어요.",
+  "storyEn": "It began with one automatic feeder and a camera so the maker could feed a cat remotely. Other homes and shelters have since connected their own feeders.",
+  "spread": "5월에 레딧과 X에서 화제가 되며 여러 나라에서 접속했어요.",
+  "spreadEn": "It took off on Reddit and X in May and drew visitors from many countries.",
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "outbid-lol",
+  "name": "Outbid.lol",
+  "nameEn": "Outbid.lol",
+  "url": "https://outbid.lol",
+  "urlStatus": 200,
+  "kind": "web",
+  "category": "기타",
+  "oneLiner": "돈을 낸 만큼 순위가 올라가는 광고판",
+  "oneLinerEn": "A leaderboard ranked only by how much you pay",
+  "maker": null,
+  "makerNote": "개발자용 템플릿을 파는 창업가",
+  "makerNoteEn": "Founder who sells a developer starter kit",
+  "country": null,
+  "aiTools": [
+   "Cursor"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://www.highsignal.io/220k-in-5-days-the-outbid-lol-interview/"
+  },
+  "buildTime": "하루 저녁",
+  "buildTimeEn": "One evening",
+  "launched": "2026-08",
+  "figures": [
+   {
+    "metric": "revenue_usd",
+    "value": 220000,
+    "approx": true,
+    "asOf": "2026-08-26",
+    "sourceName": "High Signal",
+    "sourceUrl": "https://www.highsignal.io/220k-in-5-days-the-outbid-lol-interview/",
+    "trust": "maker"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "요나탄 빌케가 수요일 저녁을 준비하면서 재미로 만들었어요. 돈을 더 낸 제품이 위로 올라가는 규칙뿐인데 닷새 만에 22만 달러가 모였다고 해요.",
+  "storyEn": "Jonathan Wilke built it for fun on a Wednesday night while cooking dinner. Products rank by how much their makers pay, and he says it took in $220,000 in five days.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "survive-10-waves",
+  "name": "Survive 10 Waves",
+  "nameEn": "Survive 10 Waves",
+  "url": "https://www.survive10waves.com/",
+  "urlStatus": 200,
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "외계 벌레를 열 번 막아 내는 슈팅 게임",
+  "oneLinerEn": "Shoot your way through ten waves of alien bugs",
+  "maker": null,
+  "makerNote": "여러 소프트웨어를 운영하는 1인 개발자",
+  "makerNoteEn": "Independent maker of several software products",
+  "country": null,
+  "aiTools": [
+   "Claude Code",
+   "GPT Image 2",
+   "Suno",
+   "ElevenLabs"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://news.tonydinh.com/p/i-made-a-game-with-ai"
+  },
+  "buildTime": "몇 주",
+  "buildTimeEn": "A few weeks",
+  "launched": "2026-08",
+  "figures": [],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "토니 딘이 코드를 한 줄도 쓰거나 읽지 않고 만들어 본 무료 게임이에요. 그림과 음악, 효과음도 AI 도구로 만들었어요.",
+  "storyEn": "Tony Dinh made this free game without writing or reading any of the code. AI tools also produced the models, music and sound effects.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ },
+ {
+  "id": "missile-command-remake",
+  "name": "Missile Command remake",
+  "nameEn": "Missile Command remake",
+  "url": "https://missile-command-game.centminmod.com/",
+  "urlStatus": 200,
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "날아오는 미사일을 막는 옛 오락실 게임",
+  "oneLinerEn": "Browser remake of the 1980 arcade classic",
+  "maker": null,
+  "makerNote": null,
+  "makerNoteEn": null,
+  "country": null,
+  "aiTools": [
+   "Gemini 2.5 Pro",
+   "Claude 3.7 Sonnet"
+  ],
+  "aiEvidence": {
+   "level": "full",
+   "url": "https://news.ycombinator.com/item?id=43608377"
+  },
+  "buildTime": null,
+  "buildTimeEn": null,
+  "launched": "2025-04",
+  "figures": [
+   {
+    "metric": "hn_points",
+    "value": 136,
+    "approx": false,
+    "asOf": "2026-12-24",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=43608377",
+    "trust": "store"
+   }
+  ],
+  "stores": {
+   "ios": null,
+   "play": null
+  },
+  "story": "1980년 오락실 게임을 브라우저에서 할 수 있게 다시 만든 거예요. 점수를 모아 무기를 살 수 있는 상점을 더했어요.",
+  "storyEn": "This is a browser version of the 1980 arcade game. It adds a shop where players spend their score on weapons.",
+  "spread": null,
+  "spreadEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25"
+ }
+]
