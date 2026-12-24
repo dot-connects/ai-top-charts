@@ -2662,8 +2662,8 @@
   "name": "부동산 안전거래 시스템(RSTS)",
   "nameEn": "RSTS (Safe Property Deal Checker)",
   "country": "KR",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://realestate.adcheck.kr/",
+  "urlStatus": 200,
   "urlCheckedOn": null,
   "kind": "web",
   "category": "도구",
@@ -3526,8 +3526,8 @@
     "p": "서울시가 공개한 버스 스마트쉘터 자료와 지자체 문서를 모았어요. 스마트쉘터는 냉방이 되는 버스 정류장이에요. 공공데이터가 있는 곳만 넣어서 서울과 성남 일부만 나와요."
    },
    {
-    "h": "더 넣을 계획이 있나요?",
-    "p": "8월에 제작자는 지자체가 무료 생수를 나눠 주는 곳도 넣으려고 준비한다고 말했어요. 코딩은 모두 AI에 맡겼다고 해요."
+    "h": "나중에 더해진 것도 있나요?",
+    "p": "8월 중순에는 지자체가 무료 생수를 나눠 주는 곳까지 넣어 390곳으로 늘었어요. 생수가 다 떨어졌는지도 볼 수 있어요. 코딩은 모두 AI에 맡겼다고 해요."
    }
   ],
   "detailEn": [
@@ -3536,11 +3536,19 @@
     "p": "From Seoul's open data on 'smart shelters', which are bus stops with cooling, and from local government documents. Only places with public data could be included, so it covers parts of Seoul and Seongnam, a city next to it."
    },
    {
-    "h": "Are there plans to add more?",
-    "p": "In August 2026 the maker was preparing to add places where local governments hand out free bottled water. All of the coding was left to AI, the maker said."
+    "h": "Has anything been added since?",
+    "p": "By mid-August 2026 it listed 390 places, including spots where local governments hand out free bottled water, and showed whether the water had run out. All of the coding was left to AI, the maker said."
    }
   ],
-  "links": []
+  "links": [
+   {
+    "title": "폭염에 나온 생활 지도들",
+    "titleEn": "The maps people made for the heatwave (Korean)",
+    "url": "https://www.ilyo.co.kr/?ac=article_view&entry_id=512243"
+   }
+  ],
+  "linkNote": "기사들이 웹 주소를 싣지 않아 공식 주소를 확인하지 못했어요.",
+  "linkNoteEn": "None of the news reports printed its web address, so we could not confirm an official link."
  },
  {
   "id": "lawmaker-food-map",
@@ -3620,7 +3628,9 @@
     "url": "https://www.segye.com/newsView/20260618513863"
    }
   ],
-  "closed": "2026-05"
+  "closed": "2026-05",
+  "linkNote": "토스에서 내려간 뒤 다시 열렸다는 소식을 찾지 못했어요.",
+  "linkNoteEn": "Toss took it down, and we found no sign that it has reopened elsewhere."
  },
  {
   "id": "ten-pm-ghost-radio",
@@ -3697,8 +3707,8 @@
     "url": "https://www.clien.net/service/board/park/19224747"
    }
   ],
-  "linkNote": "토스 앱 안에서만 열려요.",
-  "linkNoteEn": "It opens only inside Toss, a Korean finance app."
+  "linkNote": "토스 앱 안에서만 열려요. 검색창에 ‘밤열시 괴담’을 넣으면 나와요.",
+  "linkNoteEn": "It opens only inside Toss, a Korean finance app, where you can search for it by name."
  },
  {
   "id": "mallo",
@@ -9184,7 +9194,15 @@
     "p": "A contest for AI services held by Korea's science ministry, presented at an event on 23 December 2026. It is part of a government programme that helps people without coding skills build services with AI."
    }
   ],
-  "links": []
+  "links": [
+   {
+    "title": "파크골프장 예약에서 시작된 AI 서비스",
+    "titleEn": "The AI service that began with a park-golf booking (Korean)",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=682184"
+   }
+  ],
+  "linkNote": "대회 수상작으로 소개됐고, 공개된 주소는 찾지 못했어요.",
+  "linkNoteEn": "It was presented as a contest winner, and we found no public address for it."
  },
  {
   "id": "the-last-elevator",
@@ -12130,8 +12148,8 @@
   "name": "디스팟",
   "nameEn": "Dspot (Discount Codes)",
   "country": "KR",
-  "url": null,
-  "urlStatus": null,
+  "url": "https://www.discountspot.co.kr/",
+  "urlStatus": 200,
   "urlCheckedOn": "2026-12-25",
   "kind": "app",
   "category": "지도·생활",
@@ -12213,7 +12231,9 @@
     "titleEn": "People earning from Toss mini apps (Korean)",
     "url": "https://www.joongang.co.kr/article/25394898"
    }
-  ]
+  ],
+  "caveat": "웹사이트는 2019년부터 있었어요. AI로 만들었다고 확인된 건 토스 미니앱이에요.",
+  "caveatEn": "The website has run since 2019. The version confirmed as built with AI is the Toss mini app."
  },
  {
   "id": "lagos-life",
