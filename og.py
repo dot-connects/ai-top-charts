@@ -6,7 +6,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 import core
-from words import T, UNIT
+from words import T
 
 FONTS = Path(__file__).parent / "assets" / "fonts"
 DESK, SHEET, FORM, INK, SOFT, PEN, SEAL = "#dbe6dd", "#fcfefb", "#0d5c3b", "#17211b", "#53655a", "#1b3bb3", "#cf2030"
@@ -43,7 +43,7 @@ def card(lang: str, title: str, label: str, value: str, trust: str | None) -> Im
     d.line((40, 505, 1160, 505), fill="#a9c6b0", width=3)
     d.text((80, 100), title, font=fit(d, title, "IBMPlexSansKR-Bold.ttf", 62, 1040), fill=INK, anchor="lm")
     d.text((80, 205), label, font=font("IBMPlexSansKR-Medium.ttf", 34), fill=SOFT, anchor="lm")
-    d.text((76, 365), value, font=fit(d, value, "NanumPenScript-Regular.ttf", 270, 760 if trust else 1040), fill=PEN, anchor="lm")
+    d.text((76, 365), value, font=fit(d, value, "NanumPenScript-Regular.ttf" if trust is None else "SingleDay-Regular.ttf", 230, 760 if trust else 1040), fill=PEN, anchor="lm")
     if trust:
         stamp(img, T[lang]["trust"][trust], (990, 345))
     d.text((80, 548), T[lang]["brand"], font=font("NanumPenScript-Regular.ttf", 58), fill=PEN, anchor="lm")
@@ -51,21 +51,19 @@ def card(lang: str, title: str, label: str, value: str, trust: str | None) -> Im
     return img
 
 
-def draw_all(services: list[dict], out: Path) -> None:
+def draw_all(services: list[dict], out: Path, label, amount, month, pick) -> None:
+    """The four functions come from build.py so images and pages always say the same thing."""
     out.mkdir(parents=True, exist_ok=True)
     for lang in T:
-        number = core.korean_number if lang == "ko" else core.english_number
         home = "몇 명이나 왔다 갔을까?" if lang == "ko" else "How many were here?"
         card(lang, "AI로 만든 서비스 이용 기록" if lang == "ko" else "AI-built apps, on the record",
              f"{len(services)}곳, 숫자마다 출처" if lang == "ko" else f"{len(services)} products, every number sourced",
              home, None).save(out / f"home-{lang}.png", optimize=True)
         for s in services:
-            name = (s.get("nameEn") if lang == "en" else None) or s["name"]
             top = core.headline(s)
             if top:
-                label, counter = UNIT[lang][top["metric"]]
-                counter = "+" if top["metric"] == "play_installs_floor" else counter
-                image = card(lang, name, label, number(top["value"]) + counter, top["trust"])
+                line = f"{label(top, lang)}, {month(top['asOf'], lang)}, {pick(top, 'sourceName', lang)}"
+                image = card(lang, pick(s, "name", lang), line, amount(top, lang), top["trust"])
             else:
-                image = card(lang, name, "", T[lang]["nofigure"], None)
+                image = card(lang, pick(s, "name", lang), "", T[lang]["nofigure"], None)
             image.quantize(64).save(out / f"{s['id']}-{lang}.png", optimize=True)

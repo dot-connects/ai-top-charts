@@ -40,7 +40,9 @@ def fetch(url: str) -> str:
 
 
 def status(url: str) -> int:
-    """Response code only; the body is never read."""
+    """Response code only; the body is never read. Korean domain names are sent as punycode."""
+    parts = urllib.parse.urlsplit(url)
+    url = urllib.parse.urlunsplit(parts._replace(netloc=parts.netloc.encode("idna").decode("ascii"), path=urllib.parse.quote(parts.path, safe="/%")))
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=25) as r:
         return r.status
 

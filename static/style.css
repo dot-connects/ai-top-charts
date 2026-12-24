@@ -3,6 +3,7 @@
   --desk: #dbe6dd; --sheet: #fcfefb; --rule: #a9c6b0; --form: #0d5c3b; --ink: #17211b;
   --soft: #53655a; --pen: #1b3bb3; --seal: #cf2030; --mark: #fff3a3;
   --sans: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --figure: "Single Day", "IBM Plex Sans KR", sans-serif;
   --hand: "Nanum Pen Script", "IBM Plex Sans KR", cursive;
 }
 * { box-sizing: border-box; margin: 0; }
@@ -42,7 +43,7 @@ h2 { font-size: 1.22rem; line-height: 1.4; letter-spacing: -.02em; color: var(--
 .row h3 a::after { content: ""; position: absolute; inset: 0; }
 .row .what { grid-column: 1; color: var(--soft); font-size: .9rem; line-height: 1.5; }
 .row .fig { grid-column: 2; grid-row: 1 / span 2; text-align: right; }
-.num { display: block; font: 400 2.2rem/.95 var(--hand); color: var(--pen); white-space: nowrap; }
+.num { display: block; font: 400 1.75rem/1.15 var(--figure); color: var(--pen); white-space: nowrap; }
 .unit { font-size: .8rem; color: var(--soft); white-space: nowrap; }
 .row .proof { grid-column: 1 / -1; display: flex; align-items: center; gap: .55rem; font-size: .8rem; color: var(--soft); margin-top: .3rem; flex-wrap: wrap; }
 .place { font-variant-numeric: tabular-nums; color: var(--form); margin-right: .45rem; }
@@ -65,7 +66,7 @@ h2 { font-size: 1.22rem; line-height: 1.4; letter-spacing: -.02em; color: var(--
 .actions { display: flex; flex-wrap: wrap; gap: .6rem; }
 
 .record .big { padding: 1.2rem 1rem; border-bottom: 1px solid var(--rule); }
-.record .big .num { font-size: clamp(3.8rem, 19vw, 7rem); line-height: .82; margin: .2rem 0 .3rem -.02em; }
+.record .big .num { font-size: clamp(3rem, 15vw, 5.6rem); line-height: 1; margin: .2rem 0 .3rem -.02em; }
 .record .big .proof { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .7rem; margin-top: .6rem; font-size: .92rem; }
 .record .big .seal { font-size: 1rem; padding: .3rem .85rem; border-width: 2.5px; }
 .form { width: 100%; border-collapse: collapse; }
@@ -74,7 +75,7 @@ h2 { font-size: 1.22rem; line-height: 1.4; letter-spacing: -.02em; color: var(--
 .log { list-style: none; padding: 0 !important; border-top: 1px solid var(--form); }
 .log li { max-width: none; display: grid; grid-template-columns: 5rem minmax(0, 1fr) auto; gap: .2rem .8rem; align-items: center; padding: .6rem 0; border-bottom: 1px solid var(--rule); }
 .log time { font-size: .86rem; color: var(--soft); }
-.log b { font: 400 1.6rem/1 var(--hand); color: var(--pen); }
+.log b { font: 400 1.35rem/1.2 var(--figure); color: var(--pen); }
 .log small { display: block; font-size: .84rem; color: var(--soft); }
 .quote { width: 100%; font: inherit; font-size: .9rem; border: 1px solid var(--rule); background: var(--sheet); padding: .7rem; resize: vertical; }
 .note { border-left: 4px solid var(--seal); padding: .1rem 0 .1rem .9rem; }
@@ -83,7 +84,7 @@ footer p { max-width: 44rem; margin-bottom: .5rem; }
 footer a { color: var(--form); }
 [hidden] { display: none !important; }
 
-@media (min-width: 46rem) {
+@media (min-width: 60rem) {
   .brand { font-size: 3rem; }
   .top nav a { padding-inline: .8rem; font-size: 1rem; }
   .filters { display: flex; justify-content: space-between; border-bottom: 1px solid var(--rule); }
@@ -104,3 +105,5 @@ footer a { color: var(--form); }
 .hooks { list-style: none; padding: 0; margin-top: 1rem; display: flex; flex-direction: column; align-items: flex-start; gap: .1rem; }
 .hooks a { display: inline-block; padding: .45rem 0; font-weight: 500; line-height: 1.45; text-decoration-color: var(--pen); text-decoration-thickness: 2px; }
 .hooks a:hover { background: var(--mark); }
+.tabs :focus-visible { outline-offset: -5px; }
+.tabs [aria-current]:focus-visible, .tabs [aria-pressed="true"]:focus-visible { outline-color: var(--mark); }

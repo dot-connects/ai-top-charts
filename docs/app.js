@@ -7,7 +7,10 @@ function apply() {
     row.hidden = Object.entries(chosen).some(([key, value]) => value && row.dataset[key] !== value);
   });
   document.querySelectorAll("[data-group]").forEach((group) => {
-    group.hidden = !group.querySelector(".row:not([hidden])");
+    const shown = group.querySelectorAll(".row:not([hidden])").length;
+    group.hidden = !shown;
+    const count = group.querySelector("[data-count]");
+    if (count) count.textContent = count.textContent.replace(/\d+/, shown);
   });
   document.querySelectorAll("[data-filter] button").forEach((button) => {
     button.setAttribute("aria-pressed", String(chosen[button.parentElement.dataset.filter] === button.value));

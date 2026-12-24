@@ -27,7 +27,7 @@ class Rules(unittest.TestCase):
             self.assertEqual(core.korean_number(n), text)
 
     def test_english_number_never_rounds(self):
-        for n, text in [(2_460_000, "2.46M"), (125_000, "125K"), (32_179, "32,179"), (9_000, "9,000"),
+        for n, text in [(2_460_000, "2.46M"), (125_000, "125K"), (32_179, "32,179"), (9_000, "9,000"), (6_423_000, "6.423M"), (11_200, "11.2K"), (11_125, "11,125"), (386_302, "386,302"),
                         (1_332_409, "1,332,409"), (5_000_000_000, "5B")]:
             self.assertEqual(core.english_number(n), text)
 

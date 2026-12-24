@@ -17,6 +17,8 @@ TRUST_ORDER = {"store": 0, "press": 1, "maker": 2, "retold": 3}
 TIERS = (1_000_000, 100_000, 10_000, 1_000, 0)
 CATEGORIES = ("지도·생활", "쉼·놀이", "게임", "운세", "도구", "정보", "기타")
 SPANS = ("day", "week", "month", "longer")
+MAKERS = ("other", "developer")
+PEOPLE = ("cumulative_visitors", "cumulative_users", "members", "daily_peak", "monthly_active")
 CHANNELS = ("text", "video", "community", "people", "moment")
 ASOF = re.compile(r"^\d{4}-\d{2}(-\d{2})?$")
 
@@ -39,9 +41,11 @@ def korean_number(value: float) -> str:
 def english_number(value: float) -> str:
     """2460000 -> 2.46M, 125000 -> 125K, 32179 -> 32,179. Shortens only when exact."""
     n = int(value)
-    for size, letter in ((1_000_000_000, "B"), (1_000_000, "M"), (1_000, "K")):
-        if n >= max(size, 10_000) and n * 100 % size == 0:
-            return f"{n / size:.2f}".rstrip("0").rstrip(".") + letter
+    for size, letter, digits in ((1_000_000_000, "B", 3), (1_000_000, "M", 3), (1_000, "K", 1)):
+        if n >= max(size, 10_000):
+            if n * 10**digits % size == 0:
+                return f"{n / size:.{digits}f}".rstrip("0").rstrip(".") + letter
+            break
     return f"{n:,}"
 
 
@@ -111,6 +115,8 @@ def problems(services: list[dict], today: date) -> list[str]:
             bad.append(f"{who}: buildSpan needs a known value and a buildTime")
         if any(c not in CHANNELS for c in s.get("spreadVia") or []) or (s.get("spreadVia") and not s.get("spread")):
             bad.append(f"{who}: spreadVia needs known values and a spread sentence")
+        if s.get("makerType") is not None and (s["makerType"] not in MAKERS or not s.get("makerNote")):
+            bad.append(f"{who}: makerType needs a known value and a makerNote")
         for store, host in (("ios", "apps.apple.com"), ("play", "play.google.com")):
             link = (s.get("stores") or {}).get(store)
             if link is not None and not (is_url(link) and urlparse(link).scheme == "https" and urlparse(link).netloc == host):
