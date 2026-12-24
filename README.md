@@ -14,6 +14,7 @@ How many people used it? Sites, apps and games built with AI, sorted by publishe
 | `core.py` | Rules: what may be published, size groups, rankings |
 | `words.py` | All copy, Korean and English |
 | `build.py`, `og.py` | Write the site and share images into `docs/` |
+| `notes/ADDING.md` | How to add or change a record |
 | `refresh.py` | Weekly store figures, link checks, news to review |
 
 ```

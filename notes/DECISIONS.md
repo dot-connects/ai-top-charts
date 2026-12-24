@@ -8,3 +8,7 @@
 | 2026-12-24 | "New this week" means a new record, not only a new service | About 0.6 services a week publish a number |
 | 2026-12-24 | No logos or screenshots of other services, no private makers' names, neutral wording only | Rights and defamation risk |
 | 2026-12-24 | The build fails when a number has no source, date or AI evidence link | The promise is kept by code |
+| 2026-12-25 | One site, Korean at / and English at /en/, one dataset | Fixes reach both; search strength is not split |
+| 2026-12-25 | Sentences on the home and story pages count people or accounts only | Mixing plays and downloads inflated the claims |
+| 2026-12-25 | GitHub and npm downloads never decide the size | Updates and bots are counted in them |
+| 2026-12-25 | We never sum figures ourselves, even when each part is published | The method page promises no computed numbers |
