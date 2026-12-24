@@ -254,7 +254,7 @@ def record(s: dict, services: list[dict], boards: dict[str, list], p: Page) -> s
                 f'<button class="button quiet" type="button" data-copy>{t["copy"]}</button>'
                 f'<h2>{t["badge"]}</h2><p>{t["badgenote"]}</p><p><img src="{p.asset("badge/" + s["id"] + "-" + lang + ".svg")}" alt="" height="44"></p>'
                 f'<textarea class="quote" rows="3" readonly aria-label="{t["badge"]}">{esc(badge)}</textarea><button class="button quiet" type="button" data-copy>{t["copy"]}</button>')
-    near = sorted((o for o in services if o["id"] != s["id"] and o["category"] == s["category"] and core.headline(o)), key=order_key)[:5]
+    near = sorted((o for o in services if o["id"] != s["id"] and (o.get("theme") == s["theme"] if s.get("theme") else o["category"] == s["category"]) and core.headline(o)), key=order_key)[:5]
     more = f'<section class="sheet"><div class="group"><h2>{t["near"]}</h2></div><ol class="rows">{"".join(row(o, core.headline(o), p) for o in near)}</ol></section>' if near else ""
     detail = (s.get("detailEn") if lang == "en" else s.get("detail")) or []
     links = "".join(f'<li><a href="{esc(x["url"])}" rel="noopener">{esc(pick(x, "title", lang))}</a></li>' for x in s.get("links") or [])
@@ -364,10 +364,11 @@ def feed(services: list[dict], lang: str) -> str:
 def badge(s: dict, f: dict, lang: str) -> str:
     title = f"{label(f, lang)}, {month(f['asOf'], lang)}"
     value = amount(f, lang)
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="260" height="44" viewBox="0 0 260 44" role="img" aria-label="{esc(title)} {esc(value)}">'
-            f'<rect x="1" y="1" width="258" height="42" fill="#fcfefb" stroke="#0d5c3b" stroke-width="2"/><path d="M72 1v42" stroke="#0d5c3b"/>'
-            f'<g font-family="IBM Plex Sans KR,Malgun Gothic,Apple SD Gothic Neo,sans-serif"><text x="36" y="27" text-anchor="middle" font-size="13" font-weight="700" fill="#0d5c3b">{T[lang]["brand"]}</text>'
-            f'<text x="82" y="17" font-size="11" fill="#53655a">{esc(title)}</text><text x="82" y="35" font-size="16" font-weight="700" fill="#1b3bb3">{esc(value)}</text></g></svg>')
+    split = 72 if lang == "ko" else 96
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{split + 188}" height="44" viewBox="0 0 {split + 188} 44" role="img" aria-label="{esc(title)} {esc(value)}">'
+            f'<rect x="1" y="1" width="{split + 186}" height="42" fill="#fcfefb" stroke="#0d5c3b" stroke-width="2"/><path d="M{split} 1v42" stroke="#0d5c3b"/>'
+            f'<g font-family="IBM Plex Sans KR,Malgun Gothic,Apple SD Gothic Neo,sans-serif"><text x="{split / 2}" y="27" text-anchor="middle" font-size="13" font-weight="700" fill="#0d5c3b">{T[lang]["brand"]}</text>'
+            f'<text x="{split + 10}" y="17" font-size="11" fill="#53655a">{esc(title)}</text><text x="{split + 10}" y="35" font-size="16" font-weight="700" fill="#1b3bb3">{esc(value)}</text></g></svg>')
 
 
 def write(path: str, text: str) -> None:

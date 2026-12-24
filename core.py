@@ -50,11 +50,16 @@ def english_number(value: float) -> str:
     return f"{n:,}"
 
 
+def floor_of(value: float) -> int:
+    return next(floor for floor in TIERS if value >= floor)
+
+
 def headline(service: dict) -> dict | None:
     """The figure that proves the largest minimum size.
 
     When two sources disagree about the same metric for the same month, only the smaller counts.
     Figures with a different `scope` (say Android and iOS) measure different things, so they do not disagree.
+    Within one size group a count of people beats a count of plays or downloads.
     Retold figures are used only if nothing better exists.
     """
     figures = [f for f in service["figures"] if f["metric"] in SIZE]
@@ -64,14 +69,12 @@ def headline(service: dict) -> dict | None:
         key = (f["metric"], f["asOf"][:7], f.get("scope") or "")
         if key not in lowest or f["value"] < lowest[key]["value"]:
             lowest[key] = f
-    return max(lowest.values(), key=lambda f: (f["value"], -TRUST_ORDER[f["trust"]]), default=None)
+    return max(lowest.values(), key=lambda f: (floor_of(f["value"]), f["metric"] in PEOPLE, f["value"], -TRUST_ORDER[f["trust"]]), default=None)
 
 
 def tier(service: dict) -> int | None:
     top = headline(service)
-    if top is None:
-        return None
-    return next(floor for floor in TIERS if top["value"] >= floor)
+    return floor_of(top["value"]) if top else None
 
 
 def board(services: list[dict], metrics: tuple[str, ...]) -> list[tuple[int, dict, dict]]:

@@ -39,6 +39,12 @@ class Rules(unittest.TestCase):
         s = service(fig("cumulative_visitors", 50_000, "2026-05"), fig("cumulative_visitors", 125_000, "2026-06"))
         self.assertEqual(core.headline(s)["value"], 125_000)
 
+    def test_people_lead_within_the_same_size_group(self):
+        s = service(fig("plays", 30_000_000), fig("cumulative_visitors", 2_200_000))
+        self.assertEqual(core.headline(s)["metric"], "cumulative_visitors")
+        s = service(fig("downloads", 100_000), fig("daily_peak", 8_000))
+        self.assertEqual(core.headline(s)["metric"], "downloads")
+
     def test_views_and_money_never_set_the_tier(self):
         self.assertIsNone(core.tier(service(fig("pageviews", 5_000_000), fig("revenue_krw", 9e9))))
 
