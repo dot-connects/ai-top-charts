@@ -25,6 +25,8 @@ QUERIES = {
     "ko": ["바이브코딩 방문자 만명", "바이브코딩 이용자 돌파", "바이브코딩 앱스토어 1위", "AI로 만든 사이트 접속자", "AI로 혼자 만든 앱 만명", "바이브코딩 게임 매출"],
     "en": ["vibe coded app users", "vibe coded game players", "built with AI solo developer downloads", "vibe coded viral site visitors"],
 }
+# A headline is worth a look only when it counts people, plays, downloads or a chart place.
+COUNTS = re.compile(r"\d[\d,.]*\s*[만천]?\s*(명|회|장|다운로드)|1위|\d[\d,.]*\s*(k|m|million|thousand)?\+?\s+(\w+\s+)?(users|players|downloads|visitors|copies|plays)", re.I)
 KOREAN_UNIT = {"천": 1_000, "만": 10_000, "억": 100_000_000}
 
 
@@ -119,7 +121,7 @@ def headlines(known: list[str]) -> list[str]:
                 continue
             for item in feed.findall(".//item")[:15]:
                 title = item.findtext("title") or ""
-                if title in seen or not re.search(r"\d", title) or any(k in title for k in known):
+                if title in seen or not COUNTS.search(title) or any(k in title for k in known):
                     continue
                 seen.add(title)
                 line = news_line(title, item.findtext("link") or "")

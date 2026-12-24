@@ -19,6 +19,12 @@ class Store(unittest.TestCase):
         self.assertTrue(refresh.record(s, "ios_ratings", 9, "App Store", "u", "2027-01-08"))
         self.assertEqual([(f["value"], f["asOf"]) for f in s["figures"]], [(5, "2027-01-01"), (9, "2027-01-08")])
 
+    def test_only_headlines_with_a_count_are_kept(self):
+        for title in ("혼자 만든 앱에 30만명 몰렸다", "AI로 만든 앱, 앱스토어 1위", "Vibe coded game hits 1.2 million players", "AI app passes 50,000 paid users"):
+            self.assertTrue(refresh.COUNTS.search(title), title)
+        for title in ("10 Best AI App Builders of 2026", "This $99 phone has a vibe-codable OS", "바이브코딩 스타트업 3억 달러 투자"):
+            self.assertFalse(refresh.COUNTS.search(title), title)
+
     def test_news_titles_cannot_inject(self):
         link = "https://news.google.com/rss/articles/abc?oc=5"
         line = refresh.news_line("hi @someone\n# x](https://evil.example) <img src=x> `a`", link)
