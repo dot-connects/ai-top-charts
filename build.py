@@ -235,9 +235,8 @@ def shop(s: dict, p: Page) -> str:
     return p.t["stars"].format(c=p.t["shops"].get(code, code.upper()))
 
 
-def rows(key: str, d: Site, p: Page, limit: int | None = None, skip: Iterable[str] = ()) -> str:
-    """`skip` leaves out products the page already shows above; the others keep their real places."""
-    items = [x for x in d.charts[key] if x[1][1]["id"] not in skip]
+def rows(key: str, d: Site, p: Page, limit: int | None = None) -> str:
+    items = d.charts[key]
     if key == "apps/iphone":  # stores differ in size, so each has its own order; the reader's store comes first
         items = sorted(items, key=lambda x: (store_country(x[1][1]["stores"]["ios"]) != ("kr" if p.lang == "ko" else "us"), -d.shops[store_country(x[1][1]["stores"]["ios"])]))
     head, body = None, ""
@@ -459,8 +458,8 @@ def week_path(monday: date) -> str:
     return f"week/{y}-{w:02d}/"
 
 
-def shelf(key: str, d: Site, p: Page) -> tuple[str, list[str]]:
-    """One category on the front page: its most visited site beside its fastest riser, and the ids it shows.
+def shelf(key: str, d: Site, p: Page) -> str:
+    """One category on the front page: its most visited site beside its fastest riser.
 
     A slot is left out rather than filled with a weaker product, and nothing unsafe is put up front.
     """
@@ -470,7 +469,7 @@ def shelf(key: str, d: Site, p: Page) -> tuple[str, list[str]]:
     top = known[0] if known else None
     place, rise = next(((n, r) for n, r in d.charts["sites"] if r[1]["id"] in members and r[1] is not top), (0, None))
     slots = ([("famous", "", top, position(d.places[top["id"]][metric], p.t, p.lang))] if top else [])
-    if rise:  # its place on the rising chart explains the gap in the list below
+    if rise:
         slots.append(("rising", " " + p.t["nth"].format(n=place), rise[1], moved(rise[2], p.t, p.lang) or position(rise[2], p.t, p.lang)))
     cells = ""
     for label, nth, s, reading in slots:
@@ -478,17 +477,15 @@ def shelf(key: str, d: Site, p: Page) -> tuple[str, list[str]]:
         cells += (f'<li{" class=one" if len(slots) == 1 else ""}><a class="pic" href="{esc(target(s, False)[0])}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">{picture(s, d, p, False, True)}</a>'
                   f'<div><p class="label {label}">{p.t["slot"][label]}{nth}</p><h3><a href="{p.link("s/" + s["id"] + "/")}">{esc(name)}</a></h3><p class="what">{reading}</p></div></li>')
     link = p.link(f"sites/{key}/")
-    return f'<section class="shelf"><h2><a href="{link}">{p.t["groups"][key]}</a><a href="{link}">{p.t["all"]}</a></h2><ul class="pair">{cells}</ul></section>' if cells else "", [s["id"] for _, _, s, _ in slots]
+    return f'<section class="shelf"><h2><a href="{link}">{p.t["groups"][key]}</a><a href="{link}">{p.t["all"]}</a></h2><ul class="pair">{cells}</ul></section>' if cells else ""
 
 
 def home(d: Site, p: Page) -> str:
     t = p.t
-    shelves = [shelf(k, d, p) for k in d.groups("sites")]
-    above = {i for _, ids in shelves for i in ids}
-    body = f'<h1 class="lead">{t["h1"]}</h1>{kinds("sites", None, d, p)}<div class="shelves">{"".join(x for x, _ in shelves)}</div>'
+    body = f'<h1 class="lead">{t["h1"]}</h1>{kinds("sites", None, d, p)}<div class="shelves">{"".join(shelf(k, d, p) for k in d.groups("sites"))}</div>'
     past = weeks(d)
     for key in ("sites", "apps"):
-        body += (f'<section class="block {key}"><h2><a href="{p.link(key + "/")}">{heading(key, d, p)[0]}</a></h2>{sorts(key, key, d, p, True)}{rows(key, d, p, 5 if key == "sites" else 6, above if key == "sites" else ())}'
+        body += (f'<section class="block {key}"><h2><a href="{p.link(key + "/")}">{heading(key, d, p)[0]}</a></h2>{sorts(key, key, d, p, True)}{rows(key, d, p, 5 if key == "sites" else 6)}'
                  f'<p class="all"><a href="{p.link(key + "/")}">{t["more"].format(x=t["nav"][key] if p.lang == "ko" else t["nav"][key].lower())}</a></p></section>')
         if key == "apps":
             continue
