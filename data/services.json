@@ -15858,8 +15858,8 @@
   "launched": "2026-09",
   "figures": [],
   "stores": {},
-  "story": "스쿠터를 타고 시먼딩, 야시장, 타이베이 101, 지하철역을 누비는 오픈월드 게임이에요. 내려받지 않고 브라우저에서 바로 하고, PC와 휴대폰 모두 돼요. 대만 개발자 aicodewithme가 만들었고, 처음에는 ‘타이베이 GTA’로 알려졌어요.",
-  "storyEn": "An open-world Taipei you ride through on a scooter: Ximending, night markets, Taipei 101 and metro stations. It plays in the browser with no download, on a computer or a phone. It comes from the Taiwanese developer aicodewithme and first spread under the nickname “Taipei GTA”.",
+  "story": "스쿠터를 타고 시먼딩, 야시장, 타이베이 101, 지하철역을 누비는 오픈월드 게임이에요. 내려받지 않고 브라우저에서 바로 하고, PC와 휴대폰 모두 돼요. 대만 개발자 aicodewithme가 만들었고, ‘타이베이 GTA’라고 부르는 이용자가 많아요.",
+  "storyEn": "An open-world Taipei you ride through on a scooter: Ximending, night markets, Taipei 101 and metro stations. It plays in the browser with no download, on a computer or a phone. It comes from the Taiwanese developer aicodewithme, and many players call it “Taipei GTA”.",
   "addedAt": "2026-12-25",
   "checkedAt": "2026-12-25",
   "use": [
@@ -16335,7 +16335,7 @@
   "figures": [],
   "stores": {},
   "story": "옛 컴퓨터실에서 하던 도스 타자연습 화면을 웹에 그대로 옮겼어요. 한글과 영어로 낱말, 짧은 글, 긴 글을 연습하고 타수와 정확도를 바로 확인해요. 설치 없이 열리고, 학교별 기록으로 실력을 견줄 수 있어요.",
-  "storyEn": "A web remake of the DOS typing tutor Korean students used in school computer labs in the 1990s. You practise words, short lines and long texts in Korean or English and see your speed and accuracy as you type. It runs without installing anything, and records are kept by school.",
+  "storyEn": "A web remake of the DOS typing tutors of 1990s computer labs in Korea. You practise words, short lines and long texts in Korean or English and see your speed and accuracy as you type. It runs without installing anything, and records are kept by school.",
   "addedAt": "2026-12-25",
   "checkedAt": "2026-12-25",
   "use": [
