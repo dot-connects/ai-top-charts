@@ -20,7 +20,7 @@ from pathlib import Path
 
 import core
 
-UA = {"User-Agent": "Mozilla/5.0 (compatible; watdagam/1.0; +https://github.com/dot-connects/watdagam)"}
+UA = {"User-Agent": "Mozilla/5.0 (compatible; ai-top-charts/1.0; +https://github.com/dot-connects/ai-top-charts)"}
 QUERIES = {
     "ko": ["바이브코딩 방문자 만명", "바이브코딩 이용자 돌파", "바이브코딩 앱스토어 1위", "AI로 만든 사이트 접속자", "AI로 혼자 만든 앱 만명", "바이브코딩 게임 매출"],
     "en": ["vibe coded app users", "vibe coded game players", "built with AI solo developer downloads", "vibe coded viral site visitors"],
