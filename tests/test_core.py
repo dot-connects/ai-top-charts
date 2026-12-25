@@ -62,6 +62,11 @@ class Categories(unittest.TestCase):
         for word in ("놀거리", "생활", "games", None):
             self.assertIn("unknown category", " ".join(core.problems([service(category=word)], TODAY)), word)
 
+    def test_the_new_year_link_shows_from_28_december_to_15_january(self):
+        from build import in_season
+        for day, shown in ((date(2026, 12, 27), False), (date(2026, 12, 28), True), (date(2027, 1, 1), True), (date(2027, 1, 15), True), (date(2027, 1, 16), False), (date(2027, 6, 30), False)):
+            self.assertEqual(in_season(day), shown, day)
+
     def test_a_rank_is_rounded_so_that_within_stays_true(self):
         from build import within
         for rank, shown in [(148_875, 150_000), (150_000, 150_000), (150_001, 160_000), (832_600, 840_000), (1_117_823, 1_200_000), (87, 87), (5, 5), (101, 110), (999_999, 1_000_000)]:

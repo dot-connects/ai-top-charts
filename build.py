@@ -399,7 +399,7 @@ def group_page(section: str, key: str, d: Site, p: Page) -> str:
         if rest := members[len(android):]:
             inner += f'<h2>{p.t["iphoneonly"]}</h2>{grid(rest, d, p, True)}'
     note = intro(section, key, members, d, p)
-    return shell(p, d, f'{title} | {p.t["name"]}', re.sub("<[^>]+>", "", note), f'{body}<p class="note">{note}</p>{inner}', nav=section, og=chart_picture(f"{section}/{key}"), data=[listing(title, members, p)])
+    return shell(p, d, f'{title} | {p.t["name"]}', re.sub("<[^>]+>", "", note), f'{body}<p class="note">{note}</p>{f"""<p class="season"><a href="{p.link(PICK)}">{p.t["pick"]["title"]}</a></p>""" if (section, key) == ("sites", "play") else ""}{inner}', nav=section, og=chart_picture(f"{section}/{key}"), data=[listing(title, members, p)])
 
 
 def with_index(d: Site, p: Page) -> str:
@@ -480,9 +480,37 @@ def shelf(key: str, d: Site, p: Page) -> str:
     return f'<section class="shelf"><h2><a href="{link}">{p.t["groups"][key]}</a><a href="{link}">{p.t["all"]}</a></h2><ul class="pair">{cells}</ul></section>' if cells else ""
 
 
+PICK = "pick/online-temples/"   # a hand-checked comparison; its facts live in words.py and carry the day they were checked
+PICK_CHECKED = date(2026, 12, 26)
+
+
+def pick_page(d: Site, p: Page) -> str:
+    """Four places to wish or bow, side by side. A product that left the list leaves this page too."""
+    w = p.t["pick"]
+    cells = ""
+    for i, facts in w["rows"].items():
+        if not (s := d.by_id.get(i)):
+            continue
+        name, url = pick(s, "name", p.lang), target(s, False)[0]
+        cells += (f'<li><a class="pic" href="{esc(url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">{picture(s, d, p, False, not cells)}</a>'
+                  f'<div><h2><a href="{p.link("s/" + i + "/")}">{esc(name)}</a></h2><p class="what">{esc(pick(s, "oneLiner", p.lang))}</p>'
+                  f'<dl>{"".join(f"<div><dt>{w['heads'][k]}</dt><dd>{esc(facts[k])}</dd></div>" for k in w["heads"])}</dl>'
+                  f'<p class="note">{w["checked"].format(day=day(PICK_CHECKED, p.lang))}</p>{out(url, p.t["openlong"], p, name=name)}</div></li>')
+    intro_ = w["intro"].format(day=day(PICK_CHECKED, p.lang))
+    back = f'<p class="crumb"><a href="{p.link("sites/")}">{p.t["nav"]["sites"]}</a> › <a href="{p.link("sites/play/")}">{p.t["groups"]["play"]}</a></p>'
+    body = f'{back}<h1>{w["title"]}</h1><p class="note">{intro_}</p><ol class="picks">{cells}</ol>'
+    return shell(p, d, f'{w["title"]} | {p.t["name"]}', intro_, body, nav="sites", og=chart_picture("sites/play"), data=[listing(w["title"], [d.by_id[i] for i in w["rows"] if i in d.by_id], p)])
+
+
+def in_season(day_: date) -> bool:
+    """28 December to 15 January, when people look for a place to make a New Year wish."""
+    return (day_.month, day_.day) >= (12, 28) or (day_.month, day_.day) <= (1, 15)
+
+
 def home(d: Site, p: Page) -> str:
     t = p.t
-    body = f'<h1 class="lead">{t["h1"]}</h1>{kinds("sites", None, d, p)}<div class="shelves">{"".join(shelf(k, d, p) for k in d.groups("sites"))}</div>'
+    season = f'<p class="season"><a href="{p.link(PICK)}">{t["pick"]["link"]}</a></p>' if in_season(d.day) else ""
+    body = f'<h1 class="lead">{t["h1"]}</h1>{kinds("sites", None, d, p)}{season}<div class="shelves">{"".join(shelf(k, d, p) for k in d.groups("sites"))}</div>'
     past = weeks(d)
     for key in ("sites", "apps"):
         body += (f'<section class="block {key}"><h2><a href="{p.link(key + "/")}">{heading(key, d, p)[0]}</a></h2>{sorts(key, key, d, p, True)}{rows(key, d, p, 5 if key == "sites" else 6)}'
@@ -764,6 +792,7 @@ def main() -> int:
         for lang in LANGS:
             p, to = Page(lang, old + "/"), SITE + ("en/" if lang == "en" else "") + new + "/"
             write(p.full + "index.html", f'<!doctype html><html lang="{lang}"><meta charset="utf-8"><meta http-equiv="refresh" content="0; url={to}"><link rel="canonical" href="{to}"><title>{T[lang]["name"]}</title><a href="{to}">{T[lang]["home"]}</a></html>')
+    page(PICK, lambda p: pick_page(d, p))
     page("with/", lambda p: with_index(d, p))
     for name in d.tools:
         page(f"with/{slug(name)}/", lambda p: with_page(name, d, p))

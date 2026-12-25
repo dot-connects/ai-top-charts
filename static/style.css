@@ -66,6 +66,14 @@ h2 a { text-decoration: none; }
 .pair .what b { color: var(--ink); }
 .pair .one { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; align-items: center; }
 .pair .one .label { position: static; display: inline-block; border-radius: 3px; }
+.season { margin-top: .5rem; }
+.season a { display: inline-block; padding: .45rem .8rem; background: var(--soft); border-radius: 6px; font-size: .92rem; font-weight: 700; text-decoration: none; }
+.season a::after { content: " ›"; }
+.picks > li { display: grid; gap: .8rem; padding: 1.4rem 0; border-bottom: 1px solid var(--line); }
+.picks h2 { margin: 0; }
+.picks dl { margin-top: .4rem; }
+.picks .go { margin-top: .7rem; width: 100%; }
+@media (min-width: 48rem) { .picks > li { grid-template-columns: 22rem 1fr; gap: 1.6rem; align-items: start; } .picks .go { width: auto; } }
 .crumb { color: var(--dim); font-size: .88rem; font-weight: 600; }
 .crumb a { display: inline-block; padding: .4rem 0; }
 .kind { color: var(--dim); font-size: .78rem; font-weight: 600; white-space: nowrap; margin-left: .3rem; }
