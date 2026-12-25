@@ -1,7 +1,10 @@
 name: site
 on:
   schedule:
+    # GitHub starts scheduled runs late and sometimes drops one, so the day has three chances; the first that runs uses it up.
     - cron: "17 20 * * *" # 05:17 in Seoul
+    - cron: "47 22 * * *" # 07:47
+    - cron: "17 1 * * *" # 10:17
   push:
     branches: [main]
   workflow_dispatch:
@@ -14,7 +17,19 @@ permissions:
   id-token: write
 concurrency: { group: publish, queue: max }
 jobs:
+  due:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs: { go: "${{ steps.day.outputs.go }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - id: day
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && grep -q "^$(TZ=KST-9 date +%F)," data/history.csv; then echo go=no; else echo go=yes; fi | tee -a "$GITHUB_OUTPUT"
   publish:
+    needs: due
+    if: needs.due.outputs.go == 'yes'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
