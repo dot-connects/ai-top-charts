@@ -678,5 +678,36 @@
    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/e1/29/f0e129cb-66a7-6227-7c29-587caa4cfd5a/subscbox-preview-image-3.jpg/320x480bb.jpg"
   ],
   "iosReleased": "2026-05-05"
+ },
+ "abyss-expedition": {
+  "playReleased": "2026-09-30",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/a2/32/70a23232-a479-e6ed-2cd6-32ebca82f526/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/00/14/e00014ee-5812-3bd8-a009-ef2bca47e334/ko-iphone-01.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/e2/4b/4de24b3a-9d87-1139-baa7-da750c5c5b6f/ko-iphone-02.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/db/30/1ddb305b-2ef7-5b2d-da9b-3d12c951de17/ko-iphone-03.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/77/c2/4177c245-4e47-d5ee-b01d-1a74a63a96ec/ios54-ko-APP_IPHONE_65-04-bag.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/43/c8/a943c857-f851-80dd-3279-9fde869df495/ios54-ko-APP_IPHONE_65-07-fusion.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-10-14"
+ },
+ "destiny-raising": {
+  "playReleased": "2026-10-23",
+  "icon": "https://play-lh.googleusercontent.com/-MRGjTltKagOQT4A28cZleApCic3hL5OD5kRv5n6WDtQ3UQjIoDWwz-5HcQOWh9svKEg55L_uXWLqIckfXDXpQ=s0-br30"
+ },
+ "claw-spot": {
+  "icon": "https://play-lh.googleusercontent.com/bnkG32JBaWbn0tlMy9zSYxgXqCoIpSLohTF2DU8t5yDsnisowyZAcwgPOjX4p3y4p0Rqnrr1RoDgED0sgXKWcg=s0-br30"
+ },
+ "ghost-lens": {
+  "playReleased": "2025-09-23",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/f7/d8/09f7d801-4d4a-b965-d70b-8600115e9dc0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/e0/0a/49e00afa-25c6-9179-3881-da34172cf94f/phone-ko-1.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/39/9e/50399e2e-4e0b-8ac2-1163-f2f8361ee8eb/phone-ko-2.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/41/35/5f4135b8-480b-edd3-aa23-42921736d322/phone-ko-3.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/11/d6/5611d629-a518-cf1a-7de2-1587b19cd4e4/phone-ko-4.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/c0/07/51c0073a-9879-1d39-1d1a-3a41e3570329/phone-ko-5.jpg/320x480bb.jpg"
+  ],
+  "iosReleased": "2025-09-24"
  }
 }
