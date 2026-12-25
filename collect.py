@@ -22,7 +22,6 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 import core
-from refresh import store_country
 
 HISTORY = Path(__file__).parent / "data" / "history.csv"
 ART = HISTORY.with_name("art.json")
@@ -59,6 +58,12 @@ def until_down(readings: Iterator[Reading | None]) -> Iterator[Reading | None]:
 def fingerprint(mine: dict[str, str]) -> int:
     """Changes when any product's host changes, not only when their number does."""
     return zlib.crc32("\n".join(sorted(mine)).encode())
+
+
+def store_country(link: str) -> str:
+    """Rating counts differ by country, so read the same store the page links to."""
+    m = re.match(r"https://apps\.apple\.com/([a-z]{2})/", link)
+    return m[1] if m else "us"
 
 
 def host(service: dict) -> str | None:
@@ -170,7 +175,8 @@ def read_ios(services: list[dict], day: str, art: dict) -> Iterator[tuple[tuple[
 
 
 def read_tranco(services: list[dict], day: str, known: Rows) -> Iterator[tuple[tuple[str, str, str], int] | None]:
-    """Each answer carries about 40 days, so a missed run heals itself. It replaces what we had: the host may have changed."""
+    """Each answer carries about 40 days, so a missed run heals itself. Older days stay, unless the
+    answer contradicts what we stored for the same days: then the product moved to another host."""
     for i, h in hosts(services).items():
         if any(h.endswith("." + x) for x in SHARED):
             continue
@@ -179,8 +185,10 @@ def read_tranco(services: list[dict], day: str, known: Rows) -> Iterator[tuple[t
                      for r in json.loads(polite(f"https://tranco-list.eu/api/ranks/domain/{h}", 1.5))["ranks"]}
             if any(v < 1 for v in fresh.values()):
                 raise ValueError("rank below 1")
-            for old in [k for k in known if k[1] == i and k[2] == "tranco"]:
-                del known[old]
+            both = [k for k in fresh if k in known]
+            if both and sum(known[k] != fresh[k] for k in both) * 2 > len(both):
+                for old in [k for k in known if k[1] == i and k[2] == "tranco"]:
+                    del known[old]
             yield from fresh.items()
         except Exception as e:
             print(f"tranco failed {i}: {e}", file=sys.stderr)

@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://dot-connects.github.io/ai-top-charts/sitemap.xml

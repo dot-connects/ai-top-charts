@@ -1,0 +1,86 @@
+from __future__ import annotations
+
+import sys
+import unittest
+from datetime import date, timedelta
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent.parent))
+import charts
+import guard
+import youtube
+
+T = date(2027, 1, 10)
+
+
+def at(ago: int) -> str:
+    return (T - timedelta(days=ago)).isoformat()
+
+
+class Past(unittest.TestCase):
+    def data(self, history: charts.Places, now: list[str] | None = None) -> charts.Data:
+        d = charts.Data.__new__(charts.Data)
+        d.day, d.history = T, history
+        d.services = [{"id": i, "addedAt": "2026-12-25"} for i in "abc"] + [{"id": "n", "addedAt": at(1)}]
+        d.by_id = {s["id"]: s for s in d.services}
+        d.series = {"play_installs": {}}
+        d.charts = {"sites/world": [(n, (n, {"id": i})) for n, i in enumerate(now or [], 1)], "sites": []}
+        return d
+
+    def test_move_needs_a_week_and_a_level_chart(self) -> None:
+        d = self.data({at(7): {"sites/world": {"a": 3, "b": 1}}}, ["a", "b"])
+        self.assertEqual((d.move("sites/world", "a"), d.move("sites/world", "b")), (2, -1))
+        self.assertIsNone(self.data({at(3): {"sites/world": {"a": 3}}}, ["a"]).move("sites/world", "a"))
+        self.assertIsNone(d.move("sites", "a"))
+
+    def test_events(self) -> None:
+        d = self.data({at(2): {"sites": {"a": 1, "b": 2}, "sites/korea": {"a": 50_000}}, at(1): {"sites": {"b": 1, "a": 2, "c": 3, "n": 4}, "sites/korea": {"a": 10_000}}})
+        self.assertEqual({(e["id"], e["kind"]) for e in d.events()}, {("a", "band"), ("b", "first"), ("c", "entered"), ("n", "listed")})
+
+    def test_a_chart_that_opens_has_no_newcomers(self) -> None:
+        d = self.data({at(2): {"sites": {"a": 1}}, at(1): {"sites": {"a": 1}, "apps": {"b": 1, "c": 2}}})
+        self.assertEqual(d.events()[0]["kind"], "listed")
+        self.assertEqual(len(d.events()), 1)
+
+    def test_since_is_the_start_of_the_current_stay(self) -> None:
+        d = self.data({at(3): {"sites": {"a": 1}}, at(2): {"sites": {}}, at(1): {"sites": {"a": 1}}, at(0): {"sites": {"a": 1}}})
+        self.assertEqual(d.since("sites", "a"), at(1))
+
+    def test_play_steps(self) -> None:
+        self.assertEqual([charts.bucket(n) for n in (9, 49_999, 50_000, 171_903)], [0, 10_000, 50_000, 100_000])
+
+
+class Guard(unittest.TestCase):
+    old = {"listed": [str(n) for n in range(100)], "month": "2026-11-01", "top10": {"sites": [str(n) for n in range(10)]}}
+
+    def test_a_normal_day_passes(self) -> None:
+        self.assertEqual(guard.worries(self.old | {"top10": {"sites": [str(n) for n in range(3, 13)]}}, self.old), [])
+
+    def test_a_broken_day_is_stopped(self) -> None:
+        self.assertTrue(guard.worries(self.old | {"listed": self.old["listed"][:90]}, self.old))
+        self.assertTrue(guard.worries(self.old | {"top10": {"sites": []}}, self.old))
+        shuffled = self.old | {"top10": {"sites": [str(n) for n in range(50, 60)]}}
+        self.assertTrue(guard.worries(shuffled, self.old))
+        self.assertEqual(guard.worries(shuffled | {"month": "2026-12-01"}, self.old), [])
+
+
+class YouTube(unittest.TestCase):
+    def test_hidden_missing_and_private(self) -> None:
+        content = [{"id": "v", "type": "post", "platform": "youtube", "embedId": "a" * 11}, {"id": "gone", "type": "post", "platform": "youtube", "embedId": "b" * 11},
+                   {"id": "ch", "type": "account", "platform": "youtube", "embedId": "a" * 11}, {"id": "ig", "type": "post", "platform": "instagram"}]
+        channel = "UC" + "x" * 22
+        answers = {"videos": {"a" * 11: {"snippet": {"channelId": channel, "publishedAt": "2026-01-01T00:00:00Z"}, "status": {"privacyStatus": "public"}, "statistics": {"viewCount": "5"}}},
+                   "channels": {channel: {"snippet": {"thumbnails": {}}, "statistics": {"hiddenSubscriberCount": True, "subscriberCount": "0"}}}}
+        real, youtube.ask = youtube.ask, lambda kind, key, ids, part: answers[kind]
+        try:
+            got = youtube.read(content, "k")
+        finally:
+            youtube.ask = real
+        self.assertEqual((got["v"]["views"], got["v"]["likes"]), (5, None))
+        self.assertEqual(got["gone"], {"gone": True})
+        self.assertIsNone(got["ch"]["subscribers"])
+        self.assertNotIn("ig", got)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,39 +1,62 @@
-name: daily
+name: site
 on:
   schedule:
     - cron: "17 20 * * *" # 05:17 in Seoul
+  push:
+    branches: [main]
   workflow_dispatch:
+    inputs:
+      collect: { type: boolean, default: true, description: Read the sources first }
 permissions:
   contents: write
+  pages: write
+  id-token: write
 concurrency: { group: publish }
 jobs:
-  collect:
+  publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 45
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      - run: pip install --quiet pillow==12.3.0
       - run: python -m unittest discover tests
       - id: collect
-        run: python collect.py
+        if: github.event_name == 'schedule' || inputs.collect
+        run: python collect.py && python charts.py
         continue-on-error: true
-      - name: Publish
+      - name: Store the day
+        if: github.event_name == 'schedule' || inputs.collect
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Only this job writes these two files, so its copy always wins over a push made meanwhile.
+          # Only this job writes these files, so its copy always wins over a push made meanwhile.
           mkdir "$RUNNER_TEMP/new" && cp data/history.csv data/art.json "$RUNNER_TEMP/new/"
           for try in 1 2 3; do
             git fetch origin main && git reset --hard origin/main
             cp "$RUNNER_TEMP"/new/* data/
-            python build.py || exit 1
-            git add data docs
+            python charts.py || exit 1
+            git add data
             git diff --cached --quiet && exit 0
-            git commit -m "chore: daily charts"
+            git commit -m "chore: daily readings"
             git push && exit 0
           done
           exit 1
+      - name: Read YouTube
+        id: youtube
+        run: python youtube.py
+        env: { YOUTUBE_API_KEY: "${{ secrets.YOUTUBE_API_KEY }}" }
+        continue-on-error: true
+      - run: python build.py
+      - name: Refuse to publish a broken site
+        run: python guard.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: docs, retention-days: 1 }
+      - id: deploy
+        uses: actions/deploy-pages@v4
       - name: Report a source that failed
-        if: steps.collect.outcome == 'failure'
+        if: steps.collect.outcome == 'failure' || steps.youtube.outcome == 'failure'
         run: exit 1

@@ -2,21 +2,23 @@
 
 Sites, apps and content made with AI, ranked by what is rising and what is popular.
 
-- Korean: https://dot-connects.github.io/ai-top-charts/
-- English: https://dot-connects.github.io/ai-top-charts/en/
+- Korean: https://topcharts.dotconnects.kr/
+- English: https://topcharts.dotconnects.kr/en/
 
 ## How it works
 
 | File | Job |
 |---|---|
-| `data/services.json` | Products, with evidence that AI was used and published figures |
+| `data/services.json` | Products, with evidence that AI was used |
 | `data/history.csv` | Daily readings: Google Play installs, App Store ratings, Tranco ranks, Chrome UX Report bands |
-| `data/art.json`, `static/thumbs/` | Store icons and screens, and one picture per product |
-| `data/content.json` | Videos, posts and accounts, with evidence |
-| `collect.py` | Reads the sources. Runs daily |
-| `rank.py` | Decides who is on which chart |
-| `build.py`, `words.py`, `static/` | Pages in Korean and English, written to `docs/` |
-| `refresh.py` | Weekly: published store figures, dead links, news to review |
+| `data/places.csv` | What each chart showed on each day |
+| `data/content.json` | Videos, posts and accounts, with evidence. No figures: YouTube's are read at build time and never stored |
+| `collect.py` | Reads the sources |
+| `rank.py`, `charts.py` | Who is on which chart, movement and events |
+| `youtube.py` | Today's public YouTube figures |
+| `build.py`, `words.py`, `static/` | Pages in Korean and English, written to `docs/`, which git ignores |
+| `guard.py` | Refuses to publish when the new site looks broken next to the live one |
+| `.github/workflows/daily.yml` | Runs all of it every morning and on every push |
 
 ```
 python -m unittest discover tests

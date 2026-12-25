@@ -17,6 +17,7 @@ TRUST_ORDER = {"store": 0, "press": 1, "maker": 2, "retold": 3}
 TIERS = (1_000_000, 100_000, 10_000, 1_000, 0)
 CATEGORIES = ("지도·생활", "쉼·놀이", "게임", "운세", "도구", "정보", "기타")
 USES = ("web", "android", "iphone", "pc")
+KINDS = ("built_by_ai", "built_with_ai", "tool_tag", "badge", "press")
 SPANS = ("day", "week", "month", "longer")
 THEMES = ("map", "space", "career", "quick", "toy", "game", "habit", "tool")
 MAKERS = ("other", "developer")
@@ -51,68 +52,12 @@ def english_number(value: float) -> str:
     return f"{n:,}"
 
 
-def floor_of(value: float) -> int:
-    return next(floor for floor in TIERS if value >= floor)
-
-
-def headline(service: dict) -> dict | None:
-    """The figure that proves the largest minimum size.
-
-    When two sources disagree about the same metric for the same month, only the smaller counts.
-    Figures with a different `scope` (say Android and iOS) measure different things, so they do not disagree.
-    Within one size group a count of people beats a count of plays or downloads.
-    Retold figures are used only if nothing better exists.
-    """
-    figures = [f for f in service["figures"] if f["metric"] in SIZE]
-    figures = [f for f in figures if f["trust"] != "retold"] or figures
-    lowest: dict[tuple[str, str, str], dict] = {}
-    for f in figures:
-        month = f["asOf"] if f["metric"] == "play_installs_floor" else f["asOf"][:7]  # a new install bucket is growth
-        key = (f["metric"], month, f.get("scope") or f.get("label") or "")
-        if key not in lowest or f["value"] < lowest[key]["value"]:
-            lowest[key] = f
-    return max(lowest.values(), key=lambda f: (floor_of(f["value"]), f["metric"] in PEOPLE, f["value"], -TRUST_ORDER[f["trust"]]), default=None)
-
-
-def people(service: dict) -> int:
-    """Smallest proven count of people (never plays, installs or second-hand figures); 0 when unknown."""
-    counted = [f for f in service["figures"] if f["metric"] in PEOPLE and f["trust"] != "retold"]
-    top = headline({"figures": counted})
-    return int(top["value"]) if top else 0
-
-
 TOOL_FAMILY = {"Claude Code": "Claude", "Claude Opus": "Claude", "Gemini 2.5 Pro": "Gemini", "Gemini CLI": "Gemini",
                "Google AI Studio": "Gemini", "Claude 3.7 Sonnet": "Claude", "GPT-4": "ChatGPT", "GPT": "ChatGPT", "ChatGPT Images": "ChatGPT"}
 
 
 def tools(service: dict) -> list[str]:
     return list(dict.fromkeys(TOOL_FAMILY.get(name, name) for name in service.get("aiTools") or []))
-
-
-def tier(service: dict) -> int | None:
-    top = headline(service)
-    return floor_of(top["value"]) if top else None
-
-
-def board(services: list[dict], metrics: tuple[str, ...]) -> list[tuple[int, dict, dict]]:
-    """(place, service, figure) for services sharing a metric. Ties share a place."""
-    rows = []
-    for s in services:
-        usable = [f for f in s["figures"] if f["metric"] in metrics and f["trust"] != "retold"]
-        if usable:
-            best = headline({"figures": usable})
-            if best is None:  # revenue: the same rule, the smaller of two amounts for one month
-                lowest: dict[tuple[str, str], dict] = {}
-                for f in sorted(usable, key=lambda f: f["value"], reverse=True):
-                    lowest[f["asOf"][:7], f.get("label") or ""] = f
-                best = max(lowest.values(), key=lambda f: f["value"])
-            rows.append((s, best))
-    rows.sort(key=lambda r: -r[1]["value"])
-    out: list[tuple[int, dict, dict]] = []
-    for i, (s, f) in enumerate(rows):
-        place = out[-1][0] if out and out[-1][2]["value"] == f["value"] else i + 1
-        out.append((place, s, f))
-    return out
 
 
 def is_url(value: object) -> bool:
@@ -177,6 +122,8 @@ def problems(services: list[dict], today: date) -> list[str]:
         evidence = s.get("aiEvidence") or {}
         if evidence.get("level") not in ("full", "assisted") or not is_url(evidence.get("url")):
             bad.append(f"{who}: no source for the AI-made claim")
+        if evidence.get("kind") is not None and evidence["kind"] not in KINDS:
+            bad.append(f"{who}: unknown kind of evidence {evidence['kind']}")
         for f in s.get("figures", []):
             tag = f"{who}/{f.get('metric')}"
             if f.get("metric") not in METRICS:

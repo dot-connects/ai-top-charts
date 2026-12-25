@@ -10,7 +10,7 @@
 8. `python -m unittest discover tests`, `python build.py`, commit `data` and `docs`.
 9. Someone who did not collect the figure re-reads the source before it goes live. Every round so far found mistakes.
 
-The weekly GitHub Action refreshes store figures and link status, and opens an issue labelled `review` with headlines worth reading.
+New entries come from an automatic pipeline kept outside this repo; its commits touch only `data/` and `static/thumbs/`.
 
 ## Version 2 fields
 
@@ -19,3 +19,4 @@ The weekly GitHub Action refreshes store figures and link status, and opens an i
 - `closed`: the date we found it closed. Closed products leave every chart.
 - `launched`: only when a source gives it. Unknown dates never count as new.
 - `oldUrl`: set it when a product changes address, or the move is charted as a sudden rise.
+- `aiEvidence.kind`: `built_by_ai`, `built_with_ai`, `tool_tag`, `badge` or `press`. It decides the words a visitor sees.

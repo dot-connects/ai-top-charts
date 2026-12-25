@@ -12,6 +12,17 @@
 | 2026-12-25 | Sentences on the home and story pages count people or accounts only | Mixing plays and downloads inflated the claims |
 | 2026-12-25 | GitHub and npm downloads never decide the size | Updates and bots are counted in them |
 | 2026-12-25 | We never sum figures ourselves, even when each part is published | The method page promises no computed numbers |
+## 2026-12-25: version 3, a reason to come back and no hands on it
+
+- The name is AI 톱차트 / AI Top Charts, the address topcharts.dotconnects.kr. No Korean trademark contains 톱차트 (KIPRIS, 2026-12-25).
+- `data/places.csv` keeps what each chart showed each day. It cannot be recomputed: new products bring old readings with them.
+- Movement is shown only where a place means the same every day: world traffic, installs, ratings within one store.
+- iPhone ratings are ranked per country store.
+- The site is built and published by the workflow; `docs/` left git. `guard.py` compares the build with the live site, and a refusal leaves the last good site up.
+- YouTube figures live only in the published pages, always from today, and the page hides them after 25 days. No growth, no history, no movement until YouTube approves.
+- One question-and-answer block per product returned, dated, because it is the only long text a search can find.
+- No in-page previews: 50 of 123 sites refuse framing. The product page leads to the next one instead.
+
 ## 2026-12-25: version 2, live charts instead of a record room
 
 - Purpose: see at a glance what is famous or rising, and open it at once. Provenance moved one level down, to each product's page.
