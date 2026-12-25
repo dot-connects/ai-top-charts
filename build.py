@@ -775,7 +775,9 @@ def main() -> int:
         return 1
     if OUT.exists():
         shutil.rmtree(OUT)
-    shutil.copytree(ROOT / "static", OUT)
+    # A hidden product's picture must not stay open at its own address: a rights claim may be about the picture.
+    listed = {s["id"] for s in d.services}
+    shutil.copytree(ROOT / "static", OUT, ignore=lambda folder, files: [f for f in files if Path(folder) == THUMBS and f.split(".")[0] not in listed])
     share_pictures(d)
     paths: list[str] = []
 
