@@ -48,5 +48,26 @@ class Rules(unittest.TestCase):
         self.assertEqual(core.problems([service(stores={"ios": "https://apps.apple.com/kr/app/id1"})], TODAY), [])
 
 
+class Categories(unittest.TestCase):
+    def test_every_shown_product_has_exactly_one_of_four(self):
+        from charts import GROUPS
+        self.assertEqual(list(GROUPS), ["games", "play", "life", "tools"])
+        for s in core.load():
+            if s.get("use") and not s.get("closed"):
+                self.assertEqual(sum(s["category"] in words for words in GROUPS.values()), 1, s["id"])
+
+    def test_every_stored_word_has_a_group_and_unknown_words_still_fail(self):
+        from charts import GROUPS
+        self.assertEqual(sorted(w for words in GROUPS.values() for w in words), sorted(core.CATEGORIES))
+        for word in ("놀거리", "생활", "games", None):
+            self.assertIn("unknown category", " ".join(core.problems([service(category=word)], TODAY)), word)
+
+    def test_a_rank_is_rounded_so_that_within_stays_true(self):
+        from build import within
+        for rank, shown in [(148_875, 150_000), (150_000, 150_000), (150_001, 160_000), (832_600, 840_000), (1_117_823, 1_200_000), (87, 87), (5, 5), (101, 110), (999_999, 1_000_000)]:
+            self.assertEqual(within(rank), shown)
+            self.assertGreaterEqual(within(rank), rank)
+
+
 if __name__ == "__main__":
     unittest.main()

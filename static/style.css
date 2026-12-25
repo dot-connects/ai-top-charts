@@ -48,7 +48,27 @@ h2 a { text-decoration: none; }
 .block h2 { margin: .35rem 0 .6rem; }
 .block + .block { margin-top: 2.6rem; }
 .all { margin-top: .9rem; }
-.all a { display: block; text-align: center; text-decoration: none; font-weight: 700; padding: .75rem; background: var(--soft); border-radius: 6px; }
+.all a, .all button { display: block; width: 100%; text-align: center; text-decoration: none; font: inherit; font-weight: 700; color: var(--ink); padding: .75rem; border: 0; background: var(--soft); border-radius: 6px; cursor: pointer; }
+.all button { margin-top: 2.6rem; background: var(--ink); color: #fff; }
+
+/* front page: one shelf per category */
+.shelf h2 { display: flex; justify-content: space-between; align-items: baseline; margin: .9rem 0 .4rem; font-size: 1.15rem; }
+.shelf h2 a + a { font-size: .88rem; font-weight: 600; letter-spacing: 0; color: var(--dim); }
+.shelf h2 a + a::after { content: " ›"; }
+.shelves { margin-bottom: 2.4rem; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
+.pair li { position: relative; min-width: 0; }
+.pair .label { position: absolute; left: 0; top: 0; padding: .15rem .45rem; background: var(--ink); color: #fff; font-size: .72rem; font-weight: 700; border-radius: 6px 0 6px 0; pointer-events: none; }
+.pair .label.rising { background: var(--hot); color: var(--ink); }
+.pair h3 { margin-top: .3rem; font-size: .98rem; font-weight: 700; letter-spacing: -.02em; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pair h3 a { text-decoration: none; }
+.pair .what { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pair .what b { color: var(--ink); }
+.pair .one { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; align-items: center; }
+.pair .one .label { position: static; display: inline-block; border-radius: 3px; }
+.crumb { color: var(--dim); font-size: .88rem; font-weight: 600; }
+.crumb a { display: inline-block; padding: .4rem 0; }
+.kind { color: var(--dim); font-size: .78rem; font-weight: 600; white-space: nowrap; margin-left: .3rem; }
 
 /* chart rows */
 .chart { margin-top: .5rem; }
@@ -95,6 +115,7 @@ i.down { background: var(--line); color: var(--dim); }
 .changes h2 { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin: .35rem 0 .2rem; }
 .changes h2 a { font-size: .88rem; font-weight: 600; letter-spacing: 0; text-decoration: underline; color: var(--dim); white-space: nowrap; }
 .changes { margin-bottom: 1.8rem; }
+.block + .changes { margin-top: 2.6rem; }
 .mini { font-size: .95rem; margin-top: 1rem; }
 .events li { position: relative; display: grid; grid-template-columns: 3.6rem 1fr; gap: .7rem; align-items: center; min-height: 3rem; padding: .35rem 0; border-bottom: 1px solid var(--line); }
 .events li > div { min-width: 0; display: flex; gap: .5rem; align-items: baseline; white-space: nowrap; overflow: hidden; }
@@ -201,6 +222,7 @@ footer a { display: inline-block; margin-right: 1.2rem; padding: .6rem 0; }
   .stat .main, .stat .sub { white-space: nowrap; }
 }
 @media (min-width: 48rem) {
+  .shelves { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2rem; }
   .top .wrap { grid-template: "brand nav lang" auto / auto 1fr auto; column-gap: 2.4rem; }
   .brand { font-size: 1.5rem; padding: .9rem 0; }
   .top nav a { padding: 1.15rem 0 .95rem; }

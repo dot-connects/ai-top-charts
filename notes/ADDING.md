@@ -16,6 +16,8 @@ New entries come from an automatic pipeline kept outside this repo; its commits 
 
 - `use`: any of `web` (works in the browser), `android`, `iphone`, `pc`. Empty means the product is kept in the data but not shown.
 - `static/thumbs/<id>.webp`: 640x360. Prefer the site's own share image; otherwise its first screen, without a pop-up. The build stops when a shown product has no picture.
+- `category`: one of the seven stored words. Pages show four groups (`GROUPS` in `charts.py`): games, fun, everyday, tools. Ask "what does the visitor do there?".
+- `adult`: `true` when the service says it is for adults only. It stays listed but is kept off the front shelves and the random button.
 - `closed`: the date we found it closed. Closed products leave every chart.
 - `launched`: only when a source gives it. Unknown dates never count as new.
 - `oldUrl`: set it when a product changes address, or the move is charted as a sudden rise.

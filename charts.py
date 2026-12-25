@@ -22,7 +22,8 @@ WEEK = 7
 LEVEL = ("sites/world", "apps", "apps/iphone")  # charts where a place can be compared with last week's
 STORED = ("sites", "sites/korea", "sites/world", "sites/new", "apps", "apps/iphone", "apps/rising", "apps/new")
 BUCKETS = [n * 10 ** p for p in range(1, 10) for n in (1, 5)]  # the public steps of Google Play
-GROUPS = {"games": ("게임",), "play": ("쉼·놀이",), "tools": ("도구",), "life": ("지도·생활",), "info": ("정보",), "more": ("기타", "운세")}
+# The four doors a visitor sees. The seven stored words stay, so the pipeline that adds products needs no change.
+GROUPS = {"games": ("게임",), "play": ("쉼·놀이", "운세"), "life": ("지도·생활", "정보", "기타"), "tools": ("도구",)}
 WEEK_CLIMB = 1.2
 
 Numbered = list[tuple[int, tuple]]

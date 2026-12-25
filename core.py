@@ -90,6 +90,8 @@ def problems(services: list[dict], today: date) -> list[str]:
             bad.append(f"{who}: unknown use {s['use']}")
         if s.get("category") not in CATEGORIES:
             bad.append(f"{who}: unknown category {s.get('category')}")
+        if not isinstance(s.get("adult", False), bool):
+            bad.append(f"{who}: adult must be true or false")
         if s.get("closed") is not None and not is_date(s["closed"]):
             bad.append(f"{who}: closed must be YYYY-MM or YYYY-MM-DD")
         if s.get("launched") is not None and not (is_date(s["launched"]) and s["launched"] <= today.isoformat()[:len(s["launched"])]):
