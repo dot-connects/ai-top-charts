@@ -157,14 +157,23 @@ class Data:
         now = next((n for n, r in self.charts[chart] if r[1]["id"] == i), None)
         return old - now if old and now else None
 
+    def entered(self, chart: str, i: str) -> bool:
+        """On a level chart now, but not seven days ago, when the chart already existed."""
+        old = self._before(WEEK).get(chart, {}) if chart in LEVEL else {}
+        return bool(old) and i not in old
+
     def since(self, chart: str, i: str) -> str | None:
-        """First stored day of an unbroken stay that reaches the newest stored day."""
+        """First stored day of an unbroken stay that reaches the newest stored day.
+
+        None when the stay is as old as our record of the chart: then we do not know when it began.
+        """
+        days = sorted(d for d in self.history if self.history[d].get(chart))
         first = None
-        for d in sorted(self.history, reverse=True):
-            if i not in self.history[d].get(chart, {}):
-                break
+        for d in reversed(days):
+            if i not in self.history[d][chart]:
+                return first
             first = d
-        return first
+        return None
 
     def peak(self, i: str) -> tuple[int, date] | None:
         """Best world rank among the source's own readings, once there are two weeks of them."""
@@ -172,7 +181,7 @@ class Data:
         return min((v, d) for d, v in points) if len(points) >= 14 else None
 
     def events(self, days: int = WEEK, until: date | None = None) -> list[dict]:
-        """What changed, newest first: listed, entered a chart, new No. 1, Korean band step, Google Play step."""
+        """What changed, the weightiest first: new No. 1, Korean band step, Google Play step, entered a chart, listed."""
         end = until or self.day
         start = end - timedelta(days=days - 1)
         opened = min(self.history, default=end.isoformat())
@@ -201,7 +210,7 @@ class Data:
                   if start.isoformat() <= s["addedAt"] <= end.isoformat() and s["addedAt"] > opened]
         seen: set[str] = set()
         out = []
-        for e in sorted(found, key=lambda e: (e["on"], e["weight"], e["id"]), reverse=True):
+        for e in sorted(found, key=lambda e: (e["weight"], e["on"], e["id"]), reverse=True):
             if e["id"] not in seen:  # one line per product
                 seen.add(e["id"])
                 out.append(e)

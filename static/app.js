@@ -8,15 +8,29 @@ document.addEventListener("click", (e) => {
   e.preventDefault();
   const box = document.createElement("dialog"), frame = document.createElement("iframe"), close = document.createElement("button");
   box.dataset.shape = a.dataset.shape;
-  frame.src = a.dataset.frame;
+  const all = [...document.querySelectorAll("a[data-frame]")];
+  let at = all.indexOf(a);
+  const load = (n) => {
+    at = (n + all.length) % all.length;
+    frame.src = all[at].dataset.frame;
+    frame.title = all[at].closest("li").querySelector("h3").textContent;
+    box.dataset.shape = all[at].dataset.shape;
+  };
+  load(at);
   frame.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
   frame.referrerPolicy = "strict-origin-when-cross-origin";
-  frame.title = a.closest("li").querySelector("h3").textContent;
+  const bar = document.createElement("div"), prev = document.createElement("button"), next = document.createElement("button");
+  bar.className = "player";
+  prev.textContent = document.documentElement.lang === "ko" ? "‹ 이전" : "‹ Previous";
+  next.textContent = document.documentElement.lang === "ko" ? "다음 ›" : "Next ›";
+  prev.onclick = () => load(at - 1);
+  next.onclick = () => load(at + 1);
+  bar.append(prev, close, next);
   close.textContent = document.documentElement.lang === "ko" ? "닫기" : "Close";
   close.onclick = () => box.close();
   box.onclick = (ev) => ev.target === box && box.close();
-  box.onclose = () => { box.remove(); a.focus(); };
-  box.append(frame, close);
+  box.onclose = () => { box.remove(); all[at].focus(); };
+  box.append(frame, bar);
   document.body.append(box);
   box.showModal();
 });
@@ -75,7 +89,8 @@ const seen = keep.get(localStorage, "seen") || {};
 const last = seen.day === today ? seen.before : seen.day;
 if (seen.day !== today) keep.set(localStorage, "seen", { day: today, before: seen.day });
 if (last) {
-  for (const li of document.querySelectorAll("li[data-in]")) if (li.dataset.in > last) li.classList.add("fresh");
+  const rows = document.querySelectorAll(".row"), entered = [...document.querySelectorAll("li[data-in]")].filter((li) => li.dataset.in > last);
+  if (entered.length * 2 <= rows.length) for (const li of entered) li.classList.add("fresh");
   const news = document.querySelector("[data-news]");
   if (news && news.dataset.news > last) {
     const d = new Date(last + "T00:00:00Z"), opt = { month: ko ? "long" : "short", day: "numeric", timeZone: "UTC" };
@@ -89,12 +104,14 @@ for (const p of document.querySelectorAll("[data-until]")) if (p.dataset.until <
 
 const form = document.querySelector("[data-search]");
 if (form) {
-  const box = form.elements.q, cells = [...document.querySelectorAll(".grid li")].map((li) => [li, li.textContent.toLowerCase()]);
+  const box = form.elements.q, cells = [...document.querySelectorAll(".grid li")].map((li) => [li, li.dataset.k]);
   const show = () => {
     const words = box.value.toLowerCase().split(/\s+/).filter(Boolean);
+    const idle = words.join("").length < (/[가-힣]/.test(box.value) ? 1 : 2);
     let n = 0;
-    for (const [li, text] of cells) n += !(li.hidden = !words.every((w) => text.includes(w)));
-    document.querySelector("[data-none]").hidden = n > 0;
+    for (const [li, text] of cells) n += !(li.hidden = idle || !words.every((w) => text.includes(w)));
+    document.querySelector("[data-none]").hidden = idle || n > 0;
+    document.querySelector("[data-idle]").hidden = !idle;
   };
   box.value = new URLSearchParams(location.search).get("q") || "";
   box.oninput = show;

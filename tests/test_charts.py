@@ -44,7 +44,19 @@ class Past(unittest.TestCase):
 
     def test_since_is_the_start_of_the_current_stay(self) -> None:
         d = self.data({at(3): {"sites": {"a": 1}}, at(2): {"sites": {}}, at(1): {"sites": {"a": 1}}, at(0): {"sites": {"a": 1}}})
+        self.assertIsNone(d.since("sites", "a"))  # a day without the chart says nothing
+        d = self.data({at(3): {"sites": {"a": 1}}, at(2): {"sites": {"b": 1}}, at(1): {"sites": {"a": 1, "b": 2}}, at(0): {"sites": {"a": 1, "b": 2}}})
         self.assertEqual(d.since("sites", "a"), at(1))
+
+    def test_our_first_day_is_nobodys_entry(self) -> None:
+        d = self.data({at(1): {"sites": {"a": 1}}, at(0): {"sites": {"a": 1, "b": 2}}})
+        self.assertIsNone(d.since("sites", "a"))
+        self.assertEqual(d.since("sites", "b"), at(0))
+
+    def test_new_on_a_level_chart(self) -> None:
+        d = self.data({at(7): {"sites/world": {"a": 1}}}, ["a", "b"])
+        self.assertEqual((d.entered("sites/world", "a"), d.entered("sites/world", "b")), (False, True))
+        self.assertFalse(self.data({}, ["b"]).entered("sites/world", "b"))
 
     def test_play_steps(self) -> None:
         self.assertEqual([charts.bucket(n) for n in (9, 49_999, 50_000, 171_903)], [0, 10_000, 50_000, 100_000])
