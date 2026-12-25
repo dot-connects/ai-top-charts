@@ -286,13 +286,13 @@
     "metric": "cumulative_visitors",
     "value": 1500000,
     "approx": true,
-    "asOf": "2026-11-06",
-    "sourceName": "헤럴드경제",
-    "sourceUrl": "https://biz.heraldcorp.com/article/10933597",
+    "asOf": "2026-11-18",
+    "sourceName": "SBS",
+    "sourceUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008849756",
     "trust": "press",
-    "label": "일주일 방문자",
-    "labelEn": "visitors in one week",
-    "sourceNameEn": "Herald Business"
+    "label": "누적 방문자",
+    "labelEn": "visitors in total",
+    "sourceNameEn": "SBS"
    },
    {
     "metric": "ios_ratings",
@@ -320,8 +320,8 @@
    "text"
   ],
   "makerType": "other",
-  "caveat": "150만은 10월 31일부터 11월 6일까지 일주일 동안의 방문자예요. 전체 누적은 이보다 많을 수 있어요.",
-  "caveatEn": "The 1.5 million visitors came in one week, 31 October to 6 November. The total since launch may be higher.",
+  "caveat": "SBS는 공개 열흘 정도 만에 누적 150만 명을 넘었다고 했고, 헤럴드경제는 10월 31일부터 11월 6일까지 약 150만 명이 방문했다고 전했어요. 기간이 서로 달라요.",
+  "caveatEn": "SBS reported over 1.5 million in total about ten days after launch. Herald Business reported about 1.5 million from 31 October to 6 November. The two periods do not match.",
   "theme": "space",
   "detail": [
    {
