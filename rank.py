@@ -11,7 +11,9 @@ CLIMB = 1.5            # stable sites move about 0.88 to 1.12 times in 28 days
 TRANCO_LIMIT = 1_000_000
 CRUX_RISING_LIMIT = 100_000   # entry at the 500K bucket can be a handful of visits
 CRUX_END = {"crux_kr": 500_000, "crux_global": 1_000_000}  # where each list stops
-STALE = 7              # a daily source older than this is not "now"
+STALE = 14             # a daily rank older than this is not "now"
+CRUX_STALE = 80        # November's list lasts until about 12 January
+APP_STALE = 7
 APP_MIN, APP_GAIN, APP_DAYS = 1_000, 300, 7
 MIN_ROWS = 5
 
@@ -55,10 +57,10 @@ def tranco(points: list[tuple[date, int]], today: date) -> Place | None:
     return Place("tranco", value, old[-1] if old else None, not old and points[0][0] > then, on)
 
 
-def crux(metric: str, i: str, data: Series) -> Place | None:
+def crux(metric: str, i: str, data: Series, today: date) -> Place | None:
     """`_all` marks the months that were really looked up, so a gap in our data is never read as an entry."""
     months = [d for d, _ in data[metric].get("_all", [])]
-    if not months:
+    if not months or (today - months[-1]).days > CRUX_STALE:
         return None
     mine = dict(data[metric].get(i, []))
     now = mine.get(months[-1])
@@ -71,7 +73,9 @@ def crux(metric: str, i: str, data: Series) -> Place | None:
 
 
 def places(i: str, data: Series, today: date) -> dict[str, Place]:
-    found = {"tranco": tranco(data["tranco"].get(i, []), today), "crux_kr": crux("crux_kr", i, data), "crux_global": crux("crux_global", i, data)}
+    found = {"tranco": tranco(data["tranco"].get(i, []), today), "crux_kr": crux("crux_kr", i, data, today), "crux_global": crux("crux_global", i, data, today)}
+    if found["tranco"]:  # one world rank per site, or two charts would show two numbers for the same thing
+        found["crux_global"] = None
     return {k: v for k, v in found.items() if v}
 
 
@@ -96,7 +100,7 @@ def is_new(service: dict, art: dict, today: date) -> bool:
 
 def gain(points: list[tuple[date, int]], today: date) -> tuple[int, int] | None:
     """(installs added, days between readings) over about a week, or None when there are no two readings to compare."""
-    if not points or (today - points[-1][0]).days > 2:
+    if not points or (today - points[-1][0]).days > APP_STALE:
         return None
     on, value = points[-1]
     old = [(d, v) for d, v in points if APP_DAYS <= (on - d).days <= APP_DAYS + 3]

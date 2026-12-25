@@ -28,6 +28,10 @@ class Rank(unittest.TestCase):
         two = rank.series({("2026-10-01", "_all", "crux_kr"): 9, ("2026-11-01", "_all", "crux_kr"): 9, ("2026-11-01", "a", "crux_kr"): 10_000})
         self.assertTrue(rank.rising(rank.places("a", two, T)).entered)
 
+    def test_old_lists_expire(self) -> None:
+        d = rank.series({("2026-09-01", "_all", "crux_kr"): 9, ("2026-09-01", "a", "crux_kr"): 10_000})
+        self.assertEqual(rank.places("a", d, T), {})
+
     def test_far_end_of_a_list_never_rises(self) -> None:
         d = rank.series({("2026-10-01", "_all", "crux_kr"): 9, ("2026-11-01", "_all", "crux_kr"): 9, ("2026-11-01", "a", "crux_kr"): 500_000})
         self.assertIsNone(rank.rising(rank.places("a", d, T)))
@@ -44,6 +48,10 @@ class Rank(unittest.TestCase):
         self.assertIsNone(rank.gain(days((3, 1000), (0, 1500)), T))
         self.assertIsNone(rank.gain(days((7, 1600), (0, 1500)), T))
         self.assertIsNone(rank.pace(5000, "2026-12-20", T))
+
+    def test_one_world_rank_per_site(self) -> None:
+        d = rank.series({("2026-11-01", "_all", "crux_global"): 9, ("2026-11-01", "a", "crux_global"): 50_000, ("2026-12-24", "a", "tranco"): 148_875})
+        self.assertEqual(list(rank.places("a", d, T)), ["tranco"])
 
     def test_equal_readings_share_a_place(self) -> None:
         self.assertEqual([n for n, _ in rank.numbered([(5,), (5,), (9,)])], [1, 1, 3])

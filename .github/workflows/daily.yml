@@ -22,13 +22,18 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet || git commit -m "chore: daily readings"
-          git pull --rebase
-          python build.py
-          git add docs
-          git diff --cached --quiet || git commit -m "chore: daily build"
-          git push
+          # Only this job writes these two files, so its copy always wins over a push made meanwhile.
+          mkdir "$RUNNER_TEMP/new" && cp data/history.csv data/art.json "$RUNNER_TEMP/new/"
+          for try in 1 2 3; do
+            git fetch origin main && git reset --hard origin/main
+            cp "$RUNNER_TEMP"/new/* data/
+            python build.py || exit 1
+            git add data docs
+            git diff --cached --quiet && exit 0
+            git commit -m "chore: daily charts"
+            git push && exit 0
+          done
+          exit 1
       - name: Report a source that failed
         if: steps.collect.outcome == 'failure'
         run: exit 1

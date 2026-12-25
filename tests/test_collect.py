@@ -26,6 +26,14 @@ class Collect(unittest.TestCase):
         self.assertEqual(collect.released(page), "2025-08-01")
         self.assertIsNone(collect.released('x"]],"145":[["Dec 22, 2026",[1797935123]]]'))
 
+    def test_stops_when_a_source_is_down(self) -> None:
+        good = (("2026-12-25", "a", "tranco"), 1)
+        self.assertEqual(len(list(collect.until_down(iter([None] * 100)))), collect.GIVE_UP)
+        self.assertEqual(len(list(collect.until_down(iter([None, None, good] * 20)))), 60)
+
+    def test_changed_host_changes_the_fingerprint(self) -> None:
+        self.assertNotEqual(collect.fingerprint({"a.com": "a"}), collect.fingerprint({"b.com": "a"}))
+
     def test_refuses_other_hosts_and_huge_files(self) -> None:
         for url in ("http://play.google.com/x", "https://example.com/", "file:///etc/passwd"):
             with self.assertRaises(ValueError):

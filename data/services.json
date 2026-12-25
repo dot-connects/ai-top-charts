@@ -836,7 +836,7 @@
   "name": "온라인 갓바위",
   "nameEn": "Online Gatbawi (Wish-Granting Buddha)",
   "country": "KR",
-  "url": "https://gatbawi.photovim.com/",
+  "url": "https://gatbawi.co.kr/",
   "urlStatus": 200,
   "urlCheckedOn": null,
   "kind": "web",
@@ -5741,7 +5741,8 @@
   "links": [],
   "use": [
    "pc"
-  ]
+  ],
+  "closed": "2026-12-25"
  },
  {
   "id": "dialed",
@@ -9200,7 +9201,7 @@
  {
   "id": "smash-the-office",
   "name": "가족같은 회사 부수기 3D",
-  "nameEn": "Smash the Family-Like Company 3D",
+  "nameEn": "Smash the Office 3D",
   "country": "KR",
   "url": "https://game.binaryworld.kr/smash",
   "urlStatus": 200,
@@ -13923,7 +13924,7 @@
   "caveat": "제작자가 영상 인터뷰에서 밝힌 매출을 다른 매체가 옮긴 값이에요.",
   "caveatEn": "Revenue the founder gave in a video interview, as reported by another site.",
   "use": [
-   "web"
+   "pc"
   ]
  },
  {
@@ -15250,7 +15251,7 @@
   "name": "출신지 맞히기",
   "nameEn": "Guess Your Hometown",
   "country": "JP",
-  "url": "https://nkworks-games.com/games/shusshin-ken/",
+  "url": "https://nkworks-games.com/shusshin-ken/",
   "urlStatus": 200,
   "urlCheckedOn": "2026-12-25",
   "kind": "web",
