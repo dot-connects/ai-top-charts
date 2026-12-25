@@ -1,17 +1,19 @@
 {
  "run": "2026-W52",
- "at": "2026-12-25T19:52:52+09:00",
+ "at": "2026-12-25T21:15:18+09:00",
  "added": [
-  "getbol-explorer-for-kids",
-  "dreamboat"
+  "explore-ecosystems-explorer"
  ],
  "closed": [],
  "hidden": [],
  "changed": [
-  "38-0-0",
-  "abyss-expedition",
-  "agensi",
-  "ai-training-jobs"
+  "airport-way",
+  "anyplanner",
+  "apchukso",
+  "broken-soul",
+  "bwajuma-club",
+  "calquio",
+  "capybara-delivery"
  ],
  "removed": []
 }

@@ -2301,7 +2301,8 @@
   ],
   "aiEvidence": {
    "level": "full",
-   "url": "https://yozm.wishket.com/magazine/detail/4062/"
+   "url": "https://yozm.wishket.com/magazine/detail/4062/",
+   "kind": "built_by_ai"
   },
   "buildTime": "3일",
   "buildTimeEn": "3 days",
@@ -2956,7 +2957,8 @@
   ],
   "aiEvidence": {
    "level": "full",
-   "url": "https://news.hada.io/topic?id=21499"
+   "url": "https://news.hada.io/topic?id=21499",
+   "kind": "built_by_ai"
   },
   "buildTime": "약 1.5개월",
   "buildTimeEn": "About 6 weeks",
@@ -7489,7 +7491,8 @@
   ],
   "aiEvidence": {
    "level": "full",
-   "url": "https://catcopter.com/blog/ai-made-games"
+   "url": "https://catcopter.com/blog/ai-made-games",
+   "kind": "built_by_ai"
   },
   "buildTime": "2주",
   "buildTimeEn": "2 weeks",
@@ -8093,7 +8096,8 @@
   ],
   "aiEvidence": {
    "level": "full",
-   "url": "https://news.ycombinator.com/item?id=46673809"
+   "url": "https://news.ycombinator.com/item?id=46673809",
+   "kind": "built_by_ai"
   },
   "buildTime": null,
   "buildTimeEn": null,
@@ -15470,7 +15474,8 @@
   ],
   "aiEvidence": {
    "level": "assisted",
-   "url": "https://note.com/natsumican63/n/n3852d4d24da6"
+   "url": "https://note.com/natsumican63/n/n3852d4d24da6",
+   "kind": "built_with_ai"
   },
   "buildTime": "1월 9일 첫 모습, 2월 13일 출시",
   "buildTimeEn": "First version on 9 January, release on 13 February",
@@ -16617,9 +16622,10 @@
   ],
   "aiEvidence": {
    "level": "assisted",
-   "url": "https://dreamboat.kr/u/daseosik/p/압축소"
+   "url": "https://dreamboat.kr/u/daseosik/p/압축소",
+   "kind": "tool_tag"
   },
-  "launched": null,
+  "launched": "2026-09-17",
   "figures": [],
   "stores": {},
   "story": null,
@@ -16647,7 +16653,8 @@
   ],
   "aiEvidence": {
    "level": "assisted",
-   "url": "https://dreamboat.kr/u/westc/p/공항가는길"
+   "url": "https://dreamboat.kr/u/westc/p/공항가는길",
+   "kind": "tool_tag"
   },
   "launched": null,
   "figures": [],
@@ -17127,6 +17134,36 @@
    "level": "assisted",
    "url": "https://dreamboat.kr/u/dean/p/dreamboat1",
    "kind": "tool_tag"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "explore-ecosystems-explorer",
+  "name": "과학 생태계 생물 탐험 사전",
+  "nameEn": null,
+  "country": null,
+  "url": "https://explore-ecosystems-explorer.lovable.app/",
+  "kind": "web",
+  "category": "정보",
+  "oneLiner": "바다·숲 등 생태계를 골라 생물을 알아보는 탐험 사전",
+  "oneLinerEn": "Pick an ecosystem and explore the living things found there",
+  "maker": null,
+  "aiTools": [
+   "Lovable"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://explore-ecosystems-explorer.lovable.app/",
+   "kind": "badge"
   },
   "launched": null,
   "figures": [],
