@@ -1565,7 +1565,7 @@ date,id,metric,value
 2026-12-25,food-doesnt-come,ios_ratings,6
 2026-12-25,geoji-map,ios_ratings,57
 2026-12-25,geoji-map,play_installs,171903
-2026-12-25,geosports,ios_ratings,803
+2026-12-25,geosports,ios_ratings,802
 2026-12-25,geuneulro,ios_ratings,61
 2026-12-25,geuneulro,play_installs,11014
 2026-12-25,haru-ilru,ios_ratings,399
@@ -1620,7 +1620,7 @@ date,id,metric,value
 2026-12-25,trend-widget,ios_ratings,336
 2026-12-25,trend-widget,play_installs,12108
 2026-12-25,truffle-music,ios_ratings,0
-2026-12-25,twenty-and-oh,ios_ratings,7206
+2026-12-25,twenty-and-oh,ios_ratings,7218
 2026-12-25,twenty-and-oh,play_installs,26543
 2026-12-25,vaultaire,ios_ratings,104
 2026-12-25,voicy,ios_ratings,2
