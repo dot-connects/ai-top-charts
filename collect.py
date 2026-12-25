@@ -189,7 +189,10 @@ def read_tranco(services: list[dict], day: str, known: Rows) -> Iterator[tuple[t
 
 def read_crux(services: list[dict], day: str, known: Rows) -> Iterator[tuple[tuple[str, str, str], int] | None]:
     """Monthly buckets. Three months, because early in a month the last one is not published and a comparison needs two."""
-    mine = {h: i for i, h in hosts(services).items()}
+    now = hosts(services)
+    mine = {h: i for i, h in now.items()}
+    # A product that moved keeps the rank of its old address, or the move would look like a sudden rise.
+    mine |= {h: s["id"] for s in services if s["id"] in now and s.get("oldUrl") and (h := host({"url": s["oldUrl"]}))}
     today = date.fromisoformat(day)
     last = today.replace(day=1) - timedelta(days=1)
     before = last.replace(day=1) - timedelta(days=1)

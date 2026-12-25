@@ -13,8 +13,8 @@ date,id,metric,value
 2026-07-14,voicy,play_installs,259
 2026-09-01,38-0-0,crux_global,500000
 2026-09-01,38-0-0,crux_kr,100000
-2026-09-01,_all,crux_global,1918134827
-2026-09-01,_all,crux_kr,1918134827
+2026-09-01,_all,crux_global,2827314670
+2026-09-01,_all,crux_kr,2827314670
 2026-09-01,algrow,crux_global,1000000
 2026-09-01,bukangi-shark-map,crux_kr,500000
 2026-09-01,bwajuma-club,crux_kr,50000
@@ -65,8 +65,8 @@ date,id,metric,value
 2026-09-01,yajang-map,crux_kr,500000
 2026-10-01,38-0-0,crux_global,500000
 2026-10-01,38-0-0,crux_kr,100000
-2026-10-01,_all,crux_global,1918134827
-2026-10-01,_all,crux_kr,1918134827
+2026-10-01,_all,crux_global,2827314670
+2026-10-01,_all,crux_kr,2827314670
 2026-10-01,algrow,crux_global,1000000
 2026-10-01,bukangi-shark-map,crux_kr,50000
 2026-10-01,bwajuma-club,crux_kr,50000
@@ -98,6 +98,7 @@ date,id,metric,value
 2026-10-01,oh-my-opencode,crux_kr,500000
 2026-10-01,one-in-8-billion,crux_global,5000
 2026-10-01,one-in-8-billion,crux_kr,1000
+2026-10-01,online-gatbawi,crux_kr,100000
 2026-10-01,onsen-village,crux_kr,500000
 2026-10-01,openclaw,crux_global,500000
 2026-10-01,openclaw,crux_kr,100000
@@ -127,8 +128,8 @@ date,id,metric,value
 2026-10-13,tower-and-mercenaries,play_installs,165
 2026-11-01,38-0-0,crux_global,500000
 2026-11-01,38-0-0,crux_kr,500000
-2026-11-01,_all,crux_global,1918134827
-2026-11-01,_all,crux_kr,1918134827
+2026-11-01,_all,crux_global,2827314670
+2026-11-01,_all,crux_kr,2827314670
 2026-11-01,algrow,crux_global,1000000
 2026-11-01,bukangi-shark-map,crux_kr,500000
 2026-11-01,bwajuma-club,crux_kr,50000
@@ -162,6 +163,7 @@ date,id,metric,value
 2026-11-01,oh-my-opencode,crux_kr,500000
 2026-11-01,one-in-8-billion,crux_global,10000
 2026-11-01,one-in-8-billion,crux_kr,1000
+2026-11-01,online-gatbawi,crux_global,1000000
 2026-11-01,online-gatbawi,crux_kr,50000
 2026-11-01,online-jjimjilbang,crux_kr,100000
 2026-11-01,online-study-room,crux_kr,100000
@@ -1565,7 +1567,7 @@ date,id,metric,value
 2026-12-25,food-doesnt-come,ios_ratings,6
 2026-12-25,geoji-map,ios_ratings,57
 2026-12-25,geoji-map,play_installs,171903
-2026-12-25,geosports,ios_ratings,802
+2026-12-25,geosports,ios_ratings,803
 2026-12-25,geuneulro,ios_ratings,61
 2026-12-25,geuneulro,play_installs,11014
 2026-12-25,haru-ilru,ios_ratings,399
@@ -1620,7 +1622,7 @@ date,id,metric,value
 2026-12-25,trend-widget,ios_ratings,336
 2026-12-25,trend-widget,play_installs,12108
 2026-12-25,truffle-music,ios_ratings,0
-2026-12-25,twenty-and-oh,ios_ratings,7218
+2026-12-25,twenty-and-oh,ios_ratings,7206
 2026-12-25,twenty-and-oh,play_installs,26543
 2026-12-25,vaultaire,ios_ratings,104
 2026-12-25,voicy,ios_ratings,2

@@ -6,6 +6,7 @@ import json
 import shutil
 import sys
 from collections.abc import Callable
+from dataclasses import replace
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -54,6 +55,9 @@ class Data:
         self.content: list[dict] = json.loads(launch.read_text(encoding="utf-8")) if launch.exists() else []
         if wrong := [c["id"] for c in self.content if not (core.is_url(c["url"]) and core.is_url(c["evidence"]["url"]))]:
             raise SystemExit(f"content without a proper link: {wrong}")
+        for s in self.services:  # the daily world rank knows only the new address, so its "entry" there means nothing
+            if s.get("oldUrl") and (p := self.places[s["id"]].get("tranco")) and p.entered:
+                self.places[s["id"]]["tranco"] = replace(p, entered=False)
         web = [s for s in self.services if "web" in s["use"]]
         self.charts: dict[str, list[tuple[int, tuple]]] = {
             "sites": self._rising(web), "sites/korea": self._bands(web), "sites/world": self._world(web), "sites/new": [],

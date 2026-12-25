@@ -18,3 +18,4 @@ The weekly GitHub Action refreshes store figures and link status, and opens an i
 - `static/thumbs/<id>.webp`: 640x360. Prefer the site's own share image; otherwise its first screen, without a pop-up. The build stops when a shown product has no picture.
 - `closed`: the date we found it closed. Closed products leave every chart.
 - `launched`: only when a source gives it. Unknown dates never count as new.
+- `oldUrl`: set it when a product changes address, or the move is charted as a sudden rise.
