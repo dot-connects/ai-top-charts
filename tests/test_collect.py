@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import gzip
 import sys
 import unittest
 from pathlib import Path
@@ -19,6 +20,13 @@ class Collect(unittest.TestCase):
              {"id": "d", "url": "https://play.google.com/store/apps/details?id=d"}, {"id": "e", "url": "https://www.bilibili.com/video/1"},
              {"id": "f", "url": "https://거지맵.com"}, {"id": "g", "url": None}]
         self.assertEqual(collect.hosts(s), {"a": "example.com", "f": "xn--v69ak0xskm.com"})
+
+    def test_refuses_other_hosts_and_huge_files(self) -> None:
+        for url in ("http://play.google.com/x", "https://example.com/", "file:///etc/passwd"):
+            with self.assertRaises(ValueError):
+                collect.get(url)
+        with self.assertRaises(ValueError):
+            collect.unzip(gzip.compress(b"0" * 5000), limit=1000)
 
 
 if __name__ == "__main__":

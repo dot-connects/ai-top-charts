@@ -66,7 +66,23 @@ def play_installs(page: str) -> int | None:
     return fine if floor <= fine < max(floor * 10, 10) else floor
 
 
+ALLOWED = ("play.google.com", "itunes.apple.com", "tranco-list.eu", "raw.githubusercontent.com")
+MAX_TEXT = 120_000_000
+
+
+def unzip(body: bytes, limit: int = MAX_TEXT) -> str:
+    """Stop at the limit, so a small file cannot unpack into all of memory."""
+    with gzip.GzipFile(fileobj=io.BytesIO(body)) as f:
+        raw = f.read(limit + 1)
+    if len(raw) > limit:
+        raise ValueError("list too large")
+    return raw.decode("utf-8")
+
+
 def get(url: str, limit: int = 60_000_000) -> bytes:
+    parts = urlsplit(url)
+    if parts.scheme != "https" or parts.hostname not in ALLOWED:
+        raise ValueError(f"unexpected address: {parts.hostname}")
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
         body = r.read(limit + 1)
     if len(body) > limit:
@@ -138,7 +154,7 @@ def read_crux(services: list[dict], day: str, known: Rows) -> Iterator[tuple[tup
             if known.get((stamp, "_all", metric)) == len(mine):
                 continue
             try:
-                text = gzip.decompress(polite(url.format(ym=month.strftime("%Y%m")), 1)).decode("utf-8")
+                text = unzip(polite(url.format(ym=month.strftime("%Y%m")), 1))
             except urllib.error.HTTPError as e:
                 if e.code == 404:  # not published yet
                     continue
@@ -179,6 +195,9 @@ def main() -> int:
     only = sys.argv[sys.argv.index("--only") + 1].split(",") if "--only" in sys.argv else list(SOURCES)
     day = datetime.now(timezone(timedelta(hours=9))).date().isoformat()
     services, rows, bad = core.load(), load(), []
+    if wrong := core.problems(services, date.fromisoformat(day)):
+        print("\n".join(wrong), file=sys.stderr)
+        return 1
     for name in only:
         reader = {"play": lambda: read_play(services, day), "ios": lambda: read_ios(services, day),
                   "tranco": lambda: read_tranco(services, day), "crux": lambda: read_crux(services, day, rows)}[name]
