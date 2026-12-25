@@ -61,6 +61,15 @@ T: dict[str, dict] = {
         "questions": "자주 묻는 것", "checked": "{day}에 확인한 내용이에요.", "producttitle": "{name}: 누가 어떤 AI로 만들었나, 방문 순위 | AI 톱차트",
         "kinds": {"built_by_ai": "만든 사람이 AI가 만들었다고 밝힘", "built_with_ai": "만든 사람이 AI로 만들었다고 밝힘", "tool_tag": "만든 사람이 쓴 AI 도구를 밝힘", "badge": "AI 제작 도구의 표시가 있음", "press": "언론이 AI로 만들었다고 보도", "full": "AI로 만들었다고 공개됨", "assisted": "AI 도구를 썼다고 공개됨"},
         "contentlead": "AI로 만든 영상과 채널", "contentnote": "유튜브 공개 수치예요. {day} 기준.", "units": {"views": "회 조회", "likes": "개 좋아요", "subscribers": "명 구독"}, "elsewhere": "인스타그램·스레드", "elsewherenote": "공개된 수치를 순위에 쓸 수 없어 순위 없이 보여 드려요.",
+        "terms": "이용약관",
+        "termspage": [
+            ("이 사이트", "AI 톱차트는 AI로 만든 사이트, 앱, 영상의 공개된 자료를 모아 순위로 보여 주는 무료 사이트예요. 디오트(D:OT)가 운영해요."),
+            ("유튜브", 'AI 톱차트는 YouTube API 서비스를 써요. 이 사이트에서 유튜브 영상과 자료를 보면 <a href="https://www.youtube.com/t/terms">유튜브 서비스 약관</a>에 동의하는 것으로 봐요.'),
+            ("순위와 자료", "순위는 다른 곳이 공개한 자료로 계산하고 늦거나 틀릴 수 있어요. 투자나 구매를 결정하는 근거로 쓰지 마세요. 순위에 있다고 해서 우리가 추천하거나 보증하는 것은 아니에요."),
+            ("바깥 링크", "링크를 누르면 다른 사람이 운영하는 곳으로 가요. 그곳에서 생긴 일은 그 운영자의 약관을 따라요."),
+            ("권리", 'Chrome UX Report 자료는 CC BY 4.0을 따라 써요. 각 서비스의 이름, 그림, 영상의 권리는 원래 주인에게 있어요. 고치거나 내려 달라는 요청은 <a href="https://github.com/dot-connects/ai-top-charts/issues/new?template=fix.yml">요청 양식</a>으로 받아요.'),
+            ("시행일", "2026년 12월 25일"),
+        ],
         "privacy": "개인정보 안내",
         "privacypage": [
             ("모으는 정보", "회원 가입이 없고, 이름이나 이메일 같은 개인정보를 받지 않아요. 광고나 방문 분석 도구도 없어요."),
@@ -128,6 +137,15 @@ T: dict[str, dict] = {
         "questions": "Questions", "checked": "Checked on {day}.", "producttitle": "{name}: who built it, with which AI, and how it ranks | AI Top Charts",
         "kinds": {"built_by_ai": "Its maker says AI built it", "built_with_ai": "Its maker says it was built with AI", "tool_tag": "Its maker names the AI tool", "badge": "Carries an AI builder's badge", "press": "The press reports it was built with AI", "full": "Publicly described as built with AI", "assisted": "Publicly described as using AI tools"},
         "contentlead": "Videos and channels made with AI", "contentnote": "Public YouTube figures as of {day}.", "units": {"views": "views", "likes": "likes", "subscribers": "subscribers"}, "elsewhere": "Instagram and Threads", "elsewherenote": "Their public figures may not be used for a ranking, so these are not ranked.",
+        "terms": "Terms",
+        "termspage": [
+            ("This site", "AI Top Charts is a free site that gathers public data about sites, apps and videos made with AI and shows it as charts. It is run by D:OT."),
+            ("YouTube", 'AI Top Charts uses YouTube API Services. By viewing YouTube videos and data on this site, you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.'),
+            ("Charts and data", "Charts are worked out from data that others publish, and can be late or wrong. Do not base investment or purchase decisions on them. Being on a chart is not a recommendation or a guarantee."),
+            ("Links to other places", "Links lead to services run by other people. What happens there is covered by their terms."),
+            ("Rights", 'Chrome UX Report data is used under CC BY 4.0. Names, pictures and videos belong to their owners. To have something corrected or removed, use the <a href="https://github.com/dot-connects/ai-top-charts/issues/new?template=fix.yml">request form</a>.'),
+            ("In force since", "25 December 2026"),
+        ],
         "privacy": "Privacy",
         "privacypage": [
             ("What we collect", "There are no accounts, and we do not ask for names, email addresses or other personal data. There are no ads and no visitor analytics."),

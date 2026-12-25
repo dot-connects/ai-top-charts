@@ -247,7 +247,7 @@ def shell(p: Page, d: Site, title: str, desc: str, body: str, *, nav: str = "", 
     alt = {"ko": SITE + p.path, "en": SITE + "en/" + p.path}
     links = "".join(f'<a href="{p.link(k + "/")}"{" aria-current=true" if nav == k else ""}>{t["nav"][k]}</a>' for k in ("sites", "apps", "content"))
     switch = p.up + ("en/" if other == "en" else "") + p.path or "./"
-    foot = [(p.link("with/"), t["withindex"]), (p.link("about/"), t["how"]), (p.link("privacy/"), t["privacy"]),
+    foot = [(p.link("with/"), t["withindex"]), (p.link("about/"), t["how"]), (p.link("privacy/"), t["privacy"]), (p.link("terms/"), t["terms"]),
             (f"{REPO}/issues/new?template=add.yml", t["add"]), (f"{REPO}/issues/new?template=fix.yml", t["fix"])]
     return f"""<!doctype html>
 <html lang="{p.lang}" data-root="{p.up or "./"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -657,6 +657,7 @@ def main() -> int:
     page("about/", lambda p: prose(p.t["how"], [(h, esc(x)) for h, x in p.t["aboutpage"]], d, p,
                                    f'<h2>{p.t["fix"]}</h2><p>{p.t["fixnote"]}</p><p><a class="go" href="{REPO}/issues/new?template=fix.yml">{p.t["fix"]}</a></p>'))
     page("privacy/", lambda p: prose(p.t["privacy"], p.t["privacypage"], d, p))
+    page("terms/", lambda p: prose(p.t["terms"], p.t["termspage"], d, p))
     page("search/", lambda p: search(d, p), listed=False)
     for s in d.services:
         page(f's/{s["id"]}/', lambda p: record(s, d, p))
