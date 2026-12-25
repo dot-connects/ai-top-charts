@@ -402,7 +402,7 @@ def event_list(events: list[dict], d: Site, p: Page, about: str = "event") -> st
         app = "web" not in s["use"]
         url, extra = target(s, app)
         name = pick(s, "name", p.lang)
-        cells += (f'<li><a class="pic" href="{esc(url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"{extra}>{picture(s, d, p, app, True)}</a>'
+        cells += (f'<li data-on="{e["on"]}"><a class="pic" href="{esc(url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"{extra}>{picture(s, d, p, app, True)}</a>'
                   f'<div><h3><a href="{p.link("s/" + s["id"] + "/")}">{esc(name)}</a></h3><p>{sentence(e, d, p, about)}</p></div>'
                   f'{out(url, p.t["get" if app else "open"], p, "go light", extra, name)}</li>')
     return f'<ul class="events">{cells}</ul>'
@@ -442,7 +442,7 @@ def home(d: Site, p: Page) -> str:
 def week_page(monday: date, d: Site, p: Page) -> str:
     sunday = monday + timedelta(days=6)
     last = max(x for x in d.history if monday.isoformat() <= x <= sunday.isoformat())
-    title = p.t["weektitle"].format(a=day(monday, p.lang), b=day(sunday, p.lang), y=monday.year)
+    title = p.t["weektitle"].format(a=day(monday, p.lang), b=day(sunday, p.lang), y=monday.year if p.lang == "ko" else sunday.year)
     body = f'<p class="lead">{p.t["weeklead"]}</p><h1>{title}</h1>'
     if news := d.events(7, sunday):
         body += f'<h2>{p.t["weekchanges"]}</h2>{event_list(news[:12], d, p, "week")}'
@@ -483,16 +483,18 @@ def cards(items: list[dict], metric: str, d: Site, p: Page) -> str:
         ranked = value is not None and value >= least
         place += ranked
         frame = f'https://www.youtube-nocookie.com/embed/{c.get("embedId")}?autoplay=1' if tube else c["url"].split("?")[0].rstrip("/") + "/embed/"
-        inside = (f'<img src="https://i.ytimg.com/vi/{esc(c["embedId"])}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">' if tube and c.get("embedId")
+        face = today_.get("picture") if c["type"] == "account" and not today_.get("sample", True) else ""
+        inside = (f'<img src="{esc(face or f"https://i.ytimg.com/vi/{c['embedId']}/hqdefault.jpg")}" alt="" width="480" height="360" loading="lazy">' if tube and c.get("embedId")
                   else f'<span class="words">{esc(title)}<small>{esc(pick(c, "topic", p.lang))}</small></span>') + f'<span class="play">{p.t["watch"]}</span>'
         play = f' data-frame="{esc(frame)}" data-shape="{c["platform"]}"' if c["type"] == "post" else ""
         link = c["creatorUrl"] if c["type"] == "account" and core.is_url(c.get("creatorUrl")) else c["url"]
-        figure = f'<p class="figure" data-until="{(d.read_on + timedelta(days=25)).isoformat()}"><b>{brief(value, p.lang)}</b> {p.t["units"][metric]}</p>' if value is not None and d.read_on else ""
+        figure = f'<p class="figure"><b>{brief(value, p.lang)}</b> {p.t["units"][metric]}</p>' if value is not None and d.read_on else ""
         says = "says" if c["evidence"].get("covers") != "account" or c["type"] == "account" else "saysaccount"
         body += (f'<li>{f"<span class=place>{place}</span>" if ranked else ""}{out(link, inside, p, "cover", play)}<h3>{esc(title)}</h3>{figure}'
                  f'<p class="what">{esc(below)}</p>'
                  f'<p class="proof"><a href="{esc(c["evidence"]["url"])}" target="_blank" rel="noopener">{p.t[says]}</a></p></li>')
-    return f'<ul class="cards">{body}</ul>'
+    until = f' data-until="{(d.read_on + timedelta(days=25)).isoformat()}"' if d.read_on else ""
+    return f'<ul class="cards"{until}>{body}</ul>'
 
 
 def content_page(key: str, d: Site, p: Page, korea: bool = False) -> str:
@@ -616,7 +618,7 @@ def prose(title: str, parts: list[tuple[str, str]], d: Site, p: Page, end: str =
 def search(d: Site, p: Page) -> str:
     t = p.t
     body = (f'<h1>{t["search"]}</h1><form class="search" role="search" data-search><input type="search" name="q" aria-label="{t["search"]}" placeholder="{t["searchhint"]}" autocomplete="off"></form>'
-            f'<p class="note" data-none hidden>{t["searchnone"]}</p><div data-idle><h2>{t["nav"]["sites"]}</h2>{kinds("sites", "", d, p)}<h2>{t["nav"]["apps"]}</h2>{kinds("apps", "", d, p)}</div>'
+            f'<p class="note" role="status" data-none hidden>{t["searchnone"]}</p><div data-idle><h2>{t["nav"]["sites"]}</h2>{kinds("sites", "", d, p)}<h2>{t["nav"]["apps"]}</h2>{kinds("apps", "", d, p)}</div>'
             f'{grid(sorted(d.services, key=lambda s: (d.best(s), s["id"])), d, p, find=True)}')
     return shell(p, d, f'{t["search"]} | {t["name"]}', t["desc"], body, index=False)
 
@@ -624,7 +626,7 @@ def search(d: Site, p: Page) -> str:
 def live(d: Site) -> dict:
     looked = d.series["crux_kr"].get("_all", [])
     return {"site": SITE, "on": d.day.isoformat(), "month": looked[-1][0].isoformat() if looked else "",
-            "listed": sorted(s["id"] for s in d.services), "top10": {k: [r[1]["id"] for _, r in v[:10]] for k, v in d.charts.items()}}
+            "listed": sorted(s["id"] for s in d.services), "stale": d.stale(), "top10": {k: [r[1]["id"] for _, r in v[:10]] for k, v in d.charts.items()}}
 
 
 def write(path: str, text: str) -> None:

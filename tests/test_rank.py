@@ -28,6 +28,10 @@ class Rank(unittest.TestCase):
         two = rank.series({("2026-10-01", "_all", "crux_kr"): 9, ("2026-11-01", "_all", "crux_kr"): 9, ("2026-11-01", "a", "crux_kr"): 10_000})
         self.assertTrue(rank.rising(rank.places("a", two, T)).entered)
 
+    def test_a_month_read_for_other_products_is_no_proof_of_entry(self) -> None:
+        d = rank.series({("2026-10-01", "_all", "crux_kr"): 1, ("2026-11-01", "_all", "crux_kr"): 2, ("2026-11-01", "a", "crux_kr"): 10_000})
+        self.assertIsNone(rank.rising(rank.places("a", d, T)))
+
     def test_old_lists_expire(self) -> None:
         d = rank.series({("2026-09-01", "_all", "crux_kr"): 9, ("2026-09-01", "a", "crux_kr"): 10_000})
         self.assertEqual(rank.places("a", d, T), {})

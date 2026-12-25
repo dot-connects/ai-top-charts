@@ -6,17 +6,21 @@ document.addEventListener("click", (e) => {
   const a = e.target.closest("a[data-frame]");
   if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
   e.preventDefault();
-  const box = document.createElement("dialog"), frame = document.createElement("iframe"), close = document.createElement("button");
+  let frame = document.createElement("iframe");
+  const box = document.createElement("dialog"), close = document.createElement("button");
   box.dataset.shape = a.dataset.shape;
   const all = [...document.querySelectorAll("a[data-frame]")];
   let at = all.indexOf(a);
   const load = (n) => {
     at = (n + all.length) % all.length;
-    frame.src = all[at].dataset.frame;
-    frame.title = all[at].closest("li").querySelector("h3").textContent;
+    const fresh = frame.cloneNode(); // a new frame each time, or every video would add a step to the Back button
+    fresh.src = all[at].dataset.frame;
+    fresh.title = all[at].closest("li").querySelector("h3").textContent;
+    if (frame.parentNode) frame.replaceWith(fresh);
+    frame = fresh;
+    box.setAttribute("aria-label", fresh.title);
     box.dataset.shape = all[at].dataset.shape;
   };
-  load(at);
   frame.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
   frame.referrerPolicy = "strict-origin-when-cross-origin";
   const bar = document.createElement("div"), prev = document.createElement("button"), next = document.createElement("button");
@@ -30,6 +34,7 @@ document.addEventListener("click", (e) => {
   close.onclick = () => box.close();
   box.onclick = (ev) => ev.target === box && box.close();
   box.onclose = () => { box.remove(); all[at].focus(); };
+  load(at);
   box.append(frame, bar);
   document.body.append(box);
   box.showModal();
@@ -90,9 +95,12 @@ const last = seen.day === today ? seen.before : seen.day;
 if (seen.day !== today) keep.set(localStorage, "seen", { day: today, before: seen.day });
 if (last) {
   const rows = document.querySelectorAll(".row"), entered = [...document.querySelectorAll("li[data-in]")].filter((li) => li.dataset.in > last);
-  if (entered.length * 2 <= rows.length) for (const li of entered) li.classList.add("fresh");
+  if (entered.length * 2 <= rows.length) for (const li of entered) {
+    li.classList.add("fresh");
+    li.querySelector("h3").insertAdjacentHTML("beforeend", `<span class="vh"> ${ko ? "지난 방문 뒤 새로 들어옴" : "new since your last visit"}</span>`);
+  }
   const news = document.querySelector("[data-news]");
-  if (news && news.dataset.news > last) {
+  if (news && news.dataset.news > last && [...news.querySelectorAll("li[data-on]")].every((li) => li.dataset.on > last)) {
     const d = new Date(last + "T00:00:00Z"), opt = { month: ko ? "long" : "short", day: "numeric", timeZone: "UTC" };
     const day = d.toLocaleDateString(ko ? "ko-KR" : "en-GB", opt);
     news.querySelector("[data-changed]").textContent = ko ? `${day}에 본 뒤 바뀐 것` : `Since your visit on ${day}`;
@@ -100,7 +108,7 @@ if (last) {
 }
 
 // YouTube figures may be shown for 30 days at most, even if this page is never rebuilt.
-for (const p of document.querySelectorAll("[data-until]")) if (p.dataset.until < today) p.remove();
+for (const list of document.querySelectorAll("[data-until]")) if (list.dataset.until < today) list.remove();
 
 const form = document.querySelector("[data-search]");
 if (form) {

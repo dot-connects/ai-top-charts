@@ -68,8 +68,9 @@ def crux(metric: str, i: str, data: Series, today: date) -> Place | None:
         return None
     if len(months) < 2:
         return Place(metric, now, on=months[-1])
-    old = mine.get(months[-2])
-    return Place(metric, now, old, old is None, months[-1])
+    old, marks = mine.get(months[-2]), [v for _, v in data[metric]["_all"]]
+    # Two months looked up for different products cannot say who is new: one of the two files may have failed.
+    return Place(metric, now, old, old is None and marks[-1] == marks[-2], months[-1])
 
 
 def places(i: str, data: Series, today: date) -> dict[str, Place]:

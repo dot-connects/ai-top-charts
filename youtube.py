@@ -43,16 +43,24 @@ def read(content: list[dict], key: str) -> dict:
         v = videos.get(c.get("embedId") or "") if c["platform"] == "youtube" else None
         if c["platform"] != "youtube":
             continue
-        if not v or not v["status"].get("embeddable", True) or v["status"].get("privacyStatus") != "public":
+        playable = bool(v) and v["status"].get("embeddable", True) and v["status"].get("privacyStatus") == "public"
+        ch = channels.get(c.get("channelId") or (v["snippet"]["channelId"] if v else ""))
+        if (c["type"] == "post" and not playable) or (c["type"] == "account" and not ch):
             out[c["id"]] = {"gone": True}
         elif c["type"] == "post":
             out[c["id"]] = {"views": count(v["statistics"], "viewCount"), "likes": count(v["statistics"], "likeCount"),
                             "title": v["snippet"]["title"], "channel": v["snippet"]["channelTitle"]}
-        elif ch := channels.get(c.get("channelId") or v["snippet"]["channelId"]):
+        else:
             picture = ch["snippet"]["thumbnails"].get("medium", {}).get("url", "")
             out[c["id"]] = {"subscribers": None if ch["statistics"].get("hiddenSubscriberCount") else count(ch["statistics"], "subscriberCount"),
-                            "title": ch["snippet"]["title"], "channel": ch["snippet"]["title"], "picture": picture if picture.startswith("https://yt3.") else ""}
+                            "title": ch["snippet"]["title"], "channel": ch["snippet"]["title"], "picture": picture if picture.startswith("https://yt3.") else "", "sample": playable}
     return out
+
+
+def check(items: dict[str, dict]) -> None:
+    """Many videos do not vanish on one day. More likely the answer was incomplete, and then nothing of it is used."""
+    if sum(bool(x.get("gone")) for x in items.values()) * 5 > len(items):
+        raise ValueError("too many missing")
 
 
 def main() -> int:
@@ -64,6 +72,7 @@ def main() -> int:
     content = json.loads(CONTENT.read_text(encoding="utf-8"))
     try:
         items = read(content, key)
+        check(items)
     except urllib.error.HTTPError as e:
         print(f"YouTube refused the request: {e.code}", file=sys.stderr)
         return 1

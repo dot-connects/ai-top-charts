@@ -267,7 +267,7 @@ def main() -> int:
         save(rows)  # keep what we have even if a later source hangs
         missed = len(got) - len(good)
         print(f"{name}: {len(good)} readings, {missed} missed")
-        if missed * 5 > max(len(got), 1):
+        if missed * 5 > max(len(got), 1) or (len(got) >= GIVE_UP and not any(got[-GIVE_UP:])):
             bad.append(name)
     ART.write_text(json.dumps(art, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
     if bad:

@@ -7,11 +7,12 @@ on:
   workflow_dispatch:
     inputs:
       collect: { type: boolean, default: true, description: Read the sources first }
+      force: { type: boolean, default: false, description: Publish although the guard refuses }
 permissions:
   contents: write
   pages: write
   id-token: write
-concurrency: { group: publish }
+concurrency: { group: publish, queue: max }
 jobs:
   publish:
     runs-on: ubuntu-latest
@@ -19,10 +20,9 @@ jobs:
     environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main } # a run that waited must not publish the older commit it was started for
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install --quiet pillow==12.3.0
-      - run: python -m unittest discover tests
       - id: collect
         if: github.event_name == 'schedule' || inputs.collect
         run: python collect.py && python charts.py
@@ -44,6 +44,9 @@ jobs:
             git push && exit 0
           done
           exit 1
+      - run: python -m unittest discover tests
+      - run: pip install --quiet pillow==12.3.0
+        continue-on-error: true # only link previews need it
       - name: Read YouTube
         id: youtube
         run: python youtube.py
@@ -51,7 +54,7 @@ jobs:
         continue-on-error: true
       - run: python build.py
       - name: Refuse to publish a broken site
-        run: python guard.py
+        run: python guard.py ${{ inputs.force && '--force' || '' }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: { path: docs, retention-days: 1 }

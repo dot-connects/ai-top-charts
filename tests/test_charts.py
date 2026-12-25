@@ -29,9 +29,17 @@ class Past(unittest.TestCase):
 
     def test_move_needs_a_week_and_a_level_chart(self) -> None:
         d = self.data({at(7): {"sites/world": {"a": 3, "b": 1}}}, ["a", "b"])
-        self.assertEqual((d.move("sites/world", "a"), d.move("sites/world", "b")), (2, -1))
+        self.assertEqual((d.move("sites/world", "a"), d.move("sites/world", "b")), (1, -1))
         self.assertIsNone(self.data({at(3): {"sites/world": {"a": 3}}}, ["a"]).move("sites/world", "a"))
         self.assertIsNone(d.move("sites", "a"))
+
+    def test_a_new_listing_does_not_push_others_down(self) -> None:
+        d = self.data({at(7): {"sites/world": {"a": 1, "b": 2}}}, ["n", "b", "a"])
+        self.assertEqual((d.move("sites/world", "a"), d.move("sites/world", "b"), d.move("sites/world", "n")), (-1, 1, None))
+
+    def test_listed_at_noon_is_not_an_entry_next_morning(self) -> None:
+        d = self.data({at(2): {"sites": {"a": 1}}, at(1): {"sites": {"a": 1}}, at(0): {"sites": {"a": 1, "n": 2}}})
+        self.assertEqual([(e["id"], e["kind"]) for e in d.events()], [("n", "listed")])
 
     def test_events(self) -> None:
         d = self.data({at(2): {"sites": {"a": 1, "b": 2}, "sites/korea": {"a": 50_000}}, at(1): {"sites": {"b": 1, "a": 2, "c": 3, "n": 4}, "sites/korea": {"a": 10_000}}})
@@ -56,6 +64,8 @@ class Past(unittest.TestCase):
     def test_new_on_a_level_chart(self) -> None:
         d = self.data({at(7): {"sites/world": {"a": 1}}}, ["a", "b"])
         self.assertEqual((d.entered("sites/world", "a"), d.entered("sites/world", "b")), (False, True))
+        d.by_id["b"]["addedAt"] = at(2)  # we listed it this week; that is not its entry
+        self.assertFalse(d.entered("sites/world", "b"))
         self.assertFalse(self.data({}, ["b"]).entered("sites/world", "b"))
 
     def test_play_steps(self) -> None:
@@ -63,7 +73,7 @@ class Past(unittest.TestCase):
 
 
 class Guard(unittest.TestCase):
-    old = {"listed": [str(n) for n in range(100)], "month": "2026-11-01", "top10": {"sites": [str(n) for n in range(10)]}}
+    old = {"listed": [str(n) for n in range(100)], "month": "2026-11-01", "stale": [], "top10": {"sites": [str(n) for n in range(10)]}}
 
     def test_a_normal_day_passes(self) -> None:
         self.assertEqual(guard.worries(self.old | {"top10": {"sites": [str(n) for n in range(3, 13)]}}, self.old), [])
@@ -76,6 +86,7 @@ class Guard(unittest.TestCase):
     def test_a_broken_day_is_stopped(self) -> None:
         self.assertTrue(guard.worries(self.old | {"listed": self.old["listed"][:90]}, self.old))
         self.assertTrue(guard.worries(self.old | {"top10": {"sites": []}}, self.old))
+        self.assertEqual(guard.worries(self.old | {"top10": {"sites": []}, "stale": ["sites"]}, self.old), [])
         shuffled = self.old | {"top10": {"sites": [str(n) for n in range(50, 60)]}}
         self.assertTrue(guard.worries(shuffled, self.old))
         self.assertEqual(guard.worries(shuffled | {"month": "2026-12-01"}, self.old), [])
@@ -95,6 +106,8 @@ class YouTube(unittest.TestCase):
             youtube.ask = real
         self.assertEqual((got["v"]["views"], got["v"]["likes"]), (5, None))
         self.assertEqual(got["gone"], {"gone": True})
+        self.assertRaises(ValueError, youtube.check, {str(n): {"gone": n < 3} for n in range(10)})
+        youtube.check({str(n): {"gone": n < 2} for n in range(10)})
         self.assertIsNone(got["ch"]["subscribers"])
         self.assertNotIn("ig", got)
 

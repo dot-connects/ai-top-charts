@@ -135,6 +135,16 @@ class Data:
         real = len(weekly) >= rank.MIN_ROWS
         return real, rank.numbered(sorted(weekly if real else daily, key=lambda r: (r[0], r[1]["id"])))
 
+    def stale(self) -> list[str]:
+        """Charts whose source has stopped answering. They may be empty without anything being wrong here."""
+        def age(metric: str) -> int:
+            last = max((points[-1][0] for points in self.series[metric].values() if points), default=date.min)
+            return (self.day - last).days
+
+        out = [c for c, metric, limit in (("sites/world", "tranco", rank.STALE), ("sites/korea", "crux_kr", rank.CRUX_STALE),
+                                          ("apps", "play_installs", rank.APP_STALE), ("apps/iphone", "ios_ratings", rank.APP_STALE)) if age(metric) > limit]
+        return out + ["sites"] if any(c.startswith("sites") for c in out) else out
+
     # ---------- the past ----------
 
     def snapshot(self) -> dict[str, dict[str, int]]:
@@ -153,14 +163,21 @@ class Data:
 
     def move(self, chart: str, i: str) -> int | None:
         """Places gained in seven days; 0 is no change, None is nothing to compare with."""
-        old = self._before(WEEK).get(chart, {}).get(i) if chart in LEVEL else None
-        now = next((n for n, r in self.charts[chart] if r[1]["id"] == i), None)
-        return old - now if old and now else None
+        old = self._before(WEEK).get(chart, {}) if chart in LEVEL else {}
+        now = {r[1]["id"]: n for n, r in self.charts[chart]}
+        if i not in old or i not in now:
+            return None
+        # Only products on both days count, or every new entry would push the rest down on paper.
+        both = [x for x in now if x in old and self._shop(chart, x) == self._shop(chart, i)]
+        return sum(old[x] < old[i] for x in both) - sum(now[x] < now[i] for x in both)
+
+    def _shop(self, chart: str, i: str) -> str:
+        return collect.store_country(self.by_id[i]["stores"]["ios"]) if chart == "apps/iphone" else ""
 
     def entered(self, chart: str, i: str) -> bool:
         """On a level chart now, but not seven days ago, when the chart already existed."""
         old = self._before(WEEK).get(chart, {}) if chart in LEVEL else {}
-        return bool(old) and i not in old
+        return bool(old) and i not in old and self.by_id[i]["addedAt"] < (self.day - timedelta(days=WEEK + 3)).isoformat()
 
     def since(self, chart: str, i: str) -> str | None:
         """First stored day of an unbroken stay that reaches the newest stored day.
@@ -196,7 +213,7 @@ class Data:
                     continue  # a chart that was not there yet has no newcomers
                 for i, place in new.items():
                     s = self.by_id.get(i)
-                    if s and i not in old and s["addedAt"] < d:
+                    if s and i not in old and s["addedAt"] < before:
                         found.append({"on": d, "kind": "entered", "chart": chart, "id": i, "weight": 3 if chart == "sites" else 2})
                     elif s and place == 1 and old.get(i, 1) != 1 and list(new.values()).count(1) == 1:
                         found.append({"on": d, "kind": "first", "chart": chart, "id": i, "weight": 5})
