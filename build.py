@@ -208,9 +208,12 @@ def picture(s: dict, d: Site, p: Page, eager: bool = False) -> str:
     return f'<img class="shot" src="{p.asset("thumbs/" + file)}" alt="" width="640" height="360"{"" if eager else ' loading="lazy"'}>'
 
 
+STORE_ART = False   # Apple allows its icon and screenshots only beside its own App Store badge; turn on together with that badge
+
+
 def store_icon(s: dict, d: Site) -> str:
     """Only for the product's own page."""
-    icon = d.art.get(s["id"], {}).get("icon")
+    icon = STORE_ART and d.art.get(s["id"], {}).get("icon")
     return f'<img class="icon" src="{esc(small(icon))}" alt="" width="96" height="96">' if icon else ""
 
 
@@ -685,15 +688,16 @@ def record(s: dict, d: Site, p: Page) -> str:
     faq = "".join(f"<details><summary>{esc(x['h'])}</summary><p>{esc(x['p'])}</p></details>" for x in asked)
     near = [x for x in d.services if group_of(x) == group_of(s) and x["id"] != i and ("web" in x["use"]) != app]
     near.sort(key=lambda x: (d.best(x), x["id"]))
-    shots = "".join(f'<img src="{esc(x)}" alt="" loading="lazy">' for x in d.art.get(i, {}).get("shots", []))
+    shots = "".join(f'<img src="{esc(x)}" alt="" loading="lazy">' for x in d.art.get(i, {}).get("shots", []) if STORE_ART)
     back, where, nxt = beside(s, d, p)
     section, key = "sites" if "web" in s["use"] else "apps", "pc" if s["use"] == ["pc"] else group_of(s)
     shelf_ = p.link(f"{section}/{key}/") if key == "pc" or key in d.groups(section) else ""
     kind_ = f'<a href="{shelf_}">{t["groups"][key]}</a>' if shelf_ else t["groups"][key]
     crumb = f'<p class="crumb"><a href="{p.link(section + "/")}">{t["nav"][section]}</a> › {kind_}</p>'
     after = f'<a class="next" href="{p.link("s/" + nxt["id"] + "/")}">{t["next"].format(name=esc(pick(nxt, "name", p.lang)))}</a>' if nxt else ""
-    body = (f'<article class="record{" isapp" if app else ""}" data-id="{i}"><nav class="flow"><a class="back" href="{p.link(back)}">{where}</a>{after}</nav>'
-            f'<div class="hero">{app and store_icon(s, d) or picture(s, d, p, True)}<div>{crumb}<h1>{esc(name)}</h1>{f"<span class=tag>{t["new"]}</span>" if d.fresh(s) else ""}<p class="what">{esc(one)}</p>'
+    art = app and store_icon(s, d)
+    body = (f'<article class="record{" isapp" if art else ""}" data-id="{i}"><nav class="flow"><a class="back" href="{p.link(back)}">{where}</a>{after}</nav>'
+            f'<div class="hero">{art or picture(s, d, p, True)}<div>{crumb}<h1>{esc(name)}</h1>{f"<span class=tag>{t["new"]}</span>" if d.fresh(s) else ""}<p class="what">{esc(one)}</p>'
             f'<p class="buttons">{buttons}</p><button type="button" data-share hidden>{t["share"]}</button></div></div>'
             + (f'<section><h2>{t["ranks"]}</h2><ul class="ranks">{ranks}</ul>{held}{steps(s, d, p)}</section>' if ranks else "")
             + (f'<section><h2>{t["about"]}</h2><p class="story">{esc(story)}</p></section>' if story else "")
