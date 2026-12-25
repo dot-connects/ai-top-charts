@@ -1,0 +1,31 @@
+name: daily
+on:
+  schedule:
+    - cron: "17 20 * * *" # 05:17 in Seoul
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: publish }
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python -m unittest discover tests
+      - id: collect
+        run: python collect.py
+        continue-on-error: true
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/history.csv
+          git diff --cached --quiet || git commit -m "chore: daily readings"
+          git pull --rebase
+          git push
+      - name: Report a source that failed
+        if: steps.collect.outcome == 'failure'
+        run: exit 1
