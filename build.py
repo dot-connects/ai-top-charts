@@ -227,7 +227,7 @@ def row(key: str, place: int | None, r: tuple, d: Site, p: Page, eager: bool = F
     tag += f' <span class="kind">{p.t["groups"][group_of(s)]}</span>' if mixed else ""
     entry = d.since(key, s["id"])
     seen = f' data-in="{entry}"' if entry else ""
-    return (f'<li class="row{" app" if app else ""}" data-id="{s["id"]}"{seen}>{f"<span class=place>{place}</span>" if place else ""}{move_mark(key, s["id"], d, p)}'
+    return (f'<li class="row{" app" if app else ""}" data-id="{s["id"]}"{seen}>{f"<span class=place>{place}</span>" if place else ""}{move_mark(key, s["id"], d, p) if place else ""}'
             f'<a class="pic" href="{esc(url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"{extra}>{picture(s, d, p, eager)}</a>'
             f'<div class="text"><h3><a href="{p.link("s/" + s["id"] + "/")}">{esc(name)}</a></h3>{tag}<p class="what">{esc(pick(s, "oneLiner", p.lang))}</p></div>'
             f'<p class="stat"><span class="main">{main}</span>{f"<span class=sub>{sub}</span>" if sub else ""}</p>'
@@ -390,7 +390,7 @@ def group_page(section: str, key: str, d: Site, p: Page) -> str:
     elif section == "sites":
         members = sorted(d.group(section, key), key=lambda s: (d.best(s), s["id"]))
         ranked = [s for s in members if d.places[s["id"]]]
-        inner = f'<ol class="chart" data-chart="{section}/{key}" data-title="{esc(title)}">' + "".join(
+        inner = f'<ol class="chart bands" data-chart="{section}/{key}" data-title="{esc(title)}">' + "".join(
             row(f"{section}/{key}", None, (0, s, min(d.places[s["id"]].values(), key=lambda v: v.value)), d, p, n < 5, False) for n, s in enumerate(ranked)) + "</ol>"
         if rest := [s for s in members if not d.places[s["id"]]]:
             inner += f'<h2>{p.t["waiting"]}</h2><p class="note">{p.t["waitnote"]}</p>{grid(rest, d, p)}'
@@ -399,7 +399,7 @@ def group_page(section: str, key: str, d: Site, p: Page) -> str:
         android = [(n, r) for n, r in d.charts["apps"] if r[1]["id"] in ids]
         shown = {r[1]["id"] for _, r in android}
         members = [r[1] for _, r in android] + [s for s in d.group(section, key) if s["id"] not in shown]
-        inner = f'<ol class="chart" data-chart="{section}/{key}" data-title="{esc(title)}">' + "".join(row("apps", None, r, d, p, n < 5, False) for n, (_, r) in enumerate(android)) + "</ol>" if android else ""
+        inner = f'<ol class="chart bands" data-chart="{section}/{key}" data-title="{esc(title)}">' + "".join(row("apps", None, r, d, p, n < 5, False) for n, (_, r) in enumerate(android)) + "</ol>" if android else ""
         if rest := members[len(android):]:
             inner += f'<h2>{p.t["iphoneonly"]}</h2>{grid(rest, d, p, True)}'
     note = intro(section, key, members, d, p)

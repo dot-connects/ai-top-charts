@@ -118,6 +118,7 @@ i.down { background: var(--line); color: var(--dim); }
 .row.app { grid-template: "no pic text go" auto "no pic stat go" auto / 1.6rem 6.5rem 1fr auto; column-gap: .7rem; }
 .app .place { grid-area: no; justify-self: center; background: none; color: var(--ink); min-width: 0; padding: 0; font-size: 1.5rem; translate: none; }
 .row.app .go { align-self: center; }
+.bands .row.app { grid-template: "pic text go" auto "pic stat go" auto / 6.5rem 1fr auto; }  /* a list without places keeps no column for them */
 
 /* what changed */
 .changes h2 { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin: .35rem 0 .2rem; }
@@ -237,7 +238,7 @@ footer a { display: inline-block; margin-right: 1.2rem; padding: .6rem 0; }
   .lead { font-size: 1.05rem; }
   h2 { font-size: 1.7rem; }
   .row, .row.app { grid-template: "no pic text stat go" auto / 2.6rem 11rem 1fr 11.5rem auto; column-gap: 1.2rem; padding: .65rem 0; }
-  .bands .row { grid-template: "pic text stat go" auto / 11rem 1fr 11.5rem auto; }
+  .bands .row, .bands .row.app { grid-template: "pic text stat go" auto / 11rem 1fr 11.5rem auto; }
   .place, .app .place { grid-area: no; align-self: center; justify-self: center; translate: none; background: none; color: var(--ink); font-size: 2.4rem; padding: 0; min-width: 0; }
   .text, .row .stat, .row .go { align-self: center; }
   .stat b { font-size: 1.6rem; }
