@@ -1,27 +1,29 @@
-# 왔다감 / Were Here
+# AI Top Charts / AI 톱차트
 
-AI로 만든 사이트, 앱, 게임을 공개된 이용 규모로 정리합니다. 숫자마다 출처와 기준 시점이 있습니다.
-How many people used it? Sites, apps and games built with AI, sorted by published usage figures, each with a source and a date.
+Sites, apps and content made with AI, ranked by what is rising and what is popular.
 
-- 한국어: https://dot-connects.github.io/watdagam/
+- Korean: https://dot-connects.github.io/watdagam/
 - English: https://dot-connects.github.io/watdagam/en/
 
 ## How it works
 
 | File | Job |
 |---|---|
-| `data/services.json` | The records. The only file to edit when adding a service |
-| `core.py` | Rules: what may be published, size groups, rankings |
-| `words.py` | All copy, Korean and English |
-| `build.py`, `og.py` | Write the site and share images into `docs/` |
-| `notes/ADDING.md` | How to add or change a record |
-| `refresh.py` | Weekly store figures, link checks, news to review |
+| `data/services.json` | Products, with evidence that AI was used and published figures |
+| `data/history.csv` | Daily readings: Google Play installs, App Store ratings, Tranco ranks, Chrome UX Report bands |
+| `data/art.json`, `static/thumbs/` | Store icons and screens, and one picture per product |
+| `data/content.json` | Videos, posts and accounts, with evidence |
+| `collect.py` | Reads the sources. Runs daily |
+| `rank.py` | Decides who is on which chart |
+| `build.py`, `words.py`, `static/` | Pages in Korean and English, written to `docs/` |
+| `refresh.py` | Weekly: published store figures, dead links, news to review |
 
 ```
-pip install pillow
 python -m unittest discover tests
+python collect.py --only tranco
 python build.py
 ```
 
-The build stops if any figure lacks a source, a date or a link showing AI built the product.
-Fonts in `assets/fonts` are under the SIL Open Font License.
+Standard library only. See `notes/ADDING.md` to add a product and `notes/DECISIONS.md` for the reasons behind the rules.
+
+Sources: Chrome UX Report (CC BY 4.0) through the crux-top-lists mirrors, Tranco, Google Play, App Store.

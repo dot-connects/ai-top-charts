@@ -12,3 +12,15 @@
 | 2026-12-25 | Sentences on the home and story pages count people or accounts only | Mixing plays and downloads inflated the claims |
 | 2026-12-25 | GitHub and npm downloads never decide the size | Updates and bots are counted in them |
 | 2026-12-25 | We never sum figures ourselves, even when each part is published | The method page promises no computed numbers |
+## 2026-12-25: version 2, live charts instead of a record room
+
+- Purpose: see at a glance what is famous or rising, and open it at once. Provenance moved one level down, to each product's page.
+- Sites and apps are separate lists. A site is something usable in the browser; a landing page for an app is not. Products that are both appear in both, each with its own reading.
+- Site ranks: Chrome UX Report (Korea, monthly bands) and Tranco (world, daily). They are ranks, so no visitor number is ever printed from them.
+- App ranks: the install count inside each Google Play page. It is undocumented, so it is trusted only inside its public bucket and printed rounded down. iPhone apps are ranked by ratings, separately.
+- "Rising downloads" shows the average per day since release, under that name, until five apps have a real 7-day gain. The build switches by itself.
+- No active-user chart: no free source may be republished.
+- New means released within 90 days by the earliest known date, never the domain registration date, which was wrong in both directions.
+- Content (YouTube, Instagram, Threads) is unranked until YouTube access exists. YouTube numbers must never be committed: its policy caps storage at 30 days without approval.
+- Dropped: story pages, record cards, badges, RSS, the visitor-register look and the old name. The name AI Top Charts is a proposal.
+

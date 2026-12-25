@@ -1,0 +1,664 @@
+[
+ {
+  "id": "kimhamzzi-overtime",
+  "platform": "youtube",
+  "type": "post",
+  "title": "야근의 시발점",
+  "titleEn": "How Overtime Begins",
+  "creator": "정서불안 김햄찌",
+  "creatorUrl": "https://www.youtube.com/@정서불안김햄찌",
+  "url": "https://www.youtube.com/watch?v=QJAewX4fnPc",
+  "embedId": "QJAewX4fnPc",
+  "country": "KR",
+  "topic": "캐릭터 코미디",
+  "topicEn": "Character comedy",
+  "evidence": {
+   "tier": "C",
+   "url": "https://blog.youtube/intl/ko-kr/creator-and-artist-stories/creator-of-the-month-november/",
+   "quote": "정서불안 김햄찌는 AI를 활용한 일상 공감 콘텐츠를 선보이고 있는데요",
+   "readOn": "2026-12-25",
+   "covers": "account",
+   "quoteEn": "Kim Hamzzi makes relatable everyday content using AI"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "cat-biggie-ep1",
+  "platform": "youtube",
+  "type": "post",
+  "title": "캣 비기 1화",
+  "titleEn": "Cat Biggie, Episode 1",
+  "creator": "CJ ENM",
+  "creatorUrl": "https://www.youtube.com/@CatBiggie",
+  "url": "https://www.youtube.com/watch?v=WhvFP4Q_n90",
+  "embedId": "WhvFP4Q_n90",
+  "country": "KR",
+  "topic": "애니메이션",
+  "topicEn": "Animation",
+  "evidence": {
+   "tier": "B",
+   "url": "https://cjnews.cj.net/cj-enm-ai-%ec%95%a0%eb%8b%88%eb%a9%94%ec%9d%b4%ec%85%98-%ec%ba%a3-%eb%b9%84%ea%b8%b0cat-biggie-%ea%b8%80%eb%a1%9c%eb%b2%8c-%eb%88%84%ec%a0%81-%ec%a1%b0%ed%9a%8c%ec%88%98-1300%eb%a7%8c/",
+   "quote": "AI 기술 100% 적용한 애니메이션 <캣 비기(Cat Biggie)>",
+   "readOn": "2026-12-25",
+   "covers": "work",
+   "quoteEn": "Cat Biggie, an animation made with 100% AI technology"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "even",
+  "platform": "youtube",
+  "type": "post",
+  "title": "이븐(EVEN)",
+  "titleEn": "EVEN",
+  "creator": "박찬수 · HSAD",
+  "creatorUrl": "https://www.youtube.com/@hsad_official",
+  "url": "https://www.youtube.com/watch?v=TLiY3aVvFeM",
+  "embedId": "TLiY3aVvFeM",
+  "country": "KR",
+  "topic": "단편영화",
+  "topicEn": "Short film",
+  "evidence": {
+   "tier": "B",
+   "url": "https://lg.co.kr/media/release/30419",
+   "quote": "박찬수 크리에이티브 디렉터(CD)가 연출한 AI 단편영화 ‘이븐(EVEN)’",
+   "readOn": "2026-12-25",
+   "covers": "work",
+   "quoteEn": "EVEN, an AI short film directed by creative director Park Chan-soo"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "tear-the-drum",
+  "platform": "youtube",
+  "type": "post",
+  "title": "북을 찢어라",
+  "titleEn": "Tear the Drum Apart",
+  "creator": "썸머퍼즈",
+  "creatorUrl": "https://www.youtube.com/@summer_pause",
+  "url": "https://www.youtube.com/watch?v=cM3-4TT0DMI",
+  "embedId": "cM3-4TT0DMI",
+  "country": "KR",
+  "topic": "단편영화",
+  "topicEn": "Short film",
+  "evidence": {
+   "tier": "B",
+   "url": "https://brunch.co.kr/@jisungmin/164",
+   "quote": "AI 단편으로 만든 퇴마물 <북을 찢어라>",
+   "readOn": "2026-12-25",
+   "covers": "work",
+   "quoteEn": "Tear the Drum Apart, an exorcism story made as an AI short"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "one-more-pumpkin",
+  "platform": "youtube",
+  "type": "post",
+  "title": "원 모어 펌킨 (쇼릴)",
+  "titleEn": "One More Pumpkin (showreel)",
+  "creator": "스튜디오 프리윌루전",
+  "creatorUrl": "https://www.youtube.com/@STUDIO_FREEWILLUSION",
+  "url": "https://www.youtube.com/watch?v=ezZ-8F_dQpo",
+  "embedId": "ezZ-8F_dQpo",
+  "country": "KR",
+  "topic": "단편영화",
+  "topicEn": "Short film",
+  "evidence": {
+   "tier": "C",
+   "url": "https://www.koreajoongangdaily.com/entertainment/i-didnt-expect-to-win-how-ai-director-kwon-hansl-turned-pumpkins-into-prizes-on-the-world-stage/11964000",
+   "quote": "the AI-generated film “One More Pumpkin”",
+   "readOn": "2026-12-25",
+   "covers": "work"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "possessed-same-face-ep4",
+  "platform": "youtube",
+  "type": "post",
+  "title": "빙의는 했는데 얼굴이 따라왔습니다 4화",
+  "titleEn": "I Possessed Her, but My Face Came Along, Episode 4",
+  "creator": "스튜디오 스틸컷",
+  "creatorUrl": "https://www.youtube.com/@steelcut.studio",
+  "url": "https://www.youtube.com/watch?v=u7ZHe-YYJK8",
+  "embedId": "u7ZHe-YYJK8",
+  "country": "KR",
+  "topic": "숏드라마",
+  "topicEn": "Short drama",
+  "evidence": {
+   "tier": "C",
+   "url": "https://www.hankyung.com/article/202609304912H",
+   "quote": "유튜브 채널 '스튜디오 스틸컷'의 AI숏드라마 '빙의는 했는데 얼굴이 따라왔습니다'",
+   "readOn": "2026-12-25",
+   "covers": "work",
+   "quoteEn": "An AI short drama by the YouTube channel Studio Steelcut"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "cats-like-warmth",
+  "platform": "youtube",
+  "type": "post",
+  "title": "고양이는 따뜻한 것을 좋아해",
+  "titleEn": "Cats Like Warmth",
+  "creator": "Yisust",
+  "creatorUrl": "https://www.youtube.com/@yi_suy",
+  "url": "https://www.youtube.com/watch?v=5bAQ1qPxSxg",
+  "embedId": "5bAQ1qPxSxg",
+  "country": "KR",
+  "topic": "단편영화",
+  "topicEn": "Short film",
+  "evidence": {
+   "tier": "C",
+   "url": "https://blog.google/intl/en-mena/company-news/technology/lily-the-winner-of-the-global-ai-film-award/",
+   "quote": "the shortlist highlighted the incredible diversity of AI cinema",
+   "readOn": "2026-12-25",
+   "covers": "work"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "lily",
+  "platform": "youtube",
+  "type": "post",
+  "title": "릴리",
+  "titleEn": "Lily",
+  "creator": "Zoubeir ElJlassi",
+  "creatorUrl": "https://www.youtube.com/@zoubapav",
+  "url": "https://www.youtube.com/watch?v=f2d40eY7P1s",
+  "embedId": "f2d40eY7P1s",
+  "country": "WORLD",
+  "topic": "단편영화",
+  "topicEn": "Short film",
+  "evidence": {
+   "tier": "C",
+   "url": "https://blog.google/intl/en-mena/company-news/technology/lily-the-winner-of-the-global-ai-film-award/",
+   "quote": "Using our state-of-the-art video generation model, Zoubeir was able to create the film’s distinct, gloomy aesthetic",
+   "readOn": "2026-12-25",
+   "covers": "work"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "the-translator",
+  "platform": "youtube",
+  "type": "post",
+  "title": "더 트랜슬레이터",
+  "titleEn": "The Translator",
+  "creator": "Phil Li",
+  "creatorUrl": "https://www.youtube.com/@openstudiolee",
+  "url": "https://www.youtube.com/watch?v=Is6QPw_VXBQ",
+  "embedId": "Is6QPw_VXBQ",
+  "country": "WORLD",
+  "topic": "단편영화",
+  "topicEn": "Short film",
+  "evidence": {
+   "tier": "C",
+   "url": "https://blog.google/intl/en-mena/company-news/technology/lily-the-winner-of-the-global-ai-film-award/",
+   "quote": "the shortlist highlighted the incredible diversity of AI cinema",
+   "readOn": "2026-12-25",
+   "covers": "work"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "heal",
+  "platform": "youtube",
+  "type": "post",
+  "title": "힐",
+  "titleEn": "HEAL",
+  "creator": "Mohamed Gomaa",
+  "creatorUrl": "https://www.youtube.com/@MohamedGomaa-h2o",
+  "url": "https://www.youtube.com/watch?v=ZPYuZhyCSjY",
+  "embedId": "ZPYuZhyCSjY",
+  "country": "WORLD",
+  "topic": "단편영화",
+  "topicEn": "Short film",
+  "evidence": {
+   "tier": "C",
+   "url": "https://blog.google/intl/en-mena/company-news/technology/lily-the-winner-of-the-global-ai-film-award/",
+   "quote": "the shortlist highlighted the incredible diversity of AI cinema",
+   "readOn": "2026-12-25",
+   "covers": "work"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "total-pixel-space",
+  "platform": "youtube",
+  "type": "post",
+  "title": "토털 픽셀 스페이스",
+  "titleEn": "Total Pixel Space",
+  "creator": "Jacob Adler",
+  "creatorUrl": "https://www.youtube.com/@jacob_adler",
+  "url": "https://www.youtube.com/watch?v=zpAeygE4d1A",
+  "embedId": "zpAeygE4d1A",
+  "country": "WORLD",
+  "topic": "실험 영상",
+  "topicEn": "Experimental",
+  "evidence": {
+   "tier": "C",
+   "url": "https://arstechnica.com/culture/2025/06/curated-realities-an-ai-film-festival-and-the-future-of-human-expression/",
+   "quote": "I attended a film festival dedicated to shorts made using generative AI",
+   "readOn": "2026-12-25",
+   "covers": "work"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "fragments-of-nowhere",
+  "platform": "youtube",
+  "type": "post",
+  "title": "프래그먼츠 오브 노웨어",
+  "titleEn": "Fragments of Nowhere",
+  "creator": "Vallée Duhamel",
+  "creatorUrl": "https://www.youtube.com/@jvallee00",
+  "url": "https://www.youtube.com/watch?v=qzhptlLTTAI",
+  "embedId": "qzhptlLTTAI",
+  "country": "WORLD",
+  "topic": "실험 영상",
+  "topicEn": "Experimental",
+  "evidence": {
+   "tier": "C",
+   "url": "https://arstechnica.com/culture/2025/06/curated-realities-an-ai-film-festival-and-the-future-of-human-expression/",
+   "quote": "I attended a film festival dedicated to shorts made using generative AI",
+   "readOn": "2026-12-25",
+   "covers": "work"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "dear-upstairs-neighbors",
+  "platform": "youtube",
+  "type": "post",
+  "title": "디어 업스테어스 네이버스 (예고편)",
+  "titleEn": "Dear Upstairs Neighbors (trailer)",
+  "creator": "Google DeepMind",
+  "creatorUrl": "https://www.youtube.com/@googledeepmind",
+  "url": "https://www.youtube.com/watch?v=eCk5VFKKz08",
+  "embedId": "eCk5VFKKz08",
+  "country": "WORLD",
+  "topic": "애니메이션",
+  "topicEn": "Animation",
+  "evidence": {
+   "tier": "B",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/dear-upstairs-neighbors/",
+   "quote": "Animated film made with Google AI",
+   "readOn": "2026-12-25",
+   "covers": "work"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "first-honest-day",
+  "platform": "youtube",
+  "type": "post",
+  "title": "더 퍼스트 어니스트 데이",
+  "titleEn": "The First Honest Day",
+  "creator": "Nikolay Shestak",
+  "creatorUrl": "https://www.youtube.com/@shestak_film",
+  "url": "https://www.youtube.com/watch?v=VsRYr4tvJr8",
+  "embedId": "VsRYr4tvJr8",
+  "country": "WORLD",
+  "topic": "단편영화",
+  "topicEn": "Short film",
+  "evidence": {
+   "tier": "C",
+   "url": "https://www.euronews.com/2026/10/06/latvian-filmmaker-wins-400000-grand-prix-at-kazakhstans-ai-film-festival",
+   "quote": "The First Honest Day , created using artificial intelligence",
+   "readOn": "2026-12-25",
+   "covers": "work"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "gg-ez",
+  "platform": "youtube",
+  "type": "post",
+  "title": "GG EZ (가사 영상)",
+  "titleEn": "GG EZ (lyric video)",
+  "creator": "M.Sasuke",
+  "creatorUrl": "https://www.youtube.com/@M.Sasuke",
+  "url": "https://www.youtube.com/watch?v=6lN51mwvuA8",
+  "embedId": "6lN51mwvuA8",
+  "country": "WORLD",
+  "topic": "음악",
+  "topicEn": "Music",
+  "evidence": {
+   "tier": "C",
+   "url": "https://blog.youtube/intl/ko-kr/culture-and-trends/year-on-youtube-2026-korea/",
+   "quote": "AI로 제작된 음원 M.Sasuke의 ‘ GG EZ ’",
+   "readOn": "2026-12-25",
+   "covers": "work",
+   "quoteEn": "GG EZ by M.Sasuke, a track made with AI"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "acc-kimhamzzi",
+  "platform": "youtube",
+  "type": "account",
+  "title": "정서불안 김햄찌",
+  "titleEn": "Kim Hamzzi",
+  "creator": "정서불안 김햄찌",
+  "creatorUrl": "https://www.youtube.com/@정서불안김햄찌",
+  "url": "https://www.youtube.com/@정서불안김햄찌",
+  "embedId": "nNvZijENE9w",
+  "country": "KR",
+  "topic": "캐릭터 코미디",
+  "topicEn": "Character comedy",
+  "evidence": {
+   "tier": "C",
+   "url": "https://blog.youtube/intl/ko-kr/creator-and-artist-stories/creator-of-the-month-november/",
+   "quote": "정서불안 김햄찌는 AI를 활용한 일상 공감 콘텐츠를 선보이고 있는데요",
+   "readOn": "2026-12-25",
+   "covers": "account",
+   "quoteEn": "Kim Hamzzi makes relatable everyday content using AI"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "acc-architecture",
+  "platform": "youtube",
+  "type": "account",
+  "title": "신비한 건축사전",
+  "titleEn": "Mysterious Architecture Dictionary",
+  "creator": "신비한 건축사전",
+  "creatorUrl": "https://www.youtube.com/channel/UCeEM8XgdgUyaWE1Z6_5sHbQ",
+  "url": "https://www.youtube.com/channel/UCeEM8XgdgUyaWE1Z6_5sHbQ",
+  "embedId": "BedUE9IsJ9Q",
+  "country": "KR",
+  "topic": "건축·과학",
+  "topicEn": "Architecture and science",
+  "evidence": {
+   "tier": "C",
+   "url": "https://blog.youtube/intl/ko-kr/culture-and-trends/year-on-youtube-2026-korea/",
+   "quote": "건축과 과학의 원리를 AI 시뮬레이션으로 풀어낸 ‘ 신비한 건축사전 ’",
+   "readOn": "2026-12-25",
+   "covers": "account",
+   "quoteEn": "A channel that explains architecture and science with AI simulations"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "acc-cat-biggie",
+  "platform": "youtube",
+  "type": "account",
+  "title": "캣 비기",
+  "titleEn": "Cat Biggie",
+  "creator": "CJ ENM",
+  "creatorUrl": "https://www.youtube.com/@CatBiggie",
+  "url": "https://www.youtube.com/@CatBiggie",
+  "embedId": "g1oqNW8W_qw",
+  "country": "KR",
+  "topic": "애니메이션",
+  "topicEn": "Animation",
+  "evidence": {
+   "tier": "B",
+   "url": "https://cjnews.cj.net/cj-enm-ai-%ec%95%a0%eb%8b%88%eb%a9%94%ec%9d%b4%ec%85%98-%ec%ba%a3-%eb%b9%84%ea%b8%b0cat-biggie-%ea%b8%80%eb%a1%9c%eb%b2%8c-%eb%88%84%ec%a0%81-%ec%a1%b0%ed%9a%8c%ec%88%98-1300%eb%a7%8c/",
+   "quote": "AI 기술 100% 적용한 애니메이션 <캣 비기(Cat Biggie)>",
+   "readOn": "2026-12-25",
+   "covers": "account",
+   "quoteEn": "Cat Biggie, an animation made with 100% AI technology"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "acc-steelcut",
+  "platform": "youtube",
+  "type": "account",
+  "title": "스튜디오 스틸컷",
+  "titleEn": "Studio Steelcut",
+  "creator": "스튜디오 스틸컷",
+  "creatorUrl": "https://www.youtube.com/@steelcut.studio",
+  "url": "https://www.youtube.com/@steelcut.studio",
+  "embedId": "9FZ_F9J8KC8",
+  "country": "KR",
+  "topic": "숏드라마",
+  "topicEn": "Short drama",
+  "evidence": {
+   "tier": "C",
+   "url": "https://www.hankyung.com/article/202609304912H",
+   "quote": "유튜브 채널 '스튜디오 스틸컷'의 AI숏드라마 '빙의는 했는데 얼굴이 따라왔습니다'",
+   "readOn": "2026-12-25",
+   "covers": "account",
+   "quoteEn": "An AI short drama by the YouTube channel Studio Steelcut"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "acc-ssaengcho",
+  "platform": "threads",
+  "type": "account",
+  "title": "쌩초",
+  "titleEn": "Ssaengcho",
+  "creator": "쌩초",
+  "creatorUrl": "https://www.threads.com/@ssaengcho",
+  "url": "https://www.threads.com/@ssaengcho",
+  "embedId": "https://www.threads.com/@ssaengcho",
+  "country": "KR",
+  "topic": "디자인",
+  "topicEn": "Design",
+  "evidence": {
+   "tier": "C",
+   "url": "https://www.careet.net/1858",
+   "quote": "현재 SNS를 통해 AI 디자인 노하우 콘텐츠와 작업물을 업로드하고 있는데요",
+   "readOn": "2026-12-25",
+   "covers": "account",
+   "quoteEn": "Posts AI design know-how and finished works"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "embed"
+  }
+ },
+ {
+  "id": "acc-chloe",
+  "platform": "youtube",
+  "type": "account",
+  "title": "클로이 VS 히스토리",
+  "titleEn": "Chloe VS History",
+  "creator": "Jonathan Laramy",
+  "creatorUrl": "https://www.youtube.com/@ChloeVSHistory",
+  "url": "https://www.youtube.com/@ChloeVSHistory",
+  "embedId": "WZeT91jsFTw",
+  "country": "WORLD",
+  "topic": "역사",
+  "topicEn": "History",
+  "evidence": {
+   "tier": "C",
+   "url": "https://www.businessinsider.jp/article/2606-quit-job-now-makes-ai-videos-youtube-earns-more-money/",
+   "quote": "チャンネルの動画はAIで生成されている",
+   "readOn": "2026-12-25",
+   "covers": "account",
+   "quoteEn": "The channel's videos are generated with AI"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "acc-kelly-boesch",
+  "platform": "youtube",
+  "type": "account",
+  "title": "켈리 보시 AI 아트",
+  "titleEn": "Kelly Boesch AI Art",
+  "creator": "Kelly Boesch",
+  "creatorUrl": "https://www.youtube.com/@kellyeld2323",
+  "url": "https://www.youtube.com/@kellyeld2323",
+  "embedId": "hls48-_DDUE",
+  "country": "WORLD",
+  "topic": "아트",
+  "topicEn": "Art",
+  "evidence": {
+   "tier": "C",
+   "url": "https://www.provideocoalition.com/ai-tools-artist-spotlight-kelly-boesch/",
+   "quote": "I create the base assets in Midjourney",
+   "readOn": "2026-12-25",
+   "covers": "account"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "acc-neural-viz",
+  "platform": "youtube",
+  "type": "account",
+  "title": "뉴럴 비즈",
+  "titleEn": "Neural Viz",
+  "creator": "Josh Kerrigan",
+  "creatorUrl": "https://www.youtube.com/@NeuralViz",
+  "url": "https://www.youtube.com/@NeuralViz",
+  "embedId": "g_W-Bbe8iCk",
+  "country": "WORLD",
+  "topic": "코미디 시리즈",
+  "topicEn": "Comedy series",
+  "evidence": {
+   "tier": "C",
+   "url": "https://www.wired.com/story/the-future-of-ai-media-parody-of-the-apocalypse-guy-named-josh/",
+   "quote": "the first great cinematic universe of the AI era",
+   "readOn": "2026-12-25",
+   "covers": "account"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "thumbnail"
+  }
+ },
+ {
+  "id": "acc-pewden-ai",
+  "platform": "instagram",
+  "type": "account",
+  "title": "퓨덴 AI",
+  "titleEn": "pewden AI",
+  "creator": "Mamud",
+  "creatorUrl": "https://www.instagram.com/pewdenai/",
+  "url": "https://www.instagram.com/pewdenai/",
+  "embedId": "https://www.instagram.com/reel/DM6zT8ETuQ9/",
+  "country": "WORLD",
+  "topic": "시네마틱 영상",
+  "topicEn": "Cinematic video",
+  "evidence": {
+   "tier": "B",
+   "url": "https://www.pewdenai.com/",
+   "quote": "AI cinema, generative visuals & creative experiments",
+   "readOn": "2026-12-25",
+   "covers": "account"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "embed"
+  }
+ },
+ {
+  "id": "acc-kai-wing",
+  "platform": "instagram",
+  "type": "account",
+  "title": "카이 윙",
+  "titleEn": "Kai Wing",
+  "creator": "Kai Wing",
+  "creatorUrl": "https://www.instagram.com/music._.w/",
+  "url": "https://www.instagram.com/music._.w/",
+  "embedId": "https://www.instagram.com/reel/DOiNX3fEviY/",
+  "country": "WORLD",
+  "topic": "아트",
+  "topicEn": "Art",
+  "evidence": {
+   "tier": "C",
+   "url": "https://www.kolsquare.com/en/top-influencers/10-ai-influencers-transforming-social-media",
+   "quote": "He posts content featuring AI characters in game-like, ethereal settings",
+   "readOn": "2026-12-25",
+   "covers": "account"
+  },
+  "checked": {
+   "date": "2026-12-25",
+   "embed": "responded",
+   "look": "embed"
+  }
+ }
+]

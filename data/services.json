@@ -126,6 +126,11 @@
     "titleEn": "How a chat room joke became a map (Korean)",
     "url": "https://v.daum.net/v/20260331060153465"
    }
+  ],
+  "use": [
+   "web",
+   "android",
+   "iphone"
   ]
  },
  {
@@ -246,6 +251,9 @@
     "titleEn": "A look at Saju Kid's first year (Korean)",
     "url": "https://brunch.co.kr/@kap/1960"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -367,6 +375,10 @@
     "titleEn": "Why people gather in silent online rooms (Korean)",
     "url": "https://premium.sbs.co.kr/article/jzQMrK8O0"
    }
+  ],
+  "use": [
+   "web",
+   "iphone"
   ]
  },
  {
@@ -476,6 +488,9 @@
     "titleEn": "News story on Online Damta, in English",
     "url": "https://view.asiae.co.kr/en/article/2026042215405641771"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -576,6 +591,9 @@
     "titleEn": "Sites built in under a day, and the security worries (Korean)",
     "url": "https://v.daum.net/v/20260713004750615"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -677,6 +695,9 @@
     "titleEn": "The tracker that appeared before the visit (Korean)",
     "url": "https://www.mt.co.kr/article/2026060213483987695"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -804,6 +825,10 @@
     "titleEn": "How Geuneulro began inside Toss (Korean)",
     "url": "https://toss.im/apps-in-toss/blog/geuneulro"
    }
+  ],
+  "use": [
+   "android",
+   "iphone"
   ]
  },
  {
@@ -902,6 +927,9 @@
     "titleEn": "The site in the week before the national exam (Korean)",
     "url": "https://www.imaeil.com/page/view/2026111500485241319"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -1007,7 +1035,12 @@
     "p": "The team has no professional developer. They say that without AI it would have taken months, or they would have missed the outdoor season. Before the map, people had to check social media bar by bar to learn whether outside tables were open."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web",
+   "android",
+   "iphone"
+  ]
  },
  {
   "id": "jeo-naeryeoyo",
@@ -1114,6 +1147,10 @@
     "titleEn": "The service in its first weeks (Korean)",
     "url": "https://www.sedaily.com/article/20045037"
    }
+  ],
+  "use": [
+   "android",
+   "iphone"
   ]
  },
  {
@@ -1214,6 +1251,9 @@
     "titleEn": "Interview with the developer (Korean)",
     "url": "https://www.fnnews.com/news/202611091705247018"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -1313,7 +1353,11 @@
     "p": "A regional newspaper put the cost of making this game and another solo baseball game, Second Life Baseball, at about 400,000 to 600,000 won a month. The app includes paid random card draws."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "android",
+   "iphone"
+  ]
  },
  {
   "id": "cagong-map",
@@ -1390,7 +1434,11 @@
     "p": "Only ones that suit studying, which many Koreans do in cafes for hours at a time. According to the app's own description, AI reads visitor reviews and rates how suitable a place is, even when it has few reviews. Users can add cafes themselves."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web",
+   "iphone"
+  ]
  },
  {
   "id": "second-life-baseball",
@@ -1489,7 +1537,12 @@
     "p": "It was meant for the maker alone, but it was shared on baseball forums. By 12 September 2026, a little over two weeks after the server opened, more than 18,000 people had played."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web",
+   "android",
+   "iphone"
+  ]
  },
  {
   "id": "food-doesnt-come",
@@ -1602,6 +1655,9 @@
     "titleEn": "Why some vibe-coded sites caught on (Korean)",
     "url": "https://brunch.co.kr/@solobiznight/48"
    }
+  ],
+  "use": [
+   "iphone"
   ]
  },
  {
@@ -1715,6 +1771,9 @@
     "titleEn": "A seminar on how the game was made (Korean)",
     "url": "https://zdnet.co.kr/view?no=20261204162254"
    }
+  ],
+  "use": [
+   "pc"
   ]
  },
  {
@@ -1809,6 +1868,11 @@
     "titleEn": "How young Koreans are enjoying Buddhism (Korean)",
     "url": "https://www.openads.co.kr/content/contentDetail?contsId=20579"
    }
+  ],
+  "use": [
+   "web",
+   "android",
+   "iphone"
   ]
  },
  {
@@ -1910,7 +1974,12 @@
     "p": "In an October 2025 post the maker reported more than 4,000 daily users, with over half still there after four weeks. The same post said the app did not spread easily from person to person, and that work on this was under way."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web",
+   "android",
+   "iphone"
+  ]
  },
  {
   "id": "reincarnated-pitcher",
@@ -2016,6 +2085,10 @@
     "titleEn": "Other apps and games by the same maker (Korean)",
     "url": "https://solmatter.kr"
    }
+  ],
+  "use": [
+   "android",
+   "iphone"
   ]
  },
  {
@@ -2126,7 +2199,11 @@
     "p": "A subscription began in autumn 2026, at 69,000 won a year or 4,000 won a week. When it was reported in October the plan was about a month old, too early to judge. Running costs were given as roughly 600,000 won a month for AI tools and 500,000 won for servers."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "android",
+   "iphone"
+  ]
  },
  {
   "id": "lolspi",
@@ -2199,7 +2276,9 @@
     "p": "The database could not cope when everyone arrived at once. The maker's fix was to show the error logs to AI and improve the setup. Extra features, such as spotting suspicious trades, took a few more weeks."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [],
+  "closed": "2026-12-25"
  },
  {
   "id": "bwajuma-club",
@@ -2301,7 +2380,11 @@
     "p": "No. The maker writes that it only costs time and server fees, but calls running it experience that may pay off later."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web",
+   "android"
+  ]
  },
  {
   "id": "daydream-intranet",
@@ -2388,7 +2471,10 @@
     "p": "No. The maker says nothing much happened for nine or ten days after it was posted. The written record of the project later helped with finding a job, the maker adds."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "sauna-goyo",
@@ -2462,7 +2548,10 @@
     "p": "The maker joined an AI training course for job seekers and learned the tools and the basics of how websites work. AI then helped build the first version. After the site went down on opening day, it was moved to a paid server and repaired."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "striker-career",
@@ -2570,6 +2659,10 @@
     "titleEn": "Interview on the 50 days of development (Korean)",
     "url": "https://zdnet.co.kr/view?no=20261112111211"
    }
+  ],
+  "use": [
+   "android",
+   "iphone"
   ]
  },
  {
@@ -2655,7 +2748,8 @@
     "titleEn": "Dating services where women outnumber men (Korean)",
     "url": "https://www.hankyung.com/article/202608070621H"
    }
-  ]
+  ],
+  "use": []
  },
  {
   "id": "suseong-rsts",
@@ -2742,6 +2836,9 @@
     "titleEn": "The property checker built by a civil servant (Korean)",
     "url": "https://www.kbmaeil.com/article/20260915500468"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -2831,6 +2928,9 @@
     "titleEn": "How the first app was made between childcare (Korean)",
     "url": "https://yozm.wishket.com/magazine/detail/3613/"
    }
+  ],
+  "use": [
+   "iphone"
   ]
  },
  {
@@ -2919,6 +3019,9 @@
     "titleEn": "The maker's own development notes (Korean)",
     "url": "https://news.hada.io/topic?id=21499"
    }
+  ],
+  "use": [
+   "android"
   ]
  },
  {
@@ -3016,6 +3119,10 @@
     "titleEn": "The maker's own account of the seven days (Korean)",
     "url": "https://yozm.wishket.com/magazine/detail/3774/"
    }
+  ],
+  "use": [
+   "android",
+   "iphone"
   ]
  },
  {
@@ -3099,7 +3206,8 @@
   ],
   "links": [],
   "linkNote": "토스 앱 안에서만 열려요.",
-  "linkNoteEn": "It opens only inside Toss, a Korean finance app."
+  "linkNoteEn": "It opens only inside Toss, a Korean finance app.",
+  "use": []
  },
  {
   "id": "fever2048",
@@ -3197,6 +3305,10 @@
     "titleEn": "The maker's account of the whole process (Korean)",
     "url": "https://www.clien.net/service/board/use/19092198"
    }
+  ],
+  "use": [
+   "android",
+   "iphone"
   ]
  },
  {
@@ -3282,7 +3394,10 @@
     "p": "People sometimes reported arriving to find none left. The map now puts recently updated cafes first and hides those that have not been updated for a while. It also added star ratings."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "to-do-medicine",
@@ -3346,7 +3461,11 @@
     "p": "The day is split into morning, midday and evening medicine packets, like the ones Korean pharmacies hand out, and you put tasks in each. Finishing a task counts as taking a dose. It works the same on phone and web, and friends can leave each other comments on the website."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web",
+   "android"
+  ]
  },
  {
   "id": "soundgo",
@@ -3414,6 +3533,9 @@
     "titleEn": "Why some vibe-coded sites caught on (Korean)",
     "url": "https://brunch.co.kr/@solobiznight/48"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -3480,6 +3602,9 @@
     "titleEn": "People running businesses with vibe coding (Korean)",
     "url": "https://www.hankyung.com/article/202609233686H"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -3548,7 +3673,8 @@
    }
   ],
   "linkNote": "기사들이 웹 주소를 싣지 않아 공식 주소를 확인하지 못했어요.",
-  "linkNoteEn": "None of the news reports printed its web address, so we could not confirm an official link."
+  "linkNoteEn": "None of the news reports printed its web address, so we could not confirm an official link.",
+  "use": []
  },
  {
   "id": "lawmaker-food-map",
@@ -3630,7 +3756,8 @@
   ],
   "closed": "2026-05",
   "linkNote": "토스에서 내려간 뒤 다시 열렸다는 소식을 찾지 못했어요.",
-  "linkNoteEn": "Toss took it down, and we found no sign that it has reopened elsewhere."
+  "linkNoteEn": "Toss took it down, and we found no sign that it has reopened elsewhere.",
+  "use": []
  },
  {
   "id": "ten-pm-ghost-radio",
@@ -3708,7 +3835,8 @@
    }
   ],
   "linkNote": "토스 앱 안에서만 열려요. 검색창에 ‘밤열시 괴담’을 넣으면 나와요.",
-  "linkNoteEn": "It opens only inside Toss, a Korean finance app, where you can search for it by name."
+  "linkNoteEn": "It opens only inside Toss, a Korean finance app, where you can search for it by name.",
+  "use": []
  },
  {
   "id": "mallo",
@@ -3787,6 +3915,9 @@
     "titleEn": "Interview with the developer on selling abroad (Korean)",
     "url": "https://yozm.wishket.com/magazine/detail/3652/"
    }
+  ],
+  "use": [
+   "pc"
   ]
  },
  {
@@ -3853,6 +3984,9 @@
     "titleEn": "The maker's introduction post (Korean)",
     "url": "https://damoang.net/development/2916"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -3934,7 +4068,8 @@
    }
   ],
   "linkNote": "토스 앱 안에서만 열려요.",
-  "linkNoteEn": "It opens only inside Toss, a Korean finance app."
+  "linkNoteEn": "It opens only inside Toss, a Korean finance app.",
+  "use": []
  },
  {
   "id": "mudi",
@@ -4010,7 +4145,8 @@
    }
   ],
   "linkNote": "토스 앱 안에서만 열려요.",
-  "linkNoteEn": "It opens only inside Toss, a Korean finance app."
+  "linkNoteEn": "It opens only inside Toss, a Korean finance app.",
+  "use": []
  },
  {
   "id": "fly-pieter",
@@ -4118,6 +4254,9 @@
     "titleEn": "404 Media on why most copies will not earn the same",
     "url": "https://404media.co/this-game-created-by-ai-vibe-coding-makes-50-000-a-month-yours-probably-wont"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -4205,6 +4344,9 @@
     "titleEn": "Interview with the maker (Korean)",
     "url": "https://maily.so/unclejobs/posts/2qzpy3nyz4x"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -4301,6 +4443,9 @@
     "titleEn": "Wiz report on the exposed database",
     "url": "https://www.wiz.io/blog/exposed-moltbook-database-reveals-millions-of-api-keys"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -4391,7 +4536,10 @@
     "p": "Rork, which sells the tool he used, reported $22,000 in total revenue by May 2026. The free version covered basic tracking, and a paid plan opened the rest. The App Store page now says a subscription is needed to use the features."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "iphone"
+  ]
  },
  {
   "id": "wrestle-ai",
@@ -4498,7 +4646,11 @@
     "p": "No. An earlier social app took a year and a half with hired agencies. By launch, the people who had been waiting had lost interest. He decided to build the next one himself."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "android",
+   "iphone"
+  ]
  },
  {
   "id": "rewired",
@@ -4588,7 +4740,10 @@
     "p": "Rork's case study reported about $1,300 in the first month. An update put the total at $6,000 by 1 May 2026. These figures come from the company that sells the building tool."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "iphone"
+  ]
  },
  {
   "id": "hockey-ai-analyzer",
@@ -4676,7 +4831,10 @@
     "p": "One of the makers contacted about 200 hockey creators and closed deals by phone. Daily slideshow posts on TikTok also helped. Rork's case study reported about $1,000 spent on creators and nearly $2,000 earned by early March 2026."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "iphone"
+  ]
  },
  {
   "id": "abmaxx",
@@ -4777,7 +4935,10 @@
     "p": "In an October 2026 interview he said the app took in about $55,000 that month. He counted just over 3,000 paying customers."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "iphone"
+  ]
  },
  {
   "id": "once",
@@ -4870,6 +5031,9 @@
     "titleEn": "Five lessons from the interview",
     "url": "https://www.betterlaunch.co/playbooks/episodes/brian-shin-once"
    }
+  ],
+  "use": [
+   "iphone"
   ]
  },
  {
@@ -4983,6 +5147,9 @@
     "titleEn": "L'Orient Today on how it began",
     "url": "https://today.lorientlejour.com/article/1496089/world-monitor-how-anghami-ceos-side-project-became-a-go-to-for-geopolitics-research.html"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -5088,6 +5255,9 @@
     "titleEn": "Dev.ua on how Atta was made",
     "url": "https://dev.ua/en/news/dodatok-dlia-vidslidkovuvannia-menstrualnoho-tsyklu-atta-1788168422"
    }
+  ],
+  "use": [
+   "iphone"
   ]
  },
  {
@@ -5191,7 +5361,10 @@
    }
   ],
   "caveat": "아이폰 앱은 지금 앱스토어에서 찾을 수 없어요.",
-  "caveatEn": "The iPhone app can no longer be found on the App Store."
+  "caveatEn": "The iPhone app can no longer be found on the App Store.",
+  "use": [
+   "android"
+  ]
  },
  {
   "id": "kitty-light",
@@ -5299,6 +5472,9 @@
     "titleEn": "Interview with Chen Yunfei (Chinese)",
     "url": "https://news.sina.cn/ai/2024-12-13/detail-inczikpr9059049.d.html"
    }
+  ],
+  "use": [
+   "iphone"
   ]
  },
  {
@@ -5403,6 +5579,9 @@
     "titleEn": "Press release for the full version",
     "url": "https://www.gamespress.com/The-AI-Made-Game-the-Internet-Told-You-to-Hate-Is-Out-of-Early-Access-"
    }
+  ],
+  "use": [
+   "pc"
   ]
  },
  {
@@ -5495,6 +5674,9 @@
     "titleEn": "Stampa on the App Store",
     "url": "https://apps.apple.com/us/app/-/id6762463647"
    }
+  ],
+  "use": [
+   "iphone"
   ]
  },
  {
@@ -5556,7 +5738,10 @@
     "p": "InfoDrizzle gathered news from sources the user found interesting into one place. Entrepreneur reported about $500 in profit by July 2026. The maker used what he had learned to finish his next app, Stampa, in a week."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "pc"
+  ]
  },
  {
   "id": "dialed",
@@ -5667,6 +5852,10 @@
     "titleEn": "PC Gamer tries the game",
     "url": "https://www.pcgamer.com/games/puzzle/humans-cant-reliably-recall-colours-dialed-gg-is-a-simple-colour-game-that-made-me-realise-i-dont-know-what-pink-looks-like"
    }
+  ],
+  "use": [
+   "web",
+   "iphone"
   ]
  },
  {
@@ -5783,7 +5972,11 @@
     "p": "The app shows ads between rounds and when players want another spin. A $9.99 purchase removes them. In late 2026 Sancar said the income would be enough to live on, but he gave no figure."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web",
+   "iphone"
+  ]
  },
  {
   "id": "geosports",
@@ -5907,6 +6100,10 @@
     "titleEn": "The maker's launch-week newsletter",
     "url": "https://fmsnewsletter.beehiiv.com/p/geosports"
    }
+  ],
+  "use": [
+   "web",
+   "iphone"
   ]
  },
  {
@@ -6011,6 +6208,9 @@
     "titleEn": "Rotek's introduction to the game (French)",
     "url": "https://rotek.fr/destiny-eleven-cest-quoi-ce-jeu-de-carriere-de-football-qui-commence-a-retourner-tout-le-monde/"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -6106,7 +6306,10 @@
   ],
   "links": [],
   "caveat": "제작자들은 2026년 10월 애플 앱스토어에서 앱이 내려갔다고 밝혔어요. 이유는 확인하지 못했어요. 안드로이드 앱은 구글플레이에 있어요. 내려받기 5만 8천 번은 그 전에 밝힌 값이에요.",
-  "caveatEn": "The founders said in October 2026 that the app had been removed from Apple’s App Store. We could not confirm the reason. The Android app is still on Google Play. The 58,000 downloads were reported before the removal."
+  "caveatEn": "The founders said in October 2026 that the app had been removed from Apple’s App Store. We could not confirm the reason. The Android app is still on Google Play. The 58,000 downloads were reported before the removal.",
+  "use": [
+   "android"
+  ]
  },
  {
   "id": "toneadapt",
@@ -6196,7 +6399,10 @@
     "p": "A September 2026 article put income at about $25,000 over four weeks. Around $11,500 came from the website and $14,000 from the phone app. Unlimited use needs a subscription."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "iphone"
+  ]
  },
  {
   "id": "stella",
@@ -6310,6 +6516,10 @@
     "titleEn": "A detailed look at Stella's growth (Chinese)",
     "url": "https://www.woshipm.com/chuangye/6464234.html"
    }
+  ],
+  "use": [
+   "android",
+   "iphone"
   ]
  },
  {
@@ -6393,7 +6603,11 @@
     "p": "App Store reviewers praise it for being free and having no ads, and hope it stays that way. One says they came from Xiaohongshu. Another asked for an undo button."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web",
+   "iphone"
+  ]
  },
  {
   "id": "dagou-tap",
@@ -6470,7 +6684,10 @@
     "p": "ChatGPT helped with code and research. Kimi worked on the look of the page. Codex handled the music rules and sound. The maker tested it again and again and asked for changes."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "zhouli-translator",
@@ -6543,7 +6760,10 @@
     "p": "People in the comments wanted the opposite: long, polite speeches turned back into plain words. The maker built that too. Others then made versions in the style of the Bible and Buddhist texts."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "yanhuo",
@@ -6641,6 +6861,9 @@
     "titleEn": "Sina on how the singer built his app (Chinese)",
     "url": "https://ent.sina.cn/2026-06-18/detail-inicvrtt2232566.d.html"
    }
+  ],
+  "use": [
+   "iphone"
   ]
  },
  {
@@ -6755,6 +6978,9 @@
     "titleEn": "RevenueCat's list of Shipaton 2025 winners",
     "url": "https://www.revenuecat.com/blog/company/shipaton-2025-winners"
    }
+  ],
+  "use": [
+   "iphone"
   ]
  },
  {
@@ -6845,6 +7071,9 @@
     "titleEn": "UNILAD Tech on the sensor behind it",
     "url": "https://www.uniladtech.com/news/tech-news/slapmac-app-982380-20260327"
    }
+  ],
+  "use": [
+   "pc"
   ]
  },
  {
@@ -6946,7 +7175,8 @@
    }
   ],
   "linkNote": "2026년 12월 25일에는 사이트가 열리지 않았어요.",
-  "linkNoteEn": "The site did not respond on 25 December 2026."
+  "linkNoteEn": "The site did not respond on 25 December 2026.",
+  "use": []
  },
  {
   "id": "wenware",
@@ -7038,6 +7268,9 @@
     "titleEn": "CzechCrunch on the game (Czech)",
     "url": "https://cc.cz/viral-ktery-okouzlil-svet-dostal-diky-ai-stroj-casu-bezplatna-vychytavka-otestuje-jak-znate-dejiny/"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -7127,7 +7360,10 @@
     "p": "There is a free plan, and paid plans run from $9.99 to $49.99. TrustMRR, which reads sales data directly, showed $204 for the 30 days to 24 December 2026."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "iphone"
+  ]
  },
  {
   "id": "dualshot-recorder",
@@ -7223,6 +7459,9 @@
     "titleEn": "CzechCrunch on the maker (Czech)",
     "url": "https://cc.cz/proslavil-se-coby-muz-co-krmi-veverky-ted-americky-influencer-vydelava-na-aplikaci-kterou-vytvorila-ai/"
    }
+  ],
+  "use": [
+   "iphone"
   ]
  },
  {
@@ -7309,6 +7548,9 @@
     "titleEn": "The Mac Observer on how it was built",
     "url": "https://www.macobserver.com/news/ios-developer-wins-25000-after-building-entire-game-with-claude-code-in-two-weeks/"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -7401,6 +7643,9 @@
     "titleEn": "MetaFilter users try to draw a fish",
     "url": "https://www.metafilter.com/209703/Draw-A-Fish"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -7482,7 +7727,10 @@
     "p": "Some testers said the photos leaned too heavily toward cancer. The maker agreed and said he would aim for an even mix. In real life, he noted, most moles and skin marks are harmless."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "wisdom-table",
@@ -7563,7 +7811,10 @@
     "p": "At launch the maker covered the AI costs himself, as a gift. There were no ads or accounts. The page now also carries a link asking visitors to help keep it going."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "middle-earth-map",
@@ -7648,6 +7899,9 @@
     "titleEn": "Source code and notes on GitHub",
     "url": "https://github.com/frasermarlow/middle-earth-map"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -7729,7 +7983,10 @@
     "p": "It started as a five-minute game. The site now lists 16 refinery units, a printable certificate and a mode for teachers. It still needs no account."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "hackertv",
@@ -7808,7 +8065,10 @@
     "p": "The site says it is updated each week from new comments. Claude helps label the videos."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "calquio",
@@ -7888,7 +8148,10 @@
     "p": "The site lists more than 96 tools and says it carries no ads. Results can be compared side by side or saved as a PDF."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "quasar-saz",
@@ -7982,6 +8245,9 @@
     "titleEn": "PC Gamer on the experiment",
     "url": "https://www.pcgamer.com/software/ai/i-taught-my-dog-to-vibe-code-games-yup-someone-actually-managed-to-get-claude-ai-to-code-a-game-based-on-the-keyboard-inputs-of-a-pooch"
    }
+  ],
+  "use": [
+   "pc"
   ]
  },
  {
@@ -8057,6 +8323,9 @@
     "titleEn": "SAYS on the remote cat feeder",
     "url": "https://says.com/my/news/remote-cat-feeding-website-vibe-coding-viral"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -8160,6 +8429,9 @@
     "titleEn": "CzechCrunch on the maker (Czech)",
     "url": "https://cc.cz/nedarilo-se-mu-v-podnikani-tak-ve-volne-chvili-vytvoril-doslova-zbytecnou-aplikaci-vydelal-na-ni-miliony/"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -8238,6 +8510,9 @@
     "titleEn": "Tony Dinh on making the game",
     "url": "https://news.tonydinh.com/p/i-made-a-game-with-ai"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -8310,7 +8585,10 @@
     "p": "Between waves you can buy mega bombs, shields and faster missiles. There are four difficulty levels and an online score table. After one early player said there was little reason to keep going, the maker added chain explosions."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "smash-university",
@@ -8403,7 +8681,10 @@
     "p": "The cost was too much for a student, so the site added a way to donate. The sudden crowds also made the servers hard to keep running."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "oh-my-opencode",
@@ -8497,7 +8778,10 @@
     "p": "The developer kept posting about it on X until a well-known user mentioned it. The name comes from Oh My Zsh, a popular add-on for programmers' command lines."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "pc"
+  ]
  },
  {
   "id": "one-in-8-billion",
@@ -8604,6 +8888,9 @@
     "titleEn": "How the game was introduced in Japan (Japanese)",
     "url": "https://kai-you.net/article/96815"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -8714,7 +9001,11 @@
     "p": "In a September 2026 interview the maker said it would need a way to earn money to survive. No sales figure was given. The app now has in-app purchases. The next plan is a space where fans share tips on seats and stadium food."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "android",
+   "iphone"
+  ]
  },
  {
   "id": "korean-prompt-maker",
@@ -8801,7 +9092,8 @@
     "p": "A feedback form was added, and a copy button followed as soon as someone asked for one. There is also a control page where the maker can update the rules whenever the AI tools change."
    }
   ],
-  "links": []
+  "links": [],
+  "use": []
  },
  {
   "id": "briquette-egg-tycoon",
@@ -8899,7 +9191,11 @@
     "p": "It is expanding to Hong Kong, Taiwan and Singapore. The long-term aim is 10,000 dollars a month from abroad. A support programme run by Google and the Korean government helped it sign its first publishing deal."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "android",
+   "iphone"
+  ]
  },
  {
   "id": "smash-the-office",
@@ -8969,7 +9265,10 @@
     "p": "The game ranks the companies and bosses attacked most. JoongAng Ilbo, a national newspaper, noted that some of the bosses' names looked real. A psychology professor warned that repeating aggression, even in a virtual space, can teach the behaviour."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "photoshot-editor",
@@ -9039,7 +9338,10 @@
     "p": "In November 2026 the maker planned to run it free for about six months and then charge 2,000 won a month. Since anyone can now build something similar with AI, the idea is to make buying it cheaper than making it."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "ieum-office",
@@ -9134,6 +9436,10 @@
     "titleEn": "A hands-on review of Ieum Office (Korean)",
     "url": "https://mimmi.co.kr/이음오피스-leumoffice/"
    }
+  ],
+  "use": [
+   "android",
+   "iphone"
   ]
  },
  {
@@ -9202,7 +9508,8 @@
    }
   ],
   "linkNote": "대회 수상작으로 소개됐고, 공개된 주소는 찾지 못했어요.",
-  "linkNoteEn": "It was presented as a contest winner, and we found no public address for it."
+  "linkNoteEn": "It was presented as a contest winner, and we found no public address for it.",
+  "use": []
  },
  {
   "id": "the-last-elevator",
@@ -9304,6 +9611,9 @@
     "titleEn": "Den Fami Nico Gamer on the reaction (Japanese)",
     "url": "https://news.denfaminicogamer.jp/news/261214c"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -9385,6 +9695,9 @@
     "titleEn": "Business Next on the maker and the games (Chinese)",
     "url": "https://www.bnext.com.tw/article/93532/the-last-elevator-browser-horror-game-hirako"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -9509,7 +9822,12 @@
     "p": "He told Sportico that AI makes it easier to start, but making something polished is as hard as ever. His first hire, he said, would be someone for marketing."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web",
+   "android",
+   "iphone"
+  ]
  },
  {
   "id": "bitchat",
@@ -9616,6 +9934,9 @@
     "titleEn": "Decrypt on Bitchat in the Nepal protests",
     "url": "https://decrypt.co/339015/jack-dorseys-bitchat-surges-in-nepal-indonesia-amid-protest-crackdowns"
    }
+  ],
+  "use": [
+   "android"
   ]
  },
  {
@@ -9726,6 +10047,9 @@
     "titleEn": "Fortune's profile of Peter Steinberger",
     "url": "https://fortune.com/2026/02/19/openclaw-who-is-peter-steinberger-openai-sam-altman-anthropic-moltbook/"
    }
+  ],
+  "use": [
+   "pc"
   ]
  },
  {
@@ -9817,6 +10141,9 @@
     "titleEn": "ITmedia, page 2: the bills and the fixes (Japanese)",
     "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003795/2"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -9908,7 +10235,10 @@
     "p": "Posts with only 200 to 500 views still brought 10 to 15 downloads a day, because the viewers needed exactly this. He then paid small creators and ran their videos as ads. He said the app made over $60,000 in its first six months."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "iphone"
+  ]
  },
  {
   "id": "vugola",
@@ -9993,7 +10323,10 @@
     "p": "The first few thousand dollars a month came from posts on X. Then he studied which videos worked for rivals and made his own in the same format on Instagram, about 45 minutes a day. In October 2026 he reported $11,200 a month from about 400 paying users."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "algrow",
@@ -10085,7 +10418,10 @@
     "p": "He reported about $13,000 to $14,000 over four weeks in an interview published in January 2026. Plans cost $25 to $80 a month at the time."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "yadaphone",
@@ -10170,7 +10506,10 @@
     "p": "Timing. He posted screenshots on Reddit just after Microsoft said Skype would close, and made his first sale within minutes. He said monthly revenue reached about $14,000 seven months later."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "voicy",
@@ -10281,7 +10620,11 @@
     "p": "He reported $16,000 to $20,000 a month in October 2026. He still has a full-time job."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "android",
+   "iphone"
+  ]
  },
  {
   "id": "whatsub",
@@ -10378,6 +10721,9 @@
     "titleEn": "Interview with the maker (Chinese)",
     "url": "https://www.businessweekly.com.tw/management/blog/3022393"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -10496,7 +10842,12 @@
     "p": "The website showed 2,653 players when we checked in December 2026. The game is free, and a paid version removes the ads."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web",
+   "android",
+   "iphone"
+  ]
  },
  {
   "id": "terafree",
@@ -10579,7 +10930,10 @@
     "p": "Nobody has explained it. Trending Topics noted that the figures come from the founder and could not be checked."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "iphone"
+  ]
  },
  {
   "id": "sphinx-riddle",
@@ -10662,7 +11016,8 @@
     "p": "Picture posts on TikTok, with an AI-made sphinx and that day's puzzle. Each usually got about 3,000 views. Video took longer to make and did worse."
    }
   ],
-  "links": []
+  "links": [],
+  "use": []
  },
  {
   "id": "creator-hunter",
@@ -10754,7 +11109,10 @@
     "p": "One post on X reached almost 500,000 views. It joined an argument people were already having: is AI good enough to build a whole product?"
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "hexstorm",
@@ -10854,6 +11212,9 @@
     "titleEn": "Hexstorm on Steam",
     "url": "https://store.steampowered.com/app/4402950"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -10934,6 +11295,9 @@
     "titleEn": "EnterJam on how the game was made (Japanese)",
     "url": "https://enterjam.com/archives/373091"
    }
+  ],
+  "use": [
+   "pc"
   ]
  },
  {
@@ -11010,6 +11374,9 @@
     "titleEn": "Interview with the maker",
     "url": "https://koreagamedesk.com/?p=6161"
    }
+  ],
+  "use": [
+   "pc"
   ]
  },
  {
@@ -11086,6 +11453,9 @@
     "titleEn": "Trending Topics interview with the developer",
     "url": "https://www.trendingtopics.eu/truffle-vienna-solo-developer-ai-music-libraries/"
    }
+  ],
+  "use": [
+   "iphone"
   ]
  },
  {
@@ -11176,7 +11546,11 @@
     "p": "Mainly from creators on TikTok who talk about their own anxiety and mention the app. He pays them $500 to $1,000 a month. In the interview he put monthly revenue at $14,000 to $15,000, up from a peak of about $5,000 before."
    }
   ],
-  "links": []
+  "links": [],
+  "use": [
+   "android",
+   "iphone"
+  ]
  },
  {
   "id": "wave-ai",
@@ -11280,6 +11654,11 @@
     "titleEn": "Full interview with Josh Mohrer",
     "url": "https://mixergy.com/interviews/the-7-million-vibe-coded-app/"
    }
+  ],
+  "use": [
+   "web",
+   "android",
+   "iphone"
   ]
  },
  {
@@ -11389,7 +11768,12 @@
    }
   ],
   "caveat": "앱스토어, 구글플레이, 토스에서 센 값을 더했어요. 여러 곳에서 한 사람은 겹쳐 세었을 수 있어요.",
-  "caveatEn": "Adds App Store, Google Play and Toss counts, so someone who used two of them may be counted twice."
+  "caveatEn": "Adds App Store, Google Play and Toss counts, so someone who used two of them may be counted twice.",
+  "use": [
+   "web",
+   "android",
+   "iphone"
+  ]
  },
  {
   "id": "online-jjimjilbang",
@@ -11477,6 +11861,9 @@
     "titleEn": "Interview with the maker (Korean)",
     "url": "https://metamoa.com/moazine/koreabath"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -11572,6 +11959,9 @@
     "titleEn": "Interview with the maker (Korean)",
     "url": "https://metamoa.com/moazine/yeondeungroom"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -11659,6 +12049,9 @@
     "titleEn": "Interview with the maker (Korean)",
     "url": "https://metamoa.com/moazine/onsen"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -11753,6 +12146,9 @@
     "titleEn": "Interview with the maker (Korean)",
     "url": "https://metamoa.com/moazine/tujaescape"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -11852,6 +12248,9 @@
     "titleEn": "The maker’s two-month report (Korean)",
     "url": "https://okky.kr/articles/1564852"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -11944,7 +12343,10 @@
    }
   ],
   "caveat": "npm에서 내려받은 횟수예요. 자동으로 받은 것도 들어가서 사람 수와는 달라요.",
-  "caveatEn": "Counts npm downloads, including automatic ones, so it is not a number of people."
+  "caveatEn": "Counts npm downloads, including automatic ones, so it is not a number of people.",
+  "use": [
+   "pc"
+  ]
  },
  {
   "id": "korean-law-mcp",
@@ -12036,7 +12438,10 @@
    }
   ],
   "caveat": "npm에서 내려받은 횟수예요. 자동으로 받은 것도 들어가서 사람 수와는 달라요.",
-  "caveatEn": "Counts npm downloads, including automatic ones, so it is not a number of people."
+  "caveatEn": "Counts npm downloads, including automatic ones, so it is not a number of people.",
+  "use": [
+   "pc"
+  ]
  },
  {
   "id": "tower-and-mercenaries",
@@ -12141,7 +12546,11 @@
    }
   ],
   "caveat": "제작자는 영상에서 판매량을 달과 장터별로 나눠 밝혔어요. 합친 값은 발표하지 않아 싣지 않았어요.",
-  "caveatEn": "The maker gave sales by month and by store in a video. No total was published, so we do not list one."
+  "caveatEn": "The maker gave sales by month and by store in a video. No total was published, so we do not list one.",
+  "use": [
+   "android",
+   "iphone"
+  ]
  },
  {
   "id": "dspot-discount-codes",
@@ -12233,7 +12642,10 @@
    }
   ],
   "caveat": "웹사이트는 2019년부터 있었어요. AI로 만들었다고 확인된 건 토스 미니앱이에요.",
-  "caveatEn": "The website has run since 2019. The version confirmed as built with AI is the Toss mini app."
+  "caveatEn": "The website has run since 2019. The version confirmed as built with AI is the Toss mini app.",
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "lagos-life",
@@ -12339,7 +12751,10 @@
    }
   ],
   "caveat": "사람 수가 아니라 계정 수예요. 제작자는 10월 9일 507만, 11일 1,015만이라고 발표했어요.",
-  "caveatEn": "This counts accounts, not people. The maker announced 5.07 million on 9 October and 10.15 million on 11 October."
+  "caveatEn": "This counts accounts, not people. The maker announced 5.07 million on 9 October and 10.15 million on 11 October.",
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "danfo-run",
@@ -12437,7 +12852,10 @@
    }
   ],
   "caveat": "제작자가 밝힌 첫 달 숫자이고, 외부에서 확인한 값은 아니에요.",
-  "caveatEn": "A first-month figure given by the maker and not checked by anyone outside."
+  "caveatEn": "A first-month figure given by the maker and not checked by anyone outside.",
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "seats-movie",
@@ -12544,6 +12962,11 @@
     "titleEn": "How it started, by the maker",
     "url": "https://seats.movie/about"
    }
+  ],
+  "use": [
+   "web",
+   "android",
+   "iphone"
   ]
  },
  {
@@ -12635,7 +13058,10 @@
    }
   ],
   "caveat": "제작자가 영상에서 밝힌 숫자예요.",
-  "caveatEn": "A figure the maker gave in a video."
+  "caveatEn": "A figure the maker gave in a video.",
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "claude-marketplaces",
@@ -12750,7 +13176,10 @@
    }
   ],
   "caveat": "제작자가 1년을 돌아보며 공개한 숫자예요.",
-  "caveatEn": "Figures the maker published after one year."
+  "caveatEn": "Figures the maker published after one year.",
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "rentahuman",
@@ -12839,7 +13268,10 @@
    }
   ],
   "caveat": "등록한 계정 수예요. 실제로 일한 사람 수와는 달라요.",
-  "caveatEn": "Registered accounts, not people who have actually worked."
+  "caveatEn": "Registered accounts, not people who have actually worked.",
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "vaultaire",
@@ -12937,6 +13369,9 @@
     "titleEn": "Interview with the maker",
     "url": "https://www.starterstory.com/stories/this-app-is-making-2-000-per-day"
    }
+  ],
+  "use": [
+   "iphone"
   ]
  },
  {
@@ -13048,7 +13483,11 @@
    }
   ],
   "caveat": "첫 버전은 개발자를 고용해 만들었어요. 제작자가 AI로 직접 만들기 시작한 건 출시하고 몇 달 뒤예요.",
-  "caveatEn": "A hired developer made the first version. The founder began building with AI himself some months after launch."
+  "caveatEn": "A hired developer made the first version. The founder began building with AI himself some months after launch.",
+  "use": [
+   "android",
+   "iphone"
+  ]
  },
  {
   "id": "coherence-breathwork",
@@ -13162,6 +13601,9 @@
     "titleEn": "Interview with the brothers",
     "url": "https://www.starterstory.com/stories/our-mobile-app-made-85k-in-8-months"
    }
+  ],
+  "use": [
+   "iphone"
   ]
  },
  {
@@ -13273,6 +13715,10 @@
     "titleEn": "Interview with the maker",
     "url": "https://www.starterstory.com/snag"
    }
+  ],
+  "use": [
+   "android",
+   "iphone"
   ]
  },
  {
@@ -13378,6 +13824,9 @@
     "titleEn": "The maker looks back on Toqui",
     "url": "https://renniehaylock.com/posts/software-isnt-dead"
    }
+  ],
+  "use": [
+   "web"
   ]
  },
  {
@@ -13472,7 +13921,10 @@
    }
   ],
   "caveat": "제작자가 영상 인터뷰에서 밝힌 매출을 다른 매체가 옮긴 값이에요.",
-  "caveatEn": "Revenue the founder gave in a video interview, as reported by another site."
+  "caveatEn": "Revenue the founder gave in a video interview, as reported by another site.",
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "comnyang",
@@ -13576,6 +14028,9 @@
     "titleEn": "Interview with the maker (Korean)",
     "url": "https://www.showcaseme.today/post/comnyang-simon-interview"
    }
+  ],
+  "use": [
+   "pc"
   ]
  },
  {
@@ -13668,7 +14123,10 @@
    }
   ],
   "caveat": "이용자 수가 공개되지 않아 해커뉴스 추천 수만 실었어요.",
-  "caveatEn": "No player count is public, so only the Hacker News score is shown."
+  "caveatEn": "No player count is public, so only the Hacker News score is shown.",
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "unfollow-checker",
@@ -13775,7 +14233,8 @@
   "linkNote": "토스 앱 안에서만 열려요.",
   "linkNoteEn": "It opens only inside Toss, a Korean finance app.",
   "caveat": "토스가 연 행사에서 제작자가 보여 준 이용자 통계의 합계예요. 결과까지 본 사람 수는 아니에요. 8월 11일 자료를 보면 분석을 시작한 뒤 결과까지 간 비율은 14%였어요.",
-  "caveatEn": "This is the user total from a Toss statistics screen, shown by the maker at an event run by Toss. It is not the number who got a result: as of 11 August 2026, 14% of the checks people started reached the result page."
+  "caveatEn": "This is the user total from a Toss statistics screen, shown by the maker at an event run by Toss. It is not the number who got a result: as of 11 August 2026, 14% of the checks people started reached the result page.",
+  "use": []
  },
  {
   "id": "sowonary-thai-astrology",
@@ -13893,7 +14352,10 @@
    }
   ],
   "caveat": "120만 명과 130만 명 모두 만든 쪽이 밝힌 숫자예요. 제작자는 2주라고 말하지만, 공개한 통계 화면에는 120만이 최근 90일 방문자로 나와요. 비슷한 태국 점성술 사이트가 여럿 있어요.",
-  "caveatEn": "Both figures come from the makers. The maker speaks of two weeks, but the statistics screen shown in the course lists 1.2 million visitors over the last 90 days. There are several similar Thai astrology sites."
+  "caveatEn": "Both figures come from the makers. The maker speaks of two weeks, but the statistics screen shown in the course lists 1.2 million visitors over the last 90 days. There are several similar Thai astrology sites.",
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "ranggu-volleyball",
@@ -13995,7 +14457,12 @@
    }
   ],
   "caveat": "가입자는 1천 명이 넘고, 1만 명은 한 달 방문자 수예요. 둘 다 제작자가 밝힌 숫자예요.",
-  "caveatEn": "More than 1,000 people have signed up; the 10,000 is monthly visitors. Both are the maker's own figures."
+  "caveatEn": "More than 1,000 people have signed up; the 10,000 is monthly visitors. Both are the maker's own figures.",
+  "use": [
+   "web",
+   "android",
+   "iphone"
+  ]
  },
  {
   "id": "one-person-exhibition",
@@ -14089,7 +14556,10 @@
    }
   ],
   "caveat": "토스에서 센 한 달 치 숫자예요. 미니앱이 나오기 전 19일이 들어 있어요.",
-  "caveatEn": "Toss counted this over one month, which includes the 19 days before the mini app opened."
+  "caveatEn": "Toss counted this over one month, which includes the 19 days before the mini app opened.",
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "legend-smith",
@@ -14228,6 +14698,9 @@
     "titleEn": "Releasing a game without coding (Korean video)",
     "url": "https://www.youtube.com/watch?v=sTIcEsz2ays"
    }
+  ],
+  "use": [
+   "android"
   ]
  },
  {
@@ -14332,7 +14805,10 @@
    }
   ],
   "caveat": "회사가 발표한 숫자예요.",
-  "caveatEn": "These are the company's own figures."
+  "caveatEn": "These are the company's own figures.",
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "zendi-fortune-chat",
@@ -14454,7 +14930,11 @@
    }
   ],
   "caveat": "회원 수는 2025년 봄 인터뷰에서 밝힌 숫자예요.",
-  "caveatEn": "The member count is from a spring 2025 interview."
+  "caveatEn": "The member count is from a spring 2025 interview.",
+  "use": [
+   "android",
+   "iphone"
+  ]
  },
  {
   "id": "wolyeongsa",
@@ -14543,7 +15023,10 @@
    }
   ],
   "caveat": "사람 수가 아니라 방문 횟수예요.",
-  "caveatEn": "This counts visits, not separate people."
+  "caveatEn": "This counts visits, not separate people.",
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "bukangi-shark-map",
@@ -14637,7 +15120,10 @@
    }
   ],
   "caveat": "방문 2만은 사람 수가 아니라 드나든 횟수로 발표된 숫자예요. 대학이 알린 내용을 언론이 전했어요.",
-  "caveatEn": "The 20,000 counts visits, not people. It was announced by the maker's university and reported by the press."
+  "caveatEn": "The 20,000 counts visits, not people. It was announced by the maker's university and reported by the press.",
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "imacoco-navi",
@@ -14756,7 +15242,8 @@
   "linkNote": "지금은 문을 닫았고, 기록만 남아 있어요.",
   "linkNoteEn": "The service has closed. The page now shows a record of it.",
   "original": "イマココナビ",
-  "closed": "2026-09-30"
+  "closed": "2026-09-30",
+  "use": []
  },
  {
   "id": "guess-your-hometown",
@@ -14852,7 +15339,10 @@
   "caveatEn": "The maker counted players from saved answers and does not say whether repeat plays were removed. The game was largely rebuilt on 24 December 2026, so it now differs from the one those people played.",
   "linkNote": "일본어로만 할 수 있어요.",
   "linkNoteEn": "It is in Japanese only.",
-  "original": "出身地、当てます"
+  "original": "出身地、当てます",
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "tategaki-for-docs",
@@ -14952,7 +15442,10 @@
   "caveatEn": "The figure includes accounts covered when a school installs it for everyone, so it is not the number of people using it.",
   "linkNote": "구글 문서에 더해 쓰는 도구예요.",
   "linkNoteEn": "It works as an add-on inside Google Docs.",
-  "original": "TateGaki"
+  "original": "TateGaki",
+  "use": [
+   "pc"
+  ]
  },
  {
   "id": "anyplanner",
@@ -15074,7 +15567,12 @@
   ],
   "caveat": "이용자와 매출은 제작자가 밝힌 숫자이고, 이용자 수는 2월 기준이에요.",
   "caveatEn": "Users and sales are the maker's own figures, and the user count dates from February 2026.",
-  "original": "AnyPlanner"
+  "original": "AnyPlanner",
+  "use": [
+   "web",
+   "android",
+   "iphone"
+  ]
  },
  {
   "id": "shikaku-anki",
@@ -15188,7 +15686,10 @@
   "caveatEn": "The figures come from the maker's site analytics. Users fell to 3,306 in November, counted up to the 27th.",
   "linkNote": "일본어로만 볼 수 있어요.",
   "linkNoteEn": "It is in Japanese only.",
-  "original": "資格暗記"
+  "original": "資格暗記",
+  "use": [
+   "web"
+  ]
  },
  {
   "id": "subsc-box",
@@ -15296,6 +15797,9 @@
   ],
   "linkNote": "일본 앱스토어에서 받는 앱이에요.",
   "linkNoteEn": "It is offered in Japan's App Store.",
-  "original": "サブスクBox"
+  "original": "サブスクBox",
+  "use": [
+   "iphone"
+  ]
  }
 ]

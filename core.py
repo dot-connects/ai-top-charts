@@ -16,6 +16,7 @@ METRICS = SIZE + ("visits", "package_downloads", "pageviews", "ios_ratings", "re
 TRUST_ORDER = {"store": 0, "press": 1, "maker": 2, "retold": 3}
 TIERS = (1_000_000, 100_000, 10_000, 1_000, 0)
 CATEGORIES = ("지도·생활", "쉼·놀이", "게임", "운세", "도구", "정보", "기타")
+USES = ("web", "android", "iphone", "pc")
 SPANS = ("day", "week", "month", "longer")
 THEMES = ("map", "space", "career", "quick", "toy", "game", "habit", "tool")
 MAKERS = ("other", "developer")
@@ -137,9 +138,11 @@ def problems(services: list[dict], today: date) -> list[str]:
         if who in seen:
             bad.append(f"{who}: duplicate id")
         seen.add(who)
-        for key in ("name", "oneLiner", "story"):
+        for key in ("name", "oneLiner"):
             if not str(s.get(key) or "").strip():
                 bad.append(f"{who}: {key} is empty")
+        if any(u not in USES for u in s.get("use") or []):
+            bad.append(f"{who}: unknown use {s['use']}")
         if s.get("category") not in CATEGORIES:
             bad.append(f"{who}: unknown category {s.get('category')}")
         if s.get("closed") is not None and not is_date(s["closed"]):

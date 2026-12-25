@@ -24,6 +24,7 @@ import core
 from refresh import store_country
 
 HISTORY = Path(__file__).parent / "data" / "history.csv"
+ART = HISTORY.with_name("art.json")
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ranking-bot/2.0)"}
 SOURCES = ("play", "ios", "tranco", "crux")
 CRUX = {
@@ -101,20 +102,37 @@ def polite(url: str, pause: float) -> bytes:
         time.sleep(pause)
 
 
-def read_play(services: list[dict], day: str) -> Iterator[tuple[tuple[str, str, str], int] | None]:
+def artwork(ios: dict) -> dict:
+    """Icon and screens as Apple serves them today; the addresses change with every app update."""
+    links = {"icon": ios.get("artworkUrl512"), "shots": ios.get("screenshotUrls", [])[:5], "iosReleased": (ios.get("releaseDate") or "")[:10]}
+    return {k: v for k, v in links.items() if v}
+
+
+def released(page: str) -> str | None:
+    m = re.search(r'\[\["(\w{3} \d+, \d{4})",\[\d+', page)
+    return datetime.strptime(m[1], "%b %d, %Y").date().isoformat() if m else None
+
+
+def read_play(services: list[dict], day: str, art: dict) -> Iterator[tuple[tuple[str, str, str], int] | None]:
     for s in services:
         link = (s.get("stores") or {}).get("play")
         if not link:
             continue
         try:
-            value = play_installs(polite(link + ("&" if "?" in link else "?") + "hl=en&gl=US", 3).decode("utf-8", "replace"))
+            page = polite(link + ("&" if "?" in link else "?") + "hl=en&gl=US", 3).decode("utf-8", "replace")
+            value, mine = play_installs(page), art.setdefault(s["id"], {})
+            if when := released(page):
+                mine["playReleased"] = when
+            icon = re.search(r'property="og:image" content="(https://play-lh\.googleusercontent\.com/[^"]+)"', page)
+            if icon and not (s.get("stores") or {}).get("ios"):
+                mine["icon"] = icon[1]
             yield ((day, s["id"], "play_installs"), value) if value else None
         except Exception as e:  # one bad page must not end the run
             print(f"play failed {s['id']}: {e}", file=sys.stderr)
             yield None
 
 
-def read_ios(services: list[dict], day: str) -> Iterator[tuple[tuple[str, str, str], int] | None]:
+def read_ios(services: list[dict], day: str, art: dict) -> Iterator[tuple[tuple[str, str, str], int] | None]:
     for s in services:
         link = (s.get("stores") or {}).get("ios") or ""
         app = re.search(r"/id(\d+)", link)
@@ -123,6 +141,8 @@ def read_ios(services: list[dict], day: str) -> Iterator[tuple[tuple[str, str, s
         try:
             found = json.loads(polite(f"https://itunes.apple.com/lookup?id={app[1]}&country={store_country(link)}", 3))["results"]
             value = found[0].get("userRatingCount") if found else None
+            if found:
+                art.setdefault(s["id"], {}).update(artwork(found[0]))
             yield ((day, s["id"], "ios_ratings"), int(value)) if value is not None else None
         except Exception as e:  # same for the App Store
             print(f"ios failed {s['id']}: {e}", file=sys.stderr)
@@ -198,8 +218,9 @@ def main() -> int:
     if wrong := core.problems(services, date.fromisoformat(day)):
         print("\n".join(wrong), file=sys.stderr)
         return 1
+    art = json.loads(ART.read_text(encoding="utf-8")) if ART.exists() else {}
     for name in only:
-        reader = {"play": lambda: read_play(services, day), "ios": lambda: read_ios(services, day),
+        reader = {"play": lambda: read_play(services, day, art), "ios": lambda: read_ios(services, day, art),
                   "tranco": lambda: read_tranco(services, day), "crux": lambda: read_crux(services, day, rows)}[name]
         got = list(reader())
         good = [g for g in got if g]
@@ -209,6 +230,7 @@ def main() -> int:
         print(f"{name}: {len(good)} readings, {missed} missed")
         if missed * 5 > max(len(got), 1):
             bad.append(name)
+    ART.write_text(json.dumps(art, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
     if bad:
         print(f"over a fifth missing: {', '.join(bad)}", file=sys.stderr)
     return 1 if bad else 0

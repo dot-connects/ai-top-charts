@@ -1,0 +1,688 @@
+{
+ "geoji-map": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/dd/8b/42dd8b55-df26-b3a6-ab80-d60a6e67b3db/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/02/c6/20/02c620fe-ddbb-cbe1-9560-5f2b1e980d31/01-food.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/6b/6b/8e6b6bbd-1b20-f6f7-8bd1-c0d08f0709ad/02-shopping-rewards.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/69/06/386906ae-732b-9bd4-fbb4-ad76d3c19d45/03-travel-rewards.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/c0/5d/56c05d9c-e053-6c61-7244-b905fe51881a/04-points.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/af/50/a6af50ce-1983-f54f-f0d2-c530b0f0415d/05-hot-deals.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-04-08",
+  "playReleased": "2026-12-24"
+ },
+ "sansa": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/d0/cf/16d0cf9f-c0ce-b97d-b665-6aeba14f8b71/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/76/45/d4/7645d46f-822d-c4d1-48ad-3ec4428db5b4/sansa-iphone-01.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2a/31/80/2a3180ce-ac66-687d-bad8-074008cd2b81/sansa-iphone-02.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/ab/bf/1fabbf63-934a-ea36-3bda-c181d2811f81/sansa-iphone-03.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/70/18/f6701813-2a62-69e0-c705-d15f5f16cb8f/sansa-iphone-04.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/8f/32/bd8f32c5-f579-80c9-21c1-dadd79bb0d1c/sansa-iphone-05.jpg/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-11-05"
+ },
+ "geuneulro": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/64/5c/30/645c3076-1d83-8e04-1e8d-f49c9c84f97b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/61/66/9861669b-3d5e-9439-c0f1-1bbc8deafc61/01-seat-and-shade.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/c8/15/8ec815f4-8516-1a00-f59a-fd5aeaac3a77/02-night-safety.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/b5/33/45b53365-a008-06d6-0142-16340ab5d545/03-underground.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/1d/ab/261dab57-2272-a702-2836-c7da732b16e8/04-personalized.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/f2/2f/1df22f27-7593-de08-467d-b12b07f61b3c/05-intercity.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-07-18",
+  "playReleased": "2026-10-17"
+ },
+ "yajang-map": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/1a/62/8a1a621d-92e8-4ae0-9923-33c91215ba33/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/86/3f/c7863f33-6acd-bedf-c858-5d0ef5af8a1a/KakaoTalk_Photo_2026-05-17-20-52-38_001.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/33/1e/d4331e18-fab2-a3f7-d244-000d484e412a/1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/af/96/b8af96b5-12a2-718a-a4e0-371c2e08ea18/KakaoTalk_Photo_2026-05-17-20-52-38_006.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/28/88/c9288839-fcdd-65d7-86a7-1dcdadbc152a/KakaoTalk_Photo_2026-05-17-20-52-38_002.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/07/19/0a/07190abe-854a-c06f-fff3-4b5975763f9c/KakaoTalk_Photo_2026-05-17-20-52-38_003.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-05-18",
+  "playReleased": "2026-09-03"
+ },
+ "jeo-naeryeoyo": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/c2/9a/1cc29ad3-88f0-763c-966c-78795cf52160/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/01/3f/d6/013fd6dd-d5f9-be3e-fe61-775f9acfca66/01-main-1206x2622.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/b4/ff/d5b4fff9-cd28-6f18-dde2-28e380cd1062/02-app-store-1206x2622.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/30/d2/e630d2e5-78b4-3e40-75f8-01ef27f15f9d/03-app-store-1206x2622.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/e2/c8/46e2c89e-3885-9539-9b29-eb73c61b31d3/04-app-store-1206x2622.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/67/a7/c067a7ce-7590-876f-7873-c1c02be4ce09/05-app-store-1206x2622.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-06-23",
+  "playReleased": "2026-09-05"
+ },
+ "the-rookie": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/75/d1/8e75d1d6-67a6-a431-ddda-9567bb7a5f8d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/f5/23/d5f5238a-df38-40ff-6aca-64c9078f8b5b/01-home.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/5a/8c/f35a8ca8-b3ca-caff-5e99-a81d7e262c80/02-match.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/25/e5/4925e5ae-7a5f-8f75-be2b-945532b353bd/03-stats.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/7f/09/137f099c-2724-dcf8-5561-ee61c6f92cbf/04-record.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/57/53/33575301-153c-f2ed-3d95-838669187414/05-story.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-09-21",
+  "playReleased": "2026-12-25"
+ },
+ "cagong-map": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/54/ba/f554ba3f-f702-2550-6273-22c7d4d155c3/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/07/04/140704fa-0285-acdb-6487-efa1a45d578d/study-about.club_cafe-map_U0028_Uc544_Uc774_U0029_1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/82/98/a882981d-bfd5-6c57-f9e1-46e38d55d822/localhost_3000__U0028_Ud14c_Uc2a4_Ud2b8_U0029_1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/0e/92/3d0e92a5-cdc2-2c40-1cb8-bf8647fba03f/study-about.club_cafe-map_U0028_Uc544_Uc774_U0029__U00281_U0029_1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/ec/33/8aec3388-7ccd-b60c-5405-12974025f0e4/localhost_3000__U0028_Ud14c_Uc2a4_Ud2b8_U0029__U00281_U0029_1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/22/c0/1722c02b-eb9e-dbfd-4e4c-d4dc7d76583e/localhost_3000__U0028_Ud14c_Uc2a4_Ud2b8_U0029__U00282_U0029_1.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-06-07"
+ },
+ "second-life-baseball": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/fb/98/b1fb981e-c6df-a636-902c-763b05d3d98a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/f9/b6/76f9b64b-2156-3240-b52b-2d078bff5e26/iphone-17-pro-max-home.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/18/a7/3118a764-0205-4795-9420-929465997d00/iphone-17-pro-max-player-create.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-10-20",
+  "playReleased": "2026-12-19"
+ },
+ "food-doesnt-come": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/70/38/ea703860-693f-9a14-9a3c-bf640021e772/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/f2/98/81f2983a-12e3-45f8-ce83-67c872251c2b/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-09-22_at_08.54.01.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/08/f4/5108f4aa-ae0a-a968-abf8-0371c728b75d/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-09-07_at_23.56.12.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/2b/b5/cd2bb528-6b68-dae7-2a8d-3dc2af3045f8/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-09-07_at_23.56.24.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/e9/9c/d8e99c2c-834b-e4e3-8cd4-b273fc19231b/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-09-07_at_23.56.32.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/04/7a/cc047a78-d3a1-cf14-772f-cf3e62bbb831/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-09-07_at_23.56.36.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-09-03"
+ },
+ "seokgamoney": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/90/24/ee9024d8-c978-3d91-fadd-8da7f9c16ccb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/48/ba/1248ba1d-b42f-350e-31c8-08a2ef75a899/1037_ko_APP_IPHONE_67_00_miniroom.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/9c/bf/ff9cbf23-74b3-d5ad-7a1e-98969cd442e0/6.9_2.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/43/f7/3243f78a-8173-c33b-a25d-70b6dc140fbb/1034_ko_03_boutique.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/75/3b/32753b6e-ec7e-1b85-04b9-1d987dad9265/1034_ko_04_mala.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/3a/ad/b23aad2f-9ee4-14da-069e-e22a10bd1504/wish_ko_67_7b.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-07-04",
+  "playReleased": "2026-12-16"
+ },
+ "trend-widget": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/b7/e3/bcb7e3f2-2713-eb0e-eef9-c279474ba5ae/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/84/e9/fd84e952-dc89-39c3-9654-616a0174365e/screen11.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/1f/15/791f154c-3a7a-3555-2c48-a1590a394949/screen22.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/0a/e6/550ae657-9dd8-7f44-f610-03b60c70f57f/7_no_alpha.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/a6/eb/31a6ebfd-3f3f-5db7-0043-2f63f17e609f/screen_no_alpha__U00281_U0029.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/fa/13/78fa1371-ecc8-afbc-022b-c0e5f7f5d205/screen__U00281_U0029.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2025-08-18",
+  "playReleased": "2026-12-22"
+ },
+ "reincarnated-pitcher": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/e7/ad/afe7ad02-8839-ed24-32ab-b8a3d76e3f7d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/66/fe/1166fe99-3e0f-2fbb-1ad3-6b5807f16f9c/asc-1.4.0-01.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/99/ce/9f99ced5-0860-8280-2f2d-f72bb094e51d/asc-1.4.0-02.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/98/5c/ba985c2e-7ac5-0568-696c-df86efbd1f7d/asc-1.4.0-03.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/93/54/dc93548c-60c3-e616-3c28-8fdfc3a7e170/asc-1.4.0-04.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/6c/23/566c238b-6752-e62a-750e-93116548c016/asc-1.4.0-05.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-07-31",
+  "playReleased": "2026-12-01"
+ },
+ "kyro": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/b8/5f/b9b85fd6-bf51-9fdf-93bd-8206abc055f4/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/6c/31/5c6c3199-b0db-180e-a965-0c79b337b82a/01.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/98/3a/b7983aab-714a-38ca-12f0-e8685c16ad2d/02.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/6e/8e/0b6e8edb-2ab3-d0e1-3179-fd86a300f734/03.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/f8/43/a9f843f3-3f51-def9-1ca4-addf60b06303/04.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/62/b2/ad62b222-778c-2598-907e-3c89cc3c8d7c/05.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-01-22",
+  "playReleased": "2026-12-22"
+ },
+ "bwajuma-club": {
+  "icon": "https://play-lh.googleusercontent.com/cMC67twp-UWLkjS7q3bBhk5XaqjEdmhGN8G3NONqJ7tBnQ-RlAWMNODnfESMOa-N1_Ek0vDCcA9JZhus95nZzA=s0-br30",
+  "playReleased": "2026-12-14"
+ },
+ "striker-career": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/e8/6e/bae86eb1-33e9-66cc-a3a2-c94d065ca339/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/90/99/3b909919-a274-56c5-a504-605dcd0f8c7e/01-player.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0d/66/96/0d66964c-450c-c257-57bd-d53fce0a73c3/02-style.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/28/ea/2b28ea18-fa6b-bc88-26b8-fd0fbc69706a/03-training.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/15/01/77/15017729-d713-041e-5af0-4e196291932b/04-shooting.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/ae/ff/c7aeff1f-5470-babb-e721-ba21f0f5c1a7/05-transfer.jpg/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-10-10",
+  "playReleased": "2026-11-19"
+ },
+ "pieceful": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/c5/02/24c50227-6d09-12c7-f98e-0e450d62c7c0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/7a/5c/157a5c11-5164-db96-9404-7b3243ffcdd5/01_voice_diary.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/f1/5f/f8f15f59-935d-6d44-6a03-83b03107fd3a/02_play.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/96/e3/5796e3c0-6879-8c34-dc7e-f5ed6609cb86/03_compare.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/37/e5/4637e5d2-19f1-d62a-5991-9dc0d1dcaaff/04_write.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/af/e2/7aafe264-0989-d74b-b491-473c049fc851/05_stories.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2025-12-23"
+ },
+ "broken-soul": {
+  "icon": "https://play-lh.googleusercontent.com/A-6GgqxPCcTpI4-yefrK069Y-uKXOL7arfo5sW5uLRyqs3Hyj31X0R3_u61ubTQKOUZlQVzVW00tZ7HBVOSJ=s0-br30",
+  "playReleased": "2026-12-17"
+ },
+ "munchae": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/a7/ea/16a7ea8b-fe27-85f2-5f86-ad4d210f60af/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/14/b7/cf14b701-5ee4-5816-cf2c-beda3a7e20df/_U1109_U1173_U110f_U1173_U1105_U1175_U11ab_U1109_U1163_U11ba-01.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/74/15/fc741575-141f-d6b5-3fcd-8946748ed2c9/_U1109_U1173_U110f_U1173_U1105_U1175_U11ab_U1109_U1163_U11ba-02.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/0c/ed/f20ced36-7968-6c2f-34d9-3b268d6be72e/_U1109_U1173_U110f_U1173_U1105_U1175_U11ab_U1109_U1163_U11ba-03.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/87/47/7b87475f-cb6f-ec95-29fa-fa00e7d592c2/_U1109_U1173_U110f_U1173_U1105_U1175_U11ab_U1109_U1163_U11ba-04.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/0b/47/050b47f1-fa22-f297-ae4f-6c12ef274fd2/_U1109_U1173_U110f_U1173_U1105_U1175_U11ab_U1109_U1163_U11ba-05.jpg/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-03-26",
+  "playReleased": "2026-09-10"
+ },
+ "fever2048": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/25/3a/05253a8d-138c-96e5-5b2e-05f7172da43f/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/38/b4/a738b4e5-d1c6-4424-0b40-48ff9f5b96db/FEVER2048_KO_03.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/c9/ab/bac9abc0-c6f9-7e67-38cf-b04b6b76d23d/FEVER2048_KO_05.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/96/82/dd9682fc-56d9-13fe-8fda-da4f70fa453e/FEVER2048_KO_04.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/b8/fc/67b8fc2b-dbcb-fccc-fe3d-9c1be4c4f12f/FEVER2048_KO_06.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2025-11-03",
+  "playReleased": "2026-08-10"
+ },
+ "to-do-medicine": {
+  "icon": "https://play-lh.googleusercontent.com/H2wDyU5GTx-WR8OQGThFPLb2YyNLX3ym9uU2c9v7pKiEiVP8GacrYf1AO7qVqIwSik0eDvg8s-ZrJoPif8oQoA=s0-br30",
+  "playReleased": "2026-07-10"
+ },
+ "flowfy": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/2d/97/0b2d9710-4c53-fe3f-9039-c32cb68c82c0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/29/08/db290814-e12f-8509-fe0d-8c4722779c0d/image1.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/3e/36/ae3e3678-10a6-83a0-3bfa-49158bd8780e/image2.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/2e/0d/242e0d9e-269f-1d88-bfa3-315b7c379d50/image3.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/20/9d/e6209dac-796f-f3fc-2b81-f151a0ccaffa/image4.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/02/7c/d1027cd4-e540-bf0f-6995-a94fa3bc9518/image5.jpg/320x480bb.jpg"
+  ],
+  "iosReleased": "2025-11-11"
+ },
+ "wrestle-ai": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/be/07/fbbe07e9-1312-96be-1612-dc658610d785/WrestleIconNew-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/66/b6/1d66b654-11b0-c689-eafe-75f82d0d0ec5/01-analyze.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/d9/8c/1ed98c35-f87a-4418-6423-5c8fc4d057cf/02-train.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/3f/d1/ac3fd185-e110-1c1d-6df8-c00edb153f92/03-fuel.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/4b/ad/624bad03-ff92-b6a3-04a7-6eb27b0352c2/04-calendar.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/10/fe/b810fe88-778f-5a61-5b1b-2ba5c7aff983/05-live-drill.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2025-09-26",
+  "playReleased": "2026-09-23"
+ },
+ "rewired": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/0f/22/530f2227-31cf-eb48-04bc-714be2bcfb6d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/c4/5c/edc45ccd-28a6-7496-ddec-31c07ae2729b/01-hero.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ca/1f/0e/ca1f0e14-0022-046e-5c20-d741fba77e99/02-block.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/3d/77/ff3d77de-a543-164d-9a64-6f7f1383f0cc/03-game.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/06/30/320630b6-54bb-93b2-24e0-bf57d91d6528/04-stakes.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/3c/61/f93c6120-e869-8cb7-0915-0c90dee511fe/05-games.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-01-15"
+ },
+ "hockey-ai-analyzer": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/a5/93/a3a59354-2502-aef2-7281-467154f284de/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/28/b0/a528b078-8403-24a2-8dcd-f0c69d00a7b4/01-home.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/eb/5c/7ceb5cb7-2604-6c5c-3770-25779826485d/02-shot-report.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/3f/07/5f3f077c-36bd-9d0c-d86e-0b22bac6175a/03-upload.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/c3/5b/b8c35b0e-f7a5-9902-ec0d-71f1f12888c9/04-drills.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/9c/0a/1d9c0abc-c5ca-6033-3615-08714dbb4739/05-recent.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-01-07"
+ },
+ "abmaxx": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/b5/91/0cb59119-cb16-dcb3-73f2-b3da26728b2a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/22/8a/92228ae8-0582-a305-1bb2-8c62becb1f2f/CCC9D218-5398-422D-800F-B7F79376D6D9.JPEG/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/e1/28/ffe128d6-a3f4-7839-ac6b-aa4bd5d0f5b3/C18DE2DD-7785-49A5-A156-B497BDF2B36F.JPEG/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/05/ea/4305ea4e-cd2d-9a25-7dd0-af758b7c8e99/75FF68A5-2582-42BC-8557-CC5FA3F15DEF.JPEG/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/93/c6/8d93c6cd-645f-2813-8d98-65e483d0e2b0/6AE95D51-BA82-4DA8-BFB9-BDD38B83E32F.JPEG/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/d6/42/2cd6427f-6037-2ee0-cbb3-cf565f72a2db/0F76F09A-5308-40D9-8E61-FF53C712FCDF.JPEG/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-02-09"
+ },
+ "once": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/48/52/00485268-74cb-ad12-471e-014455b9c6ca/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/e9/b7/8de9b747-731e-b45a-070c-571a04b87618/appstore-image-1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/86/71/b68671a0-805e-f9a9-18e5-cf4320a9264c/appstore-image-2.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/94/9e/d9949e4f-736f-4f4a-0227-cb2816ce29cb/appstore-image-3.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/a7/4c/d5a74caa-50c3-680d-a814-23b88dd2a635/appstore-image-4.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/e7/d8/1ce7d8e5-ee3d-2ae8-f8c9-ce5de468dbbb/appstore-image-5.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2025-11-24"
+ },
+ "atta": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/77/cd/0577cde0-3366-4a3b-ac22-7c006ca8a40f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/33/c2/5633c281-6fd6-d749-40bf-85f92432e1f0/2.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/7d/81/827d81a8-7a13-d95a-baed-1ff61bc5b250/3.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bf/70/35/bf703551-6212-5501-4c4c-7b81754e4aec/4.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/36/de/2c36de9e-7faa-b8ce-ee73-cdfcc136dafd/5.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/bd/32/c8bd3203-b5e1-4403-536d-e52a6732779b/6.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-03-16"
+ },
+ "stoppr": {
+  "icon": "https://play-lh.googleusercontent.com/OaFqdya7bCqjQAgskhWqgfFCx_0L8Ub7-2iyBGmXMxMH6PiuZsjdBquSISsgu0OXR4cHoq15mbHZo0FJ4Irb2w=s0-br30",
+  "playReleased": "2025-12-10"
+ },
+ "kitty-light": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/97/0f/d4970f14-9721-8c01-f3f0-b6533c3c3ad5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/5b/72/3b5b72bb-2a71-12b8-911e-35f4d6e26b5d/IMG_2888.PNG/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/b0/d3/dfb0d355-2688-09b1-e598-f4918abcab4a/IMG_2889.PNG/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/9f/86/f79f8672-bba7-ab6e-c4c2-3e5747c8d621/IMG_2890.PNG/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/1d/cb/b91dcb09-ead1-30ba-f756-b656d6f4a0cc/IMG_2891.PNG/320x480bb.jpg"
+  ],
+  "iosReleased": "2024-11-04"
+ },
+ "stampa": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/e5/9c/5be59c06-33b6-9ea3-57c9-f73f94da00c6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/2c/e8/382ce88a-d048-83e5-774e-435940a1d5c5/01-capture-moments.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/15/db/65/15db657f-9439-ffb6-6b86-b212c5f84fd6/02-build-collection.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/44/eb/3044eb2f-887b-bb14-a11d-7b506e96a493/03-create-scrapbook.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/4a/ed/ec4aed74-9ee6-6ee4-5327-c795b7674d3e/04-relive-every-day.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/68/a7/b9/68a7b99c-3a66-ba18-2347-29e5ebbc7bd5/05-share-creations.jpg/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-04-22"
+ },
+ "dialed": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/88/10/39/881039e6-6d48-ff5a-7503-a45bab70ef7a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/ae/39/14ae3961-d897-3010-28d7-959f9515c9e9/1.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ee/c0/73/eec07362-3f61-d6aa-c5df-e7e04eb6c1df/2.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/86/19/6b8619a1-7c47-ba4d-cd43-7fee9295bad2/3.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/38/7b/b5387b9d-e706-8101-81b7-1601b38b6c1d/4.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/0f/41/590f41dd-976c-cde8-92b5-03167c25c4ff/5.jpg/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-11-10"
+ },
+ "38-0-0": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/cc/f3/04ccf311-90dd-72b5-f41e-efc21123683d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/af/10/adaf10c7-63d6-c1e8-f72e-e9d82ae0a14d/01-unbeaten.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/aa/d4/2baad455-d8b3-3a97-5e41-1945eba7e6cb/02-spin.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/ac/0b/2aac0bda-640f-89a2-c7c4-7cc7e2ec46ea/03-expert.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/96/1a/e1/961ae129-fb8b-ffe1-e444-09c70eb0ddae/04-share.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/f8/30/ebf830b5-f278-1967-ebef-d6ae9fb0dd76/05-pvp.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-06-08"
+ },
+ "geosports": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/6f/9c/3a6f9c25-136b-0432-d53d-cb7298bb038e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/73/16/a673169d-f406-4978-224d-4c9a00369cd6/app1_1242x2688.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/e1/f9/16e1f9be-9ac3-9475-c031-7532038377b9/app2_1242x2688.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/3b/8d/973b8ddc-163e-e8e8-7555-1f91a7dd7a55/app3_1242x2688.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/21/30/bb213045-bd3a-6e1f-a94b-0018cd5bc935/app4_1242x2688.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/22/7c/7f227c45-36c8-4bce-2398-24573c9a5c96/app5_1242x2688.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-08-20"
+ },
+ "prayer-lock": {
+  "icon": "https://play-lh.googleusercontent.com/8Yx_JHilc_VDnwh6NaUZc56IJYXaWaHygoazq0DbUkN3i_NGNgfmhQ_rHYR_Szp_S6H_Joj3YRsXZBHNI76n=s0-br30",
+  "playReleased": "2026-07-10"
+ },
+ "toneadapt": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/16/71/7f1671bc-cccd-c8b4-70f6-27f04e8f2fce/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/01/4e/04/014e049d-331e-d8bf-f696-ac216f79d39b/ToneAdapt-1.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/85/03/ad850379-5dcb-424e-0929-ebd49fb3cc33/ToneAdapt-2.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/15/6b/df156b5f-b571-1ccc-91ee-f37acff52cc1/ToneAdapt-3.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/80/d7/7980d754-ed92-c04a-7655-d45c1ed9d606/ToneAdapt-4.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/28/0c/11280c67-d78a-b2aa-eb46-abd3fd2bb363/ToneAdapt-5.jpg/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-04-10"
+ },
+ "stella": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/c2/9e/32c29ec8-b95c-cfbc-78fb-5d78c8a91e15/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/04/64/5f046475-f62d-925e-41ef-4d2a001b12df/1352.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/5e/65/dc5e65a8-e18c-f506-d20d-6d2f7783cbc2/1353.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/46/27/91462749-a0aa-623b-19f3-05546e2f8a54/1355.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/f1/35/c7f1356f-2f86-1693-e49e-a06978872202/1354.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/3c/b5/9b3cb50d-8323-118f-9a44-45c900ca8886/1356.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-01-28",
+  "playReleased": "2026-12-19"
+ },
+ "dooo0t": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/70/ff/3a70fff8-8df9-af2b-42d7-0d5a6d92fe4f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/b8/2b/f9b82b1e-3709-7b61-5ee3-9e1b16fcf87d/P1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/b0/b8/edb0b8f2-4ec5-0708-3456-4671bffd7653/Slice_1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/f3/40/61f3402b-7a32-a070-b2a4-52447422a705/Slice_1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/7b/d0/c97bd02e-2b79-8917-852f-0aae334b598a/P4.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/fd/cd/a2fdcda0-a3fa-077d-e66d-f45f2fe2f931/P5.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-04-13"
+ },
+ "yanhuo": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/9f/9e/7d9f9eab-6866-1a21-74ed-e0812f0adf2b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/49/c8/4149c896-a272-803a-157d-6f95c3a8c9e0/01-home.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/39/b0/96/39b096fc-72f2-f1af-11c3-4aa153fb759f/02-events.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/56/20/fd5620f4-aeba-511a-7d00-068f733b3115/05-content-library.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/5b/df/db5bdfb7-2822-4f25-8430-81780b6c43c7/03-tour-map.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/fa/81/3efa81d3-8ed9-4a36-2fd7-c2044cb8c425/04-tour-dates.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-05-29"
+ },
+ "payout": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/d9/e7/c3d9e7f8-de4a-e7f2-b990-a3a010721df6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/88/cc/3688cce8-3f2c-0e86-b1f2-c0a9fba10f64/2067.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/00/83/640083b8-04e2-1b86-fda5-80af946a92b6/2065.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/c6/01/86c60180-fbd7-85f3-586d-195de5c63821/2066.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/91/af/4b91afa1-1dce-bf25-9b91-1716570ad5a0/2064.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2025-08-02"
+ },
+ "dial-moments": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/93/4d/af934d61-5954-6c74-306a-c53b40e6cd10/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/a5/5e/fda55ead-a621-573f-4b54-00c0fe46608b/7.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/d5/5a/67d55ada-437e-e181-f2ca-5d301f26f772/6.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/06/a7/7306a731-02f4-3073-edba-d0edb8040297/5.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/53/17/19531759-6ba5-c15e-60d3-8918aabb31f0/4.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/84/37/a984375c-fea1-e383-1aca-6eb9c51ea656/3.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-03-26"
+ },
+ "dualshot-recorder": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/16/28/a2162838-c74d-a659-fe36-42b7aa9af1bb/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/8b/91/2f8b919e-4b52-1f57-2418-c3474c2ed88a/1.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/be/26/12be261c-449a-b34e-df2d-deb024d47657/App_Store_Screenshot_Settings_Placeholder.jpg/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-03-27"
+ },
+ "haru-ilru": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/6c/2a/096c2ae6-d368-124b-5cd6-171a52a49670/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/75/09/af/7509af8d-35e5-0ce3-8003-16c65a46d21f/01_cover_1206x2622.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/02/27/420227bd-44f4-890e-fc00-b38e977d2a47/02_record_1206x2622.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/d5/7a/40d57a77-1eef-6234-1d6f-4a097f0f3357/03_winrate_1206x2622.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/75/94/3575940b-6235-f229-242c-92f0d7dca684/04_seatview_1206x2622.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/ce/70/abce70a9-8f93-4246-d549-2294a8a0a808/05_lockscreen_1206x2622.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-03-17",
+  "playReleased": "2026-11-22"
+ },
+ "briquette-egg-tycoon": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/ea/b3/64eab354-0c6b-1043-3420-21b04b8f0386/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/57/4b/69574ba3-af45-0670-d75e-42142f300c66/ko_01.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/14/b4/3514b438-8ad9-7b9f-6e0c-6e99be04fc0b/ko_02.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/e6/37/2be63728-f15d-dda9-9ef7-d8e7fba2208e/ko_03.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/99/04/299904b0-11cb-feee-2c73-a7492070f720/ko_04.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/3c/5f/e53c5ff8-7f46-1cd9-6168-cba641e3e69d/ko_05.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2025-07-28",
+  "playReleased": "2026-12-23"
+ },
+ "ieum-office": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/65/e4/c465e4fb-396c-082a-9064-430c96feb2ec/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/eb/3b/c8eb3b57-ece8-0a4e-4360-2b0c61d159e5/ieumoffice-v3-ko-ios69-1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/ea/6d/b3ea6ddc-968f-c40d-2a42-23216023a01d/ieumoffice-v3-ko-ios69-2.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/da/7d/58da7d6d-dcb5-d67c-a007-241164b72438/ieumoffice-v3-ko-ios69-3.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/51/77/5451777b-a382-e454-808a-aceb81d5d9f5/ieumoffice-v3-ko-ios69-4.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/5b/69/105b69ce-76ab-1028-81d0-42ff934179f5/ieumoffice-v3-ko-ios69-5.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-12-07",
+  "playReleased": "2026-12-23"
+ },
+ "twenty-and-oh": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/dc/f9/90dcf9b0-2872-0c41-5fa2-9532420feb6f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/40/ee/6040ee71-99e6-9f86-c4ca-b71174b5efa8/01-ten-sports.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/49/e8/f349e850-8b22-d331-9cb4-cb1fff382563/02-tournaments.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/05/40/f4054053-ad75-2cb1-b311-31ec081f61cd/03-draft.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/03/1c/7c031c2c-167d-1ead-19a3-b2a86a6e6ebf/04-perfect-season.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/8c/82/7f8c828b-81e9-d150-62ee-70ed809c6eee/05-tournaments.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-06-19",
+  "playReleased": "2026-11-30"
+ },
+ "bitchat": {
+  "icon": "https://play-lh.googleusercontent.com/t0RogNu6c7jBO1ZB1kazNueWC4RCwh1RzFwncNOcbCywFuu7yjcGOxNDBYS-DQE2KQVVBv_NjN3l_3MU5eqP=s0-br30",
+  "playReleased": "2026-10-28"
+ },
+ "cutcoach": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/91/e3/7991e326-c221-8da7-3ed8-bd4941fcd9f0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/37/2e/25372e69-eeb8-5c5e-6cb2-32f65ee16179/15.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/9e/31/c09e314f-32be-ca57-47fa-c92d0361b5c9/16.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/b5/2d/d3b52db6-3e46-aa50-2a7b-0669d0420446/17.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/42/a0/0c/42a00c9e-1fc2-e088-39e8-867f1a6e99ff/18.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/25/73/58257370-6e78-e9a4-7812-995749e1aef1/19.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2025-09-17"
+ },
+ "voicy": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/33/dc/fe33dc9e-e24b-3051-b0ca-4916d6a367f3/AppIcon-0-0-1x_U007emarketing-0-6-0-P3-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/9e/ad/799ead7d-0342-c96a-3480-d779c61bc6da/Voicy_Apple-App-Store_01.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/c4/10/adc4100d-d757-a069-1ddd-709fd143bf8b/Voicy_Apple-App-Store_07.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/f4/76/bef476ac-c0e4-d51f-1874-fc058b239258/Voicy_Apple-App-Store_02.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/2c/2d/342c2d87-2d64-5731-6bc2-7018ce6541e6/Voicy_Apple-App-Store_03.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/26/20/1c26205d-8683-2ff3-7e22-e1f795c5091d/Voicy_Apple-App-Store_05.jpg/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-04-08",
+  "playReleased": "2026-11-15"
+ },
+ "curve-clash": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/9b/e0/7a9be06f-d67c-f718-cd97-41791802bd6a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/a6/6b/86a66b22-95f9-4a56-3cb1-e2ed14d0613a/en-61-01.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/d1/96/bed1969f-52c9-b85a-b965-376bde7cb3aa/en-61-02.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/e2/4c/f0e24cf4-ed7c-5479-75e7-1edc06b04ba5/en-61-03.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/90/c4/6790c49d-0967-66eb-eed8-d65d087b6139/en-61-04.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/aa/5b/e7aa5bae-192c-ccd7-048e-e9f20d693e98/en-61-05.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2025-12-10",
+  "playReleased": "2026-12-15"
+ },
+ "terafree": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/a4/c3/f9a4c3b7-75cb-b6e6-3f47-7755a983a1e4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/9d/3c/229d3c07-b5a9-4257-355f-b463b3b53135/iphone_en_01_home.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/c1/12/65c1126c-248a-e01f-b312-3a80a51c4f7d/iphone_en_02_videos.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/a8/2d/89a82d27-f7d2-2e14-da40-198257c69038/iphone_en_03_series.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e6/e1/99/e6e199d6-7c12-e057-7b24-5a744b7f6a39/iphone_en_04_screenshots.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/e0/ef/fbe0ef8e-8da8-77bd-3ab5-06bedf2d6fee/iphone_en_05_trash.jpg/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-12-11"
+ },
+ "truffle-music": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/1a/84/e91a84eb-27bc-fb08-1618-95649a8092dd/AppIcon.png/512x512bb.png",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/60/d7/6d60d701-4cc9-ac58-9fad-24cb46c4b03b/01-ordner-vorher-nachher.png/800x500bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/45/24/d3452426-f358-5711-0d2f-9a61d2d3fb69/02-erkennung-am-klang.png/800x500bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/e8/74/d3e874a9-5d11-5675-b026-610ab81bed04/03-mediathek-check.png/800x500bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/8d/db/e98ddb57-08d4-f392-4a6d-0445b12f6667/04-album-kohaerenz.png/800x500bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/14/5b/cf145b57-2c53-53af-d262-44bf87784af9/05-duplikate.png/800x500bb.jpg"
+  ],
+  "iosReleased": "2026-09-29"
+ },
+ "stateshift": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/1e/b0/0e1eb01d-334e-1bea-7805-546ca22f07e5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/2d/8c/bb2d8cb5-d9d5-e6e6-594e-6d825347ccf3/01_proof.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/0c/4b/380c4b1d-5fb6-84ab-a76f-f065bdc6a342/02_arrival.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/5d/92/6c5d9270-9598-2063-3247-ed1d270ede65/03_journey.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/25/bb/9d25bb95-58b3-b6f7-0383-095d6fe57f7f/04_recenter.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/94/d6/1c94d6c9-64b5-11bc-37a3-911950bf5485/05_sleep.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2024-10-09",
+  "playReleased": "2026-12-19"
+ },
+ "wave-ai": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/a6/f1/e8a6f1c8-3fdd-e434-c330-cb6c4acb7e70/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/e1/48/35e148da-3941-5fde-ac0e-76fa191b9c2e/01.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/e0/54/1ce05401-16dd-00f5-a382-4809d0d799ee/02.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/f6/00/46f600c1-5411-d847-1863-77a9fe0f34aa/03.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/58/b1/e058b12a-ef98-fc2c-0549-3b30471eb932/04.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/6d/90/8a6d90d7-f19a-24e2-415d-b0d6da1ba6fc/05.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2023-07-26",
+  "playReleased": "2026-12-23"
+ },
+ "soccer-player-sim": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/75/71/7b7571b5-55ab-d44f-3edc-06e54f783b50/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/ff/e9/8fffe90b-70a6-1525-fbe8-7a27e9c552bc/ko_00xmas.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bc/f7/dd/bcf7dd43-4831-70fc-c266-c49f23cb95c8/ko_01world.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/3c/5d/1d3c5d85-2368-6b81-54b2-524c51a57dfe/ko_02retired.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/3f/8d/533f8dae-6b63-3ef5-9989-e34bf1168c39/ko_03league.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/c5/14/26c514d4-9586-1fb4-ee9d-f0b0d3e0633e/ko_04friendly.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-09-21",
+  "playReleased": "2026-12-22"
+ },
+ "tower-and-mercenaries": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/e1/a3/24e1a329-519b-8829-f34b-55f352e7cade/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/3d/3e/243d3e8e-2159-498e-d4e7-4aac00b6d522/01-battle.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/37/b6/d837b642-a0a2-b630-6090-ebc50dfd8032/02-rogue.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/7e/34/037e3445-879a-ac88-2d02-18e3899c9e80/03-lounge.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/a3/34/daa33423-0a99-4688-0c23-a4617c23c406/04-gallery.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/82/35/80823524-9182-d3ae-8010-74eedfc15427/05-towers.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-08-17",
+  "playReleased": "2026-12-21"
+ },
+ "seats-movie": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/0a/1a/cb0a1afc-e533-2814-8212-e6d7334dc48f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/42/d7/c342d7a5-573a-12ce-7dbd-a6b2285d9e47/01.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/e3/f0/8ce3f053-1f61-209b-43c0-eaad9b853132/02.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bc/e0/c0/bce0c07a-8f69-28e4-7759-cffe7a35ae35/03.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/9a/9f/369a9fb6-54dc-bdd6-1b96-874a7857a125/04.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/26/07/6e260768-0618-f07a-a85e-2b67f831ffdc/05.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-11-18",
+  "playReleased": "2026-12-22"
+ },
+ "vaultaire": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/24/57/a52457fb-872d-c523-7bbe-3fa475cbb144/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/d0/87/b5d087f2-d648-b696-69e3-92748a008412/01-private-life.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/f9/69/1cf9699e-7ab7-3bbe-db46-e4d12eb569cd/02-share-your-phone.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/c8/ac/b6c8acc3-f233-78aa-26c6-5b781ccc2097/03-each-pattern.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/cf/3a/04cf3a24-a2a7-174b-7647-9c4f47be7151/04-add-directly.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/d8/17/3bd81737-130c-e71e-20a0-1a906cf8b84f/05-find-what-matters.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-03-13"
+ },
+ "canary-songs": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/f0/5b/96f05bed-8b8f-834b-39a4-175029d45816/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/79/bc/4779bcde-ce11-8cfe-3084-167995a4534c/1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/91/cf/2b91cfa6-cc51-3117-bada-0ac3346906a2/2.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/04/e3/8704e317-af4c-8726-8bdd-50388a22a3da/3.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/60/d5/16/60d51616-4b6a-ca24-860e-b6d6d0ab0530/4.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/84/8b/b7848b79-9174-a203-d08c-8a05ea951fbc/5.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2025-07-02",
+  "playReleased": "2026-12-22"
+ },
+ "coherence-breathwork": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/64/47/4a6447fc-fa13-3d52-3027-206e11f599e8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/27/c5/5727c5da-a986-aabf-5c1e-5cb315e7629f/01.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/38/25/af3825f8-9e1c-56f8-9c03-df6e2bf101d8/02.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4b/19/05/4b190576-bc99-170e-07b8-8f2ea58e36b1/03.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/7b/87/c17b87a4-0a7c-6277-27a2-ee056c917a65/04.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/f8/70/dcf87052-62cb-90ec-6f7d-95fd54b168a7/05.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2025-02-18"
+ },
+ "snag-free-stuff": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/87/6a/65876aa3-0d66-ceb5-3d7b-656779c1a4a2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/68/9f/5e689f4e-944f-f3f5-bcb4-fc942b0ea889/1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/cf/f2/b5cff2c1-7ad2-e0c8-aefc-7c368a92d570/2.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/a4/03/0ba403ed-5359-e8bc-b0ef-caf2af1cbf4f/3.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/05/c7/9705c734-86d2-98b5-fa73-4b17894bdab9/4.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/87/5e/cc875ec7-f36c-cc1f-9b60-5de16b763532/5.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2025-11-21",
+  "playReleased": "2026-12-15"
+ },
+ "ranggu-volleyball": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/da/e9/01dae92b-b08d-6f7a-ec9c-fbd429f03589/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/83/60/f98360eb-906d-941c-b48e-856a3725221e/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2025-12-25_at_12.01.27.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/db/8a/85db8a53-8342-2064-dee5-c0e24e49f474/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2025-12-25_at_12.06.20.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/0e/23/790e233f-64c8-64e1-b2b5-10b9b5d0d901/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2025-12-25_at_12.06.44.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/ad/af/1cadafa4-fd4b-3748-e0d1-2a7c5bbfcf5d/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2025-12-25_at_12.06.33.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/74/34/fd743450-3c84-8257-81ee-21101313d0b4/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2025-12-25_at_12.01.45.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-01-08",
+  "playReleased": "2026-01-23"
+ },
+ "legend-smith": {
+  "icon": "https://play-lh.googleusercontent.com/fi7Lmqt-ORaIyKmxLzoO3vPjlg-vBtCCRk0YSZIjY2m2fp8qrl8ZZ6th0bNc08hF6iGFpo6Y16Op-FnMO-P9zg=s0-br30",
+  "playReleased": "2026-12-01"
+ },
+ "zendi-fortune-chat": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/ec/41/4cec418b-c2a5-4703-a3de-34b4ab234d04/AppIcon-production-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/0c/99/c90c9928-5a2b-c915-ca2d-5c790ce59c89/ios_1.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/b8/41/6fb8416b-b3e3-b20c-a281-df86149a5361/ios_2.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/76/24/31/762431b1-a329-e479-e328-b8c12aa7108b/ios_5.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/66/8d/70668dfd-797c-b7a2-ac61-4a6faf1b5c47/ios_4.jpg/320x480bb.jpg"
+  ],
+  "iosReleased": "2025-02-10",
+  "playReleased": "2026-12-09"
+ },
+ "anyplanner": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/0c/28/930c288b-b76a-d495-7e2b-7ab787f3e934/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/e8/38/6ce83875-3341-f245-e249-e39c17eb3425/anyplanner-simple-ja-01-capture.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/80/b9/bb80b93d-e6f4-fea6-7c08-4387f07955e3/anyplanner-simple-ja-02-timeline.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6d/f3/b6/6df3b61c-da03-bfd5-6dd2-ff40eb6e0233/anyplanner-simple-ja-03-free-time.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/e4/f8/03e4f8ec-bf30-ce8a-64fe-3275ac04dac9/anyplanner-simple-ja-04-calendar-sync.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/8d/c9/738dc90d-3a26-1230-3e12-2b93f565203a/anyplanner-simple-ja-05-widgets.png/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-02-10",
+  "playReleased": "2026-12-16"
+ },
+ "subsc-box": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/2d/4f/892d4f21-33eb-0fda-7485-776927de9f7d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/9a/b1/c09ab1a1-dfaa-919c-b139-5c54c9f3d72b/subscbox-preview-image-v2.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/58/13/3958134f-ebaf-35e2-f685-a546d5e13cf9/subscbox-preview-image-2.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/60/fe/9560fe61-7ac7-81c3-a256-88a154d4a3ca/subscbox-preview-image-4.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/e1/29/f0e129cb-66a7-6227-7c29-587caa4cfd5a/subscbox-preview-image-3.jpg/320x480bb.jpg"
+  ],
+  "iosReleased": "2026-05-05"
+ }
+}

@@ -11,3 +11,10 @@
 9. Someone who did not collect the figure re-reads the source before it goes live. Every round so far found mistakes.
 
 The weekly GitHub Action refreshes store figures and link status, and opens an issue labelled `review` with headlines worth reading.
+
+## Version 2 fields
+
+- `use`: any of `web` (works in the browser), `android`, `iphone`, `pc`. Empty means the product is kept in the data but not shown.
+- `static/thumbs/<id>.webp`: 640x360. Prefer the site's own share image; otherwise its first screen, without a pop-up. The build stops when a shown product has no picture.
+- `closed`: the date we found it closed. Closed products leave every chart.
+- `launched`: only when a source gives it. Unknown dates never count as new.
