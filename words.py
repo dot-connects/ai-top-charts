@@ -57,7 +57,7 @@ T: dict[str, dict] = {
         "changes": "최근 바뀐 것", "climbers": "이번 주 세계 순위가 많이 오른 곳", "pastweek": "지난주 보기", "weeklead": "한 주 정리", "weektitle": "{y}년 {a}~{b} AI 제작 사이트·앱 순위", "otherweeks": "다른 주",
         "event": {"listed": "이번 주에 올라왔어요", "entered": "‘{chart}’에 처음 들어왔어요", "first": "‘{chart}’ 새 1위", "band": "한국 {a}위 안에서 {b}위 안으로 올랐어요", "play": "구글 플레이 설치 {a}회를 넘어 {b}회를 넘었어요", "climb": "일주일 만에 {a}위 → {b}위"},
         "moveup": "7일 전보다 {n}계단 올랐어요", "movedown": "7일 전보다 {n}계단 내려갔어요", "nth": "{n}위", "monthname": "{m}월",
-        "start": "1위부터 차례로 보기", "lucky": "아무거나 열기", "next": "다음: {name}", "share": "공유", "best": "{day}부터 기록한 가장 높은 순위: {chart} {n}위",
+        "start": "1위부터 차례로 보기", "lucky": "아무거나 열기", "next": "다음: {name}", "share": "공유", "best": "최근 기록에서 가장 높았던 세계 순위: {n}위 ({day})",
         "questions": "자주 묻는 것", "checked": "{day}에 확인한 내용이에요.", "producttitle": "{name}: 누가 어떤 AI로 만들었나, 방문 순위 | AI 톱차트",
         "kinds": {"built_by_ai": "만든 사람이 AI가 만들었다고 밝힘", "built_with_ai": "만든 사람이 AI로 만들었다고 밝힘", "tool_tag": "만든 사람이 쓴 AI 도구를 밝힘", "badge": "AI 제작 도구의 표시가 있음", "press": "언론이 AI로 만들었다고 보도", "full": "AI로 만들었다고 공개됨", "assisted": "AI 도구를 썼다고 공개됨"},
         "contentlead": "AI로 만든 영상과 채널", "contentnote": "유튜브 공개 수치예요. {day} 기준.", "units": {"views": "회 조회", "likes": "개 좋아요", "subscribers": "명 구독"}, "elsewhere": "인스타그램·스레드", "elsewherenote": "공개된 수치를 순위에 쓸 수 없어 순위 없이 보여 드려요.",
@@ -91,6 +91,7 @@ T: dict[str, dict] = {
             ("자동으로 바뀌는 것", "순위는 매일 새벽 자동으로 바뀌어요. 새로 올릴 곳은 AI가 근거를 찾고 다른 AI가 다시 확인한 뒤, 정해 둔 규칙을 통과해야 올라와요."),
             ("자료 출처", "Chrome UX Report(CC BY 4.0), Tranco, Google Play, App Store. 그림은 각 서비스가 공개한 대표 이미지나 첫 화면이에요."),
         ],
+        "removenote": "만든 사람이 목록에서 빼려면, 서비스 주소의 /.well-known/ai-top-charts.txt 파일에 ai-top-charts: remove 라고 적고 요청해 주세요. 웹사이트가 없는 앱은 스토어 설명에 적으면 돼요.",
         "fixnote": "틀린 내용이 있거나 목록에서 빼고 싶으면 알려 주세요. 확인되면 고치거나 내려요.",
     },
     "en": {
@@ -133,7 +134,7 @@ T: dict[str, dict] = {
         "changes": "What changed", "climbers": "Biggest climbers this week", "pastweek": "Last week", "weeklead": "The week in review", "weektitle": "Sites and apps made with AI, {a} to {b} {y}", "otherweeks": "Other weeks",
         "event": {"listed": "Listed this week", "entered": "Entered “{chart}”", "first": "New No. 1 on “{chart}”", "band": "Korea: from the top {a} to the top {b}", "play": "Google Play installs passed {b}", "climb": "#{a} → #{b} in a week"},
         "moveup": "Up {n} places in 7 days", "movedown": "Down {n} places in 7 days", "nth": "No. {n}", "monthname": "",
-        "start": "Start at No. 1", "lucky": "Surprise me", "next": "Next: {name}", "share": "Share", "best": "Best since {day}: No. {n} on {chart}",
+        "start": "Start at No. 1", "lucky": "Surprise me", "next": "Next: {name}", "share": "Share", "best": "Best world rank on record: #{n} ({day})",
         "questions": "Questions", "checked": "Checked on {day}.", "producttitle": "{name}: who built it, with which AI, and how it ranks | AI Top Charts",
         "kinds": {"built_by_ai": "Its maker says AI built it", "built_with_ai": "Its maker says it was built with AI", "tool_tag": "Its maker names the AI tool", "badge": "Carries an AI builder's badge", "press": "The press reports it was built with AI", "full": "Publicly described as built with AI", "assisted": "Publicly described as using AI tools"},
         "contentlead": "Videos and channels made with AI", "contentnote": "Public YouTube figures as of {day}.", "units": {"views": "views", "likes": "likes", "subscribers": "subscribers"}, "elsewhere": "Instagram and Threads", "elsewherenote": "Their public figures may not be used for a ranking, so these are not ranked.",
@@ -167,6 +168,7 @@ T: dict[str, dict] = {
             ("What runs by itself", "Charts update every morning. For new entries, one AI looks for evidence, a second AI checks it, and fixed rules decide whether it is listed."),
             ("Sources", "Chrome UX Report (CC BY 4.0), Tranco, Google Play and the App Store. Pictures are each product's own share image or first screen."),
         ],
+        "removenote": "Makers who want their product taken off can put the line ai-top-charts: remove in /.well-known/ai-top-charts.txt on the product's site, then send the request. An app without a site can put it in its store description.",
         "fixnote": "If something is wrong, or you want to be taken off the list, tell us. We check, then correct or remove it.",
     },
 }

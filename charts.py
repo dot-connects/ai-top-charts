@@ -166,10 +166,10 @@ class Data:
             first = d
         return first
 
-    def peak(self, i: str) -> tuple[str, int] | None:
-        """Best place so far on a chart where places mean the same every day."""
-        seen = [(day[c][i], LEVEL.index(c), c) for day in self.history.values() for c in ("sites/world", "apps") if i in day.get(c, {})]
-        return (min(seen)[2], min(seen)[0]) if seen else None
+    def peak(self, i: str) -> tuple[int, date] | None:
+        """Best world rank among the source's own readings, once there are two weeks of them."""
+        points = self.series["tranco"].get(i, [])
+        return min((v, d) for d, v in points) if len(points) >= 14 else None
 
     def events(self, days: int = WEEK, until: date | None = None) -> list[dict]:
         """What changed, newest first: listed, entered a chart, new No. 1, Korean band step, Google Play step."""

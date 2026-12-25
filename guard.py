@@ -5,21 +5,30 @@ Usage: python guard.py [--first]. A refusal leaves the last good site up, which 
 from __future__ import annotations
 
 import json
+import posixpath
 import re
 import sys
 import urllib.error
 import urllib.request
 from pathlib import Path
 
-OUT = Path(__file__).parent / "docs"
+ROOT = Path(__file__).parent
+OUT = ROOT / "docs"
 MAX_LOST = 5          # products that may leave in one build
 MAX_TOP10_CHANGE = 5  # new names in a top 10, unless a new Chrome month arrived
 WATCHED = ("sites", "sites/korea", "sites/world", "apps", "apps/iphone")
 
 
-def worries(new: dict, old: dict) -> list[str]:
+def explained() -> set[str]:
+    """Products taken down on purpose: closed or hidden in the data, or removed at their maker's request."""
+    ops = ROOT / "data" / "ops.json"
+    gone = set(json.loads(ops.read_text(encoding="utf-8")).get("removed", [])) if ops.exists() else set()
+    return gone | {s["id"] for s in json.loads((ROOT / "data" / "services.json").read_text(encoding="utf-8")) if s.get("closed") or not s.get("use")}
+
+
+def worries(new: dict, old: dict, down: frozenset[str] | set[str] = frozenset()) -> list[str]:
     bad = []
-    lost = sorted(set(old["listed"]) - set(new["listed"]))
+    lost = sorted(set(old["listed"]) - set(new["listed"]) - set(down))
     if len(lost) > MAX_LOST:
         bad.append(f"{len(lost)} products left at once: {', '.join(lost[:8])}")
     for chart in WATCHED:
@@ -34,14 +43,16 @@ def worries(new: dict, old: dict) -> list[str]:
 
 
 def broken_links(root: Path) -> list[str]:
+    files = {f.relative_to(root).as_posix() for f in root.rglob("*") if f.is_file()}
     bad = []
-    for page in root.rglob("*.html"):
-        for link in re.findall(r'(?:href|src)="([^"#]+)"', page.read_text(encoding="utf-8")):
+    for page in sorted(f for f in files if f.endswith(".html")):
+        here = posixpath.dirname(page)
+        for link in set(re.findall(r'(?:href|src)="([^"#]+)"', (root / page).read_text(encoding="utf-8"))):
             if re.match(r"https?:|data:|mailto:", link):
                 continue
-            target = (page.parent / link.split("?")[0]).resolve()
-            if not (target.is_file() or (target / "index.html").is_file()):
-                bad.append(f"{page.relative_to(root)} -> {link}")
+            target = posixpath.normpath(posixpath.join(here, link.split("?")[0]))
+            if target not in files and posixpath.normpath(posixpath.join(target, "index.html")) not in files:
+                bad.append(f"{page} -> {link}")
     return bad
 
 
@@ -53,7 +64,7 @@ def main() -> int:
     if "--first" not in sys.argv:
         try:
             with urllib.request.urlopen(new["site"] + "live.json", timeout=30) as r:
-                bad += worries(new, json.loads(r.read(2_000_000)))
+                bad += worries(new, json.loads(r.read(2_000_000)), explained())
         except urllib.error.HTTPError as e:
             if e.code != 404:  # 404: the first build that has this file
                 bad.append(f"cannot read the live site: {e}")

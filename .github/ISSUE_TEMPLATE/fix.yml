@@ -3,13 +3,24 @@ description: 기록을 고치거나 내려 달라고 요청합니다 / Ask for a
 labels: [fix]
 body:
   - type: input
-    id: service
-    attributes: { label: 서비스 이름 또는 주소 / Product name or link }
+    id: page
+    attributes: { label: Product page, description: "AI 톱차트에서 그 서비스의 페이지 주소 / Its page on AI Top Charts", placeholder: "https://topcharts.dotconnects.kr/s/..." }
+    validations: { required: true }
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of request
+      options: ["Remove / 삭제", "Closed / 종료됨", "Wrong fact / 사실이 틀림", "Not made with AI / AI로 만들지 않음", "Rights or privacy / 권리·개인정보", "Other / 기타"]
     validations: { required: true }
   - type: textarea
     id: change
-    attributes: { label: 무엇을 고칠까요? / What should change? }
+    attributes: { label: What should change, description: "이 글은 누구나 볼 수 있습니다. 개인정보를 적지 마세요. / This is public. Leave out personal details." }
     validations: { required: true }
   - type: input
     id: proof
-    attributes: { label: 확인할 수 있는 링크 / Link that shows it, description: "이 글은 누구나 볼 수 있습니다. 개인정보를 적지 마세요. / This is public. Leave out personal details." }
+    attributes: { label: Link that shows it, description: "서비스의 공식 주소에 있는 글이면 가장 빠릅니다. / A page on the product's own site is fastest." }
+  - type: markdown
+    attributes:
+      value: |
+        **만든 사람이 삭제를 요청할 때**: 서비스 주소의 `/.well-known/ai-top-charts.txt` 에 `ai-top-charts: remove` 라고 적어 주세요. 웹사이트가 없는 앱은 스토어 설명에 적으면 됩니다.
+        **Removal by the maker**: put `ai-top-charts: remove` in `/.well-known/ai-top-charts.txt` on the product's site. For an app without a site, put it in the store description.

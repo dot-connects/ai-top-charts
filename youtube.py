@@ -36,7 +36,7 @@ def count(stats: dict, name: str) -> int | None:
 
 def read(content: list[dict], key: str) -> dict:
     videos = ask("videos", key, sorted({c["embedId"] for c in content if c["platform"] == "youtube" and VIDEO.match(c.get("embedId") or "")}), "snippet,statistics,status")
-    owners = {v["snippet"]["channelId"] for v in videos.values()}
+    owners = {v["snippet"]["channelId"] for v in videos.values()} | {c["channelId"] for c in content if c.get("channelId")}
     channels = ask("channels", key, sorted(o for o in owners if CHANNEL.match(o)), "snippet,statistics")
     out: dict[str, dict] = {}
     for c in content:
@@ -46,11 +46,12 @@ def read(content: list[dict], key: str) -> dict:
         if not v or not v["status"].get("embeddable", True) or v["status"].get("privacyStatus") != "public":
             out[c["id"]] = {"gone": True}
         elif c["type"] == "post":
-            out[c["id"]] = {"views": count(v["statistics"], "viewCount"), "likes": count(v["statistics"], "likeCount"), "published": v["snippet"]["publishedAt"][:10]}
-        elif ch := channels.get(v["snippet"]["channelId"]):
+            out[c["id"]] = {"views": count(v["statistics"], "viewCount"), "likes": count(v["statistics"], "likeCount"),
+                            "title": v["snippet"]["title"], "channel": v["snippet"]["channelTitle"]}
+        elif ch := channels.get(c.get("channelId") or v["snippet"]["channelId"]):
             picture = ch["snippet"]["thumbnails"].get("medium", {}).get("url", "")
             out[c["id"]] = {"subscribers": None if ch["statistics"].get("hiddenSubscriberCount") else count(ch["statistics"], "subscriberCount"),
-                            "views": count(ch["statistics"], "viewCount"), "picture": picture if picture.startswith("https://yt3.") else ""}
+                            "title": ch["snippet"]["title"], "channel": ch["snippet"]["title"], "picture": picture if picture.startswith("https://yt3.") else ""}
     return out
 
 

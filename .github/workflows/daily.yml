@@ -60,3 +60,6 @@ jobs:
       - name: Report a source that failed
         if: steps.collect.outcome == 'failure' || steps.youtube.outcome == 'failure'
         run: exit 1
+      - name: Report entries that nobody has refreshed for two weeks
+        if: github.event_name == 'schedule' && hashFiles('data/ops.json') != ''
+        run: python -c "import json,datetime as d; at=json.load(open('data/ops.json'))['at']; age=(d.datetime.now(d.timezone.utc)-d.datetime.fromisoformat(at)).days; print(age,'days'); raise SystemExit(age>14)"

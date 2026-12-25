@@ -456,8 +456,11 @@ def cards(items: list[dict], metric: str, d: Site, p: Page) -> str:
     """A tap plays the official embed in place. Instagram and Threads pictures may only appear inside their own embed."""
     body, place = "", 0
     for c in items:
-        title, tube = pick(c, "title", p.lang), c["platform"] == "youtube"
-        value = d.figures.get(c["id"], {}).get(metric)
+        today_, tube = d.figures.get(c["id"], {}), c["platform"] == "youtube"
+        title, who = pick(c, "title", p.lang), pick(c, "creator", p.lang) or today_.get("channel", "")
+        if c["type"] == "account" and not c.get("creator"):  # our words describe it; its name is read fresh
+            title = today_.get("title") or title
+        value = today_.get(metric)
         place += value is not None
         frame = f'https://www.youtube-nocookie.com/embed/{c.get("embedId")}?autoplay=1' if tube else c["url"].split("?")[0].rstrip("/") + "/embed/"
         inside = (f'<img src="https://i.ytimg.com/vi/{esc(c["embedId"])}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">' if tube and c.get("embedId")
@@ -467,7 +470,7 @@ def cards(items: list[dict], metric: str, d: Site, p: Page) -> str:
         figure = f'<p class="figure" data-until="{(d.read_on + timedelta(days=25)).isoformat()}"><b>{brief(value, p.lang)}</b> {p.t["units"][metric]}</p>' if value is not None and d.read_on else ""
         says = "says" if c["evidence"].get("covers") != "account" or c["type"] == "account" else "saysaccount"
         body += (f'<li>{f"<span class=place>{place}</span>" if value is not None else ""}{out(link, inside, p, "cover", play)}<h3>{esc(title)}</h3>{figure}'
-                 f'<p class="what">{esc(pick(c, "creator", p.lang))}, {p.t["platform"][c["platform"]]}</p>'
+                 f'<p class="what">{esc(", ".join(x for x in (who if who != title else pick(c, "title", p.lang) if c["type"] == "account" and not c.get("creator") else "", p.t["platform"][c["platform"]]) if x))}</p>'
                  f'<p class="proof"><a href="{esc(c["evidence"]["url"])}" target="_blank" rel="noopener">{p.t[says]}</a></p></li>')
     return f'<ul class="cards">{body}</ul>'
 
@@ -542,8 +545,8 @@ def record(s: dict, d: Site, p: Page) -> str:
                 label = heading(key, d, p)[0] + (f" ({shop(s, p)})" if key == "apps/iphone" else "")
                 ranks += (f'<li><a href="{p.link(key + "/")}"><span class="name">{label}</span><b class="n">{"" if key == "sites/korea" else t["nth"].format(n=place)}</b>'
                           f'<span class="stat"><span class="main">{main}</span>{f"<span class=sub>{sub}</span>" if sub else ""}</span></a></li>')
-    best = d.peak(i)
-    held = f'<p class="note">{t["best"].format(chart=t["h"][best[0]], n=best[1], day=day(min(d.history), p.lang))}</p>' if best and len(d.history) >= 7 else ""
+    best = d.peak(i) if "tranco" in d.places[i] else None
+    held = f'<p class="note">{t["best"].format(n=f"{best[0]:,}", day=day(best[1], p.lang))}</p>' if best else ""
     kind = (s["aiEvidence"].get("kind") or s["aiEvidence"]["level"])
     made = ", ".join(f'<a href="{p.link(f"with/{slug(x)}/")}">{esc(x)}</a>' if x in d.tools else esc(x) for x in core.tools(s))
     facts = [(t["maker"], esc(" / ".join(x for x in (s.get("maker"), pick(s, "makerNote", p.lang)) if x))), (t["tools"], made),
@@ -570,10 +573,10 @@ def record(s: dict, d: Site, p: Page) -> str:
             + (f'<section><h2>{t["questions"]}</h2><p class="note">{t["checked"].format(day=day(s["addedAt"], p.lang))}</p>{faq}</section>' if faq else "")
             + (f'<section><h2>{t["figures"]}</h2><div class="scroll"><table>{figs}</table></div></section>' if figs else "")
             + (f'<section><h2>{t["near"]}</h2>{grid(near[:4], d, p, app)}</section>' if near else "")
+            + f'<p class="note"><a href="{REPO}/issues/new?template=fix.yml&amp;page={SITE}s/{i}/">{t["fix"]}</a></p>'
             + f'<div class="bar">{out(target(s, app)[0], t["get" if app else "open"], p, extra=target(s, app)[1], name=name)}{after}</div></article>')
-    data = [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": x["h"], "acceptedAnswer": {"@type": "Answer", "text": x["p"]}} for x in asked]}] if asked else []
     share = f"share/{i}.jpg" if (OUT / "share" / f"{i}.jpg").exists() else "og.png"
-    return shell(p, d, t["producttitle"].format(name=name), f"{one}. {story}"[:155], body, nav="sites" if "web" in s["use"] else "apps", og=share, data=data)
+    return shell(p, d, t["producttitle"].format(name=name), f"{one}. {story}"[:155], body, nav="sites" if "web" in s["use"] else "apps", og=share)
 
 
 # ---------- the rest ----------
@@ -655,7 +658,7 @@ def main() -> int:
     for monday in weeks(d):
         page(week_path(monday), lambda p: week_page(monday, d, p))
     page("about/", lambda p: prose(p.t["how"], [(h, esc(x)) for h, x in p.t["aboutpage"]], d, p,
-                                   f'<h2>{p.t["fix"]}</h2><p>{p.t["fixnote"]}</p><p><a class="go" href="{REPO}/issues/new?template=fix.yml">{p.t["fix"]}</a></p>'))
+                                   f'<h2>{p.t["fix"]}</h2><p>{p.t["fixnote"]}</p><p>{p.t["removenote"]}</p><p><a class="go" href="{REPO}/issues/new?template=fix.yml">{p.t["fix"]}</a></p>'))
     page("privacy/", lambda p: prose(p.t["privacy"], p.t["privacypage"], d, p))
     page("terms/", lambda p: prose(p.t["terms"], p.t["termspage"], d, p))
     page("search/", lambda p: search(d, p), listed=False)

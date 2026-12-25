@@ -56,6 +56,11 @@ class Guard(unittest.TestCase):
     def test_a_normal_day_passes(self) -> None:
         self.assertEqual(guard.worries(self.old | {"top10": {"sites": [str(n) for n in range(3, 13)]}}, self.old), [])
 
+    def test_products_taken_down_on_purpose_do_not_count(self) -> None:
+        less = self.old | {"listed": self.old["listed"][:93]}
+        self.assertTrue(guard.worries(less, self.old))
+        self.assertEqual(guard.worries(less, self.old, {str(n) for n in range(93, 100)}), [])
+
     def test_a_broken_day_is_stopped(self) -> None:
         self.assertTrue(guard.worries(self.old | {"listed": self.old["listed"][:90]}, self.old))
         self.assertTrue(guard.worries(self.old | {"top10": {"sites": []}}, self.old))
@@ -69,8 +74,8 @@ class YouTube(unittest.TestCase):
         content = [{"id": "v", "type": "post", "platform": "youtube", "embedId": "a" * 11}, {"id": "gone", "type": "post", "platform": "youtube", "embedId": "b" * 11},
                    {"id": "ch", "type": "account", "platform": "youtube", "embedId": "a" * 11}, {"id": "ig", "type": "post", "platform": "instagram"}]
         channel = "UC" + "x" * 22
-        answers = {"videos": {"a" * 11: {"snippet": {"channelId": channel, "publishedAt": "2026-01-01T00:00:00Z"}, "status": {"privacyStatus": "public"}, "statistics": {"viewCount": "5"}}},
-                   "channels": {channel: {"snippet": {"thumbnails": {}}, "statistics": {"hiddenSubscriberCount": True, "subscriberCount": "0"}}}}
+        answers = {"videos": {"a" * 11: {"snippet": {"channelId": channel, "title": "t", "channelTitle": "c"}, "status": {"privacyStatus": "public"}, "statistics": {"viewCount": "5"}}},
+                   "channels": {channel: {"snippet": {"title": "c", "thumbnails": {}}, "statistics": {"hiddenSubscriberCount": True, "subscriberCount": "0"}}}}
         real, youtube.ask = youtube.ask, lambda kind, key, ids, part: answers[kind]
         try:
             got = youtube.read(content, "k")
