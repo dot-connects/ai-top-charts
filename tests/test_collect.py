@@ -21,6 +21,11 @@ class Collect(unittest.TestCase):
              {"id": "f", "url": "https://거지맵.com"}, {"id": "g", "url": None}]
         self.assertEqual(collect.hosts(s), {"a": "example.com", "f": "xn--v69ak0xskm.com"})
 
+    def test_release_date_is_not_the_update_date(self) -> None:
+        page = 'hl"]]],["Aug 1, 2025",[1754045960,0]],x,[["Oct 28, 2026",[1793176566,0]]]'
+        self.assertEqual(collect.released(page), "2025-08-01")
+        self.assertIsNone(collect.released('x"]],"145":[["Dec 22, 2026",[1797935123]]]'))
+
     def test_refuses_other_hosts_and_huge_files(self) -> None:
         for url in ("http://play.google.com/x", "https://example.com/", "file:///etc/passwd"):
             with self.assertRaises(ValueError):

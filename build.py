@@ -294,11 +294,11 @@ def home(d: Data, p: Page) -> str:
     body = f'<h1 class="lead">{t["h1"]}</h1>'
     for key in ("sites", "apps"):
         body += (f'<section class="block {key}"><h2><a href="{p.link(key + "/")}">{heading(key, d, p)[0]}</a></h2>{sorts(key, key, d, p)}{rows(key, d, p, 5 if key == "sites" else 6)}'
-                 f'<p class="all"><a href="{p.link(key + "/")}">{t["nav"][key]} {t["more"]}</a></p></section>')
+                 f'<p class="all"><a href="{p.link(key + "/")}">{t["more"].format(x=t["nav"][key] if p.lang == "ko" else t["nav"][key].lower())}</a></p></section>')
     if d.content:
         some = [c for c in d.content if c["platform"] == "youtube" and c["type"] == "post"][:4]
         body += (f'<section class="block"><h2><a href="{p.link("content/")}">{t["h"]["content"]}</a></h2>{cards(some, p)}'
-                 f'<p class="all"><a href="{p.link("content/")}">{t["nav"]["content"]} {t["more"]}</a></p></section>')
+                 f'<p class="all"><a href="{p.link("content/")}">{t["more"].format(x=t["nav"]["content"] if p.lang == "ko" else t["nav"]["content"].lower())}</a></p></section>')
     site = {"@context": "https://schema.org", "@type": "WebSite", "name": t["name"], "url": SITE + ("en/" if p.lang == "en" else "")}
     return shell(p, d, t["title"], t["desc"], body, data=site)
 

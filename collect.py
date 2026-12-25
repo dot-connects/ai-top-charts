@@ -109,7 +109,8 @@ def artwork(ios: dict) -> dict:
 
 
 def released(page: str) -> str | None:
-    m = re.search(r'\[\["(\w{3} \d+, \d{4})",\[\d+', page)
+    """The page holds two dates. The one opened by a double bracket is the last update, not the release."""
+    m = re.search(r'(?<!\[)\["(\w{3} \d+, \d{4})",\[\d+', page)
     return datetime.strptime(m[1], "%b %d, %Y").date().isoformat() if m else None
 
 
