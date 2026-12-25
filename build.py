@@ -203,7 +203,9 @@ def small(icon: str) -> str:
 
 def picture(s: dict, d: Site, p: Page, eager: bool = False) -> str:
     """The maker's own picture, or the name tile the pipeline drew. Never a store's icon: the stores allow their artwork only on a page about that one app."""
-    return f'<img class="shot" src="{p.asset("thumbs/" + s["id"] + ".webp")}" alt="" width="640" height="360"{"" if eager else ' loading="lazy"'}>'
+    own = f'{s["id"]}.{p.lang}.webp'   # a name tile drawn in this page's language, where the product has one
+    file = own if (THUMBS / own).exists() else f'{s["id"]}.webp'
+    return f'<img class="shot" src="{p.asset("thumbs/" + file)}" alt="" width="640" height="360"{"" if eager else ' loading="lazy"'}>'
 
 
 def store_icon(s: dict, d: Site) -> str:
