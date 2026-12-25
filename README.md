@@ -2,8 +2,8 @@
 
 Sites, apps and content made with AI, ranked by what is rising and what is popular.
 
-- Korean: https://dot-connects.github.io/watdagam/
-- English: https://dot-connects.github.io/watdagam/en/
+- Korean: https://dot-connects.github.io/ai-top-charts/
+- English: https://dot-connects.github.io/ai-top-charts/en/
 
 ## How it works
 

@@ -18,8 +18,8 @@ from words import T, UNIT
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "docs"
-SITE = "https://dot-connects.github.io/watdagam/"
-REPO = "https://github.com/dot-connects/watdagam"
+SITE = "https://dot-connects.github.io/ai-top-charts/"
+REPO = "https://github.com/dot-connects/ai-top-charts"
 TODAY = datetime.now(timezone(timedelta(hours=9))).date()
 LANGS = ("ko", "en")
 FONTS = "https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css"
