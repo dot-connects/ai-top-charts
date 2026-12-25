@@ -16921,8 +16921,8 @@
   "launched": null,
   "figures": [],
   "stores": {},
-  "story": null,
-  "storyEn": null,
+  "story": "존 롤스의 '무지의 베일'을 직접 겪어 보는 사회 설계 시뮬레이터예요. 내가 어떤 사람이 될지 모르는 상태에서 정치·경제·교육·복지 제도를 설계하면 롤스의 관점에서 평가를 받고, 무작위로 배정된 위치에서 그 사회를 살아 보게 돼요. 시작 화면에 학번과 이름을 적는 칸이 있어요.",
+  "storyEn": "A simulator of John Rawls's veil of ignorance. Without knowing who you will be, you design a society's political, economic, education and welfare systems, get an assessment from Rawls's point of view, and then live in that society from a randomly assigned position. The start screen asks for a student number and a name. The site is in Korean.",
   "addedAt": "2026-12-25",
   "checkedAt": "2026-12-25",
   "use": [
@@ -17108,8 +17108,8 @@
   "launched": null,
   "figures": [],
   "stores": {},
-  "story": "서천, 고창, 신안, 보성-순천 갯벌을 소개하는 초등학생용 학습 웹앱이에요.",
-  "storyEn": "A learning web app for primary school children about four Korean tidal flats: Seocheon, Gochang, Sinan and Boseong-Suncheon. The app is in Korean.",
+  "story": "서천, 고창, 신안, 보성-순천 갯벌을 소개하는 초등학생용 학습 웹앱이에요. 갯벌마다 소개하는 쪽이 따로 있고, 생물도감과 갯벌 상식 퀴즈도 있어요.",
+  "storyEn": "A learning web app for primary school children about four Korean tidal flats: Seocheon, Gochang, Sinan and Boseong-Suncheon. Each flat has its own page, and there is a creature guide and a quiz. The app is in Korean.",
   "addedAt": "2026-12-25",
   "checkedAt": "2026-12-25",
   "use": [
@@ -17168,8 +17168,8 @@
   "launched": null,
   "figures": [],
   "stores": {},
-  "story": null,
-  "storyEn": null,
+  "story": "바다, 숲, 강, 갯벌, 사막, 초원, 극지방, 열대우림 가운데 하나를 고르면 그곳에 사는 동물과 식물이 한 줄 설명과 함께 나오는 생물 사전이에요. 갯벌을 고르면 꽃게, 바지락, 짱뚱어 같은 생물이 나와요.",
+  "storyEn": "A wildlife dictionary: pick an ecosystem (sea, forest, river, tidal flat, desert, grassland, polar regions or rainforest) and it lists the animals and plants that live there, each with a one-line description. Choosing the tidal flat brings up crabs, clams and mudskippers, among others. The site is in Korean.",
   "addedAt": "2026-12-25",
   "checkedAt": "2026-12-25",
   "use": [
