@@ -115,7 +115,7 @@ i.down { background: var(--line); color: var(--dim); }
 .go { display: inline-grid; place-items: center; min-height: 2.75rem; padding: 0 .95rem; background: var(--ink); color: #fff; font-weight: 700; font-size: .92rem; text-decoration: none; border-radius: 6px; }
 .go:hover { background: #33343a; }
 .row .go { grid-area: go; align-self: end; }
-.row.app { grid-template: "no pic text go" auto "no pic stat go" auto / 1.6rem 4rem 1fr auto; column-gap: .7rem; }
+.row.app { grid-template: "no pic text go" auto "no pic stat go" auto / 1.6rem 6.5rem 1fr auto; column-gap: .7rem; }
 .app .place { grid-area: no; justify-self: center; background: none; color: var(--ink); min-width: 0; padding: 0; font-size: 1.5rem; translate: none; }
 .row.app .go { align-self: center; }
 
@@ -130,7 +130,6 @@ i.down { background: var(--line); color: var(--dim); }
 .events h3 a::after { content: ""; position: absolute; inset: 0; }
 .events p { overflow: hidden; text-overflow: ellipsis; }
 .events .go { display: none; }
-.events .icon { width: 2.1rem; margin-inline: auto; }
 .events h3 { font-size: 1rem; font-weight: 700; letter-spacing: -.02em; line-height: 1.3; }
 .events h3 a { text-decoration: none; }
 .events p { font-size: .88rem; line-height: 1.4; color: var(--dim); }
@@ -138,7 +137,6 @@ i.down { background: var(--line); color: var(--dim); }
 /* picture grids */
 .grid, .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1.3rem .9rem; margin-top: 1rem; }
 .grid h3, .cards h3 { margin-top: .5rem; }
-.grid .icon { width: 5.5rem; }
 .cover { position: relative; display: block; aspect-ratio: 16/9; background: var(--ink); color: #fff; border-radius: 6px; overflow: hidden; text-decoration: none; }
 .cover img { width: 100%; height: 100%; object-fit: cover; }
 .cover small { display: block; font-size: .82rem; font-weight: 500; color: #a9abb0; }
@@ -240,7 +238,6 @@ footer a { display: inline-block; margin-right: 1.2rem; padding: .6rem 0; }
   h2 { font-size: 1.7rem; }
   .row, .row.app { grid-template: "no pic text stat go" auto / 2.6rem 11rem 1fr 11.5rem auto; column-gap: 1.2rem; padding: .65rem 0; }
   .bands .row { grid-template: "pic text stat go" auto / 11rem 1fr 11.5rem auto; }
-  .row.app { grid-template-columns: 2.6rem 5rem 1fr 11.5rem auto; }
   .place, .app .place { grid-area: no; align-self: center; justify-self: center; translate: none; background: none; color: var(--ink); font-size: 2.4rem; padding: 0; min-width: 0; }
   .text, .row .stat, .row .go { align-self: center; }
   .stat b { font-size: 1.6rem; }
@@ -248,7 +245,6 @@ footer a { display: inline-block; margin-right: 1.2rem; padding: .6rem 0; }
   .row h3 { font-size: 1.25rem; }
   .row .what { font-size: .98rem; -webkit-line-clamp: 2; margin-top: .15rem; word-break: keep-all; }
   .grid, .cards { grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); }
-  .grid.icons { grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); }
   .hero { grid-template-columns: 3fr 2fr; align-items: center; gap: 2rem; }
   .isapp .hero { grid-template-columns: 8rem 1fr; gap: 1.5rem; }
   .hero .icon { width: 8rem; }
@@ -262,7 +258,6 @@ footer a { display: inline-block; margin-right: 1.2rem; padding: .6rem 0; }
   .events li { grid-template-columns: 6rem 1fr auto; }
   .events li > div { display: block; white-space: normal; }
   .events .go { display: inline-grid; position: relative; }
-  .events .icon { width: 3rem; }
   .move, .app .move { grid-area: no; align-self: end; justify-self: center; padding: 0; background: none; font-size: 1rem; }
   .kinds { flex-wrap: wrap; overflow: visible; margin-inline: 0; padding: 0; }
   .flow .next { display: block; }
@@ -278,7 +273,6 @@ footer a { display: inline-block; margin-right: 1.2rem; padding: .6rem 0; }
   .block.sites .chart { grid-template: repeat(4, auto) / 1.1fr 1fr; }
   .block.apps .chart { grid-template: repeat(3, auto) / 1fr 1fr; grid-auto-flow: column; }
   .block .row { grid-template: "no pic text go" auto "no pic stat go" auto / 2rem 9.5rem 1fr auto; column-gap: .9rem; padding: .65rem 0; align-content: center; }
-  .block .row.app { grid-template-columns: 2rem 4.5rem 1fr auto; }
   .block .place { font-size: 2rem; }
   .block .row h3 { font-size: 1.08rem; }
   .block .row .what { font-size: .88rem; -webkit-line-clamp: 1; word-break: break-all; }

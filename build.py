@@ -201,13 +201,15 @@ def small(icon: str) -> str:
     return re.sub(r"/\d+x\d+bb\.", "/192x192bb.", icon)
 
 
-def picture(s: dict, d: Site, p: Page, app: bool, eager: bool = False) -> str:
-    """Empty when the product has no picture at all; the build refuses to publish that."""
-    lazy = "" if eager else ' loading="lazy"'
+def picture(s: dict, d: Site, p: Page, eager: bool = False) -> str:
+    """The maker's own picture, or the name tile the pipeline drew. Never a store's icon: the stores allow their artwork only on a page about that one app."""
+    return f'<img class="shot" src="{p.asset("thumbs/" + s["id"] + ".webp")}" alt="" width="640" height="360"{"" if eager else ' loading="lazy"'}>'
+
+
+def store_icon(s: dict, d: Site) -> str:
+    """Only for the product's own page."""
     icon = d.art.get(s["id"], {}).get("icon")
-    if not (app and icon) and (THUMBS / f'{s["id"]}.webp').exists():
-        return f'<img class="shot" src="{p.asset("thumbs/" + s["id"] + ".webp")}" alt="" width="640" height="360"{lazy}>'
-    return f'<img class="icon" src="{esc(small(icon))}" alt="" width="96" height="96"{lazy}>' if icon else ""
+    return f'<img class="icon" src="{esc(small(icon))}" alt="" width="96" height="96">' if icon else ""
 
 
 def group_of(s: dict) -> str:
@@ -224,7 +226,7 @@ def row(key: str, place: int | None, r: tuple, d: Site, p: Page, eager: bool = F
     entry = d.since(key, s["id"])
     seen = f' data-in="{entry}"' if entry else ""
     return (f'<li class="row{" app" if app else ""}" data-id="{s["id"]}"{seen}>{f"<span class=place>{place}</span>" if place else ""}{move_mark(key, s["id"], d, p)}'
-            f'<a class="pic" href="{esc(url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"{extra}>{picture(s, d, p, app, eager)}</a>'
+            f'<a class="pic" href="{esc(url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"{extra}>{picture(s, d, p, eager)}</a>'
             f'<div class="text"><h3><a href="{p.link("s/" + s["id"] + "/")}">{esc(name)}</a></h3>{tag}<p class="what">{esc(pick(s, "oneLiner", p.lang))}</p></div>'
             f'<p class="stat"><span class="main">{main}</span>{f"<span class=sub>{sub}</span>" if sub else ""}</p>'
             f'{out(url, p.t["get" if app else "open"], p, extra=extra, name=name)}</li>')
@@ -260,10 +262,10 @@ def grid(group: list[dict], d: Site, p: Page, app: bool = False, find: bool = Fa
     for s in group:
         url, extra = target(s, app)
         name = pick(s, "name", p.lang)
-        cells += (f'<li{f' data-k="{esc(terms(s))}" hidden' if find else ""}><a class="pic" href="{esc(url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"{extra}>{picture(s, d, p, app)}</a>'
+        cells += (f'<li{f' data-k="{esc(terms(s))}" hidden' if find else ""}><a class="pic" href="{esc(url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"{extra}>{picture(s, d, p)}</a>'
                   f'<h3><a href="{p.link("s/" + s["id"] + "/")}">{esc(name)}</a></h3><p class="what">{esc(pick(s, "oneLiner", p.lang))}</p>'
                   f'{out(url, p.t["get" if app else "open"], p, "go light", extra, name)}</li>')
-    return f'<ul class="grid{" icons" if app else ""}">{cells}</ul>'
+    return f'<ul class="grid">{cells}</ul>'
 
 
 def chips(items: Iterable[tuple[str, str, bool]], cls: str) -> str:
@@ -441,7 +443,7 @@ def event_list(events: list[dict], d: Site, p: Page, about: str = "event") -> st
         app = "web" not in s["use"]
         url, extra = target(s, app)
         name = pick(s, "name", p.lang)
-        cells += (f'<li data-on="{e["on"]}"><a class="pic" href="{esc(url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"{extra}>{picture(s, d, p, app, True)}</a>'
+        cells += (f'<li data-on="{e["on"]}"><a class="pic" href="{esc(url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"{extra}>{picture(s, d, p, True)}</a>'
                   f'<div><h3><a href="{p.link("s/" + s["id"] + "/")}">{esc(name)}</a></h3><p>{sentence(e, d, p, about)}</p></div>'
                   f'{out(url, p.t["get" if app else "open"], p, "go light", extra, name)}</li>')
     return f'<ul class="events">{cells}</ul>'
@@ -474,7 +476,7 @@ def shelf(key: str, d: Site, p: Page) -> str:
     cells = ""
     for label, nth, s, reading in slots:
         name = pick(s, "name", p.lang)
-        cells += (f'<li{" class=one" if len(slots) == 1 else ""}><a class="pic" href="{esc(target(s, False)[0])}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">{picture(s, d, p, False, True)}</a>'
+        cells += (f'<li{" class=one" if len(slots) == 1 else ""}><a class="pic" href="{esc(target(s, False)[0])}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">{picture(s, d, p, True)}</a>'
                   f'<div><p class="label {label}">{p.t["slot"][label]}{nth}</p><h3><a href="{p.link("s/" + s["id"] + "/")}">{esc(name)}</a></h3><p class="what">{reading}</p></div></li>')
     link = p.link(f"sites/{key}/")
     return f'<section class="shelf"><h2><a href="{link}">{p.t["groups"][key]}</a><a href="{link}">{p.t["all"]}</a></h2><ul class="pair">{cells}</ul></section>' if cells else ""
@@ -492,7 +494,7 @@ def pick_page(d: Site, p: Page) -> str:
         if not (s := d.by_id.get(i)):
             continue
         name, url = pick(s, "name", p.lang), target(s, False)[0]
-        cells += (f'<li><a class="pic" href="{esc(url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">{picture(s, d, p, False, not cells)}</a>'
+        cells += (f'<li><a class="pic" href="{esc(url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">{picture(s, d, p, not cells)}</a>'
                   f'<div><h2><a href="{p.link("s/" + i + "/")}">{esc(name)}</a></h2><p class="what">{esc(pick(s, "oneLiner", p.lang))}</p>'
                   f'<dl>{"".join(f"<div><dt>{w['heads'][k]}</dt><dd>{esc(facts[k])}</dd></div>" for k in w["heads"])}</dl>'
                   f'<p class="note">{w["checked"].format(day=day(PICK_CHECKED, p.lang))}</p>{out(url, p.t["openlong"], p, name=name)}</div></li>')
@@ -689,7 +691,7 @@ def record(s: dict, d: Site, p: Page) -> str:
     crumb = f'<p class="crumb"><a href="{p.link(section + "/")}">{t["nav"][section]}</a> › {kind_}</p>'
     after = f'<a class="next" href="{p.link("s/" + nxt["id"] + "/")}">{t["next"].format(name=esc(pick(nxt, "name", p.lang)))}</a>' if nxt else ""
     body = (f'<article class="record{" isapp" if app else ""}" data-id="{i}"><nav class="flow"><a class="back" href="{p.link(back)}">{where}</a>{after}</nav>'
-            f'<div class="hero">{picture(s, d, p, app, True)}<div>{crumb}<h1>{esc(name)}</h1>{f"<span class=tag>{t["new"]}</span>" if d.fresh(s) else ""}<p class="what">{esc(one)}</p>'
+            f'<div class="hero">{app and store_icon(s, d) or picture(s, d, p, True)}<div>{crumb}<h1>{esc(name)}</h1>{f"<span class=tag>{t["new"]}</span>" if d.fresh(s) else ""}<p class="what">{esc(one)}</p>'
             f'<p class="buttons">{buttons}</p><button type="button" data-share hidden>{t["share"]}</button></div></div>'
             + (f'<section><h2>{t["ranks"]}</h2><ul class="ranks">{ranks}</ul>{held}{steps(s, d, p)}</section>' if ranks else "")
             + (f'<section><h2>{t["about"]}</h2><p class="story">{esc(story)}</p></section>' if story else "")
@@ -766,7 +768,7 @@ def main() -> int:
         print("\n".join(bad))
         return 1
     d = Site(services)
-    if bare := [s["id"] for s in d.services if not picture(s, d, Page("ko", ""), False)]:
+    if bare := [s["id"] for s in d.services if not (THUMBS / f'{s["id"]}.webp').exists()]:
         print("no picture:", ", ".join(bare))
         return 1
     if OUT.exists():
