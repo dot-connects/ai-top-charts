@@ -5879,7 +5879,8 @@
   ],
   "aiEvidence": {
    "level": "full",
-   "url": "https://mobilegamer.biz/the-uks-number-one-ios-game-38-0-0-was-built-overnight-by-an-amateur-using-claude-code/"
+   "url": "https://mobilegamer.biz/the-uks-number-one-ios-game-38-0-0-was-built-overnight-by-an-amateur-using-claude-code/",
+   "kind": "built_by_ai"
   },
   "buildTime": "하룻밤",
   "buildTimeEn": "One night",
@@ -16197,7 +16198,8 @@
   ],
   "aiEvidence": {
    "level": "assisted",
-   "url": "https://dreamboat.kr/u/songistore/p/심연-원정대"
+   "url": "https://dreamboat.kr/u/songistore/p/심연-원정대",
+   "kind": "tool_tag"
   },
   "launched": "2026-09-30",
   "figures": [
@@ -16410,7 +16412,8 @@
   ],
   "aiEvidence": {
    "level": "assisted",
-   "url": "https://dreamboat.kr/u/aitrainingjobs/p/aitrainingjobs"
+   "url": "https://dreamboat.kr/u/aitrainingjobs/p/aitrainingjobs",
+   "kind": "tool_tag"
   },
   "launched": null,
   "figures": [],
@@ -16992,7 +16995,8 @@
   ],
   "aiEvidence": {
    "level": "full",
-   "url": "https://news.ycombinator.com/item?id=47846681"
+   "url": "https://news.ycombinator.com/item?id=47846681",
+   "kind": "built_by_ai"
   },
   "launched": null,
   "figures": [],
@@ -17075,6 +17079,64 @@
   "use": [
    "android",
    "iphone"
+  ]
+ },
+ {
+  "id": "getbol-explorer-for-kids",
+  "name": "한국의 갯벌",
+  "nameEn": null,
+  "country": null,
+  "url": "https://getbol-explorer-for-kids.lovable.app/",
+  "kind": "web",
+  "category": "정보",
+  "oneLiner": "초등학생이 한국의 갯벌과 생물을 둘러보는 학습 웹앱",
+  "oneLinerEn": "Explore Korean tidal flats and their wildlife, made for schoolchildren",
+  "maker": null,
+  "aiTools": [],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://getbol-explorer-for-kids.lovable.app/",
+   "kind": "badge"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "dreamboat",
+  "name": "드림보트",
+  "nameEn": "Dreamboat",
+  "country": "KR",
+  "url": "https://dreamboat.kr/",
+  "kind": "web",
+  "category": "기타",
+  "oneLiner": "만든 앱과 사이트를 올려 알리고 피드백을 나누는 커뮤니티",
+  "oneLinerEn": "Post your apps and sites for promotion and peer feedback",
+  "maker": null,
+  "aiTools": [
+   "Claude Code"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://dreamboat.kr/u/dean/p/dreamboat1",
+   "kind": "tool_tag"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-25",
+  "checkedAt": "2026-12-25",
+  "use": [
+   "web"
   ]
  }
 ]
