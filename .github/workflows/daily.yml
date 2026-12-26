@@ -75,6 +75,12 @@ jobs:
         with: { path: docs, retention-days: 1 }
       - id: deploy
         uses: actions/deploy-pages@v4
+        continue-on-error: true # GitHub sometimes answers "Deployment failed, try again later"
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 90
+      - name: Deploy again
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
       - name: Report a source that failed
         if: steps.collect.outcome == 'failure' || steps.youtube.outcome == 'failure'
         run: exit 1
