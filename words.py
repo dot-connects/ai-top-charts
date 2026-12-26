@@ -84,7 +84,7 @@ T: dict[str, dict] = {
         "privacy": "개인정보 안내",
         "privacypage": [
             ("모으는 정보", "회원 가입이 없고, 이름이나 이메일 같은 개인정보를 받지 않아요. 광고도 없어요."),
-            ("방문 집계", '어느 페이지와 버튼을 많이 쓰는지 알려고 <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a>로 방문을 세요. 쿠키는 쓰지 않아요. 본 페이지와 누른 열기 버튼, 들어온 경로, 브라우저와 운영체제, 언어, 화면 너비, 나라를 합계로만 저장해요. IP 주소는 같은 방문인지 가리는 데 최대 8시간 쓰고 저장하지 않아요.'),
+            ("방문 집계", '어느 페이지와 버튼을 많이 쓰는지 알려고 <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a>로 방문을 세요. 쿠키는 쓰지 않아요. 본 페이지와 누른 열기 버튼, 들어온 경로, 브라우저와 운영체제, 화면 너비, 나라를 합계로만 저장해요. IP 주소는 같은 방문인지 가리는 데 최대 8시간 쓰고 저장하지 않아요.'),
             ("브라우저에 남는 것", "지난번에 온 날짜와 방금 본 순위의 차례를 방문자의 브라우저에만 저장해요. 우리 글이나 영상의 링크로 들어왔다면 그 링크 이름도 창을 닫을 때까지 남고, 열기 버튼을 누를 때 방문 집계에만 보내요. 브라우저에서 사이트 데이터를 지우면 함께 사라져요."),
             ("유튜브 자료", 'AI 톱차트는 YouTube API 서비스를 써요. 영상과 채널의 공개된 조회수, 좋아요 수, 구독자 수를 매일 새로 읽고 가장 최근 값만 보여 줘요. 방문자의 유튜브 계정에는 접근하지 않아요. 영상을 틀면 유튜브가 정보를 처리할 수 있어요. <a href="https://www.youtube.com/t/terms">유튜브 서비스 약관</a>과 <a href="https://policies.google.com/privacy">구글 개인정보처리방침</a>을 따라요.'),
             ("다른 곳에서 불러오는 것", "글꼴(jsDelivr, Google Fonts), 앱 아이콘과 화면(Apple, Google), 유튜브 썸네일을 각 회사 서버에서 불러와요. 이때 방문자의 IP 주소가 그 회사에 전달돼요. 사이트는 GitHub Pages에서 운영해요."),
@@ -173,7 +173,7 @@ T: dict[str, dict] = {
         "privacy": "Privacy",
         "privacypage": [
             ("What we collect", "There are no accounts, and we do not ask for names, email addresses or other personal data. There are no ads."),
-            ("Visit counts", 'To learn which pages and buttons are used, we count visits with <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a>. It sets no cookies. It stores totals only: pages viewed, open buttons pressed, where the visit came from, browser, operating system, language, screen width and country. Your IP address is used for up to 8 hours to tell visits apart and is not stored.'),
+            ("Visit counts", 'To learn which pages and buttons are used, we count visits with <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a>. It sets no cookies. It stores totals only: pages viewed, open buttons pressed, where the visit came from, browser, operating system, screen width and country. Your IP address is used for up to 8 hours to tell visits apart and is not stored.'),
             ("What stays in your browser", "The date of your last visit and the order of the chart you just used are kept in your own browser only. If you came through a link in one of our posts or videos, the name of that link is also kept until you close the tab, and is sent only with the visit count when you press an open button. Clearing this site's data in your browser removes them."),
             ("YouTube data", 'AI Top Charts uses YouTube API Services. It reads the public view, like and subscriber counts of videos and channels every day and shows only the latest values. It has no access to your YouTube account. When you play a video, YouTube may process data about you under the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.'),
             ("What loads from elsewhere", "Fonts (jsDelivr, Google Fonts), app icons and screenshots (Apple, Google) and YouTube thumbnails load from those companies' servers, which then see your IP address. The site is hosted on GitHub Pages."),
