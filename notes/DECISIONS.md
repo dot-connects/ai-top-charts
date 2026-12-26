@@ -12,6 +12,17 @@
 | 2026-12-25 | Sentences on the home and story pages count people or accounts only | Mixing plays and downloads inflated the claims |
 | 2026-12-25 | GitHub and npm downloads never decide the size | Updates and bots are counted in them |
 | 2026-12-25 | We never sum figures ourselves, even when each part is published | The method page promises no computed numbers |
+## 2026-12-26: categories for ordinary people, and nothing left open by accident
+
+- Four visible categories (games, fun, everyday life, tools) sit on top of the seven stored words, so old records did not change.
+- Ranks on lists are rounded up ("within 150,000"); the exact place is on the product's own page.
+- Lists never show store artwork: the stores allow it only on a page about that one app. A product without a picture gets a name tile.
+- `adult: true` keeps a product off the home shelves and the random button, not off the site.
+- A category list shows no place, no movement mark and no empty column for them.
+- Pictures of hidden or closed products are not published: a rights claim may be about the picture.
+- The daily reading has three slots, because GitHub drops scheduled runs. The first that runs uses the day up.
+- New products are added automatically only after 15 hand-checked trial decisions with none wrong. Any wrong one, or a rule change, starts the count again.
+
 ## 2026-12-25: version 3, a reason to come back and no hands on it
 
 - The name is AI 톱차트 / AI Top Charts, the address topcharts.dotconnects.kr. No Korean trademark contains 톱차트 (KIPRIS, 2026-12-25).
