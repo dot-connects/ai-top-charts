@@ -290,14 +290,14 @@ def shell(p: Page, d: Site, title: str, desc: str, body: str, *, nav: str = "", 
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">{"" if index else '<meta name="robots" content="noindex">'}
 <link rel="canonical" href="{alt[p.lang]}"><link rel="alternate" hreflang="ko" href="{alt["ko"]}"><link rel="alternate" hreflang="en" href="{alt["en"]}"><link rel="alternate" hreflang="x-default" href="{alt["en"]}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{t["name"]}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{alt[p.lang]}"><meta property="og:image" content="{SITE}{og}"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0c0c0e"><link rel="icon" href="{p.asset("favicon.svg")}" type="image/svg+xml">
+<meta name="theme-color" content="#0c0c0e"><meta name="naver-site-verification" content="2b6fc7afbe295e04f0424a00a39a04aba1798fb4"><link rel="icon" href="{p.asset("favicon.svg")}" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 {"".join(f'<link rel="stylesheet" href="{esc(f)}">' for f in FONTS)}<link rel="stylesheet" href="{p.asset("style.css")}">{"".join(map(ld, data))}</head><body>
 <a class="skip" href="#main">{t["skip"]}</a>
 <header class="top"><div class="wrap"><a class="brand" href="{p.link()}">{t["brand"]}</a><nav>{links}</nav><div class="tools"><a href="{p.link("search/")}" aria-label="{t["search"]}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a><a href="{switch}" hreflang="{other}" lang="{other}" aria-label="{t["switchlabel"]}">{t["switch"]}</a></div></div></header>
 <main class="wrap" id="main">{body}</main>
 <footer><div class="wrap"><p>{t["updated"].format(day=day(d.day, p.lang))}</p><p>{"".join(f'<a href="{href}">{text}</a>' for href, text in foot)}</p></div></footer>
-<script src="{p.asset("app.js")}" defer></script></body></html>"""
+<script src="{p.asset("app.js")}" defer></script><script data-goatcounter="https://aitopcharts.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>"""
 
 
 # ---------- charts ----------
@@ -503,7 +503,7 @@ def pick_page(d: Site, p: Page) -> str:
     intro_ = w["intro"].format(day=day(PICK_CHECKED, p.lang))
     back = f'<p class="crumb"><a href="{p.link("sites/")}">{p.t["nav"]["sites"]}</a> › <a href="{p.link("sites/play/")}">{p.t["groups"]["play"]}</a></p>'
     body = f'{back}<h1>{w["title"]}</h1><p class="note">{intro_}</p><ol class="picks">{cells}</ol>'
-    return shell(p, d, f'{w["title"]} | {p.t["name"]}', intro_, body, nav="sites", og=chart_picture("sites/play"), data=[listing(w["title"], [d.by_id[i] for i in w["rows"] if i in d.by_id], p)])
+    return shell(p, d, f'{w["title"]} | {p.t["name"]}', intro_, body, nav="sites", og=chart_picture("pick"), data=[listing(w["title"], [d.by_id[i] for i in w["rows"] if i in d.by_id], p)])
 
 
 def in_season(day_: date) -> bool:
@@ -757,6 +757,10 @@ def share_pictures(d: Site) -> None:
             front.paste(Image.open(THUMBS / f"{i}.webp").convert("RGB").resize((388, 218)), (6 + n % 3 * 400, 206 + n // 3 * 230))
         front.save(OUT / file, quality=84)
 
+    wishes = Image.new("RGB", (1200, 630), (12, 12, 14))
+    for n, i in enumerate([i for i in T["ko"]["pick"]["rows"] if i in d.by_id][:4]):
+        wishes.paste(Image.open(THUMBS / f"{i}.webp").convert("RGB").resize((596, 335)).crop((0, 11, 596, 324)), (n % 2 * 604, n // 2 * 317))
+    wishes.save(OUT / "share" / "chart-pick.jpg", quality=84)
     mosaic([r[1]["id"] for _, r in d.charts["sites"]], "og.png")
     for key in ("sites", "sites/korea", "sites/world", "sites/new"):
         mosaic([r[1]["id"] for _, r in d.charts[key]], f'share/chart-{key.replace("/", "-")}.jpg')

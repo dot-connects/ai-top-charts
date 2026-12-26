@@ -40,6 +40,20 @@ document.addEventListener("click", (e) => {
   box.showModal();
 });
 
+// Count which product was opened, and from which of our posts the visitor came (utm_campaign), so that we learn what works.
+const from = new URLSearchParams(location.search).get("utm_campaign");
+try { if (from) sessionStorage.setItem("from", from.slice(0, 60)); } catch { /* private mode */ }
+const count = (path) => {
+  let referrer = "";
+  try { referrer = sessionStorage.getItem("from") || ""; } catch { /* private mode */ }
+  window.goatcounter?.count?.({ path, referrer, event: true });
+};
+for (const type of ["click", "auxclick"]) document.addEventListener(type, (e) => {
+  const a = e.button < 2 && e.target.closest("a.go, a.pic"), box = a && a.host !== location.host && a.closest("li, .record");
+  const id = box && (box.dataset.id || box.querySelector('h2 a[href*="s/"], h3 a[href*="s/"]')?.pathname.match(/\/s\/([^/]+)\/$/)?.[1]);
+  if (id) count("open-" + id);
+});
+
 const ko = document.documentElement.lang === "ko";
 const root = document.documentElement.dataset.root;
 const keep = {
@@ -84,6 +98,7 @@ for (const b of document.querySelectorAll("[data-lucky]")) b.onclick = async () 
   try {
     const all = await (await fetch(root + "try.json")).json();
     tab.opener = null;
+    count("random");
     tab.location = all[Math.floor(Math.random() * all.length)];
   } catch { tab?.close(); }
 };
