@@ -208,13 +208,21 @@ def picture(s: dict, d: Site, p: Page, eager: bool = False) -> str:
     return f'<img class="shot" src="{p.asset("thumbs/" + file)}" alt="" width="640" height="360"{"" if eager else ' loading="lazy"'}>'
 
 
-STORE_ART = False   # Apple allows its icon and screenshots only beside its own App Store badge; turn on together with that badge
+STORE_ART = True   # Apple allows its icon and screenshots only beside its own App Store badge, so they show only on a page that carries badge()
+BADGE = {"ko": (130, "appstore-ko.svg"), "en": (120, "appstore-en.svg")}   # Apple's own files, unchanged; width at 40 px high
 
 
 def store_icon(s: dict, d: Site) -> str:
     """Only for the product's own page."""
-    icon = STORE_ART and d.art.get(s["id"], {}).get("icon")
+    icon = STORE_ART and (s.get("stores") or {}).get("ios") and d.art.get(s["id"], {}).get("icon")
     return f'<img class="icon" src="{esc(small(icon))}" alt="" width="96" height="96">' if icon else ""
+
+
+def badge(link: str, name: str, p: Page) -> str:
+    """Apple's badge, straight to the App Store on every device. One per page. Class go, so the page script counts the open."""
+    w, file = BADGE[p.lang]
+    return (f'<a class="go badge" href="{esc(link)}" target="_blank" rel="noopener" aria-label="{esc(name)} {p.t["store"]["ios"]} ({p.t["newtab"]})">'
+            f'<img src="{p.asset(file)}" alt="" width="{w}" height="40"></a>')
 
 
 def group_of(s: dict) -> str:
@@ -664,8 +672,12 @@ def record(s: dict, d: Site, p: Page) -> str:
     name, one, story = pick(s, "name", p.lang), pick(s, "oneLiner", p.lang), pick(s, "story", p.lang)
     app = "web" not in s["use"] and "pc" not in s["use"]
     links = [(s["url"], t["openlong"])] if s.get("url") and not app else []
-    links += [(st[k], t["store"][k]) for k in ("play", "ios", "steam") if st.get(k) and st[k] != s.get("url")]
-    buttons = "".join(out(u, x, p, "go second" if n else "go") for n, (u, x) in enumerate(links))
+    apple = st.get("ios") if STORE_ART else None
+    links += [(st[k], t["store"][k]) for k in ("play", "ios", "steam") if st.get(k) and st[k] != s.get("url") and not (k == "ios" and apple)]
+    texts = [out(u, x, p, "go second" if n else "go") for n, (u, x) in enumerate(links)]
+    if apple:   # first of the store links; a site's own open button stays ahead of it
+        texts.insert(0 if app else 1, badge(apple, name, p))
+    buttons = "".join(texts)
     ranks = ""
     for key in ("sites", "sites/new", "sites/korea", "sites/world", "apps", "apps/rising", "apps/new", "apps/iphone"):
         for place, r in d.charts[key]:
@@ -688,7 +700,7 @@ def record(s: dict, d: Site, p: Page) -> str:
     faq = "".join(f"<details><summary>{esc(x['h'])}</summary><p>{esc(x['p'])}</p></details>" for x in asked)
     near = [x for x in d.services if group_of(x) == group_of(s) and x["id"] != i and ("web" in x["use"]) != app]
     near.sort(key=lambda x: (d.best(x), x["id"]))
-    shots = "".join(f'<img src="{esc(x)}" alt="" loading="lazy">' for x in d.art.get(i, {}).get("shots", []) if STORE_ART)
+    shots = "".join(f'<img src="{esc(x)}" alt="" loading="lazy">' for x in d.art.get(i, {}).get("shots", []) if apple)
     back, where, nxt = beside(s, d, p)
     section, key = "sites" if "web" in s["use"] else "apps", "pc" if s["use"] == ["pc"] else group_of(s)
     shelf_ = p.link(f"{section}/{key}/") if key == "pc" or key in d.groups(section) else ""
@@ -698,7 +710,7 @@ def record(s: dict, d: Site, p: Page) -> str:
     art = app and store_icon(s, d)
     body = (f'<article class="record{" isapp" if art else ""}" data-id="{i}"><nav class="flow"><a class="back" href="{p.link(back)}">{where}</a>{after}</nav>'
             f'<div class="hero">{art or picture(s, d, p, True)}<div>{crumb}<h1>{esc(name)}</h1>{f"<span class=tag>{t["new"]}</span>" if d.fresh(s) else ""}<p class="what">{esc(one)}</p>'
-            f'<p class="buttons">{buttons}</p><button type="button" data-share hidden>{t["share"]}</button></div></div>'
+            f'<p class="buttons{" apple" if apple else ""}">{buttons}</p><button type="button" data-share hidden>{t["share"]}</button></div></div>'
             + (f'<section><h2>{t["ranks"]}</h2><ul class="ranks">{ranks}</ul>{held}{steps(s, d, p)}</section>' if ranks else "")
             + (f'<section><h2>{t["about"]}</h2><p class="story">{esc(story)}</p></section>' if story else "")
             + (f'<section><h2>{t["shots"]}</h2><div class="strip" tabindex="0" role="group" aria-label="{t["shots"]}">{shots}</div></section>' if shots else "")
