@@ -79,7 +79,7 @@ T: dict[str, dict] = {
             ("순위와 자료", "순위는 다른 곳이 공개한 자료로 계산하고 늦거나 틀릴 수 있어요. 투자나 구매를 결정하는 근거로 쓰지 마세요. 순위에 있다고 해서 우리가 추천하거나 보증하는 것은 아니에요."),
             ("바깥 링크", "링크를 누르면 다른 사람이 운영하는 곳으로 가요. 그곳에서 생긴 일은 그 운영자의 약관을 따라요."),
             ("권리", 'Chrome UX Report 자료는 CC BY 4.0을 따라 써요. 각 서비스의 이름, 그림, 영상의 권리는 원래 주인에게 있어요. Apple과 Apple 로고는 미국과 그 밖의 나라에 등록된 Apple Inc.의 상표이고, App Store는 Apple Inc.의 서비스표예요. 고치거나 내려 달라는 요청은 <a href="https://github.com/dot-connects/ai-top-charts/issues/new?template=fix.yml">요청 양식</a>으로 받아요.'),
-            ("시행일", "2026년 12월 25일"),
+            ("시행일", "2026년 12월 26일"),
         ],
         "privacy": "개인정보 안내",
         "privacypage": [
@@ -168,7 +168,7 @@ T: dict[str, dict] = {
             ("Charts and data", "Charts are worked out from data that others publish, and can be late or wrong. Do not base investment or purchase decisions on them. Being on a chart is not a recommendation or a guarantee."),
             ("Links to other places", "Links lead to services run by other people. What happens there is covered by their terms."),
             ("Rights", 'Chrome UX Report data is used under CC BY 4.0. Names, pictures and videos belong to their owners. Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc., registered in the U.S. and other countries. To have something corrected or removed, use the <a href="https://github.com/dot-connects/ai-top-charts/issues/new?template=fix.yml">request form</a>.'),
-            ("In force since", "25 December 2026"),
+            ("In force since", "26 December 2026"),
         ],
         "privacy": "Privacy",
         "privacypage": [
