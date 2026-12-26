@@ -81,6 +81,9 @@ jobs:
       - name: Deploy again
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
+      - name: Tell search engines which pages changed
+        run: python indexnow.py
+        continue-on-error: true
       - name: Report a source that failed
         if: steps.collect.outcome == 'failure' || steps.youtube.outcome == 'failure'
         run: exit 1
