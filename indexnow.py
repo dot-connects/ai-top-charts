@@ -10,6 +10,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -62,12 +63,15 @@ def main() -> int:
         print(f"nothing sent ({len(paths)} changed)")
         return 0
     body = {"host": SITE.split("/")[2], "key": KEY, "keyLocation": f"{SITE}{KEY}.txt", "urlList": [SITE + p for p in paths[:10000]]}
-    try:
-        ask = urllib.request.Request("https://api.indexnow.org/indexnow", json.dumps(body).encode(), {"Content-Type": "application/json; charset=utf-8"})
-        with urllib.request.urlopen(ask, timeout=30) as r:
-            print(f"sent {len(paths)} pages: HTTP {r.status}")
-    except Exception as e:  # the site is already live; a search engine that does not answer must not turn the run red
-        print(f"not sent: {e}")
+    ask = urllib.request.Request("https://api.indexnow.org/indexnow", json.dumps(body).encode(), {"Content-Type": "application/json; charset=utf-8"})
+    for wait in (0, 60, 180):  # a list that is not taken now is never sent again, so it gets three chances
+        time.sleep(wait)
+        try:
+            with urllib.request.urlopen(ask, timeout=30) as r:
+                print(f"sent {len(paths)} pages: HTTP {r.status}")
+                return 0
+        except Exception as e:  # the site is already live; a search engine that does not answer must not turn the run red
+            print(f"not sent: {e}")
     return 0
 
 
