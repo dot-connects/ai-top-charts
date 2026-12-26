@@ -297,7 +297,7 @@ def shell(p: Page, d: Site, title: str, desc: str, body: str, *, nav: str = "", 
 <header class="top"><div class="wrap"><a class="brand" href="{p.link()}">{t["brand"]}</a><nav>{links}</nav><div class="tools"><a href="{p.link("search/")}" aria-label="{t["search"]}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a><a href="{switch}" hreflang="{other}" lang="{other}" aria-label="{t["switchlabel"]}">{t["switch"]}</a></div></div></header>
 <main class="wrap" id="main">{body}</main>
 <footer><div class="wrap"><p>{t["updated"].format(day=day(d.day, p.lang))}</p><p>{"".join(f'<a href="{href}">{text}</a>' for href, text in foot)}</p></div></footer>
-<script src="{p.asset("app.js")}" defer></script><script data-goatcounter="https://aitopcharts.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>"""
+<script src="{p.asset("app.js")}" defer></script><script data-goatcounter="https://aitopcharts.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js" crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script></body></html>"""
 
 
 # ---------- charts ----------
