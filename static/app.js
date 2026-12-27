@@ -142,3 +142,9 @@ if (form) {
   show();
   if (matchMedia("(pointer: fine)").matches) box.focus();
 }
+
+// The idea wall: one group at a time.
+for (const b of document.querySelectorAll("[data-pick]")) b.onclick = () => {
+  for (const x of document.querySelectorAll("[data-pick]")) x.setAttribute("aria-pressed", x === b);
+  for (const li of document.querySelectorAll(".wall li")) li.hidden = !!b.dataset.pick && li.dataset.g !== b.dataset.pick;
+};

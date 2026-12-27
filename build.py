@@ -27,8 +27,19 @@ FONTS = ("https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/want
          "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&text=0123456789%2C.%23%2BKMBTop%20&display=swap")
 THUMBS = ROOT / "static" / "thumbs"
 WITH_MIN, GROUP_MIN, LISTED_MIN = 5, 8, 3
-MOVED = {"sites/info": "sites/life", "sites/more": "sites", "apps/more": "apps"}  # category pages that were merged away
+MOVED = {"sites/info": "sites/life", "sites/more": "sites", "apps/more": "apps", "sites": "sites"}  # category pages that were merged away
 esc = html.escape
+
+
+# section -> what is asked -> region -> the page that answers it. A missing region has no honest source.
+VIEWS = {"sites": {"top": {"korea": "sites/korea", "world": "sites/world"}, "up": {"korea": "sites/rising", "world": "sites/rising-world"}, "new": {"korea": "sites/new", "world": "sites/new-world"}},
+         "apps": {"top": {"korea": "apps/korea", "world": "apps"}, "up": {"world": "apps/rising"}, "new": {"world": "apps/new"}},
+         "content": {"top": {"korea": "content/korea", "world": "content"}, "new": {"korea": "content/new/korea", "world": "content/new"}}}
+
+
+def front(section: str, lang: str) -> str:
+    """The page a section opens on: readers of Korean start with Korea."""
+    return "sites/korea" if section == "sites" and lang == "ko" else "sites/world" if section == "sites" else section
 
 
 class Page:
@@ -59,12 +70,28 @@ class Site(Data):
         self.read_on = date.fromisoformat(read["on"]) if read and (self.day - date.fromisoformat(read["on"])).days <= 1 else None
         self.figures: dict[str, dict] = read["items"] if self.read_on else {}
         self.content = [c for c in self.content if not self.figures.get(c["id"], {}).get("gone")]
+        since = (self.day - timedelta(days=RECENT)).isoformat()
+        self.recent = sorted((c for c in self.content if self.figures.get(c["id"], {}).get("on", "") >= since), key=lambda c: -(self.figures[c["id"]].get("views") or 0))
+        if len(self.recent) < RECENT_MIN:
+            self.recent = []
         changed = self.events()
         self.listed = [e for e in changed if e["kind"] == "listed"]
         self.news = [e for e in changed if e["kind"] != "listed"][:3]
         self.climbers = self.week_climbers(3) if len(self.news) < 3 else []
         count = Counter(x for s in self.services for x in core.tools(s))
         self.tools = [name for name, n in count.most_common() if n >= WITH_MIN]
+        self.stored, self.charts = self.charts, self.pages()
+
+    def pages(self) -> dict[str, list]:
+        """The lists as visitors see them, one per question and region. What is stored each day stays as it was."""
+        c, past = self.charts, self.series["crux_kr"]
+        first = {i for i, points in past.items() if i != "_all" and past.get("_all") and [on for on, _ in points] == [past["_all"][-1][0]]}
+        part = lambda key, keep: rank.numbered([r for _, r in c[key] if keep(r)])  # noqa: E731
+        return {"sites/korea": c["sites/korea"], "sites/world": c["sites/world"],
+                "sites/rising": part("sites", lambda r: r[2].metric == "crux_kr"), "sites/rising-world": part("sites", lambda r: r[2].metric == "tranco"),
+                "sites/new": part("sites/korea", lambda r: r[1]["id"] in first), "sites/new-world": part("sites/world", lambda r: r[2].entered),
+                "apps": c["apps"], "apps/rising": c["apps/rising"], "apps/new": c["apps/new"],
+                "apps/korea": part("apps/iphone", lambda r: store_country(r[1]["stores"]["ios"]) == "kr"), "apps/iphone": c["apps/iphone"]}
 
     def group(self, section: str, key: str) -> list[dict]:
         side = self.web if section == "sites" else [s for s in self.services if "android" in s["use"] or "iphone" in s["use"]]
@@ -163,11 +190,9 @@ def moved(p: rank.Place, t: dict, lang: str, rough: bool = True) -> str:
 def stat(key: str, r: tuple, d: Site, p: Page, rough: bool = True) -> tuple[str, str]:
     """(main reading, line under it) for one row of one chart."""
     t, v = p.t, r[2]
-    if key == "sites/korea":  # the band is the heading above the rows
-        return moved(v, t, p.lang), ""
     if isinstance(v, rank.Place):
         return position(v, t, p.lang, rough), moved(v, t, p.lang, rough)
-    if key == "apps/iphone":
+    if key in ("apps/iphone", "apps/korea"):
         return f'<b>{t["ratings"].format(n=number(v, p.lang))}</b> <span class="where">{t["ratingslabel"]}</span>', ""
     if key == "apps/rising" and d.gains:
         return f'{UP}<b>{t["gained"].format(n=number(v[0], p.lang))}</b>', t["gainedlabel"].format(d=v[1])
@@ -262,25 +287,14 @@ def shop(s: dict, p: Page) -> str:
     return p.t["stars"].format(c=p.t["shops"].get(code, code.upper()))
 
 
-RISING_PAGES = ("sites", "sites/new")
-
-
-def rising_order(items: list, lang: str) -> list:
-    """Korean readers see the Korean list first, others the world list."""
-    return sorted(items, key=lambda x: (x[1][2].metric == "crux_kr") != (lang == "ko"))
-
-
 def rows(key: str, d: Site, p: Page, limit: int | None = None) -> str:
     items = d.charts[key]
     if key == "apps/iphone":  # stores differ in size, so each has its own order; the reader's store comes first
         items = sorted(items, key=lambda x: (store_country(x[1][1]["stores"]["ios"]) != ("kr" if p.lang == "ko" else "us"), -d.shops[store_country(x[1][1]["stores"]["ios"])]))
-    if key in RISING_PAGES:
-        items = rising_order(items, p.lang)
     head, body = None, ""
-    shared = Counter(place for place, _ in items) if key == "sites/korea" else {}
+    shared = Counter(place for place, _ in items) if key != "apps/iphone" else {}
     for n, (place, r) in enumerate(items[:limit]):
-        title = (p.t["bandhead"].format(n=number(r[2].value, p.lang)) if key == "sites/korea" else shop(r[1], p) if key == "apps/iphone"
-                 else p.t["risen"][r[2].metric].format(m=month_only(r[2].on, p.lang)) if key in RISING_PAGES else None)
+        title = shop(r[1], p) if key == "apps/iphone" else None
         if title != head:
             head = title
             body += f'<li class="band">{title}</li>'
@@ -320,7 +334,7 @@ def ld(data: dict) -> str:
 def shell(p: Page, d: Site, title: str, desc: str, body: str, *, nav: str = "", og: str = "og.png", data: Iterable[dict] = (), index: bool = True) -> str:
     t, other = p.t, "en" if p.lang == "ko" else "ko"
     alt = {"ko": SITE + p.path, "en": SITE + "en/" + p.path}
-    links = "".join(f'<a href="{p.link(k + "/")}"{" aria-current=true" if nav == k else ""}>{t["nav"][k]}</a>' for k in ("sites", "apps", "content"))
+    links = "".join(f'<a href="{p.link(front(k, p.lang) + "/")}"{" aria-current=true" if nav == k else ""}>{t["nav"][k]}</a>' for k in ("sites", "apps", "content", "ideas"))
     switch = p.up + ("en/" if other == "en" else "") + p.path or "./"
     foot = [(p.link("with/"), t["withindex"]), (p.link("about/"), t["how"]), (p.link("privacy/"), t["privacy"]), (p.link("terms/"), t["terms"]),
             (f"{REPO}/issues/new?template=add.yml", t["add"]), (f"{REPO}/issues/new?template=fix.yml", t["fix"])]
@@ -329,7 +343,7 @@ def shell(p: Page, d: Site, title: str, desc: str, body: str, *, nav: str = "", 
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">{"" if index else '<meta name="robots" content="noindex">'}
 <link rel="canonical" href="{alt[p.lang]}"><link rel="alternate" hreflang="ko" href="{alt["ko"]}"><link rel="alternate" hreflang="en" href="{alt["en"]}"><link rel="alternate" hreflang="x-default" href="{alt["en"]}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{t["name"]}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{alt[p.lang]}"><meta property="og:image" content="{SITE}{og}"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0c0c0e"><meta name="naver-site-verification" content="2b6fc7afbe295e04f0424a00a39a04aba1798fb4"><link rel="icon" href="{p.asset("favicon.svg")}" type="image/svg+xml">
+<meta name="theme-color" content="#ffffff"><meta name="naver-site-verification" content="2b6fc7afbe295e04f0424a00a39a04aba1798fb4"><link rel="icon" href="{p.asset("favicon.svg")}" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 {"".join(f'<link rel="stylesheet" href="{esc(f)}">' for f in FONTS)}<link rel="stylesheet" href="{p.asset("style.css")}">{"".join(map(ld, data))}</head><body>
 <a class="skip" href="#main">{t["skip"]}</a>
@@ -341,27 +355,24 @@ def shell(p: Page, d: Site, title: str, desc: str, body: str, *, nav: str = "", 
 
 # ---------- charts ----------
 
-def top_sites(d: Site, p: Page) -> str:
-    order = ("sites/korea", "sites/world") if p.lang == "ko" else ("sites/world", "sites/korea")
-    return next((k for k in order if d.charts[k]), order[0])
-
-
-def sorts(section: str, on: str, d: Site, p: Page, short: bool = False) -> str:
-    top = top_sites(d, p)
-    if section == "sites":
-        keys = [("sites", "sites"), (top, "top"), ("sites/new", "sites/new")]
-    else:
-        keys = [(k, k) for k in ("apps", "apps/rising", "apps/new") + (() if short else ("apps/iphone",))]
-    here = top if on in ("sites/korea", "sites/world") else on
-    return chips(((p.link(k + "/"), p.t["tabs"]["apps/pace" if label == "apps/rising" and not d.gains else label], k == here) for k, label in keys if d.charts[k]), "sorts")
+def switches(section: str, key: str, d: Site, p: Page) -> str:
+    """What is asked (top, rising, new) on the left, Korea or the world on the right. Each keeps the other's choice."""
+    views = {ask: {place: k for place, k in where.items() if (d.charts.get(k) if section != "content" else ask == "top" or d.recent)} for ask, where in VIEWS[section].items()}
+    here = next(((ask, place) for ask, where in views.items() for place, k in where.items() if k == key), ("", "korea" if p.lang == "ko" else "world"))
+    pills = [(p.link((where.get(here[1]) or next(iter(where.values()))) + "/"), p.t["pills"]["pace" if where.get("world") == "apps/rising" and not d.gains else ask], ask == here[0])
+             for ask, where in views.items() if where]
+    sides_ = [(p.link(k + "/"), p.t["region"][place], place == here[1]) for place, k in views.get(here[0], {}).items()]
+    return f'<div class="switches">{chips(pills, "seg")}{chips(sides_, "seg") if len(sides_) > 1 else ""}</div>'
 
 
 def kinds(section: str, on: str | None, d: Site, p: Page) -> str:
     """Category links under the sort tabs. On the front page (`on` is None) none of them is the current one."""
-    items = [(p.link(f"{section}/"), p.t["all"], on == "")]
+    items = [(p.link(front(section, p.lang) + "/"), p.t["all"], on == "")]
     items += [(p.link(f"{section}/{k}/"), p.t["groups"][k], on == k) for k in d.groups(section)]
     if section == "apps" and d.pc:
         items.append((p.link("apps/pc/"), p.t["groups"]["pc"], on == "pc"))
+    if section == "apps":
+        items.append((p.link("apps/iphone/"), p.t["tabs"]["apps/iphone"], on == "iphone"))
     return chips(items, "kinds")
 
 
@@ -369,7 +380,7 @@ def heading(key: str, d: Site, p: Page) -> tuple[str, str]:
     k = "apps/pace" if key == "apps/rising" and not d.gains else key
     looked = d.series["crux_kr"].get("_all", [])
     world = d.charts["sites/world"]
-    note = p.t["note"][k].format(month=month(looked[-1][0].isoformat(), p.lang) if looked else "", day=day(world[0][1][2].on, p.lang) if world else "")
+    note = p.t["note"][k].format(month=(month if k == "sites/korea" else lambda x, lang: month_only(date.fromisoformat(x), lang))(looked[-1][0].isoformat(), p.lang) if looked else "", day=day(world[0][1][2].on, p.lang) if world else "")
     return p.t["h"][k], note
 
 
@@ -384,17 +395,22 @@ def start(key: str, d: Site, p: Page) -> str:
     return f'<p class="play"><a href="{p.link("s/" + first["id"] + "/")}" data-start="{key}">{p.t["start"]}</a>{lucky}</p>'
 
 
+def head(key: str, title: str, d: Site, p: Page, level: str = "h1") -> str:
+    """The name of a list, how many it holds, and the month or day its figures are from."""
+    looked = d.series["crux_kr"].get("_all", [])
+    monthly = key in ("sites/korea", "sites/rising", "sites/new") and looked
+    when = p.t["ranked"].format(m=month_only(looked[-1][0], p.lang)) if monthly else day(d.day, p.lang)
+    return f'<{level} class="name">{title} <small>{p.t["size"][key.split("/")[0]].format(n=len(d.charts[key]))}, {when}</small></{level}>'
+
+
 def chart_page(key: str, d: Site, p: Page) -> str:
     title, note = heading(key, d, p)
     section, top = key.split("/")[0], [pick(r[1], "name", p.lang) for _, r in d.charts[key][:3]]
     long = p.t["charttitle"]["apps/pace" if key == "apps/rising" and not d.gains else key]   # the tab says "sites rising now"; a search result has to say what kind of sites
     desc = p.t["chartdesc"].format(a=top[0], b=top[1], c=top[2], note=note) if len(top) == 3 else note
-    body = f'<p class="lead">{p.t["h1"]}</p>{sorts(section, key, d, p)}{kinds(section, "", d, p)}<div class="title"><h1>{title}</h1>{start(key, d, p) if key not in ("sites/korea", "apps/iphone") else ""}</div><p class="note">{note}</p>'
-    if key in ("sites/korea", "sites/world"):
-        body += chips(((p.link(f"sites/{r}/"), p.t["region"][r], key.endswith(r)) for r in ("korea", "world") if d.charts[f"sites/{r}"]), "region")
-    body += rows(key, d, p)
-    if key == "sites/new" and d.also_new:
-        body += f'<h2>{p.t["alsonew"]}</h2><p class="note">{p.t["alsonewnote"]}</p>{grid(d.also_new, d, p)}'
+    below = len(note) > 90   # a long explanation waits under the list, so that No. 1 stays on the first screen
+    body = (f'{switches(section, key, d, p)}{kinds(section, "iphone" if key == "apps/iphone" else "", d, p)}{head(key, title, d, p)}{"" if below else f"""<p class="note">{note}</p>"""}'
+            f'{rows(key, d, p)}{f"""<p class="note">{note}</p>""" if below else ""}{start(key, d, p) if key != "apps/iphone" else ""}')
     if key == "apps/new":
         only = [r[1] for _, r in d.charts["apps/iphone"] if d.fresh(r[1]) and "android" not in r[1]["use"]]
         if only:
@@ -425,7 +441,7 @@ def sides(section: str, key: str, d: Site, p: Page) -> str:
 def group_page(section: str, key: str, d: Site, p: Page) -> str:
     count = len(d.pc if key == "pc" else d.group(section, key))
     title, note = p.t["grouptitle"][section][key].format(n=count), p.t["groupnote"][section]
-    body = f'<p class="lead">{p.t["h1"]}</p>{sorts(section, "", d, p)}{kinds(section, key, d, p)}{sides(section, key, d, p)}<h1>{title}</h1>'
+    body = f'{switches(section, "", d, p)}{kinds(section, key, d, p)}{sides(section, key, d, p)}<h1>{title}</h1>'
     if key == "pc":
         members, inner = d.pc, grid(d.pc, d, p)
     elif section == "sites":
@@ -513,28 +529,6 @@ def week_path(monday: date) -> str:
     return f"week/{y}-{w:02d}/"
 
 
-def shelf(key: str, d: Site, p: Page) -> str:
-    """One category on the front page: its most visited site beside its fastest riser.
-
-    A slot is left out rather than filled with a weaker product, and nothing with a failed link is put up front.
-    """
-    metric = "crux_kr" if p.lang == "ko" else "tranco"
-    members = {s["id"]: s for s in d.group("sites", key) if d.safe(s)}
-    known = [r[1] for _, r in d.charts["sites/korea" if metric == "crux_kr" else "sites/world"] if r[1]["id"] in members]
-    top = known[0] if known else None
-    rise = next((r for _, r in rising_order(d.charts["sites"], p.lang) if r[1]["id"] in members and r[1] is not top), None)
-    slots = ([("famous", top, position(d.places[top["id"]][metric], p.t, p.lang))] if top else [])
-    if rise:
-        slots.append(("rising", rise[1], position(rise[2], p.t, p.lang) + f'</p><p class="what">{moved(rise[2], p.t, p.lang)}'))
-    cells = ""
-    for label, s, reading in slots:
-        name = pick(s, "name", p.lang)
-        cells += (f'<li{" class=one" if len(slots) == 1 else ""}><a class="pic" href="{esc(target(s, False)[0])}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">{picture(s, d, p, True)}</a>'
-                  f'<div><p class="label {label}">{p.t["slot"][label]}</p><h3><a href="{p.link("s/" + s["id"] + "/")}">{esc(name)}</a>{age(s, p)}</h3><p class="what">{reading}</p></div></li>')
-    link = p.link(f"sites/{key}/")
-    return f'<section class="shelf"><h2><a href="{link}">{p.t["groups"][key]}</a><a href="{link}">{p.t["all"]}</a></h2><ul class="pair">{cells}</ul></section>' if cells else ""
-
-
 PICK = "pick/online-temples/"   # a hand-checked comparison; its facts live in words.py and carry the day they were checked
 PICK_CHECKED = date(2026, 12, 26)
 
@@ -552,7 +546,7 @@ def pick_page(d: Site, p: Page) -> str:
                   f'<dl>{"".join(f"<div><dt>{w['heads'][k]}</dt><dd>{esc(facts[k])}</dd></div>" for k in w["heads"])}</dl>'
                   f'<p class="note">{w["checked"].format(day=day(PICK_CHECKED, p.lang))}</p>{out(url, p.t["openlong"], p, name=name)}</div></li>')
     intro_ = w["intro"].format(day=day(PICK_CHECKED, p.lang))
-    back = f'<p class="crumb"><a href="{p.link("sites/")}">{p.t["nav"]["sites"]}</a> › <a href="{p.link("sites/play/")}">{p.t["groups"]["play"]}</a></p>'
+    back = f'<p class="crumb"><a href="{p.link(front("sites", p.lang) + "/")}">{p.t["nav"]["sites"]}</a> › <a href="{p.link("sites/play/")}">{p.t["groups"]["play"]}</a></p>'
     body = f'{back}<h1>{w["title"]}</h1><p class="note">{intro_}</p><ol class="picks">{cells}</ol>'
     return shell(p, d, f'{w["title"]} | {p.t["name"]}', intro_, body, nav="sites", og=chart_picture("pick"), data=[listing(w["title"], [d.by_id[i] for i in w["rows"] if i in d.by_id], p)])
 
@@ -562,30 +556,62 @@ def in_season(day_: date) -> bool:
     return (day_.month, day_.day) >= (12, 28) or (day_.month, day_.day) <= (1, 15)
 
 
+def ideas(d: Site) -> list[dict]:
+    """Everything with a picture, Korean and well documented first, the four groups taking turns."""
+    place = {r[1]["id"]: n for n, r in d.charts["sites/korea"]}
+    weight = lambda s: ((s.get("country") != "KR") * 4 + (s["id"] not in place) * 2 + (not s.get("buildTime")), place.get(s["id"], 999), s["id"])  # noqa: E731
+    lines = [sorted((s for s in d.services if group_of(s) == g and d.safe(s)), key=weight) for g in ("play", "life", "games", "tools")]
+    return [line[n] for n in range(max(map(len, lines))) for line in lines if n < len(line)]
+
+
+def wall(items: list[dict], d: Site, p: Page) -> str:
+    """The idea side: what it does comes first and large, its name second."""
+    place = {r[1]["id"]: n for n, r in d.charts["sites/korea" if p.lang == "ko" else "sites/world"]}
+    cells = ""
+    for n, s in enumerate(items):
+        app = "web" not in s["use"] and "pc" not in s["use"]
+        url, extra = target(s, app)
+        name, built = pick(s, "name", p.lang), pick(s, "buildTime", p.lang)
+        badge_ = f'<span class="nth">{p.t["nth"].format(n=place[s["id"]])}</span>' if s["id"] in place else ""
+        cells += (f'<li data-id="{s["id"]}" data-g="{group_of(s)}"><a class="pic" href="{esc(url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"{extra}>{picture(s, d, p, n < 6)}{badge_}</a>'
+                  f'<h3><a href="{p.link("s/" + s["id"] + "/")}">{esc(pick(s, "oneLiner", p.lang))}</a></h3><p class="what">{esc(name)}{age(s, p)}{f", {esc(built)}" if built else ""}</p></li>')
+    return f'<ul class="wall">{cells}</ul>'
+
+
+def ideas_page(d: Site, p: Page) -> str:
+    w, items = p.t["ideas"], ideas(d)
+    pick_ = "".join(f'<button type="button" data-pick="{k}"{" aria-pressed=true" if not k else " aria-pressed=false"}>{name}</button>' for k, name in [("", p.t["all"]), *((g, p.t["groups"][g]) for g in GROUPS)])
+    body = f'<h1 class="name">{w["title"]}</h1><p class="note">{w["why"]}</p><div class="picks-by" role="group">{pick_}</div>{wall(items, d, p)}'
+    return shell(p, d, f'{w["tab"]} | {p.t["name"]}', w["desc"].format(n=len(items)), body, nav="ideas", data=[listing(w["title"], items[:50], p)])
+
+
 def home(d: Site, p: Page) -> str:
-    t = p.t
-    season = f'<p class="season"><a href="{p.link(PICK)}">{t["pick"]["link"]}</a></p>' if in_season(d.day) else ""
+    """The chart itself, then what rose, what others make, what is new, apps and videos."""
+    t, top = p.t, front("sites", p.lang)
+    region = top.split("/")[1]
     sizes = {"s": len(d.web), "a": len(d.services) - len(d.web)}
-    body = f'<h1 class="lead">{t["h1"]}</h1><p class="note">{t["homenote"].format(**sizes)}</p>{kinds("sites", None, d, p)}{season}<div class="shelves">{"".join(shelf(k, d, p) for k in d.groups("sites"))}</div>'
-    past = weeks(d)
-    for key in ("sites", "apps"):
-        body += (f'<section class="block {key}"><h2><a href="{p.link(key + "/")}">{heading(key, d, p)[0]}</a></h2>{sorts(key, key, d, p, True)}{rows(key, d, p, 5 if key == "sites" else 6)}'
-                 f'<p class="all"><a href="{p.link(key + "/")}">{t["more"].format(x=t["nav"][key] if p.lang == "ko" else t["nav"][key].lower())}</a></p></section>')
-        if key == "apps":
-            continue
-        if d.news or d.climbers:
-            more = f'<a href="{p.link(week_path(past[0]))}">{t["pastweek"]}</a>' if past else ""
-            body += f'<section class="changes" data-news="{max((e["on"] for e in d.news), default="")}"><h2><span data-changed>{t["changes"] if d.news or not d.climbers else t["climbers"]}</span>{more}</h2>{event_list(d.news, d, p) if d.news else ""}'
-            if d.climbers:
-                body += (f'<h3 class="mini">{t["climbers"]}</h3>' if d.news else "") + event_list(d.climbers, d, p)
-            body += "</section>"
-        if len(d.listed) >= LISTED_MIN:  # one or two newcomers do not make a shelf
-            body += f'<section class="block"><h2>{t["newlisted"]}</h2>{grid([d.by_id[e["id"]] for e in d.listed[:4]], d, p)}</section>'
+    more = lambda key, text: f'<p class="all"><a href="{p.link(key + "/")}">{text}</a></p>'  # noqa: E731
+
+    def block(key: str, limit: int, extra: str = "") -> str:
+        if not d.charts.get(key):
+            return ""
+        return f'<section class="block"><h2><a href="{p.link(key + "/")}">{heading(key, d, p)[0]}</a><a class="to" href="{p.link(key + "/")}">{t["seeall"]}</a></h2>{extra}{rows(key, d, p, limit)}</section>'
+
+    count = len(d.charts[top])
+    body = (f'{switches("sites", top, d, p)}{head(top, heading(top, d, p)[0], d, p)}<div class="first">{rows(top, d, p, 10)}</div>'
+            f'{more(top, t["more"].format(x=t["size"]["sites"].format(n=count)))}')
+    if in_season(d.day):
+        body += f'<p class="season"><a href="{p.link(PICK)}">{t["pick"]["link"]}</a></p>'
+    body += block("sites/rising" if region == "korea" else "sites/rising-world", 4)
+    body += f'<section class="block"><h2><a href="{p.link("ideas/")}">{t["ideas"]["home"]}</a><a class="to" href="{p.link("ideas/")}">{t["seeall"]}</a></h2>{wall(ideas(d)[:4], d, p)}</section>'
+    body += block("sites/new" if region == "korea" else "sites/new-world", 4)
+    body += block("apps/korea" if region == "korea" else "apps", 5)
     some = [c for c in ordered("views", d) if c["platform"] == "youtube"][:4]
-    body += (f'<section class="block"><h2><a href="{p.link("content/")}">{t["h"]["content"]}</a></h2>{cards(some, "views", d, p)}'
-             f'<p class="all"><a href="{p.link("content/")}">{t["more"].format(x=t["nav"]["content"] if p.lang == "ko" else t["nav"]["content"].lower())}</a></p></section>')
-    body += f'<p class="all"><button type="button" data-lucky>{t["luckylong"]}</button></p>'
-    return shell(p, d, t["title"], t["desc"].format(**sizes), body, data=[{"@context": "https://schema.org", "@type": "WebSite", "name": t["name"], "url": SITE + ("en/" if p.lang == "en" else "")}])
+    body += f'<section class="block"><h2><a href="{p.link("content/")}">{t["h"]["content"]}</a><a class="to" href="{p.link("content/")}">{t["seeall"]}</a></h2>{cards(some, "views", d, p)}</section>'
+    past = weeks(d)
+    body += (f'<p class="all"><button type="button" data-lucky>{t["luckylong"]}</button></p><p class="note why">{t["ideas"]["why"]} {t["homenote"].format(**sizes)}'
+             f'{f""" <a href="{p.link(week_path(past[0]))}">{t["pastweek"]}</a>""" if past else ""}</p>')
+    return shell(p, d, t["title"], t["desc"].format(**sizes), body, nav="sites", data=[{"@context": "https://schema.org", "@type": "WebSite", "name": t["name"], "url": SITE + ("en/" if p.lang == "en" else "")}])
 
 
 def week_page(monday: date, d: Site, p: Page) -> str:
@@ -608,7 +634,8 @@ def week_page(monday: date, d: Site, p: Page) -> str:
 # ---------- content ----------
 
 CHART_MIN = 10_000  # below this a video is shown, but "most viewed" would be a strange thing to call it
-CONTENT = {"content": "views", "content/likes": "likes", "content/channels": "subscribers"}
+CONTENT = {"content": "views", "content/likes": "likes", "content/channels": "subscribers", "content/new": "views"}
+RECENT, RECENT_MIN = 30, 3
 
 
 def ordered(metric: str, d: Site) -> list[dict]:
@@ -650,11 +677,13 @@ def content_page(key: str, d: Site, p: Page, korea: bool = False) -> str:
     metric, live = CONTENT[key], bool(d.figures)
     title = p.t["h"][key if live else "content"]
     note = p.t["contentnote"].format(day=day(d.read_on, p.lang)) if live and d.read_on else p.t["note"]["content"]
-    items = [c for c in ordered(metric, d) if not korea or c["country"] == "KR"]
+    items = [c for c in (d.recent if key == "content/new" else ordered(metric, d)) if not korea or c["country"] == "KR"]
     if korea:
         title = f'{title} ({p.t["region"]["korea"]})'
     tube, rest = [c for c in items if c["platform"] == "youtube"], [c for c in items if c["platform"] != "youtube"]
-    body = (f'<p class="lead">{p.t["contentlead"]}</p>{chips(((p.link(k + "/" + ("korea/" if korea else "")), p.t["tabs"][k], k == key) for k in CONTENT), "sorts")}{chips(((p.link(key + "/"), p.t["all"], not korea), (p.link(key + "/korea/"), p.t["region"]["korea"], korea)), "kinds")}<h1>{title}</h1><p class="note">{note}</p>')
+    by = "" if key == "content/new" else chips(((p.link(k + "/" + ("korea/" if korea else "")), p.t["tabs"][k], k == key) for k in CONTENT if k != "content/new"), "kinds")
+    view = key if key == "content/new" else "content"
+    body = f'{switches("content", view + ("/korea" if korea else ""), d, p)}{by}<h1 class="name">{title}</h1><p class="note">{note}</p>'
     big = [c for c in tube if metric != "views" or not live or (d.figures.get(c["id"], {}).get("views") or 0) >= CHART_MIN]
     body += cards(big, metric, d, p)
     if less := [c for c in tube if c not in big]:
@@ -694,7 +723,7 @@ def steps(s: dict, d: Site, p: Page) -> str:
 
 def beside(s: dict, d: Site, p: Page) -> tuple[str, str, dict | None]:
     """(link to the list this product belongs to, its name with the place, the next product on it)."""
-    for key in ("sites", "sites/world", "sites/korea", "apps", "apps/iphone"):
+    for key in ("sites/korea", "sites/world", "apps", "apps/iphone"):
         ids = [r[1]["id"] for _, r in d.charts[key]]
         if s["id"] in ids:
             n = ids.index(s["id"])
@@ -721,10 +750,10 @@ def record(s: dict, d: Site, p: Page) -> str:
         texts.insert(0 if app else 1, badge(apple, name, p))
     buttons = "".join(texts)
     ranks = ""
-    for key in ("sites", "sites/new", "sites/korea", "sites/world", "apps", "apps/rising", "apps/new", "apps/iphone"):
+    for key in ("sites/korea", "sites/rising", "sites/new", "sites/world", "sites/rising-world", "sites/new-world", "apps", "apps/rising", "apps/new", "apps/iphone"):
         for place, r in d.charts[key]:
             if r[1]["id"] == i:
-                main, sub = (position(r[2], t, p.lang), moved(r[2], t, p.lang)) if key == "sites/korea" else stat(key, r, d, p, False)
+                main, sub = stat(key, r, d, p, False)
                 label = heading(key, d, p)[0] + (f" ({shop(s, p)})" if key == "apps/iphone" else "")
                 ranks += (f'<li><a href="{p.link(key + "/")}"><span class="name">{label}</span><b class="n">{t["nth"].format(n=place)}</b>'
                           f'<span class="stat"><span class="main">{main}</span>{f"<span class=sub>{sub}</span>" if sub else ""}</span></a></li>')
@@ -747,7 +776,7 @@ def record(s: dict, d: Site, p: Page) -> str:
     section, key = "sites" if "web" in s["use"] else "apps", "pc" if s["use"] == ["pc"] else group_of(s)
     shelf_ = p.link(f"{section}/{key}/") if key == "pc" or key in d.groups(section) else ""
     kind_ = f'<a href="{shelf_}">{t["groups"][key]}</a>' if shelf_ else t["groups"][key]
-    crumb = f'<p class="crumb"><a href="{p.link(section + "/")}">{t["nav"][section]}</a> › {kind_}</p>'
+    crumb = f'<p class="crumb"><a href="{p.link(front(section, p.lang) + "/")}">{t["nav"][section]}</a> › {kind_}</p>'
     after = f'<a class="next" href="{p.link("s/" + nxt["id"] + "/")}">{t["next"].format(name=esc(pick(nxt, "name", p.lang)))}</a>' if nxt else ""
     art = app and store_icon(s, d)
     body = (f'<article class="record{" isapp" if art else ""}" data-id="{i}"><nav class="flow"><a class="back" href="{p.link(back)}">{where}</a>{after}</nav>'
@@ -786,7 +815,7 @@ def search(d: Site, p: Page) -> str:
 def live(d: Site) -> dict:
     looked = d.series["crux_kr"].get("_all", [])
     return {"site": SITE, "on": d.day.isoformat(), "month": looked[-1][0].isoformat() if looked else "",
-            "listed": sorted(s["id"] for s in d.services), "stale": d.stale(), "top10": {k: [r[1]["id"] for _, r in v[:10]] for k, v in d.charts.items()}}
+            "listed": sorted(s["id"] for s in d.services), "stale": d.stale(), "top10": {k: [r[1]["id"] for _, r in v[:10]] for k, v in d.stored.items()}}
 
 
 def write(path: str, text: str) -> None:
@@ -811,17 +840,17 @@ def share_pictures(d: Site) -> None:
         if len(shown) < 6:
             return
         front = Image.open(ROOT / "static" / "og.png").convert("RGB")
-        front.paste((12, 12, 14), (0, 200, 1200, 630))
+        front.paste((255, 255, 255), (0, 200, 1200, 630))
         for n, i in enumerate(shown):
             front.paste(Image.open(THUMBS / f"{i}.webp").convert("RGB").resize((388, 218)), (6 + n % 3 * 400, 206 + n // 3 * 230))
         front.save(OUT / file, quality=84)
 
-    wishes = Image.new("RGB", (1200, 630), (12, 12, 14))
+    wishes = Image.new("RGB", (1200, 630), (255, 255, 255))
     for n, i in enumerate([i for i in T["ko"]["pick"]["rows"] if i in d.by_id][:4]):
         wishes.paste(Image.open(THUMBS / f"{i}.webp").convert("RGB").resize((596, 335)).crop((0, 11, 596, 324)), (n % 2 * 604, n // 2 * 317))
     wishes.save(OUT / "share" / "chart-pick.jpg", quality=84)
-    mosaic([r[1]["id"] for _, r in d.charts["sites"]], "og.png")
-    for key in ("sites", "sites/korea", "sites/world", "sites/new"):
+    mosaic([r[1]["id"] for _, r in d.charts["sites/korea"]], "og.png")
+    for key in ("sites/korea", "sites/world", "sites/rising", "sites/new"):
         mosaic([r[1]["id"] for _, r in d.charts[key]], f'share/chart-{key.replace("/", "-")}.jpg')
     for key in d.groups("sites"):
         mosaic([s["id"] for s in sorted(d.group("sites", key), key=lambda s: (d.best(s), s["id"]))], f"share/chart-sites-{key}.jpg")
@@ -859,13 +888,14 @@ def main() -> int:
             page(f"{section}/{key}/", lambda p: group_page(section, key, d, p))
     for old, new in MOVED.items():  # addresses that were published once keep working
         for lang in LANGS:
-            p, to = Page(lang, old + "/"), SITE + ("en/" if lang == "en" else "") + new + "/"
+            p, to = Page(lang, old + "/"), SITE + ("en/" if lang == "en" else "") + front(new, lang) + "/"
             write(p.full + "index.html", f'<!doctype html><html lang="{lang}"><meta charset="utf-8"><meta http-equiv="refresh" content="0; url={to}"><link rel="canonical" href="{to}"><title>{T[lang]["name"]}</title><a href="{to}">{T[lang]["home"]}</a></html>')
     page(PICK, lambda p: pick_page(d, p))
     page("with/", lambda p: with_index(d, p))
     for name in d.tools:
         page(f"with/{slug(name)}/", lambda p: with_page(name, d, p))
-    for key in CONTENT:
+    page("ideas/", lambda p: ideas_page(d, p))
+    for key in [k for k in CONTENT if k != "content/new" or d.recent]:
         page(key + "/", lambda p: content_page(key, d, p))
         page(key + "/korea/", lambda p: content_page(key, d, p, True))
     for monday in weeks(d):

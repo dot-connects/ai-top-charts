@@ -49,7 +49,7 @@ def read(content: list[dict], key: str) -> dict:
             out[c["id"]] = {"gone": True}
         elif c["type"] == "post":
             out[c["id"]] = {"views": count(v["statistics"], "viewCount"), "likes": count(v["statistics"], "likeCount"),
-                            "title": v["snippet"]["title"], "channel": v["snippet"]["channelTitle"]}
+                            "title": v["snippet"]["title"], "channel": v["snippet"]["channelTitle"], "on": v["snippet"].get("publishedAt", "")[:10]}
         else:
             picture = ch["snippet"]["thumbnails"].get("medium", {}).get("url", "")
             out[c["id"]] = {"subscribers": None if ch["statistics"].get("hiddenSubscriberCount") else count(ch["statistics"], "subscriberCount"),

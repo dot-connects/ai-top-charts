@@ -12,6 +12,16 @@
 | 2026-12-25 | Sentences on the home and story pages count people or accounts only | Mixing plays and downloads inflated the claims |
 | 2026-12-25 | GitHub and npm downloads never decide the size | Updates and bots are counted in them |
 | 2026-12-25 | We never sum figures ourselves, even when each part is published | The method page promises no computed numbers |
+## 2026-12-27: version 4, the chart is the home
+
+- The operator chose the plain ranking table out of four clickable mockups, on white with another accent than orange. Blue is the first choice; the accent is four values at the top of `static/style.css` (plus the icon and `og.png`).
+- `VIEWS` in build.py: section x (top, rising, new) x (Korea, world). A region without an honest source is left out: Google Play gives one worldwide number, so apps rising and new have no Korean list, and "top apps in Korea" is by ratings in the Korean App Store.
+- Site "new" is the first month in the Korean ranks, said so on the page. It is not a release date.
+- Videos have no rising list: gains from stored counts are derived data, which needs YouTube's approval. "Last 30 days" by today's public count is the new list, and shows only when three or more qualify.
+- `ideas/` (구경) puts what a product does before its name, because the site exists to see what others make.
+- What is stored each day and what guard.py watches did not change (`d.stored`). `/sites/` forwards to the top list.
+- No list is called TOP 100 before it holds 100.
+
 ## 2026-12-27: every list counts from 1
 
 - The operator read "top 50,000" as our own place. Our place is now the large numeral at the left of every row; the band is small and says "한국 상위 5만".
