@@ -36,7 +36,7 @@ STORES = ("apps.apple.com", "play.google.com", "store.steampowered.com", "github
 FOREIGN = ("bilibili.com", "game.binaryworld.kr", "nkworks-games.com", "ytlab.site")
 GIVE_UP = 5  # failures in a row: the source is down, and waiting for the rest would cost the whole run
 # Tranco only knows registered domains, so products on these hosts have no rank of their own there.
-SHARED = ("vercel.app", "github.io", "netlify.app", "lovable.app", "replit.app", "pages.dev", "workers.dev", "web.app",
+SHARED = ("chatgpt.site", "vercel.app", "github.io", "netlify.app", "lovable.app", "replit.app", "pages.dev", "workers.dev", "web.app",
           "firebaseapp.com", "streamlit.app", "base44.app", "onrender.com", "fly.dev", "itch.io", "bolt.host",
           "manus.space", "emergent.host", "herokuapp.com", "toss.im", "notion.site", "oopy.io")
 

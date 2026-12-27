@@ -12,6 +12,14 @@
 | 2026-12-25 | Sentences on the home and story pages count people or accounts only | Mixing plays and downloads inflated the claims |
 | 2026-12-25 | GitHub and npm downloads never decide the size | Updates and bots are counted in them |
 | 2026-12-25 | We never sum figures ourselves, even when each part is published | The method page promises no computed numbers |
+## 2026-12-28: sites known by an AI builder's address
+
+- 73 Korean-list sites on chatgpt.site, lovable.app and base44.app were added after hand checks. Such an address is given out only by the builder, so it is the evidence, and the product's page says so (`aiEvidence.label`).
+- It is weaker than a maker's word, and half of these sites leave the list within a month. So one enters the top list only from the top 100,000, or once it has been ranked in two months; until then it is in the new list only.
+- `tag` / `tagEn`: fan-made products carry "팬이 만든 것" and a name tile, never the owner's artwork.
+- Held: class pages on chatgpt.site (its terms bar sites aimed at children under 13), pages that ask a pupil for a school name, one that is moving to a new address, and a maker's own link page.
+- `chatgpt.site` is a shared host: its world rank belongs to the platform.
+
 ## 2026-12-27: version 4, the chart is the home
 
 - The operator chose the plain ranking table out of four clickable mockups, on white with another accent than orange. Blue is the first choice; the accent is four values at the top of `static/style.css` (plus the icon and `og.png`).

@@ -74,5 +74,17 @@ class Categories(unittest.TestCase):
             self.assertGreaterEqual(within(rank), rank)
 
 
+class BuilderAddresses(unittest.TestCase):
+    def test_one_month_low_in_the_list_waits_in_the_new_list(self) -> None:
+        import build
+        d = build.Site(core.load())
+        months = [on for on, _ in d.series["crux_kr"]["_all"]]
+        for _, r in d.charts["sites/korea"]:
+            if r[1]["aiEvidence"].get("label") and r[2].value > 100_000:
+                self.assertNotEqual([on for on, _ in d.series["crux_kr"][r[1]["id"]]], months[-1:], r[1]["id"])
+        shown = {r[1]["id"] for k in ("sites/korea", "sites/new") for _, r in d.charts[k]}
+        self.assertEqual({r[1]["id"] for _, r in d.stored["sites/korea"]} - shown, set())
+
+
 if __name__ == "__main__":
     unittest.main()

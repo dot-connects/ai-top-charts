@@ -17195,5 +17195,2395 @@
   "use": [
    "web"
   ]
+ },
+ {
+  "id": "atlas-passive-planner-in-korean",
+  "name": "아틀라스 한국어 패시브 플래너",
+  "nameEn": "Atlas Passive Planner in Korean",
+  "country": null,
+  "url": "https://atlas-korean-woonggyu.opaljelly36.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "PoE 아틀라스 패시브 트리를 짜고 저장하는 플래너",
+  "oneLinerEn": "Plan and save a Path of Exile atlas passive tree",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "three-kingdoms-deck-builder",
+  "name": "삼국지: 천하결전 덱 빌더",
+  "nameEn": "Three Kingdoms Deck Builder",
+  "country": null,
+  "url": "https://cheonha-deck-lab.troyboy86.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "보유한 장수와 전법으로 게임 덱을 찾고 편성하는 도구",
+  "oneLinerEn": "Find and build game decks from your generals and tactics",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "forever-profession-guide",
+  "name": "포에버 전문기술 가이드",
+  "nameEn": "Forever Profession Guide",
+  "country": null,
+  "url": "https://forever-professions-kr-pvp.ornateglobe3.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "게임 전문기술 숙련 경로와 재료비를 확인하는 가이드",
+  "oneLinerEn": "Check game profession leveling routes and their material costs",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "metel-online",
+  "name": "메테르 온라인",
+  "nameEn": "Metel Online",
+  "country": null,
+  "url": "https://metel-world-archive.dddeodhkd.chatgpt.site/",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "가상현실 게임 세계의 인물·길드·지역을 읽는 설정집",
+  "oneLinerEn": "Read about characters, guilds and regions of a fictional game world",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "nikke-damage-calculator",
+  "name": "빵산기",
+  "nameEn": "NIKKE Damage Calculator",
+  "country": null,
+  "url": "https://nk.ddurreg.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "니케 스쿼드를 짜고 예상 대미지를 계산하는 도구",
+  "oneLinerEn": "Build a NIKKE squad and estimate its expected damage",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "riren-agent-test",
+  "name": "리렌 요원 테스트",
+  "nameEn": "Riren Agent Test",
+  "country": null,
+  "url": "https://riren-agent-quiz.wellcurlew8.chatgpt.site/",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "상황 질문에 답해 닮은 발로란트 요원을 알아보는 테스트",
+  "oneLinerEn": "Answer situation questions to find your matching Valorant agent",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "pokemon-in-11-questions",
+  "name": "ポケモン11問",
+  "nameEn": "Pokémon in 11 Questions",
+  "country": null,
+  "url": "https://poke-deduce.amused-seed-1848.chatgpt.site/",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "떠올린 포켓몬을 예·아니요 질문으로 맞히는 퀴즈",
+  "oneLinerEn": "Think of a Pokémon and answer yes-no questions until guessed",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "aha-time-calculator",
+  "name": "아하타임 계산기",
+  "nameEn": "Aha Time Calculator",
+  "country": null,
+  "url": "https://aha-time-calculator-sff.cloudymelon3.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "캐릭터 속도를 넣어 아하타임 속도를 계산하는 도구",
+  "oneLinerEn": "Enter character speeds to calculate Aha Time speed",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "cloud-cruise",
+  "name": "云上巡航",
+  "nameEn": "Cloud Cruise",
+  "country": null,
+  "url": "https://ai-dafeiji.bhrx765.chatgpt.site/",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "비행기를 끌어 탄막을 피하고 드론을 격추하는 슈팅 게임",
+  "oneLinerEn": "Drag a plane to dodge bullets and shoot down drones",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "car-production-process",
+  "name": "자동차 생산공정",
+  "nameEn": "Car Production Process",
+  "country": null,
+  "url": "https://anchor-auto-factory.anchor24hr.chatgpt.site/",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "자동차가 조립되는 공정을 3D로 살펴보는 시뮬레이터",
+  "oneLinerEn": "3D simulator for exploring how a car is assembled",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "floor",
+  "name": "FLOOR",
+  "nameEn": "FLOOR",
+  "country": null,
+  "url": "https://anchor-factory-walk-3d.anchor24hr.chatgpt.site/",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "가상 공장을 둘러보며 반도체 제조 공정을 배우는 시뮬레이터",
+  "oneLinerEn": "Explore a virtual factory to learn how semiconductors are made",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "trailblaze-companion",
+  "name": "개척의 동료",
+  "nameEn": "Trailblaze Companion",
+  "country": null,
+  "url": "https://astral-compass.fjtora.chatgpt.site/",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "선택형 질문에 답해 닮은 스타레일 캐릭터를 찾는 성향 테스트",
+  "oneLinerEn": "Answer choices to find which Star Rail character resembles you",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "speech-bubble-workshop",
+  "name": "말풍선 공방",
+  "nameEn": "Speech Bubble Workshop",
+  "country": null,
+  "url": "https://balloon-studio.fit-charm-3959.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "이미지에 말풍선과 대사를 넣어 만화를 만드는 편집기",
+  "oneLinerEn": "Add speech bubbles and dialogue to images to make comics",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "awakened-ability-assessment-system",
+  "name": "異災局 발현자 능력 판정 시스템",
+  "nameEn": "Awakened Ability Assessment System",
+  "country": null,
+  "url": "https://character-intro-studio.tkfkdakqjq12.chatgpt.site/",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "가상 세계관 속 나의 고유 능력과 등급 판정받기",
+  "oneLinerEn": "Get an ability and rank in a fictional disaster-response world",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "tangram",
+  "name": "칠교놀이",
+  "nameEn": "Tangram",
+  "country": null,
+  "url": "https://chilgyo-story.lively-charm-6957.chatgpt.site/",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "글 조각을 끌어 정사각형을 맞추는 괴담 퍼즐",
+  "oneLinerEn": "Drag pieces of text into a square in a horror puzzle",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "aven-official-archive",
+  "name": "AVEN 공식 아카이브",
+  "nameEn": "AVEN Official Archive",
+  "country": null,
+  "url": "https://chrome-heart-idol.azureibex20.chatgpt.site/",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "가상 아이돌 그룹의 멤버와 음악, 활동 기록 둘러보기",
+  "oneLinerEn": "Browse a fictional pop group's members, music and career archive",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "crystal-memories",
+  "name": "クリスタルの記憶",
+  "nameEn": "Crystal Memories",
+  "country": null,
+  "url": "https://crystal-memories14.lissomecorgi16.chatgpt.site/",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "FFXIV 작명 규칙으로 또 하나의 이름을 찾아보는 팬 놀이",
+  "oneLinerEn": "Discover another character name based on FFXIV naming rules",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "cu-stacked-discount-calculator",
+  "name": "CU 중복할인 계산기",
+  "nameEn": "CU Stacked Discount Calculator",
+  "country": null,
+  "url": "https://cu-discount-check.xtpn-01.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "편의점 구매 금액과 할인수단을 골라 결제액을 계산하는 도구",
+  "oneLinerEn": "Enter purchase amounts, pick discounts, and see the final price",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "dokkaebi-world-drop-guide",
+  "name": "도깨비의세계 · 드랍 도감",
+  "nameEn": "Dokkaebi World Drop Guide",
+  "country": null,
+  "url": "https://dokkaebi-loot-guide.soraka92.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "게임 몬스터의 드랍 확률과 아이템 획득처 검색 도감",
+  "oneLinerEn": "Look up monster drop rates and item sources for a game",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "dps-lab-growth-calculator",
+  "name": "DPS LAB 성장 계산기",
+  "nameEn": "DPS LAB Growth Calculator",
+  "country": null,
+  "url": "https://dps-calc.admirableglove4.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "게임 스탯과 보주의 성장 효율을 따져 보는 계산기",
+  "oneLinerEn": "Calculate which game upgrades give the most growth",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "civil-service-social-studies-archive",
+  "name": "공무원 사회 기출창고",
+  "nameEn": "Civil Service Social Studies Archive",
+  "country": null,
+  "url": "https://drivers-exam-room.adept-elm-2573.chatgpt.site/",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "공무원 사회 과목 기출문제를 풀고 오답을 복습하는 자료실",
+  "oneLinerEn": "Practice past civil service social studies questions and review mistakes",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "common-era-217-world-chronicle",
+  "name": "공용력 217년",
+  "nameEn": "Common Era 217 World Chronicle",
+  "country": null,
+  "url": "https://edge-of-world-atlas-217.eunbeada.chatgpt.site/",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "판타지 세계의 지도, 인물, 생물을 읽는 설정집",
+  "oneLinerEn": "Explore a fantasy world's places, characters and creatures",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "age-of-warlords",
+  "name": "군웅의 시대",
+  "nameEn": "Age of Warlords",
+  "country": null,
+  "url": "https://era-of-warlords.windowsce.chatgpt.site/",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "삼국시대 세력을 골라 천하를 다투는 턴제 전략 게임",
+  "oneLinerEn": "Pick a Three Kingdoms faction and conquer the map in turns",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "fc27-tactics-board-v2",
+  "name": "FC27 전술 보드 V2",
+  "nameEn": "FC27 Tactics Board V2",
+  "country": null,
+  "url": "https://fc27-tactics.nam33star.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "축구 게임 포메이션과 선수 역할을 짜 보는 전술 보드",
+  "oneLinerEn": "Set formations and player roles for a football video game",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "forklift-license-practical-simulator",
+  "name": "지게차운전기능사 실기 시뮬레이터",
+  "nameEn": "Forklift License Practical Simulator",
+  "country": null,
+  "url": "https://forklift-course-3d.beautifulgoat.chatgpt.site/",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "지게차 운전 실기 시험을 화면에서 연습하는 시뮬레이터",
+  "oneLinerEn": "Practice the forklift driving license test in a simulator",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "fruit-daifuku-studio",
+  "name": "과일 찹쌀떡 연구소",
+  "nameEn": "Fruit Daifuku Studio",
+  "country": null,
+  "url": "https://fruit-daifuku-studio.fast-calf-5963.chatgpt.site/",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "색과 속을 골라 과일 찹쌀떡을 만드는 3D 놀이",
+  "oneLinerEn": "Make fruit mochi in 3D, choosing colors and fillings",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "just-a-tower-climbing-rpg",
+  "name": "그저 탑 오르는 RPG",
+  "nameEn": "Just a Tower-Climbing RPG",
+  "country": null,
+  "url": "https://geutap.jeon921129.chatgpt.site/",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "타입과 무기를 골라 백 층의 탑을 오르는 RPG",
+  "oneLinerEn": "Pick a type and weapon and climb a tall tower",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "gpt-image-restore",
+  "name": "GPT Image Restore",
+  "nameEn": "GPT Image Restore",
+  "country": null,
+  "url": "https://gpt-image-restore.hehee9.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "GPT Image 그림의 격자 무늬와 얼룩을 줄이는 도구",
+  "oneLinerEn": "Clean up patterns and blotches in GPT Image pictures",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "dmz-hajin-tactical-map",
+  "name": "DMZ · 하진 전술 지도",
+  "nameEn": "DMZ Hajin Tactical Map",
+  "country": null,
+  "url": "https://hajin-dmz-tac-569589.xcg6gjszfw.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "게임 속 하진 지역의 열쇠·아이템·장소를 찾는 지도",
+  "oneLinerEn": "Search a game map for keys, items and places",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "hero-management-bureau",
+  "name": "히어로 관리국",
+  "nameEn": "Hero Management Bureau",
+  "country": null,
+  "url": "https://herosafe.heu03001.chatgpt.site/",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "히어로와 빌런 세계관의 인물과 지역을 둘러보는 안내서",
+  "oneLinerEn": "Explore characters and places in a hero and villain world",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "genie-slide-design-prompt-generator",
+  "name": "지니 슬라이드 디자인 프롬프트 생성기",
+  "nameEn": "Genie Slide Design Prompt Generator",
+  "country": null,
+  "url": "https://jini-slide-prompt-v2.bakkasno20.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "슬라이드 디자인 스타일을 골라 프롬프트를 복사하는 도구",
+  "oneLinerEn": "Pick a slide design style and copy its prompt",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "com2us-baseball-v26-squad-maker",
+  "name": "컴프야V26 스쿼드 메이커",
+  "nameEn": "Com2uS Baseball V26 Squad Maker",
+  "country": null,
+  "url": "https://kbo-v26-squadmaker.lbhbase434031.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "야구 게임 선수 카드를 골라 라인업을 짜는 도구",
+  "oneLinerEn": "Pick player cards and build lineups for a baseball game",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "yeongja-s-kitchen-kimchi-calculator",
+  "name": "영자씨의부엌 김치 계산기",
+  "nameEn": "Yeongja's Kitchen Kimchi Calculator",
+  "country": null,
+  "url": "https://kimjang-kitchen-calculator.gleamingmarch.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "절임배추 무게를 골라 김장 재료와 육수 양을 계산하는 도구",
+  "oneLinerEn": "Pick salted cabbage weight to get kimchi ingredient and broth amounts",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "korea-manufacturer-map",
+  "name": "전국 제조기업 지도",
+  "nameEn": "Korea Manufacturer Map",
+  "country": null,
+  "url": "https://korea-manufacturing-atlas-anchor24hr.anchor24hr.chatgpt.site/",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "지역별 제조기업과 채용 공고를 찾아보는 지도",
+  "oneLinerEn": "Browse manufacturers and job openings by region on a map",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "imperial-lancaster-academy",
+  "name": "황립 란카스터 아카데미",
+  "nameEn": "Imperial Lancaster Academy",
+  "country": null,
+  "url": "https://lancaster.heu03001.chatgpt.site/",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "판타지 아카데미의 인물과 지역, 학교생활을 읽는 세계관 안내서",
+  "oneLinerEn": "Read about the characters and places of a fantasy academy",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "last-signal-3-0",
+  "name": "LAST SIGNAL 3.0",
+  "nameEn": "LAST SIGNAL 3.0",
+  "country": null,
+  "url": "https://last-signal.naitoria.chatgpt.site/",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "적을 처치해 강해지며 보스를 잡는 로그라이크 게임",
+  "oneLinerEn": "Fight enemies, grow stronger and defeat bosses in a roguelike game",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "lineage-m-symbol-copy-tool",
+  "name": "리니지M 특수문자 복사 도구",
+  "nameEn": "Lineage M Symbol Copy Tool",
+  "country": null,
+  "url": "https://lineagem-special-copy.mmh20002.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "게임 호칭·채팅용 특수문자를 골라 복사하는 도구",
+  "oneLinerEn": "Pick and copy special characters for in-game player titles and chat",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "malatang-exact-budget-challenge",
+  "name": "麻辣湯ぴったりチャレンジ",
+  "nameEn": "Malatang Exact Budget Challenge",
+  "country": null,
+  "url": "https://malatang.racinghorse64.chatgpt.site/",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "예산을 넘지 않게 마라탕 재료를 담아 금액을 맞추는 게임",
+  "oneLinerEn": "Fill a malatang bowl close to your budget without going over",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "dash-lab-mini-4wd-racing",
+  "name": "DASH LAB · 미니카 레이싱",
+  "nameEn": "DASH LAB Mini 4WD Racing",
+  "country": null,
+  "url": "https://mini4wd-dash-lab.feelkr.chatgpt.site/",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "미니카를 사서 튜닝하고 대회에 도전하는 레이싱 게임",
+  "oneLinerEn": "Buy, tune and race toy mini cars through tournaments",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "mireo-secret-word",
+  "name": "밀어",
+  "nameEn": "Mireo: Secret Word",
+  "country": null,
+  "url": "https://mireo-secret-word.swoonycoin256.chatgpt.site/",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "단어의 의미 유사도를 단서로 숨은 단어를 맞히는 게임",
+  "oneLinerEn": "Guess a hidden Korean word using meaning-similarity clues",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "motion-prompt",
+  "name": "Motion Prompt",
+  "nameEn": "Motion Prompt",
+  "country": null,
+  "url": "https://motion-prompt-ssaengcho.soldaeng-guri.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "모션 효과를 눈으로 비교하고 명령문을 복사하는 사전",
+  "oneLinerEn": "Compare motion graphic effects and copy a command for each",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "what-kind-of-murder-mystery-player-am-i",
+  "name": "나는 어떤 머미러?",
+  "nameEn": "What Kind of Murder Mystery Player Am I?",
+  "country": null,
+  "url": "https://mumi-type-eco.inventiveboar.chatgpt.site/",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "질문에 답해 머더미스터리 취향 유형을 알아보는 검사",
+  "oneLinerEn": "Answer questions to find your murder mystery player type",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "musou-game-info-archive",
+  "name": "거점병장의 무쌍 정보 자료실",
+  "nameEn": "Musou Game Info Archive",
+  "country": null,
+  "url": "https://mussangdb.afootcanopy1.chatgpt.site/",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "무쌍 게임의 무장, 전장 지도, 무기 공략 찾아보기",
+  "oneLinerEn": "Look up characters, battle maps and weapons for Musou games",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "let-s-bake-baumkuchen",
+  "name": "바움쿠헨, 구워요",
+  "nameEn": "Let's Bake Baumkuchen",
+  "country": null,
+  "url": "https://nanako-baumkuchen.fast-calf-5963.chatgpt.site/",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "반죽을 담가 돌려 구우며 겹을 쌓는 3D 바움쿠헨 게임",
+  "oneLinerEn": "Dip, turn and bake layers to make a 3D baumkuchen",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "son-in-law-of-the-northern-grand-duchy",
+  "name": "북부 대공가 데릴사위",
+  "nameEn": "Son-in-Law of the Northern Grand Duchy",
+  "country": null,
+  "url": "https://northern-ducal-vow.heu03001.chatgpt.site/",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "정략혼 로맨스 판타지의 세계관과 등장인물 읽기",
+  "oneLinerEn": "Read the world and characters of an arranged-marriage fantasy romance",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "one-punch-man-character-guide",
+  "name": "원펀맨 캐릭터 도감",
+  "nameEn": "One Punch Man Character Guide",
+  "country": null,
+  "url": "https://opm-character-notebook.shinnybear.chatgpt.site/",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "원펀맨 게임 캐릭터를 검색하고 정보를 보는 도감",
+  "oneLinerEn": "Search and browse character details for a One Punch Man game",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "runaway-plate",
+  "name": "暴走プレート",
+  "nameEn": "Runaway Plate",
+  "country": null,
+  "url": "https://plate-panic-gym.ardent-curry-7878.chatgpt.site/",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "굴러가는 원판을 조종해 헬스장을 질주하는 3D 추격 게임",
+  "oneLinerEn": "Steer a rolling weight plate through a gym chase",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "lucky-defense-guide-and-community",
+  "name": "파워나갔다 운빨존많겜의 모든것",
+  "nameEn": "Lucky Defense Guide and Community",
+  "country": null,
+  "url": "https://powernagatda-official-member-club.tkd9369.chatgpt.site/",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "운빨존많겜 도감과 공략을 찾아보고 티어표를 만드는 곳",
+  "oneLinerEn": "Look up Lucky Defense game data and build tier lists",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "random-dice-2-fan-site",
+  "name": "랜덤다이스2 팬 사이트",
+  "nameEn": "Random Dice 2 Fan Site",
+  "country": null,
+  "url": "https://powernagatda-random-dice-2.tkd9369.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "랜덤다이스2 주사위 정보 찾기, 티어표와 트리 계산",
+  "oneLinerEn": "Look up game dice, build tier lists, plan upgrade costs",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "primarch",
+  "name": "PRIMARCH",
+  "nameEn": "PRIMARCH",
+  "country": null,
+  "url": "https://primarch-inner-archive.sim-men.chatgpt.site/",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "질문에 답해 나와 닮은 프라이마크를 찾는 성향 테스트",
+  "oneLinerEn": "Answer questions to find which Primarch you resemble",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "ai-resource-library",
+  "name": "AI 자료실",
+  "nameEn": "AI Resource Library",
+  "country": null,
+  "url": "https://promptwhat-ai-library.promptwhatt.chatgpt.site/",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "AI 프롬프트와 제작 가이드를 검색해 읽는 자료실",
+  "oneLinerEn": "Search and read AI prompts and how-to guides",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "quanah-3l-set-solver",
+  "name": "Quanah 3L Set Solver",
+  "nameEn": "Quanah 3L Set Solver",
+  "country": null,
+  "url": "https://quanah-libae-solver.dustypepper1.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "보유한 게임 장비를 등록해 목표에 가까운 조합 찾기",
+  "oneLinerEn": "Enter your game gear and find the best set combination",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "raid-planner",
+  "name": "공대플래너",
+  "nameEn": "Raid Planner",
+  "country": null,
+  "url": "https://raidplanner.inventivebeam.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "공격대 일정을 맞추고 자료를 나누는 플래너",
+  "oneLinerEn": "Plan raid group schedules and share posts with members",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "click-laptop-picker",
+  "name": "딸깍",
+  "nameEn": "Click Laptop Picker",
+  "country": null,
+  "url": "https://reviewmachine-laptop-guide.ttlab.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "용도와 예산을 골라 맞는 노트북을 추천받는 도구",
+  "oneLinerEn": "Pick your uses and budget to get laptop suggestions",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "rim-mod-atlas",
+  "name": "림도감",
+  "nameEn": "RIM MOD ATLAS",
+  "country": null,
+  "url": "https://rim-qol-atlas.dooroodoodoo.chatgpt.site/",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "이름이나 원하는 기능으로 림월드 모드를 찾는 도감",
+  "oneLinerEn": "Search RimWorld mods by name, feature or in-game problem",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "robot-lab",
+  "name": "ROBOT LAB",
+  "nameEn": "ROBOT LAB",
+  "country": null,
+  "url": "https://robot-hc06-controller.ghost8965.chatgpt.site/",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "메카넘 바퀴 로봇의 움직임을 코드와 모의 주행으로 익히기",
+  "oneLinerEn": "Learn mecanum robot movement through code and a driving simulation",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "rune-auto-recommender",
+  "name": "룬자동추천기",
+  "nameEn": "Rune Auto Recommender",
+  "country": null,
+  "url": "https://rune-mate-s2.nyangdd.chatgpt.site/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "보유한 룬을 골라 직업별 추천 조합을 확인하는 도구",
+  "oneLinerEn": "Pick owned runes to get a recommended build for your class",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "a-sage-s-memoir",
+  "name": "어느 현자의 비망록",
+  "nameEn": "A Sage's Memoir",
+  "country": null,
+  "url": "https://sage-memoir.eldorant555.chatgpt.site/",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "판타지 세계관의 인물, 지도, 화첩, 영상 둘러보기",
+  "oneLinerEn": "Explore a fantasy world's characters, maps, art galleries and videos",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "sambaek-wiki",
+  "name": "삼백위키",
+  "nameEn": "Sambaek Wiki",
+  "country": null,
+  "url": "https://sambaekwiki-switch-archive.hooundev.chatgpt.site/",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "키보드 스위치를 검색해 리뷰와 타건 영상을 찾는 백과사전",
+  "oneLinerEn": "Search keyboard switches and open their reviews and typing-sound videos",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "a-day-in-seoul",
+  "name": "서울의 하루",
+  "nameEn": "A Day in Seoul",
+  "country": null,
+  "url": "https://seoul-one-day-many-stories.pegeechmco.chatgpt.site/",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "장면을 넘기며 취향대로 골라 보는 서울 여행 안내",
+  "oneLinerEn": "Flip through Seoul sightseeing scenes and pick what suits you",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "study-life",
+  "name": "공부 인생",
+  "nameEn": "Study Life",
+  "country": null,
+  "url": "https://study-life-hyunsu-20261119.chivalrousfruit8.chatgpt.site/",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "한 살부터 수능까지 능력치를 키우는 성장 게임",
+  "oneLinerEn": "Raise a character's stats from infancy to the college entrance exam",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "wow-class-personality-test",
+  "name": "WOW 직업 성향 테스트",
+  "nameEn": "WoW Class Personality Test",
+  "country": null,
+  "url": "https://yangjirap-wow-job-test.ridgetrading-7412.chatgpt.site/",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "문항에 답해 나에게 어울리는 와우 직업을 찾는 성향 테스트",
+  "oneLinerEn": "Answer questions to find which Warcraft class suits you",
+  "maker": null,
+  "aiTools": [
+   "ChatGPT"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+   "kind": "badge",
+   "label": "ChatGPT Sites로 공개한 곳",
+   "labelEn": "Published with ChatGPT Sites"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "dokbak-tour-travel-map",
+  "name": "독박투어 여행 지도",
+  "nameEn": "Dokbak Tour Travel Map",
+  "country": null,
+  "url": "https://dokbaktour-map.lovable.app/",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "예능 독박투어에 나온 여행지를 지도와 목록으로 찾아보기",
+  "oneLinerEn": "Browse places from a travel TV show on a map",
+  "maker": null,
+  "aiTools": [
+   "Lovable"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://docs.lovable.dev/features/publish",
+   "kind": "badge",
+   "label": "Lovable로 공개한 곳",
+   "labelEn": "Published with Lovable"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
+ },
+ {
+  "id": "steal-an-egg",
+  "name": "알 훔치기",
+  "nameEn": "Steal An Egg",
+  "country": null,
+  "url": "https://eggsteel.lovable.app/",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "알을 사고 훔치고 지키며 돈을 모으는 3D 게임",
+  "oneLinerEn": "Buy, steal and guard eggs to get rich in 3D",
+  "maker": null,
+  "aiTools": [
+   "Lovable"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://docs.lovable.dev/features/publish",
+   "kind": "badge",
+   "label": "Lovable로 공개한 곳",
+   "labelEn": "Published with Lovable"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "our-family-story",
+  "name": "우리 집 이야기",
+  "nameEn": "Our Family Story",
+  "country": null,
+  "url": "https://family-echoes-dialogue.lovable.app/",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "가족 사이 상황에서 선택하며 관계 유형을 확인하는 게임",
+  "oneLinerEn": "Make choices in family situations and discover your relationship type",
+  "maker": null,
+  "aiTools": [
+   "Lovable"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://docs.lovable.dev/features/publish",
+   "kind": "badge",
+   "label": "Lovable로 공개한 곳",
+   "labelEn": "Published with Lovable"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "our-regions-grow-through-exchange",
+  "name": "교류하며 발전하는 우리 지역",
+  "nameEn": "Our Regions Grow Through Exchange",
+  "country": null,
+  "url": "https://market-quest-exchange.lovable.app/",
+  "kind": "game",
+  "category": "게임",
+  "oneLiner": "지역 특산물을 찾아 손님 주문을 해결하는 학습 게임",
+  "oneLinerEn": "Fill customer orders by finding Korea's regional specialties",
+  "maker": null,
+  "aiTools": [
+   "Lovable"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://docs.lovable.dev/features/publish",
+   "kind": "badge",
+   "label": "Lovable로 공개한 곳",
+   "labelEn": "Published with Lovable"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "my-character-phone",
+  "name": "나만의 캐릭터 핸드폰",
+  "nameEn": "My Character Phone",
+  "country": null,
+  "url": "https://phone-for-betweensteps.lovable.app/",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "전화, 문자, 갤러리가 있는 나만의 캐릭터 핸드폰 만들기",
+  "oneLinerEn": "Make a character phone with calls, texts and a gallery",
+  "maker": null,
+  "aiTools": [
+   "Lovable"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://docs.lovable.dev/features/publish",
+   "kind": "badge",
+   "label": "Lovable로 공개한 곳",
+   "labelEn": "Published with Lovable"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "circle-meter",
+  "name": "원 측정기",
+  "nameEn": "Circle Meter",
+  "country": null,
+  "url": "https://photo-circle-measure.lovable.app/",
+  "kind": "web",
+  "category": "도구",
+  "oneLiner": "사진 가로 폭을 정해진 길이로 보고 원의 지름·원주 어림하기",
+  "oneLinerEn": "Estimate circle diameter and circumference, assuming a fixed photo width",
+  "maker": null,
+  "aiTools": [
+   "Lovable"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://docs.lovable.dev/features/publish",
+   "kind": "badge",
+   "label": "Lovable로 공개한 곳",
+   "labelEn": "Published with Lovable"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "summer-vacation-look-back",
+  "name": "여름방학 돌아보기",
+  "nameEn": "Summer Vacation Look Back",
+  "country": null,
+  "url": "https://pixel-perfect-showcase-309.lovable.app/",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "초성퀴즈·빙고·만화 그리기로 여름방학 돌아보기",
+  "oneLinerEn": "Look back on summer break with quizzes, bingo and comics",
+  "maker": null,
+  "aiTools": [
+   "Lovable"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://docs.lovable.dev/features/publish",
+   "kind": "badge",
+   "label": "Lovable로 공개한 곳",
+   "labelEn": "Published with Lovable"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "encyclopedia-of-earth-s-surface",
+  "name": "지구의 표면 백과사전",
+  "nameEn": "Encyclopedia of Earth's Surface",
+  "country": null,
+  "url": "https://planet-pictopia.lovable.app/",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "산·강·바다 같은 지형을 그림과 설명으로 배우는 백과사전",
+  "oneLinerEn": "Learn about mountains, rivers, seas and other landforms with pictures",
+  "maker": null,
+  "aiTools": [
+   "Lovable"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://docs.lovable.dev/features/publish",
+   "kind": "badge",
+   "label": "Lovable로 공개한 곳",
+   "labelEn": "Published with Lovable"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "find-the-rule-math-quiz",
+  "name": "규칙 찾기 퀴즈",
+  "nameEn": "Find the Rule Math Quiz",
+  "country": null,
+  "url": "https://rule-quest-path.lovable.app/",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "학교급별 규칙 찾기 수학 문제와 스도쿠, 보드게임 풀기",
+  "oneLinerEn": "Solve pattern math quizzes by school level, plus puzzles and board games",
+  "maker": null,
+  "aiTools": [
+   "Lovable"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://docs.lovable.dev/features/publish",
+   "kind": "badge",
+   "label": "Lovable로 공개한 곳",
+   "labelEn": "Published with Lovable"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "make-a-tangerine-pup",
+  "name": "귤개 만들기",
+  "nameEn": "Make a Tangerine Pup",
+  "country": null,
+  "url": "https://tangerine-dog-playground.lovable.app/",
+  "kind": "web",
+  "category": "쉼·놀이",
+  "oneLiner": "귤 캐릭터에 펜으로 얼굴과 낙서를 그려 꾸미기",
+  "oneLinerEn": "Draw faces and doodles on a tangerine character",
+  "maker": null,
+  "aiTools": [
+   "Lovable"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://docs.lovable.dev/features/publish",
+   "kind": "badge",
+   "label": "Lovable로 공개한 곳",
+   "labelEn": "Published with Lovable"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ]
+ },
+ {
+  "id": "untitled-rpg-value-list",
+  "name": "제없알 가치표",
+  "nameEn": "Untitled RPG Value List",
+  "country": null,
+  "url": "https://untitled-rpg-value-chart.base44.app/",
+  "kind": "web",
+  "category": "지도·생활",
+  "oneLiner": "게임 아이템의 거래 시세와 변동률을 찾아보는 표",
+  "oneLinerEn": "Look up trade values of items in an RPG game",
+  "maker": null,
+  "aiTools": [
+   "Base44"
+  ],
+  "aiEvidence": {
+   "level": "assisted",
+   "url": "https://docs.base44.com/",
+   "kind": "badge",
+   "label": "Base44로 공개한 곳",
+   "labelEn": "Published with Base44"
+  },
+  "launched": null,
+  "figures": [],
+  "stores": {},
+  "story": null,
+  "storyEn": null,
+  "addedAt": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "use": [
+   "web"
+  ],
+  "tag": "팬이 만든 것",
+  "tagEn": "Fan-made"
  }
 ]

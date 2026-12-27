@@ -87,7 +87,9 @@ class Site(Data):
         c, past = self.charts, self.series["crux_kr"]
         first = {i for i, points in past.items() if i != "_all" and past.get("_all") and [on for on, _ in points] == [past["_all"][-1][0]]}
         part = lambda key, keep: rank.numbered([r for _, r in c[key] if keep(r)])  # noqa: E731
-        return {"sites/korea": c["sites/korea"], "sites/world": c["sites/world"],
+        # A builder's address is weaker proof than a maker's word, and half of such sites are gone a month later.
+        waits = lambda r: r[1]["aiEvidence"].get("label") and r[1]["id"] in first and r[2].value > 100_000  # noqa: E731
+        return {"sites/korea": part("sites/korea", lambda r: not waits(r)), "sites/world": c["sites/world"],
                 "sites/rising": part("sites", lambda r: r[2].metric == "crux_kr"), "sites/rising-world": part("sites", lambda r: r[2].metric == "tranco"),
                 "sites/new": part("sites/korea", lambda r: r[1]["id"] in first), "sites/new-world": part("sites/world", lambda r: r[2].entered),
                 "apps": c["apps"], "apps/rising": c["apps/rising"], "apps/new": c["apps/new"],
@@ -261,8 +263,9 @@ def group_of(s: dict) -> str:
 
 
 def age(s: dict, p: Page) -> str:
-    """The mark on a product whose maker allows only people of 18 or over."""
-    return f' <span class="tag age">{p.t["age"]}</span>' if s.get("adult") else ""
+    """The marks a visitor should see before opening: only for people of 18 or over, or made by fans of someone else's work."""
+    words = [p.t["age"]] * bool(s.get("adult")) + [pick(s, "tag", p.lang)] * bool(s.get("tag"))
+    return "".join(f' <span class="tag age">{esc(x)}</span>' for x in words)
 
 
 def row(key: str, place: int | None, r: tuple, d: Site, p: Page, eager: bool = False, mixed: bool = True, tied: bool = False) -> str:
@@ -448,7 +451,7 @@ def group_page(section: str, key: str, d: Site, p: Page) -> str:
         members = sorted(d.group(section, key), key=lambda s: (d.best(s), s["id"]))
         ids, seen, inner = {s["id"] for s in members}, set(), ""
         for chart in ("sites/korea", "sites/world") if p.lang == "ko" else ("sites/world", "sites/korea"):   # two measures, so two lists, each from 1
-            part = rank.numbered([r for _, r in d.charts[chart] if r[1]["id"] in ids - seen])
+            part = rank.numbered([r for _, r in d.stored[chart] if r[1]["id"] in ids - seen])
             shared = Counter(n for n, _ in part)
             seen |= {r[1]["id"] for _, r in part}
             if part:
@@ -723,7 +726,7 @@ def steps(s: dict, d: Site, p: Page) -> str:
 
 def beside(s: dict, d: Site, p: Page) -> tuple[str, str, dict | None]:
     """(link to the list this product belongs to, its name with the place, the next product on it)."""
-    for key in ("sites/korea", "sites/world", "apps", "apps/iphone"):
+    for key in ("sites/korea", "sites/world", "sites/new", "apps", "apps/iphone"):
         ids = [r[1]["id"] for _, r in d.charts[key]]
         if s["id"] in ids:
             n = ids.index(s["id"])
@@ -763,7 +766,7 @@ def record(s: dict, d: Site, p: Page) -> str:
     made = ", ".join(f'<a href="{p.link(f"with/{slug(x)}/")}">{esc(x)}</a>' if x in d.tools else esc(x) for x in core.tools(s))
     facts = [(t["maker"], esc(" / ".join(x for x in (s.get("maker"), pick(s, "makerNote", p.lang)) if x))), (t["tools"], made),
              (t["launched"], month(s["launched"], p.lang) if s.get("launched") else ""), (t["build"], esc(pick(s, "buildTime", p.lang))),
-             (t["proof"], f'{t["kinds"][kind]}, <a href="{esc(s["aiEvidence"]["url"])}" target="_blank" rel="noopener">{t["prooflink"]}</a>')]
+             (t["proof"], f'{esc(pick(s["aiEvidence"], "label", p.lang)) or t["kinds"][kind]}, <a href="{esc(s["aiEvidence"]["url"])}" target="_blank" rel="noopener">{t["prooflink"]}</a>')]
     figs = "".join(f'<tr><th scope="row">{esc(pick(f, "label", p.lang) or UNIT[p.lang][f["metric"]][0])}</th><td><b>{amount(f, p.lang)}</b></td><td>{month(f["asOf"], p.lang)}</td>'
                    f'<td><a href="{esc(f["sourceUrl"])}" target="_blank" rel="noopener">{esc(pick(f, "sourceName", p.lang))}</a> <span>{t["trust"][f["trust"]]}</span></td></tr>'
                    for f in sorted((f for f in s["figures"] if f["trust"] != "store"), key=lambda f: f["asOf"], reverse=True))
