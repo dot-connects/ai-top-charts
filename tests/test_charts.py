@@ -8,6 +8,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent.parent))
 import charts
 import guard
+import rank
 import youtube
 
 T = date(2027, 1, 10)
@@ -72,10 +73,19 @@ class Past(unittest.TestCase):
         rows = [((-9,), "w1", charts.rank.Place("tranco", 1, 9)), ((-5,), "k1", charts.rank.Place("crux_kr", 1, 5)), ((-2,), "w2", charts.rank.Place("tranco", 1, 2))]
         self.assertEqual([(n, r[1]) for n, r in charts.Data._per_list(rows)], [(1, "k1"), (1, "w1"), (2, "w2")])
 
+    def test_a_band_is_split_by_the_months_before_and_equal_records_share_a_place(self) -> None:
+        months = [date(2026, 9, 1), date(2026, 10, 1), date(2026, 11, 1)]
+        d = charts.Data.__new__(charts.Data)
+        d.web = [{"id": i} for i in "abcd"]
+        d.series = {"crux_kr": {"_all": [(m, 1) for m in months], "a": [(months[2], 50_000)], "b": [(months[1], 50_000), (months[2], 50_000)],
+                                "c": [(months[2], 50_000)], "d": [(months[2], 10_000)]}}
+        d.places = {i: {"crux_kr": rank.Place("crux_kr", d.series["crux_kr"][i][-1][1])} for i in "abcd"}
+        self.assertEqual([(n, r[1]["id"]) for n, r in d._bands()], [(1, "d"), (2, "b"), (3, "a"), (3, "c")])
+
     def test_the_month_before_is_named(self) -> None:
         import build
         p = charts.rank.Place("crux_kr", 50_000, 500_000, on=date(2027, 1, 1))
-        self.assertIn("12월 50만위 안", build.moved(p, build.T["ko"], "ko"))
+        self.assertIn("12월 상위 50만", build.moved(p, build.T["ko"], "ko"))
         self.assertIn("Top 500K in Dec", build.moved(p, build.T["en"], "en"))
 
     def test_play_steps(self) -> None:

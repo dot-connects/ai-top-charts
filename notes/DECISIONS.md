@@ -12,6 +12,13 @@
 | 2026-12-25 | Sentences on the home and story pages count people or accounts only | Mixing plays and downloads inflated the claims |
 | 2026-12-25 | GitHub and npm downloads never decide the size | Updates and bots are counted in them |
 | 2026-12-25 | We never sum figures ourselves, even when each part is published | The method page promises no computed numbers |
+## 2026-12-27: every list counts from 1
+
+- The operator read "top 50,000" as our own place. Our place is now the large numeral at the left of every row; the band is small and says "한국 상위 5만".
+- Korean list: this month's band, then the band of each of the two months before, then the world rank. Equal records share a place, marked 공동. Straight numbers would have been alphabetical order for the last 22 rows.
+- Category pages hold two lists, Korea and world, each from 1, because the two measures cannot be mixed in one order.
+- This replaces "a category list shows no place" of 2026-12-26.
+
 ## 2026-12-27: a product for people of 18 or over is marked, not hidden
 
 - The operator's choice. `adult: true` now means a grey `18세 이상` / `18+` tag beside the name everywhere, and one line on the product's page. It is back on the shelves and among the climbers.

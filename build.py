@@ -240,7 +240,7 @@ def age(s: dict, p: Page) -> str:
     return f' <span class="tag age">{p.t["age"]}</span>' if s.get("adult") else ""
 
 
-def row(key: str, place: int | None, r: tuple, d: Site, p: Page, eager: bool = False, mixed: bool = True) -> str:
+def row(key: str, place: int | None, r: tuple, d: Site, p: Page, eager: bool = False, mixed: bool = True, tied: bool = False) -> str:
     """`mixed` lists hold every category, so each row says which one it is."""
     s, app = r[1], key.startswith("apps")
     name, (main, sub) = pick(s, "name", p.lang), stat(key, r, d, p)
@@ -250,7 +250,7 @@ def row(key: str, place: int | None, r: tuple, d: Site, p: Page, eager: bool = F
     tag += f' <span class="kind">{p.t["groups"][group_of(s)]}</span>' if mixed else ""
     entry = d.since(key, s["id"])
     seen = f' data-in="{entry}"' if entry else ""
-    return (f'<li class="row{" app" if app else ""}" data-id="{s["id"]}"{seen}>{f"<span class=place>{place}</span>" if place else ""}{move_mark(key, s["id"], d, p) if place else ""}'
+    return (f'<li class="row{" app" if app else ""}" data-id="{s["id"]}"{seen}>{f"<span class=place>{place}{f"<small>{p.t["tie"]}</small>" if tied else ""}</span>" if place else ""}{move_mark(key, s["id"], d, p) if place else ""}'
             f'<a class="pic" href="{esc(url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"{extra}>{picture(s, d, p, eager)}</a>'
             f'<div class="text"><h3><a href="{p.link("s/" + s["id"] + "/")}">{esc(name)}</a></h3>{tag}<p class="what">{esc(pick(s, "oneLiner", p.lang))}</p></div>'
             f'<p class="stat"><span class="main">{main}</span>{f"<span class=sub>{sub}</span>" if sub else ""}</p>'
@@ -277,14 +277,15 @@ def rows(key: str, d: Site, p: Page, limit: int | None = None) -> str:
     if key in RISING_PAGES:
         items = rising_order(items, p.lang)
     head, body = None, ""
+    shared = Counter(place for place, _ in items) if key == "sites/korea" else {}
     for n, (place, r) in enumerate(items[:limit]):
-        title = (f'{p.t["where"]["crux_kr"]} {p.t["bucket"].format(n=number(r[2].value, p.lang))}' if key == "sites/korea" else shop(r[1], p) if key == "apps/iphone"
+        title = (p.t["bandhead"].format(n=number(r[2].value, p.lang)) if key == "sites/korea" else shop(r[1], p) if key == "apps/iphone"
                  else p.t["risen"][r[2].metric].format(m=month_only(r[2].on, p.lang)) if key in RISING_PAGES else None)
         if title != head:
             head = title
             body += f'<li class="band">{title}</li>'
-        body += row(key, None if key == "sites/korea" else place, r, d, p, eager=n < 5)
-    return f'<ol class="chart{" bands" if key == "sites/korea" else ""}" data-chart="{key}" data-title="{esc(heading(key, d, p)[0])}">{body}</ol>'
+        body += row(key, place, r, d, p, eager=n < 5, tied=shared.get(place, 0) > 1)
+    return f'<ol class="chart" data-chart="{key}" data-title="{esc(heading(key, d, p)[0])}">{body}</ol>'
 
 
 KOREAN_TOOLS = {"Claude": "클로드", "Codex": "코덱스", "Cursor": "커서", "ChatGPT": "챗GPT 챗지피티", "Gemini": "제미나이", "Lovable": "러버블", "Suno": "수노"}
@@ -429,17 +430,22 @@ def group_page(section: str, key: str, d: Site, p: Page) -> str:
         members, inner = d.pc, grid(d.pc, d, p)
     elif section == "sites":
         members = sorted(d.group(section, key), key=lambda s: (d.best(s), s["id"]))
-        ranked = [s for s in members if d.places[s["id"]]]
-        inner = f'<ol class="chart bands" data-chart="{section}/{key}" data-title="{esc(title)}">' + "".join(
-            row(f"{section}/{key}", None, (0, s, min(d.places[s["id"]].values(), key=lambda v: v.value)), d, p, n < 5, False) for n, s in enumerate(ranked)) + "</ol>"
-        if rest := [s for s in members if not d.places[s["id"]]]:
+        ids, seen, inner = {s["id"] for s in members}, set(), ""
+        for chart in ("sites/korea", "sites/world") if p.lang == "ko" else ("sites/world", "sites/korea"):   # two measures, so two lists, each from 1
+            part = rank.numbered([r for _, r in d.charts[chart] if r[1]["id"] in ids - seen])
+            shared = Counter(n for n, _ in part)
+            seen |= {r[1]["id"] for _, r in part}
+            if part:
+                inner += (f'<h2 class="mini">{p.t["groupby"][chart]}</h2><ol class="chart" data-chart="{section}/{key}" data-title="{esc(title)}">'
+                          + "".join(row(f"{section}/{key}", place, r, d, p, n < 5, False, shared[place] > 1) for n, (place, r) in enumerate(part)) + "</ol>")
+        if rest := [s for s in members if s["id"] not in seen]:
             inner += f'<h2>{p.t["waiting"]}</h2><p class="note">{p.t["waitnote"]}</p>{grid(rest, d, p)}'
     else:
         ids = {s["id"] for s in d.group(section, key)}
         android = [(n, r) for n, r in d.charts["apps"] if r[1]["id"] in ids]
         shown = {r[1]["id"] for _, r in android}
         members = [r[1] for _, r in android] + [s for s in d.group(section, key) if s["id"] not in shown]
-        inner = f'<ol class="chart bands" data-chart="{section}/{key}" data-title="{esc(title)}">' + "".join(row("apps", None, r, d, p, n < 5, False) for n, (_, r) in enumerate(android)) + "</ol>" if android else ""
+        inner = f'<ol class="chart" data-chart="{section}/{key}" data-title="{esc(title)}">' + "".join(row(f"{section}/{key}", place, r, d, p, n < 5, False) for n, (place, r) in enumerate(rank.numbered([r for _, r in android]))) + "</ol>" if android else ""
         if rest := members[len(android):]:
             inner += f'<h2>{p.t["iphoneonly"]}</h2>{grid(rest, d, p, True)}'
     note = intro(section, key, members, d, p)
@@ -514,7 +520,7 @@ def shelf(key: str, d: Site, p: Page) -> str:
     """
     metric = "crux_kr" if p.lang == "ko" else "tranco"
     members = {s["id"]: s for s in d.group("sites", key) if d.safe(s)}
-    known = sorted((s for s in members.values() if metric in d.places[s["id"]]), key=lambda s: (d.places[s["id"]][metric].value, d.world(s), s["id"]))
+    known = [r[1] for _, r in d.charts["sites/korea" if metric == "crux_kr" else "sites/world"] if r[1]["id"] in members]
     top = known[0] if known else None
     rise = next((r for _, r in rising_order(d.charts["sites"], p.lang) if r[1]["id"] in members and r[1] is not top), None)
     slots = ([("famous", top, position(d.places[top["id"]][metric], p.t, p.lang))] if top else [])
@@ -694,7 +700,7 @@ def beside(s: dict, d: Site, p: Page) -> tuple[str, str, dict | None]:
             n = ids.index(s["id"])
             place = d.charts[key][n][0]
             name = heading(key, d, p)[0]
-            return key + "/", name if key == "sites/korea" else f'{name} {p.t["nth"].format(n=place)}', d.charts[key][(n + 1) % len(ids)][1][1]
+            return key + "/", f'{name} {p.t["nth"].format(n=place)}', d.charts[key][(n + 1) % len(ids)][1][1]
     section = "sites" if "web" in s["use"] else "apps"
     key = group_of(s)
     members = d.pc if "pc" in s["use"] else d.group(section, key)
@@ -720,7 +726,7 @@ def record(s: dict, d: Site, p: Page) -> str:
             if r[1]["id"] == i:
                 main, sub = (position(r[2], t, p.lang), moved(r[2], t, p.lang)) if key == "sites/korea" else stat(key, r, d, p, False)
                 label = heading(key, d, p)[0] + (f" ({shop(s, p)})" if key == "apps/iphone" else "")
-                ranks += (f'<li><a href="{p.link(key + "/")}"><span class="name">{label}</span><b class="n">{"" if key == "sites/korea" else t["nth"].format(n=place)}</b>'
+                ranks += (f'<li><a href="{p.link(key + "/")}"><span class="name">{label}</span><b class="n">{t["nth"].format(n=place)}</b>'
                           f'<span class="stat"><span class="main">{main}</span>{f"<span class=sub>{sub}</span>" if sub else ""}</span></a></li>')
     best = d.peak(i) if "tranco" in d.places[i] else None
     held = f'<p class="note">{t["best"].format(n=f"{best[0]:,}", day=day(best[1], p.lang))}</p>' if best else ""

@@ -104,8 +104,14 @@ class Data:
         return [x for m in rank.RISING for x in rank.numbered([r for r in rows if r[2].metric == m])]
 
     def _bands(self) -> Numbered:
-        """A band is the finest thing published, so rows carry no place of their own. The world rank only orders them."""
-        rows = [((kr.value, self.world(s)), s, kr) for s in self.web if (kr := self.places[s["id"]].get("crux_kr"))]
+        """Google publishes bands, not ranks. Inside a band the two months before decide, then the world rank;
+        rows with the same record share a place."""
+        months = [on for on, _ in self.series["crux_kr"].get("_all", [])][-3:-1][::-1]
+        rows = []
+        for s in self.web:
+            if kr := self.places[s["id"]].get("crux_kr"):
+                past = dict(self.series["crux_kr"].get(s["id"], []))
+                rows.append(((kr.value, *(past.get(on, 10**9) for on in months), self.world(s)), s, kr))
         return rank.numbered(sorted(rows, key=lambda r: (r[0], r[1]["id"])))
 
     def _world(self) -> Numbered:
