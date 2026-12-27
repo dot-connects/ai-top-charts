@@ -75,8 +75,8 @@ class Site(Data):
 
     @staticmethod
     def safe(s: dict) -> bool:
-        """Fit for a front shelf or the random button: not limited to adults, and no failed link on record."""
-        return not s.get("adult") and (s.get("urlStatus") or 200) < 400
+        """Fit for a front shelf or the random button: no failed link on record."""
+        return (s.get("urlStatus") or 200) < 400
 
 
 # ---------- text ----------
@@ -235,12 +235,18 @@ def group_of(s: dict) -> str:
     return next(k for k, v in GROUPS.items() if s["category"] in v)
 
 
+def age(s: dict, p: Page) -> str:
+    """The mark on a product whose maker allows only people of 18 or over."""
+    return f' <span class="tag age">{p.t["age"]}</span>' if s.get("adult") else ""
+
+
 def row(key: str, place: int | None, r: tuple, d: Site, p: Page, eager: bool = False, mixed: bool = True) -> str:
     """`mixed` lists hold every category, so each row says which one it is."""
     s, app = r[1], key.startswith("apps")
     name, (main, sub) = pick(s, "name", p.lang), stat(key, r, d, p)
     url, extra = target(s, app)
     tag = f' <span class="tag">{p.t["new"]}</span>' if d.fresh(s) and not key.endswith("new") else ""
+    tag += age(s, p)
     tag += f' <span class="kind">{p.t["groups"][group_of(s)]}</span>' if mixed else ""
     entry = d.since(key, s["id"])
     seen = f' data-in="{entry}"' if entry else ""
@@ -297,7 +303,7 @@ def grid(group: list[dict], d: Site, p: Page, app: bool = False, find: bool = Fa
         url, extra = target(s, app)
         name = pick(s, "name", p.lang)
         cells += (f'<li{f' data-k="{esc(terms(s))}" hidden' if find else ""}><a class="pic" href="{esc(url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"{extra}>{picture(s, d, p)}</a>'
-                  f'<h3><a href="{p.link("s/" + s["id"] + "/")}">{esc(name)}</a></h3><p class="what">{esc(pick(s, "oneLiner", p.lang))}</p>'
+                  f'<h3><a href="{p.link("s/" + s["id"] + "/")}">{esc(name)}</a>{age(s, p)}</h3><p class="what">{esc(pick(s, "oneLiner", p.lang))}</p>'
                   f'{out(url, p.t["get" if app else "open"], p, "go light", extra, name)}</li>')
     return f'<ul class="grid">{cells}</ul>'
 
@@ -485,7 +491,7 @@ def event_list(events: list[dict], d: Site, p: Page, about: str = "event") -> st
         url, extra = target(s, app)
         name = pick(s, "name", p.lang)
         cells += (f'<li data-on="{e["on"]}"><a class="pic" href="{esc(url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"{extra}>{picture(s, d, p, True)}</a>'
-                  f'<div><h3><a href="{p.link("s/" + s["id"] + "/")}">{esc(name)}</a></h3><p>{sentence(e, d, p, about)}</p></div>'
+                  f'<div><h3><a href="{p.link("s/" + s["id"] + "/")}">{esc(name)}</a>{age(s, p)}</h3><p>{sentence(e, d, p, about)}</p></div>'
                   f'{out(url, p.t["get" if app else "open"], p, "go light", extra, name)}</li>')
     return f'<ul class="events">{cells}</ul>'
 
@@ -504,7 +510,7 @@ def week_path(monday: date) -> str:
 def shelf(key: str, d: Site, p: Page) -> str:
     """One category on the front page: its most visited site beside its fastest riser.
 
-    A slot is left out rather than filled with a weaker product, and nothing unsafe is put up front.
+    A slot is left out rather than filled with a weaker product, and nothing with a failed link is put up front.
     """
     metric = "crux_kr" if p.lang == "ko" else "tranco"
     members = {s["id"]: s for s in d.group("sites", key) if d.safe(s)}
@@ -518,7 +524,7 @@ def shelf(key: str, d: Site, p: Page) -> str:
     for label, s, reading in slots:
         name = pick(s, "name", p.lang)
         cells += (f'<li{" class=one" if len(slots) == 1 else ""}><a class="pic" href="{esc(target(s, False)[0])}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">{picture(s, d, p, True)}</a>'
-                  f'<div><p class="label {label}">{p.t["slot"][label]}</p><h3><a href="{p.link("s/" + s["id"] + "/")}">{esc(name)}</a></h3><p class="what">{reading}</p></div></li>')
+                  f'<div><p class="label {label}">{p.t["slot"][label]}</p><h3><a href="{p.link("s/" + s["id"] + "/")}">{esc(name)}</a>{age(s, p)}</h3><p class="what">{reading}</p></div></li>')
     link = p.link(f"sites/{key}/")
     return f'<section class="shelf"><h2><a href="{link}">{p.t["groups"][key]}</a><a href="{link}">{p.t["all"]}</a></h2><ul class="pair">{cells}</ul></section>' if cells else ""
 
@@ -586,7 +592,7 @@ def week_page(monday: date, d: Site, p: Page) -> str:
     for chart in ("sites", "sites/world", "apps"):
         top = [(n, d.by_id[i]) for i, n in sorted(d.history[last].get(chart, {}).items(), key=lambda x: (x[1], x[0])) if i in d.by_id and n <= 10][:10]
         if top:
-            body += f'<h2>{p.t["h"][chart]}</h2>{grid([s for _, s in top[:3]], d, p, chart == "apps")}<ol class="plain ranked">' + "".join(f'<li><b>{n}</b> <a href="{p.link("s/" + s["id"] + "/")}">{esc(pick(s, "name", p.lang))}</a> <span>{esc(pick(s, "oneLiner", p.lang))}</span></li>' for n, s in top) + "</ol>"
+            body += f'<h2>{p.t["h"][chart]}</h2>{grid([s for _, s in top[:3]], d, p, chart == "apps")}<ol class="plain ranked">' + "".join(f'<li><b>{n}</b> <a href="{p.link("s/" + s["id"] + "/")}">{esc(pick(s, "name", p.lang))}</a>{age(s, p)} <span>{esc(pick(s, "oneLiner", p.lang))}</span></li>' for n, s in top) + "</ol>"
     others = [m for m in weeks(d) if m != monday][:12]
     if others:
         body += f'<h2>{p.t["otherweeks"]}</h2><ul class="plain">' + "".join(f'<li><a href="{p.link(week_path(m))}">{day(m, p.lang)}</a></li>' for m in others) + "</ul>"
@@ -739,7 +745,7 @@ def record(s: dict, d: Site, p: Page) -> str:
     after = f'<a class="next" href="{p.link("s/" + nxt["id"] + "/")}">{t["next"].format(name=esc(pick(nxt, "name", p.lang)))}</a>' if nxt else ""
     art = app and store_icon(s, d)
     body = (f'<article class="record{" isapp" if art else ""}" data-id="{i}"><nav class="flow"><a class="back" href="{p.link(back)}">{where}</a>{after}</nav>'
-            f'<div class="hero">{art or picture(s, d, p, True)}<div>{crumb}<h1>{esc(name)}</h1>{f"<span class=tag>{t["new"]}</span>" if d.fresh(s) else ""}<p class="what">{esc(one)}</p>'
+            f'<div class="hero">{art or picture(s, d, p, True)}<div>{crumb}<h1>{esc(name)}</h1>{f"<span class=tag>{t["new"]}</span>" if d.fresh(s) else ""}{age(s, p)}<p class="what">{esc(one)}</p>{f"<p class=note>{t["agenote"]}</p>" if s.get("adult") else ""}'
             f'<p class="buttons{" apple" if apple else ""}">{buttons}</p><button type="button" data-share hidden>{t["share"]}</button></div></div>'
             + (f'<section><h2>{t["ranks"]}</h2><ul class="ranks">{ranks}</ul>{held}{steps(s, d, p)}</section>' if ranks else "")
             + (f'<section><h2>{t["about"]}</h2><p class="story">{esc(story)}</p></section>' if story else "")
@@ -875,7 +881,7 @@ def main() -> int:
     indexnow.TODO.write_text(json.dumps(changed), encoding="utf-8")
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
     write("live.json", json.dumps(live(d)))
-    write("try.json", json.dumps([s["url"] for s in d.web if s.get("url") and d.places[s["id"]] and d.safe(s)]))
+    write("try.json", json.dumps([s["url"] for s in d.web if s.get("url") and d.places[s["id"]] and d.safe(s) and not s.get("adult")]))
     print(f"{len(d.services)} listed, {len(seen)} pages;", ", ".join(f"{k} {len(v)}" for k, v in d.charts.items()), f"; content {len(d.content)}, figures {len(d.figures)}, news {len(d.news)}, climbers {len(d.climbers)}")
     return 0
 

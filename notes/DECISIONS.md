@@ -12,6 +12,13 @@
 | 2026-12-25 | Sentences on the home and story pages count people or accounts only | Mixing plays and downloads inflated the claims |
 | 2026-12-25 | GitHub and npm downloads never decide the size | Updates and bots are counted in them |
 | 2026-12-25 | We never sum figures ourselves, even when each part is published | The method page promises no computed numbers |
+## 2026-12-27: a product for people of 18 or over is marked, not hidden
+
+- The operator's choice. `adult: true` now means a grey `18세 이상` / `18+` tag beside the name everywhere, and one line on the product's page. It is back on the shelves and among the climbers.
+- The random button still skips it: that button opens a site with no page of ours, and no mark, in between.
+- Not the red circled 19: in Korea that belongs to media officially designated harmful to young people. Whether either product is designated was not checked.
+- The mark follows the maker's own rule (both say 18 or over), not our opinion of the content.
+
 ## 2026-12-27: "rising" says which list and which month
 
 - The rising chart is two lists, each with its own No. 1: Korea (monthly bands) first for Korean readers, the world list (daily) first in English. Before, one order mixed two measures. From this day the stored `sites` places mean the place inside the product's own list.

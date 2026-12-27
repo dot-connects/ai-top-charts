@@ -96,6 +96,7 @@ h2 a { text-decoration: none; }
 .what { color: var(--dim); font-size: .85rem; line-height: 1.4; }
 .row .what { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; word-break: break-all; }
 .tag { display: inline-block; vertical-align: .12em; background: var(--hot); color: var(--ink); font-size: .68rem; font-weight: 800; padding: .02rem .32rem; border-radius: 3px; }
+.tag.age { background: none; color: var(--dim); box-shadow: inset 0 0 0 1px currentColor; white-space: nowrap; }
 .title { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 1.4rem; margin-top: .6rem; }
 .title h1 { margin: 0; }
 .title .play { margin: 0; }

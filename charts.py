@@ -245,7 +245,7 @@ class Data:
         for s in self.web:
             points = self.series["tranco"].get(s["id"], [])
             p = self.places[s["id"]].get("tranco")
-            if not p or p.value > rank.TRANCO_LIMIT or s.get("adult"):  # shown with a picture on the front page
+            if not p or p.value > rank.TRANCO_LIMIT:
                 continue
             old = [v for d, v in points if WEEK <= (points[-1][0] - d).days <= WEEK + 2]
             if old and old[-1] / p.value >= WEEK_CLIMB:
