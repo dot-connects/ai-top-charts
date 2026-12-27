@@ -12,6 +12,16 @@
 | 2026-12-25 | Sentences on the home and story pages count people or accounts only | Mixing plays and downloads inflated the claims |
 | 2026-12-25 | GitHub and npm downloads never decide the size | Updates and bots are counted in them |
 | 2026-12-25 | We never sum figures ourselves, even when each part is published | The method page promises no computed numbers |
+## 2026-12-27: "rising" says which list and which month
+
+- The rising chart is two lists, each with its own No. 1: Korea (monthly bands) first for Korean readers, the world list (daily) first in English. Before, one order mixed two measures. From this day the stored `sites` places mean the place inside the product's own list.
+- A site that rose on both is listed under Korea only. A falling world rank does not remove a Korean rise: they measure different things, and sites would flicker in and out.
+- Korean lists arrive about 40 days late, so the month before is printed by name, never as "last month".
+- No "this week" block at the top of home: Tranco averages 30 days, so the same site would lead it for weeks.
+- `adult: true` also keeps a product out of the climbers on the front page.
+- `aka` holds other spellings for search. One-syllable Korean words match only at the start of a word.
+- The Korean list may be 95 days old before it is hidden; the daily run reports it at 79.
+
 ## 2026-12-26: categories for ordinary people, and nothing left open by accident
 
 - Four visible categories (games, fun, everyday life, tools) sit on top of the seven stored words, so old records did not change.

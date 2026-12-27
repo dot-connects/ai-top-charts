@@ -68,6 +68,16 @@ class Past(unittest.TestCase):
         self.assertFalse(d.entered("sites/world", "b"))
         self.assertFalse(self.data({}, ["b"]).entered("sites/world", "b"))
 
+    def test_each_list_has_its_own_first_place(self) -> None:
+        rows = [((-9,), "w1", charts.rank.Place("tranco", 1, 9)), ((-5,), "k1", charts.rank.Place("crux_kr", 1, 5)), ((-2,), "w2", charts.rank.Place("tranco", 1, 2))]
+        self.assertEqual([(n, r[1]) for n, r in charts.Data._per_list(rows)], [(1, "k1"), (1, "w1"), (2, "w2")])
+
+    def test_the_month_before_is_named(self) -> None:
+        import build
+        p = charts.rank.Place("crux_kr", 50_000, 500_000, on=date(2027, 1, 1))
+        self.assertIn("12월 50만위 안", build.moved(p, build.T["ko"], "ko"))
+        self.assertIn("Top 500K in Dec", build.moved(p, build.T["en"], "en"))
+
     def test_play_steps(self) -> None:
         self.assertEqual([charts.bucket(n) for n in (9, 49_999, 50_000, 171_903)], [0, 10_000, 50_000, 100_000])
 

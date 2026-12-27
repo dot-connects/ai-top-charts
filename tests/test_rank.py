@@ -42,6 +42,11 @@ class Rank(unittest.TestCase):
         slow = rank.series({((T - timedelta(days=n)).isoformat(), "a", "tranco"): v for n, v in ((30, 120), (1, 100))})
         self.assertIsNone(rank.rising(rank.places("a", slow, T)))
 
+    def test_a_rise_in_korea_wins_over_a_bigger_one_elsewhere(self) -> None:
+        kr, world = rank.Place("crux_kr", 50_000, 100_000), rank.Place("tranco", 100_000, 900_000)
+        self.assertIs(rank.rising({"tranco": world, "crux_kr": kr}), kr)
+        self.assertIs(rank.rising({"tranco": world, "crux_kr": rank.Place("crux_kr", 50_000, 50_000)}), world)
+
     def test_new_uses_the_earliest_release(self) -> None:
         self.assertFalse(rank.is_new({"launched": "2025-12"}, {"iosReleased": "2026-12-01"}, T))
         self.assertTrue(rank.is_new({"launched": "2026-11"}, {}, T))

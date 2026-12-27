@@ -12,10 +12,11 @@ TRANCO_LIMIT = 1_000_000
 CRUX_RISING_LIMIT = 100_000   # entry at the 500K bucket can be a handful of visits
 CRUX_END = {"crux_kr": 500_000, "crux_global": 1_000_000}  # where each list stops
 STALE = 14             # a daily rank older than this is not "now"
-CRUX_STALE = 80        # November's list lasts until about 12 January
+CRUX_STALE = 95        # a list is dated the 1st and replaced about 75 days later; the rest is room for a late mirror
 APP_STALE = 7
 APP_MIN, APP_GAIN, APP_DAYS = 1_000, 300, 7
 MIN_ROWS = 5
+RISING = ("crux_kr", "tranco", "crux_global")   # a site is listed once, under the first list on which it rose
 
 Rows = dict[tuple[str, str, str], int]
 Series = dict[str, dict[str, list[tuple[date, int]]]]
@@ -81,11 +82,11 @@ def places(i: str, data: Series, today: date) -> dict[str, Place]:
 
 
 def rising(found: dict[str, Place]) -> Place | None:
-    """The strongest climb that passes its own list's rule."""
+    """The climb that passes its own list's rule. Ranks on different lists cannot be compared, so the Korean one simply comes first."""
     ok = [p for p in found.values()
           if (p.metric == "tranco" and p.value <= TRANCO_LIMIT and p.climb >= (1 if p.entered else CLIMB))
           or (p.metric != "tranco" and p.value <= CRUX_RISING_LIMIT and p.climb > 1)]
-    return max(ok, key=lambda p: (p.climb, -p.value), default=None)
+    return min(ok, key=lambda p: RISING.index(p.metric), default=None)
 
 
 def born(service: dict, art: dict) -> date | None:

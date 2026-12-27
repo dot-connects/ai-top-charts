@@ -77,7 +77,7 @@ class Data:
             "apps": self._latest("android", "play_installs"), "apps/iphone": [],
         }
         self.shops, self.charts["apps/iphone"] = self._by_shop(self._latest("iphone", "ios_ratings"))
-        self.charts["sites/new"] = rank.numbered([r for _, r in self.charts["sites"] if self.fresh(r[1])])
+        self.charts["sites/new"] = self._per_list([r for _, r in self.charts["sites"] if self.fresh(r[1])])
         climbing = {r[1]["id"] for _, r in self.charts["sites/new"]}
         self.also_new = sorted((s for s in self.web if self.fresh(s) and s["id"] not in climbing), key=lambda s: (self.best(s), s["id"]))
         self.gains, self.charts["apps/rising"] = self._app_rising()
@@ -96,7 +96,12 @@ class Data:
 
     def _rising(self) -> Numbered:
         rows = [((-p.climb, p.value, self.world(s)), s, p) for s in self.web if (p := rank.rising(self.places[s["id"]]))]
-        return rank.numbered(sorted(rows, key=lambda r: (r[0], r[1]["id"])))
+        return self._per_list(sorted(rows, key=lambda r: (r[0], r[1]["id"])))
+
+    @staticmethod
+    def _per_list(rows: list[tuple]) -> Numbered:
+        """Each list has its own No. 1: a monthly step in Korea and a daily world rank are not the same measure."""
+        return [x for m in rank.RISING for x in rank.numbered([r for r in rows if r[2].metric == m])]
 
     def _bands(self) -> Numbered:
         """A band is the finest thing published, so rows carry no place of their own. The world rank only orders them."""
@@ -240,7 +245,7 @@ class Data:
         for s in self.web:
             points = self.series["tranco"].get(s["id"], [])
             p = self.places[s["id"]].get("tranco")
-            if not p or p.value > rank.TRANCO_LIMIT:
+            if not p or p.value > rank.TRANCO_LIMIT or s.get("adult"):  # shown with a picture on the front page
                 continue
             old = [v for d, v in points if WEEK <= (points[-1][0] - d).days <= WEEK + 2]
             if old and old[-1] / p.value >= WEEK_CLIMB:

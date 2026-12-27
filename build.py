@@ -106,6 +106,10 @@ def month(as_of: str, lang: str) -> str:
     return f"{y}년 {int(m)}월" if lang == "ko" else f"{date(int(y), int(m), 1):%b} {y}"
 
 
+def month_only(d: date, lang: str) -> str:
+    return f"{d.month}월" if lang == "ko" else f"{d:%b}"
+
+
 def day(d: date | str, lang: str) -> str:
     d = date.fromisoformat(d) if isinstance(d, str) else d
     return f"{d.month}월 {d.day}일" if lang == "ko" else f"{d.day} {d:%b}"
@@ -144,14 +148,15 @@ def position(p: rank.Place, t: dict, lang: str, rough: bool = True) -> str:
 def moved(p: rank.Place, t: dict, lang: str, rough: bool = True) -> str:
     """The reading a month ago, only when it differs enough to say something."""
     kind = "tranco" if p.exact else "crux"
+    then = "" if p.exact or not p.on else month_only(p.on.replace(day=1) - timedelta(days=1), lang)  # lists come late: "last month" would name the wrong one
     if p.entered:
-        return f'{UP}{t["entered"][kind]}'
+        return UP + t["entered"][kind].format(m=then)
     if p.before is None or 0.9 < p.climb < 1.1 or (rough and p.exact and within(p.before) == within(p.value)):
         return ""
     if p.exact:
         was = t["was"]["rough"].format(n=number(within(p.before), lang)) if rough else t["was"]["tranco"].format(n=f"{p.before:,}")
     else:
-        was = t["was"]["crux"].format(n=number(p.before, lang))
+        was = t["was"]["crux"].format(m=then, n=number(p.before, lang))
     return (UP if p.climb > 1 else DOWN) + was
 
 
@@ -251,13 +256,24 @@ def shop(s: dict, p: Page) -> str:
     return p.t["stars"].format(c=p.t["shops"].get(code, code.upper()))
 
 
+RISING_PAGES = ("sites", "sites/new")
+
+
+def rising_order(items: list, lang: str) -> list:
+    """Korean readers see the Korean list first, others the world list."""
+    return sorted(items, key=lambda x: (x[1][2].metric == "crux_kr") != (lang == "ko"))
+
+
 def rows(key: str, d: Site, p: Page, limit: int | None = None) -> str:
     items = d.charts[key]
     if key == "apps/iphone":  # stores differ in size, so each has its own order; the reader's store comes first
         items = sorted(items, key=lambda x: (store_country(x[1][1]["stores"]["ios"]) != ("kr" if p.lang == "ko" else "us"), -d.shops[store_country(x[1][1]["stores"]["ios"])]))
+    if key in RISING_PAGES:
+        items = rising_order(items, p.lang)
     head, body = None, ""
     for n, (place, r) in enumerate(items[:limit]):
-        title = (f'{p.t["where"]["crux_kr"]} {p.t["bucket"].format(n=number(r[2].value, p.lang))}' if key == "sites/korea" else shop(r[1], p) if key == "apps/iphone" else None)
+        title = (f'{p.t["where"]["crux_kr"]} {p.t["bucket"].format(n=number(r[2].value, p.lang))}' if key == "sites/korea" else shop(r[1], p) if key == "apps/iphone"
+                 else p.t["risen"][r[2].metric].format(m=month_only(r[2].on, p.lang)) if key in RISING_PAGES else None)
         if title != head:
             head = title
             body += f'<li class="band">{title}</li>'
@@ -265,10 +281,14 @@ def rows(key: str, d: Site, p: Page, limit: int | None = None) -> str:
     return f'<ol class="chart{" bands" if key == "sites/korea" else ""}" data-chart="{key}" data-title="{esc(heading(key, d, p)[0])}">{body}</ol>'
 
 
+KOREAN_TOOLS = {"Claude": "클로드", "Codex": "코덱스", "Cursor": "커서", "ChatGPT": "챗GPT 챗지피티", "Gemini": "제미나이", "Lovable": "러버블", "Suno": "수노"}
+
+
 def terms(s: dict) -> str:
     """Everything a search may match, in both languages."""
     kinds_ = [T[x]["groups"][group_of(s)] for x in LANGS]
-    return " ".join([s["name"], s.get("nameEn") or "", s["oneLiner"], s.get("oneLinerEn") or "", *(s.get("aiTools") or []), s.get("maker") or "", *kinds_]).lower()
+    tools = [KOREAN_TOOLS[x] for x in core.tools(s) if x in KOREAN_TOOLS]
+    return " ".join([s["name"], s["name"].replace(" ", ""), s.get("nameEn") or "", *(s.get("aka") or []), *tools, s["oneLiner"], s.get("oneLinerEn") or "", *(s.get("aiTools") or []), s.get("maker") or "", *kinds_]).lower()
 
 
 def grid(group: list[dict], d: Site, p: Page, app: bool = False, find: bool = False) -> str:
@@ -490,15 +510,15 @@ def shelf(key: str, d: Site, p: Page) -> str:
     members = {s["id"]: s for s in d.group("sites", key) if d.safe(s)}
     known = sorted((s for s in members.values() if metric in d.places[s["id"]]), key=lambda s: (d.places[s["id"]][metric].value, d.world(s), s["id"]))
     top = known[0] if known else None
-    place, rise = next(((n, r) for n, r in d.charts["sites"] if r[1]["id"] in members and r[1] is not top), (0, None))
-    slots = ([("famous", "", top, position(d.places[top["id"]][metric], p.t, p.lang))] if top else [])
+    rise = next((r for _, r in rising_order(d.charts["sites"], p.lang) if r[1]["id"] in members and r[1] is not top), None)
+    slots = ([("famous", top, position(d.places[top["id"]][metric], p.t, p.lang))] if top else [])
     if rise:
-        slots.append(("rising", " " + p.t["nth"].format(n=place), rise[1], moved(rise[2], p.t, p.lang) or position(rise[2], p.t, p.lang)))
+        slots.append(("rising", rise[1], position(rise[2], p.t, p.lang) + f'</p><p class="what">{moved(rise[2], p.t, p.lang)}'))
     cells = ""
-    for label, nth, s, reading in slots:
+    for label, s, reading in slots:
         name = pick(s, "name", p.lang)
         cells += (f'<li{" class=one" if len(slots) == 1 else ""}><a class="pic" href="{esc(target(s, False)[0])}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">{picture(s, d, p, True)}</a>'
-                  f'<div><p class="label {label}">{p.t["slot"][label]}{nth}</p><h3><a href="{p.link("s/" + s["id"] + "/")}">{esc(name)}</a></h3><p class="what">{reading}</p></div></li>')
+                  f'<div><p class="label {label}">{p.t["slot"][label]}</p><h3><a href="{p.link("s/" + s["id"] + "/")}">{esc(name)}</a></h3><p class="what">{reading}</p></div></li>')
     link = p.link(f"sites/{key}/")
     return f'<section class="shelf"><h2><a href="{link}">{p.t["groups"][key]}</a><a href="{link}">{p.t["all"]}</a></h2><ul class="pair">{cells}</ul></section>' if cells else ""
 

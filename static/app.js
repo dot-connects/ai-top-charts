@@ -96,10 +96,10 @@ if (record) {
 for (const b of document.querySelectorAll("[data-lucky]")) b.onclick = async () => {
   const tab = window.open("", "_blank");
   try {
-    const all = await (await fetch(root + "try.json")).json();
-    tab.opener = null;
+    const all = await (await fetch(root + "try.json")).json(), url = all[Math.floor(Math.random() * all.length)];
     count("random");
-    tab.location = all[Math.floor(Math.random() * all.length)];
+    if (tab) { tab.opener = null; tab.location = url; }
+    else location.href = url; // browsers inside other apps refuse a new tab
   } catch { tab?.close(); }
 };
 
@@ -132,9 +132,9 @@ if (form) {
     const words = box.value.toLowerCase().split(/\s+/).filter(Boolean);
     const idle = words.join("").length < (/[가-힣]/.test(box.value) ? 1 : 2);
     let n = 0;
-    for (const [li, text] of cells) n += !(li.hidden = idle || !words.every((w) => text.includes(w)));
+    for (const [li, text] of cells) n += !(li.hidden = idle || !words.every((w) => /^[가-힣]$/.test(w) ? (" " + text).includes(" " + w) : text.includes(w)));
     document.querySelector("[data-none]").hidden = idle || n > 0;
-    document.querySelector("[data-idle]").hidden = !idle;
+    document.querySelector("[data-idle]").hidden = !idle && n > 0; // nothing found: offer the categories
   };
   box.value = new URLSearchParams(location.search).get("q") || "";
   box.oninput = show;
