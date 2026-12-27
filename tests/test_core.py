@@ -86,5 +86,25 @@ class BuilderAddresses(unittest.TestCase):
         self.assertEqual({r[1]["id"] for _, r in d.stored["sites/korea"]} - shown, set())
 
 
+class RegionButtons(unittest.TestCase):
+    def test_korea_and_world_stay_on_every_site_and_app_list(self) -> None:
+        import build
+        d = build.Site(core.load())
+        d.charts["apps/new-korea"] = []   # an empty list keeps its page and its button
+        for lang in build.LANGS:
+            for section in ("sites", "apps"):
+                for where in build.VIEWS[section].values():
+                    for place, key in where.items():
+                        page = build.chart_page(key, d, build.Page(lang, key + "/"))
+                        words = build.T[lang]["region"]
+                        for side, text in words.items():
+                            self.assertIn(f'{" aria-current=page" if side == place else ""}>{text}</a>', page, (lang, key))
+
+    def test_an_average_is_never_called_a_rise(self) -> None:
+        import rank
+        self.assertEqual(rank.pace(409, "2026-09-21", date(2026, 12, 28), rank.RATING_MIN, 1), 4.2)
+        self.assertIsNone(rank.pace(49, "2026-09-21", date(2026, 12, 28), rank.RATING_MIN, 1))
+
+
 if __name__ == "__main__":
     unittest.main()

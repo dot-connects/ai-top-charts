@@ -12,6 +12,11 @@
 | 2026-12-25 | Sentences on the home and story pages count people or accounts only | Mixing plays and downloads inflated the claims |
 | 2026-12-25 | GitHub and npm downloads never decide the size | Updates and bots are counted in them |
 | 2026-12-25 | We never sum figures ourselves, even when each part is published | The method page promises no computed numbers |
+## 2026-12-28: orange, and Korea on every app list
+
+- The operator chose orange. `static/style.css` holds five accent values now: text on the orange fill is dark (`--on`), because white on it is too faint to read.
+- The Korea and world buttons never go away. Google gives no installs by country, so every Korean app list uses ratings in the Korean App Store: `apps/rising-korea` (daily average from 50 ratings, the 7-day gain once five apps gained 3 or more) and `apps/new-korea`. An empty list keeps its page, unindexed.
+
 ## 2026-12-28: sites known by an AI builder's address
 
 - 73 Korean-list sites on chatgpt.site, lovable.app and base44.app were added after hand checks. Such an address is given out only by the builder, so it is the evidence, and the product's page says so (`aiEvidence.label`).

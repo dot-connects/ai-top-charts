@@ -15,6 +15,7 @@ STALE = 14             # a daily rank older than this is not "now"
 CRUX_STALE = 95        # a list is dated the 1st and replaced about 75 days later; the rest is room for a late mirror
 APP_STALE = 7
 APP_MIN, APP_GAIN, APP_DAYS = 1_000, 300, 7
+RATING_MIN, RATING_GAIN = 50, 3   # the same two questions, asked of ratings in one country's App Store
 MIN_ROWS = 5
 RISING = ("crux_kr", "tranco", "crux_global")   # a site is listed once, under the first list on which it rose
 
@@ -111,10 +112,10 @@ def gain(points: list[tuple[date, int]], today: date) -> tuple[int, int] | None:
     return value - old[-1][1], (on - old[-1][0]).days
 
 
-def pace(value: int, released: str | None, on: date) -> int | None:
-    """Average installs a day since release: honest before a week of readings exists, and never called a rise."""
+def pace(value: int, released: str | None, on: date, least: int = APP_MIN, digits: int | None = None) -> float | None:
+    """Average installs (or ratings) a day since release: honest before a week of readings exists, and never called a rise."""
     days = (on - date.fromisoformat(released)).days if released else 0
-    return round(value / days) if days >= 14 and value >= APP_MIN else None
+    return round(value / days, digits) if days >= 14 and value >= least else None
 
 
 def numbered(rows: list[tuple]) -> list[tuple[int, tuple]]:

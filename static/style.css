@@ -1,12 +1,12 @@
-/* The accent is these four values: fill, text on white, pale fill, text on the pale fill. */
-:root { --hot: #2457f5; --big: #2457f5; --tint: #e8eeff; --deep: #1a45cf; --ink: #17191f; --dim: #5c626e; --line: #e8eaee; --soft: #f3f5f8; --num: "Barlow Condensed", "Wanted Sans Variable", sans-serif; }
+/* The accent is these five values: fill, text on the fill, large text on white, pale fill, text on the pale fill. */
+:root { --hot: #ff6b1a; --on: #17191f; --big: #d64a00; --tint: #fff0e6; --deep: #b03d00; --ink: #17191f; --dim: #5c626e; --line: #e8eaee; --soft: #f3f5f8; --num: "Barlow Condensed", "Wanted Sans Variable", sans-serif; }
 * { box-sizing: border-box; margin: 0; }
 html { -webkit-text-size-adjust: 100%; }
 body { font: 400 1rem/1.55 "Wanted Sans Variable", "Wanted Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color: var(--ink); background: #fff; word-break: keep-all; overflow-wrap: anywhere; }
 a { color: inherit; text-underline-offset: .2em; }
 img { display: block; max-width: 100%; }
 ol, ul { list-style: none; padding: 0; }
-:focus-visible { outline: 3px solid var(--hot); outline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--big); outline-offset: 2px; }
 .wrap { width: min(100% - 2rem, 66rem); margin-inline: auto; }
 .skip { position: absolute; left: -99rem; }
 .skip:focus { left: 1rem; top: .5rem; z-index: 9; background: #fff; padding: .6rem 1rem; }
@@ -15,7 +15,7 @@ ol, ul { list-style: none; padding: 0; }
 .top { background: #fff; border-bottom: 1px solid var(--line); }
 .top .wrap { display: grid; grid-template: "brand lang" auto "nav nav" auto / 1fr auto; align-items: center; }
 .brand { grid-area: brand; font-size: 1.3rem; font-weight: 800; letter-spacing: -.02em; text-decoration: none; padding: .7rem 0 .2rem; }
-.brand b { background: var(--hot); color: #fff; padding: .05em .28em; margin-right: .1em; border-radius: 4px; }
+.brand b { background: var(--hot); color: var(--on); padding: .05em .28em; margin-right: .1em; border-radius: 4px; }
 .top nav { grid-area: nav; display: flex; }
 .top nav a { flex: 1; text-align: center; color: var(--dim); text-decoration: none; font-weight: 700; font-size: 1.03rem; padding: .65rem 0 .6rem; border-bottom: 3px solid transparent; margin-bottom: -1px; }
 .top nav a[aria-current] { color: var(--ink); border-color: var(--hot); }
@@ -35,11 +35,11 @@ h2 a { text-decoration: none; }
 .switches { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; }
 .seg { display: inline-flex; border-radius: 8px; overflow: hidden; background: var(--soft); }
 .seg a { display: grid; place-items: center; min-height: 2.75rem; padding: 0 .8rem; font-weight: 700; font-size: .9rem; text-decoration: none; white-space: nowrap; }
-.seg a[aria-current] { background: var(--hot); color: #fff; }
+.seg a[aria-current] { background: var(--hot); color: var(--on); }
 h1.name { margin-top: .5rem; }
 .name small { font-size: .85rem; font-weight: 600; letter-spacing: 0; color: var(--dim); margin-left: .3rem; }
 .region a { text-decoration: none; font-size: .92rem; font-weight: 600; padding: .5rem .8rem; min-height: 2.5rem; border-radius: 6px; background: var(--soft); white-space: nowrap; }
-.region a[aria-current] { background: var(--hot); color: #fff; }
+.region a[aria-current] { background: var(--hot); color: var(--on); }
 .kinds { display: flex; overflow-x: auto; scrollbar-width: none; gap: 0 1.1rem; margin: .3rem -1rem 0; padding: 0 1rem; }
 .kinds a { flex: none; }
 .kinds a { display: inline-grid; align-items: center; min-height: 2.5rem; color: var(--dim); text-decoration: none; font-size: .92rem; font-weight: 600; }
@@ -54,7 +54,7 @@ h1.name { margin-top: .5rem; }
 .block { margin-top: 2.8rem; }
 .all { margin-top: .9rem; }
 .all a, .all button { display: block; width: 100%; text-align: center; text-decoration: none; font: inherit; font-weight: 700; color: var(--ink); padding: .8rem; border: 0; background: var(--soft); border-radius: 8px; cursor: pointer; }
-.all button { margin-top: 2.6rem; background: var(--hot); color: #fff; }
+.all button { margin-top: 2.6rem; background: var(--hot); color: var(--on); }
 .block h2 { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
 .block .to { flex: none; font-size: .88rem; font-weight: 600; letter-spacing: 0; color: var(--dim); padding: .7rem 0 .7rem 1rem; margin-block: -.7rem; }
 .block .to::after { content: " ›"; }
@@ -63,7 +63,7 @@ h1.name { margin-top: .5rem; }
 /* the idea wall: what it does first, its name second */
 .picks-by { display: flex; gap: .4rem; overflow-x: auto; scrollbar-width: none; margin: .7rem -1rem 0; padding: 0 1rem; }
 .picks-by button { flex: none; min-height: 2.75rem; padding: 0 1rem; border: 0; border-radius: 99px; background: var(--soft); color: var(--ink); font: inherit; font-weight: 700; font-size: .92rem; cursor: pointer; }
-.picks-by button[aria-pressed=true] { background: var(--hot); color: #fff; }
+.picks-by button[aria-pressed=true] { background: var(--hot); color: var(--on); }
 .wall { display: grid; grid-template-columns: 1fr 1fr; gap: 1.3rem .85rem; margin-top: 1rem; }
 .wall .pic { display: block; position: relative; }
 .wall .nth { position: absolute; left: .4rem; bottom: .4rem; padding: .22rem .45rem; border-radius: 5px; background: #fff; box-shadow: 0 1px 5px rgb(0 0 0 / .22); font: 700 1.1rem/1 var(--num); }
@@ -119,10 +119,10 @@ h1.name { margin-top: .5rem; }
 i.up, i.down { font-style: normal; display: inline-grid; place-items: center; width: 1.05rem; height: 1.05rem; margin-right: .3rem; font-size: .58rem; line-height: 1; border-radius: 3px; vertical-align: .08em; }
 i.up { background: var(--tint); color: var(--deep); }
 i.down { background: var(--line); color: var(--dim); }
-.go { display: inline-grid; place-items: center; min-height: 2.75rem; padding: 0 .95rem; background: var(--hot); color: #fff; font-weight: 700; font-size: .92rem; text-decoration: none; border-radius: 6px; }
-.go:hover { background: var(--deep); }
+.go { display: inline-grid; place-items: center; min-height: 2.75rem; padding: 0 .95rem; background: var(--hot); color: var(--on); font-weight: 700; font-size: .92rem; text-decoration: none; border-radius: 6px; }
+.go:hover { background: var(--deep); color: #fff; }
 .row .go { grid-area: go; align-self: center; padding: 0 .75rem; background: var(--tint); color: var(--deep); }
-.row .go:hover { background: var(--hot); color: #fff; }
+.row .go:hover { background: var(--hot); color: var(--on); }
 .row .kind { display: none; }
 .first .row:first-child { grid-template-columns: 2.9rem 7rem 1fr auto; }
 .first .row:first-child .place { font-size: 3.4rem; color: var(--big); }
