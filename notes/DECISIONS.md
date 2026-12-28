@@ -17,6 +17,12 @@
 - The operator chose orange. `static/style.css` holds five accent values now: text on the orange fill is dark (`--on`), because white on it is too faint to read.
 - The Korea and world buttons never go away. Google gives no installs by country, so every Korean app list uses ratings in the Korean App Store: `apps/rising-korea` (daily average from 50 ratings, the 7-day gain once five apps gained 3 or more) and `apps/new-korea`. An empty list keeps its page, unindexed.
 
+## 2026-12-28: the maker is credited, by the name the maker chose to show
+
+- The operator asked for it. `maker` holds a name only when the maker shows it on the product's own site, or when a store's developer name is a studio, brand or nickname; `makerSource` is that page, `makerUrl` the maker's own place linked from there. This replaces "no private makers' names" of 12-24.
+- Left out: real names known only from the press, a store's legal seller name or a privacy officer line, anything that looks like a pupil, and every account name on a builder's address.
+- `aiEvidence` stays what it was: the credit is not proof.
+
 ## 2026-12-28: sites known by an AI builder's address
 
 - 73 Korean-list sites on chatgpt.site, lovable.app and base44.app were added after hand checks. Such an address is given out only by the builder, so it is the evidence, and the product's page says so (`aiEvidence.label`).

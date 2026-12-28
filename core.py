@@ -119,6 +119,12 @@ def problems(services: list[dict], today: date) -> list[str]:
             bad.append(f"{who}: unknown theme {s['theme']}")
         if s.get("makerType") is not None and (s["makerType"] not in MAKERS or not s.get("makerNote")):
             bad.append(f"{who}: makerType needs a known value and a makerNote")
+        if s.get("maker") or s.get("makerUrl") or s.get("makerSource"):
+            link = s.get("makerUrl")
+            if not s.get("maker") or len(s["maker"]) > 40 or not is_url(s.get("makerSource")) or (link and not (is_url(link) and link.startswith("https://"))):
+                bad.append(f"{who}: a maker needs a name, the page where the maker shows it, and at most an https link")
+            if (s.get("aiEvidence") or {}).get("label"):
+                bad.append(f"{who}: the account behind a builder's address is never named")
         for store, host in (("ios", "apps.apple.com"), ("play", "play.google.com"), ("steam", "store.steampowered.com")):
             link = (s.get("stores") or {}).get(store)
             if link is not None and not (is_url(link) and urlparse(link).scheme == "https" and urlparse(link).netloc == host):

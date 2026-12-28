@@ -783,7 +783,9 @@ def record(s: dict, d: Site, p: Page) -> str:
     held = f'<p class="note">{t["best"].format(n=f"{best[0]:,}", day=day(best[1], p.lang))}</p>' if best else ""
     kind = (s["aiEvidence"].get("kind") or s["aiEvidence"]["level"])
     made = ", ".join(f'<a href="{p.link(f"with/{slug(x)}/")}">{esc(x)}</a>' if x in d.tools else esc(x) for x in core.tools(s))
-    facts = [(t["maker"], esc(" / ".join(x for x in (s.get("maker"), pick(s, "makerNote", p.lang)) if x))), (t["tools"], made),
+    by = esc(s.get("maker") or "")
+    by = f'<a href="{esc(s["makerUrl"])}" target="_blank" rel="noopener">{by}</a>' if s.get("makerUrl") else by
+    facts = [(t["maker"], ", ".join(x for x in (by, esc(pick(s, "makerNote", p.lang))) if x)), (t["tools"], made),
              (t["launched"], month(s["launched"], p.lang) if s.get("launched") else ""), (t["build"], esc(pick(s, "buildTime", p.lang))),
              (t["proof"], f'{esc(pick(s["aiEvidence"], "label", p.lang)) or t["kinds"][kind]}, <a href="{esc(s["aiEvidence"]["url"])}" target="_blank" rel="noopener">{t["prooflink"]}</a>')]
     figs = "".join(f'<tr><th scope="row">{esc(pick(f, "label", p.lang) or UNIT[p.lang][f["metric"]][0])}</th><td><b>{amount(f, p.lang)}</b></td><td>{month(f["asOf"], p.lang)}</td>'

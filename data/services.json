@@ -11,7 +11,7 @@
   "category": "지도·생활",
   "oneLiner": "싼 밥집을 이용자 제보로 모은 지도",
   "oneLinerEn": "Crowdsourced map of the cheapest places to eat",
-  "maker": null,
+  "maker": "hobos",
   "makerNote": "개인 개발자",
   "makerNoteEn": "A solo developer",
   "aiTools": [
@@ -131,7 +131,9 @@
    "web",
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://play.google.com/store/apps/details?id=com.dd1331.beggarmap",
+  "makerUrl": "https://play.google.com/store/apps/developer?id=hobos"
  },
  {
   "id": "saju-kid",
@@ -145,7 +147,7 @@
   "category": "운세",
   "oneLiner": "990원에 보는 고양이 캐릭터 사주 풀이",
   "oneLinerEn": "Korean birth-chart fortune readings for 990 won",
-  "maker": null,
+  "maker": "Meostar, Inc.",
   "makerNote": "비개발자 출신 창업자 (전직 공무원)",
   "makerNoteEn": "A non-developer founder, formerly a civil servant",
   "aiTools": [],
@@ -254,7 +256,8 @@
   ],
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://saju-kid.com/"
  },
  {
   "id": "sansa",
@@ -608,7 +611,7 @@
   "category": "정보",
   "oneLiner": "젠슨 황 방한 동선을 뉴스로 모은 지도",
   "oneLinerEn": "Tracked the Nvidia CEO's visit to Korea on a map",
-  "maker": null,
+  "maker": "Jun",
   "makerNote": "개발을 배우는 대학생",
   "makerNoteEn": "A university student learning software",
   "aiTools": [
@@ -698,7 +701,9 @@
   ],
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://junresearch.com/jensenHuangKRTracker",
+  "makerUrl": "https://x.com/Jun__Yoo"
  },
  {
   "id": "geuneulro",
@@ -712,7 +717,7 @@
   "category": "지도·생활",
   "oneLiner": "그늘이 많은 길로 안내하는 길찾기 앱",
   "oneLinerEn": "Walking directions that keep you in the shade",
-  "maker": null,
+  "maker": "언멧(Unmet)",
   "makerNote": "개발을 전공하지 않은 대학생",
   "makerNoteEn": "A university student outside computer science",
   "aiTools": [
@@ -829,7 +834,8 @@
   "use": [
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://ttubeok.com/terms"
  },
  {
   "id": "online-gatbawi",
@@ -843,7 +849,7 @@
   "category": "쉼·놀이",
   "oneLiner": "소원 비는 바위 부처를 옮긴 3D 공간",
   "oneLinerEn": "A 3D version of Korea's famous wish-granting stone Buddha",
-  "maker": null,
+  "maker": "이나코리아",
   "makerNote": "비전공자 아버지와 아들",
   "makerNoteEn": "A father and son without computer science degrees",
   "aiTools": [],
@@ -931,7 +937,8 @@
   "use": [
    "web"
   ],
-  "oldUrl": "https://gatbawi.photovim.com/"
+  "oldUrl": "https://gatbawi.photovim.com/",
+  "makerSource": "https://gatbawi.co.kr/terms.html"
  },
  {
   "id": "yajang-map",
@@ -945,7 +952,7 @@
   "category": "지도·생활",
   "oneLiner": "야외 테이블 술집을 모은 지도",
   "oneLinerEn": "Map of bars and eateries with outdoor tables",
-  "maker": null,
+  "maker": "Egg Toast Lab",
   "makerNote": "소규모 제작팀",
   "makerNoteEn": "A small maker team",
   "aiTools": [
@@ -1042,7 +1049,9 @@
    "android",
    "iphone"
   ],
-  "adult": true
+  "adult": true,
+  "makerSource": "https://apps.apple.com/kr/app/id6770031211",
+  "makerUrl": "https://apps.apple.com/kr/developer/egg-toast-lab/id1868199361"
  },
  {
   "id": "jeo-naeryeoyo",
@@ -1270,7 +1279,7 @@
   "category": "게임",
   "oneLiner": "고교 야구선수를 3년간 키우는 게임",
   "oneLinerEn": "Raise a high school baseball player up to draft day",
-  "maker": null,
+  "maker": "The Rookie Lab",
   "makerNote": "직장인 개인 개발자",
   "makerNoteEn": "An office worker developing solo",
   "aiTools": [
@@ -1359,7 +1368,8 @@
   "use": [
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://therookielab.app/"
  },
  {
   "id": "cagong-map",
@@ -1454,7 +1464,7 @@
   "category": "게임",
   "oneLiner": "드래프트부터 은퇴까지 야구 인생 게임",
   "oneLinerEn": "Live a whole baseball career, from draft to retirement",
-  "maker": null,
+  "maker": "이번생 스튜디오",
   "makerNote": "자영업자, 개발 비전공",
   "makerNoteEn": "A small business owner without developer training",
   "aiTools": [],
@@ -1544,7 +1554,9 @@
    "web",
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://play.google.com/store/apps/details?id=com.slbcareer.app",
+  "makerUrl": "https://play.google.com/store/apps/developer?id=%EC%9D%B4%EB%B2%88%EC%83%9D+%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4"
  },
  {
   "id": "food-doesnt-come",
@@ -1677,7 +1689,7 @@
   "category": "게임",
   "oneLiner": "슬롯머신을 돌려 군대를 모으는 PC 게임",
   "oneLinerEn": "Spin a slot machine to summon an army in this PC roguelike",
-  "maker": null,
+  "maker": "Optima Arch",
   "makerNote": "게임 개발이 처음인 1인 개발자",
   "makerNoteEn": "A first-time solo game developer",
   "aiTools": [
@@ -1779,7 +1791,8 @@
   ],
   "use": [
    "pc"
-  ]
+  ],
+  "makerSource": "https://store.steampowered.com/app/4459590"
  },
  {
   "id": "seokgamoney",
@@ -1892,7 +1905,7 @@
   "category": "정보",
   "oneLiner": "홈 화면에서 보는 실시간 검색어 위젯",
   "oneLinerEn": "Home screen widget showing what Korea is searching for now",
-  "maker": null,
+  "maker": "주식회사 코코큐큐",
   "makerNote": "경력 8~9년 차 제작자",
   "makerNoteEn": "A maker with eight to nine years of development experience",
   "aiTools": [
@@ -1984,7 +1997,8 @@
    "web",
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://www.trendwidget.app/media"
  },
  {
   "id": "reincarnated-pitcher",
@@ -1998,7 +2012,7 @@
   "category": "게임",
   "oneLiner": "실패하면 환생해 다시 크는 투수 게임",
   "oneLinerEn": "Fail the draft, get reborn, and pitch again",
-  "maker": null,
+  "maker": "SOLMATTER Co., Ltd.",
   "makerNote": "전직 외과 의사인 1인 개발자",
   "makerNoteEn": "A former surgeon, now a solo developer",
   "aiTools": [
@@ -2094,7 +2108,9 @@
   "use": [
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://play.google.com/store/apps/details?id=com.solkim.baseball.android",
+  "makerUrl": "https://play.google.com/store/apps/developer?id=SOLMATTER+Co.,+Ltd."
  },
  {
   "id": "kyro",
@@ -2108,7 +2124,7 @@
   "category": "지도·생활",
   "oneLiner": "달린 길로 땅을 차지하는 러닝 앱",
   "oneLinerEn": "Running app where your route claims territory on a map",
-  "maker": null,
+  "maker": "주식회사 무브먼트랩",
   "makerNote": "비개발자 1인 창업자",
   "makerNoteEn": "A solo founder, not a developer",
   "aiTools": [],
@@ -2208,7 +2224,8 @@
   "use": [
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://kyro.team"
  },
  {
   "id": "lolspi",
@@ -2297,7 +2314,7 @@
   "category": "쉼·놀이",
   "oneLiner": "걸그룹 리센느 영상을 모아 보는 팬사이트",
   "oneLinerEn": "Fan site collecting videos of the K-pop group RESCENE",
-  "maker": null,
+  "maker": "40vibecoding",
   "makerNote": "부업하는 개인 개발자",
   "makerNoteEn": "A solo maker with a side job",
   "aiTools": [
@@ -2390,7 +2407,9 @@
   "use": [
    "web",
    "android"
-  ]
+  ],
+  "makerSource": "https://play.google.com/store/apps/details?id=club.bwajuma.app",
+  "makerUrl": "https://play.google.com/store/apps/developer?id=40vibecoding"
  },
  {
   "id": "daydream-intranet",
@@ -2571,7 +2590,7 @@
   "category": "게임",
   "oneLiner": "축구선수 한 명의 커리어를 키우는 게임",
   "oneLinerEn": "Build one footballer's career, choice by choice",
-  "maker": null,
+  "maker": "크래들",
   "makerNote": "개발을 전공하지 않은 대학생",
   "makerNoteEn": "A university student outside computer science",
   "aiTools": [
@@ -2669,7 +2688,9 @@
   "use": [
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://play.google.com/store/apps/details?id=com.yoram.strikercareer",
+  "makerUrl": "https://play.google.com/store/apps/developer?id=%ED%81%AC%EB%9E%98%EB%93%A4"
  },
  {
   "id": "direct-dating",
@@ -2859,7 +2880,7 @@
   "category": "지도·생활",
   "oneLiner": "아이의 하루를 남기는 육아 기록 앱",
   "oneLinerEn": "A parenting journal app for recording a child's day",
-  "maker": null,
+  "maker": "SOLMATTER Co., Ltd.",
   "makerNote": "전직 외과 의사인 전업주부",
   "makerNoteEn": "A former surgeon turned stay-at-home parent",
   "aiTools": [
@@ -2937,7 +2958,9 @@
   ],
   "use": [
    "iphone"
-  ]
+  ],
+  "makerSource": "https://apps.apple.com/kr/app/id6756474655",
+  "makerUrl": "https://apps.apple.com/kr/developer/solmatter-co-ltd/id1860780804"
  },
  {
   "id": "broken-soul",
@@ -2951,7 +2974,7 @@
   "category": "게임",
   "oneLiner": "보스전만 이어지는 모바일 액션 게임",
   "oneLinerEn": "Mobile action game that is all boss fights",
-  "maker": null,
+  "maker": "DoubleJ Labs",
   "makerNote": "비개발자 IT 기획자",
   "makerNoteEn": "An IT planner, not a developer",
   "aiTools": [
@@ -3029,7 +3052,9 @@
   ],
   "use": [
    "android"
-  ]
+  ],
+  "makerSource": "https://play.google.com/store/apps/details?id=xyz.brokensoul.mygame",
+  "makerUrl": "https://play.google.com/store/apps/dev?id=6226019784742786245"
  },
  {
   "id": "munchae",
@@ -3043,7 +3068,7 @@
   "category": "지도·생활",
   "oneLiner": "마음에 든 문장을 모으고 필사하는 앱",
   "oneLinerEn": "Save and copy out sentences that moved you",
-  "maker": null,
+  "maker": "이키(iki.minutes)",
   "makerNote": "영상 제작 일을 하는 비개발자",
   "makerNoteEn": "A video producer, not a developer",
   "aiTools": [
@@ -3130,7 +3155,9 @@
   "use": [
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://munchae.kr",
+  "makerUrl": "https://www.instagram.com/iki.minutes"
  },
  {
   "id": "half-and-half",
@@ -3228,7 +3255,7 @@
   "category": "게임",
   "oneLiner": "파워카드를 더한 2048 숫자 퍼즐",
   "oneLinerEn": "The 2048 number puzzle with power cards added",
-  "maker": null,
+  "maker": "10minute.studio",
   "makerNote": "비개발자 기획자",
   "makerNoteEn": "A planner, not a developer",
   "aiTools": [
@@ -3316,7 +3343,9 @@
   "use": [
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://play.google.com/store/apps/details?id=com.tenminutestudio.fever2048.AOS",
+  "makerUrl": "https://play.google.com/store/apps/developer?id=10minute.studio"
  },
  {
   "id": "dubai-cookie-map",
@@ -3418,7 +3447,7 @@
   "category": "지도·생활",
   "oneLiner": "약봉투 모양 할 일 목록",
   "oneLinerEn": "A to-do list styled as a pharmacy pill packet",
-  "maker": null,
+  "maker": "Nomonomo",
   "makerNote": "개발 경험 없는 UI·UX 디자이너",
   "makerNoteEn": "A UI/UX designer with no coding experience",
   "aiTools": [],
@@ -3472,7 +3501,8 @@
   "use": [
    "web",
    "android"
-  ]
+  ],
+  "makerSource": "https://to-dose.app/"
  },
  {
   "id": "soundgo",
@@ -4558,7 +4588,7 @@
   "category": "기타",
   "oneLiner": "레슬링 영상을 올리면 동작을 봐 주는 앱",
   "oneLinerEn": "Reviews wrestling footage and suggests drills",
-  "maker": null,
+  "maker": "Improvescape",
   "makerNote": "코딩을 모르던 개인 제작자",
   "makerNoteEn": "A solo maker who could not code",
   "country": null,
@@ -4657,7 +4687,9 @@
   "use": [
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://play.google.com/store/apps/details?id=app.rork.wrestleai",
+  "makerUrl": "https://play.google.com/store/apps/developer?id=Improvescape"
  },
  {
   "id": "rewired",
@@ -4669,7 +4701,7 @@
   "category": "지도·생활",
   "oneLiner": "미니게임을 이겨야 앱이 열리는 사용 시간 관리",
   "oneLinerEn": "Win a minigame to unlock distracting apps",
-  "maker": null,
+  "maker": "Zintex OU",
   "makerNote": "개인 제작자",
   "makerNoteEn": "A solo maker",
   "country": null,
@@ -4750,7 +4782,9 @@
   "links": [],
   "use": [
    "iphone"
-  ]
+  ],
+  "makerSource": "https://apps.apple.com/us/app/rewired-screen-time-blocker/id6757408525",
+  "makerUrl": "https://apps.apple.com/us/developer/zintex-ou/id1879518122"
  },
  {
   "id": "hockey-ai-analyzer",
@@ -4853,7 +4887,7 @@
   "category": "기타",
   "oneLiner": "복근 만들기에만 집중한 운동 앱",
   "oneLinerEn": "Workout app focused only on abs",
-  "maker": null,
+  "maker": "Nextgen Labs LLC",
   "makerNote": "앱을 만들어 본 적 없던 제작자",
   "makerNoteEn": "First-time app maker",
   "country": null,
@@ -4945,7 +4979,9 @@
   "links": [],
   "use": [
    "iphone"
-  ]
+  ],
+  "makerSource": "https://apps.apple.com/us/app/abmaxx-become-shredded/id6757769125",
+  "makerUrl": "https://apps.apple.com/us/developer/nextgen-labs-llc/id1884175035"
  },
  {
   "id": "once",
@@ -4957,7 +4993,7 @@
   "category": "지도·생활",
   "oneLiner": "행사 손님이 함께 찍는 일회용 카메라 앱",
   "oneLinerEn": "Shared disposable camera for weddings and parties",
-  "maker": null,
+  "maker": "10xCompany",
   "makerNote": "두 사람이 함께 창업",
   "makerNoteEn": "Two co-founders",
   "country": null,
@@ -5041,7 +5077,9 @@
   ],
   "use": [
    "iphone"
-  ]
+  ],
+  "makerSource": "https://apps.apple.com/us/app/once-disposable-camera-event/id6754265953",
+  "makerUrl": "https://apps.apple.com/us/developer/10xcompany/id1847543741"
  },
  {
   "id": "world-monitor",
@@ -5053,7 +5091,7 @@
   "category": "정보",
   "oneLiner": "세계의 분쟁과 재난을 한 지도에서 보는 사이트",
   "oneLinerEn": "Live map of conflicts, disasters and world news",
-  "maker": null,
+  "maker": "Elie Habib",
   "makerNote": "음악 서비스 앙가미의 공동 창업자이자 대표",
   "makerNoteEn": "Co-founder and CEO of music service Anghami",
   "country": "AE",
@@ -5157,7 +5195,8 @@
   ],
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://www.worldmonitor.app/"
  },
  {
   "id": "atta",
@@ -5169,7 +5208,7 @@
   "category": "지도·생활",
   "oneLiner": "생리 주기에 맞춰 일정을 짜 주는 앱",
   "oneLinerEn": "Plans your schedule around your menstrual cycle",
-  "maker": null,
+  "maker": "Atta Woman Inc.",
   "makerNote": "코드를 써 본 적 없는 1인 창업가",
   "makerNoteEn": "Solo founder who had never written code",
   "country": null,
@@ -5265,7 +5304,9 @@
   ],
   "use": [
    "iphone"
-  ]
+  ],
+  "makerSource": "https://apps.apple.com/us/app/atta-womens-health-assistant/id6758871646",
+  "makerUrl": "https://apps.apple.com/us/developer/atta-woman-inc/id1875450389"
  },
  {
   "id": "stoppr",
@@ -5497,7 +5538,7 @@
   "category": "게임",
   "oneLiner": "몰려오는 적을 마법으로 막는 스팀 게임",
   "oneLinerEn": "Bullet-hell survival game with dark magic on Steam",
-  "maker": null,
+  "maker": "GROLAF",
   "makerNote": null,
   "makerNoteEn": null,
   "country": null,
@@ -5592,7 +5633,8 @@
   ],
   "use": [
    "pc"
-  ]
+  ],
+  "makerSource": "https://store.steampowered.com/app/4084120"
  },
  {
   "id": "stampa",
@@ -5604,7 +5646,7 @@
   "category": "쉼·놀이",
   "oneLiner": "사진을 우표 그림으로 바꿔 주는 앱",
   "oneLinerEn": "Turns photos into digital postage stamps",
-  "maker": null,
+  "maker": "Frosted Devs LLC",
   "makerNote": "소프트웨어 엔지니어",
   "makerNoteEn": "A software engineer",
   "country": "US",
@@ -5687,7 +5729,9 @@
   ],
   "use": [
    "iphone"
-  ]
+  ],
+  "makerSource": "https://apps.apple.com/us/app/id6762463647",
+  "makerUrl": "https://apps.apple.com/us/developer/frosted-devs-llc/id6823548240"
  },
  {
   "id": "infodrizzle",
@@ -6000,7 +6044,7 @@
   "category": "게임",
   "oneLiner": "스포츠 사건이 일어난 곳을 지구본에서 찍는 퀴즈",
   "oneLinerEn": "Daily quiz: tap where a sports moment happened",
-  "maker": null,
+  "maker": "Rhino Studios",
   "makerNote": "스포츠 영상 크리에이터",
   "makerNoteEn": "Sports content creator",
   "country": "US",
@@ -6116,7 +6160,9 @@
   "use": [
    "web",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://apps.apple.com/us/app/geogames-daily-challenges/id6783482745",
+  "makerUrl": "https://apps.apple.com/us/developer/rhino-studios/id1786566153"
  },
  {
   "id": "destiny-eleven",
@@ -6235,7 +6281,7 @@
   "category": "지도·생활",
   "oneLiner": "기도를 해야 앱 잠금이 풀리는 앱",
   "oneLinerEn": "Locks your apps until you have prayed",
-  "maker": null,
+  "maker": "Covenant Studios LLC",
   "makerNote": "1인 창업가",
   "makerNoteEn": "Solo founder",
   "country": null,
@@ -6321,7 +6367,9 @@
   "caveatEn": "The founders said in October 2026 that the app had been removed from Apple’s App Store. We could not confirm the reason. The Android app is still on Google Play. The 58,000 downloads were reported before the removal.",
   "use": [
    "android"
-  ]
+  ],
+  "makerSource": "https://play.google.com/store/apps/details?id=com.maubaron.prayerlock",
+  "makerUrl": "https://play.google.com/store/apps/developer?id=Covenant+Studios+LLC"
  },
  {
   "id": "toneadapt",
@@ -6426,7 +6474,7 @@
   "category": "기타",
   "oneLiner": "이루고 싶은 일을 매일 되새기는 앱",
   "oneLinerEn": "Daily practice for goals and affirmations",
-  "maker": null,
+  "maker": "Perl Productions LLC",
   "makerNote": "개발 경험이 없던 크리에이터",
   "makerNoteEn": "Content creator with no development background",
   "country": null,
@@ -6532,7 +6580,8 @@
   "use": [
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://downloadstella.com/"
  },
  {
   "id": "dooo0t",
@@ -6544,7 +6593,7 @@
   "category": "쉼·놀이",
   "oneLiner": "사진을 물방울무늬로 오려 붙이는 꾸미기 도구",
   "oneLinerEn": "Cuts photos into dotted collages",
-  "maker": null,
+  "maker": "开若图科技(上海)有限公司",
   "makerNote": "샤오훙수 블로거",
   "makerNoteEn": "Xiaohongshu creator",
   "country": "CN",
@@ -6619,7 +6668,9 @@
   "use": [
    "web",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://apps.apple.com/cn/app/dooo0t/id6761915114",
+  "makerUrl": "https://apps.apple.com/cn/developer/%E5%BC%80%E8%8B%A5%E5%9B%BE%E7%A7%91%E6%8A%80-%E4%B8%8A%E6%B5%B7-%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/id1831532924"
  },
  {
   "id": "dagou-tap",
@@ -6787,7 +6838,7 @@
   "category": "쉼·놀이",
   "oneLiner": "가수 후옌빈이 직접 만든 팬 커뮤니티 앱",
   "oneLinerEn": "Fan community app made by the singer himself",
-  "maker": null,
+  "maker": "上海沄镔文化传媒有限公司",
   "makerNote": "중국 가수",
   "makerNoteEn": "Chinese singer",
   "country": "CN",
@@ -6876,7 +6927,9 @@
   ],
   "use": [
    "iphone"
-  ]
+  ],
+  "makerSource": "https://apps.apple.com/cn/app/%E5%BD%A6%E7%81%AB/id6764761908",
+  "makerUrl": "https://apps.apple.com/cn/developer/%E4%B8%8A%E6%B5%B7%E6%B2%84%E9%95%94%E6%96%87%E5%8C%96%E4%BC%A0%E5%AA%92%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/id1895906888"
  },
  {
   "id": "payout",
@@ -7200,7 +7253,7 @@
   "category": "게임",
   "oneLiner": "역사 속 장면을 보고 장소와 연도를 맞히는 게임",
   "oneLinerEn": "Guess where and when a historical scene took place",
-  "maker": null,
+  "maker": "@underpaid_mom",
   "makerNote": null,
   "makerNoteEn": null,
   "country": null,
@@ -7283,7 +7336,9 @@
   ],
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://wen-ware.com",
+  "makerUrl": "https://x.com/underpaid_mom"
  },
  {
   "id": "dial-moments",
@@ -7387,7 +7442,7 @@
   "category": "도구",
   "oneLiner": "세로와 가로 영상을 한 번에 찍는 카메라 앱",
   "oneLinerEn": "Records vertical and horizontal video at once",
-  "maker": null,
+  "maker": "DDJR Productions LLC",
   "makerNote": "다람쥐 영상으로 알려진 크리에이터",
   "makerNoteEn": "Creator known for his squirrel videos",
   "country": "US",
@@ -7474,7 +7529,8 @@
   ],
   "use": [
    "iphone"
-  ]
+  ],
+  "makerSource": "https://ddjrproductions.com/dualshot/privacy/"
  },
  {
   "id": "capybara-delivery",
@@ -7755,7 +7811,7 @@
   "category": "쉼·놀이",
   "oneLiner": "역사 속 인물들에게 고민을 물어보는 사이트",
   "oneLinerEn": "Ask history's wise voices a question",
-  "maker": null,
+  "maker": "Liminal Arts",
   "makerNote": "프로그래머가 아닌 80세 제작자",
   "makerNoteEn": "80-year-old who is not a programmer",
   "country": "US",
@@ -7827,7 +7883,8 @@
   "links": [],
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://wisdomtable.ai/about.html"
  },
  {
   "id": "middle-earth-map",
@@ -7927,7 +7984,7 @@
   "category": "게임",
   "oneLiner": "정유 공장이 하는 일을 5분 만에 배우는 게임",
   "oneLinerEn": "Five-minute game about how an oil refinery works",
-  "maker": null,
+  "maker": "Taylor Bloomquist",
   "makerNote": "정유 공장에서 일하는 화학 엔지니어",
   "makerNoteEn": "A chemical engineer at a refinery",
   "country": "US",
@@ -7999,7 +8056,9 @@
   "links": [],
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://fuelingcuriosity.com/game.html",
+  "makerUrl": "https://www.linkedin.com/in/taylor-bloomquist-95b4a332"
  },
  {
   "id": "hackertv",
@@ -8011,7 +8070,7 @@
   "category": "쉼·놀이",
   "oneLiner": "개발자들이 추천한 영상을 TV 채널처럼 보는 곳",
   "oneLinerEn": "Plays Hacker News' favourite videos like TV channels",
-  "maker": null,
+  "maker": "Danny Salzman",
   "makerNote": null,
   "makerNoteEn": null,
   "country": null,
@@ -8081,7 +8140,8 @@
   "links": [],
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://hackertv.org"
  },
  {
   "id": "calquio",
@@ -8616,7 +8676,7 @@
   "category": "게임",
   "oneLiner": "시험 기간에 우리 학교를 3D로 부수는 웹게임",
   "oneLinerEn": "A browser game for flattening your own campus during exam week",
-  "maker": null,
+  "maker": "HongCM",
   "makerNote": "컴퓨터를 전공하는 대학생",
   "makerNoteEn": "A computer science student",
   "aiTools": [
@@ -8698,7 +8758,9 @@
   "links": [],
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://smash-univ.app",
+  "makerUrl": "https://x.com/Hong_Iron_DEV"
  },
  {
   "id": "oh-my-opencode",
@@ -8712,7 +8774,7 @@
   "category": "도구",
   "oneLiner": "여러 AI를 한 팀처럼 부리는 코딩 도구",
   "oneLinerEn": "A coding add-on that runs several AI models as one team",
-  "maker": null,
+  "maker": "Sisyphus Labs",
   "makerNote": "퇴근 뒤에 혼자 만든 개발자",
   "makerNoteEn": "A developer working alone after hours",
   "aiTools": [],
@@ -8795,7 +8857,9 @@
   "links": [],
   "use": [
    "pc"
-  ]
+  ],
+  "makerSource": "https://omo.dev",
+  "makerUrl": "https://x.com/justsisyphus"
  },
  {
   "id": "one-in-8-billion",
@@ -8809,7 +8873,7 @@
   "category": "게임",
   "oneLiner": "오늘 태어난 아기 한 명으로 평생을 살아 보는 게임",
   "oneLinerEn": "Be born at random somewhere on Earth and live that life to the end",
-  "maker": null,
+  "maker": "진휘어스",
   "makerNote": "가명으로 활동하는 1인 제작자",
   "makerNoteEn": "A solo maker who uses a pseudonym",
   "aiTools": [
@@ -8905,7 +8969,8 @@
   ],
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://1in8b.life/ko/about/"
  },
  {
   "id": "haru-ilru",
@@ -9121,7 +9186,7 @@
   "category": "게임",
   "oneLiner": "해고된 회사원이 연탄불 포장마차로 다시 일어서는 게임",
   "oneLinerEn": "An idle game about a laid-off office worker who starts again with a street-food stall",
-  "maker": null,
+  "maker": "Stairs Studio",
   "makerNote": "게임은 처음인 서비스 개발자",
   "makerNoteEn": "An app developer new to games",
   "aiTools": [],
@@ -9209,7 +9274,9 @@
   "use": [
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://www.stairs-studio.com/",
+  "makerUrl": "https://www.stairs-studio.com/"
  },
  {
   "id": "smash-the-office",
@@ -9296,7 +9363,7 @@
   "category": "도구",
   "oneLiner": "포토샵 파일을 여는 무료 사진 편집기",
   "oneLinerEn": "A free photo editor that opens Photoshop files",
-  "maker": null,
+  "maker": "SLOHERO",
   "makerNote": "개발을 전공하지 않은 개인 제작자",
   "makerNoteEn": "A solo maker without developer training",
   "aiTools": [
@@ -9355,7 +9422,9 @@
   "links": [],
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://slohero.com/photoshot/",
+  "makerUrl": "https://slohero.com/"
  },
  {
   "id": "ieum-office",
@@ -9537,7 +9606,7 @@
   "category": "게임",
   "oneLiner": "‘닫힘’ 버튼 하나로 괴물을 막는 무료 공포 게임",
   "oneLinerEn": "A free horror game with one control: the close-door button",
-  "maker": null,
+  "maker": "Hirako",
   "makerNote": "게임 회사를 떠나 돌봄 일을 하는 제작자",
   "makerNoteEn": "A former game developer who now works as a carer",
   "aiTools": [],
@@ -9628,7 +9697,9 @@
   ],
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://tesaguridesu.com/pages/about",
+  "makerUrl": "https://x.com/hirakogames"
  },
  {
   "id": "tissue-rush",
@@ -9642,7 +9713,7 @@
   "category": "게임",
   "oneLiner": "역 앞에서 휴지를 나눠 주는 짧은 게임",
   "oneLinerEn": "A quick game about handing out tissues at a station",
-  "maker": null,
+  "maker": "Hirako",
   "makerNote": "게임 회사를 떠나 돌봄 일을 하는 제작자",
   "makerNoteEn": "A former game developer who now works as a carer",
   "aiTools": [
@@ -9712,7 +9783,9 @@
   ],
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://tesaguridesu.com/pages/about",
+  "makerUrl": "https://x.com/hirakogames"
  },
  {
   "id": "twenty-and-oh",
@@ -9726,7 +9799,7 @@
   "category": "게임",
   "oneLiner": "시대별 선수를 뽑아 전승에 도전하는 미식축구 게임",
   "oneLinerEn": "Draft American football players from any era and chase a perfect season",
-  "maker": null,
+  "maker": "Gamerank",
   "makerNote": "낮에는 회사에 다니는 소프트웨어 개발자",
   "makerNoteEn": "A software engineer with a day job",
   "aiTools": [
@@ -9841,7 +9914,8 @@
    "web",
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://www.20-0.com/about"
  },
  {
   "id": "bitchat",
@@ -10753,7 +10827,7 @@
   "category": "게임",
   "oneLiner": "선을 피하며 끝까지 살아남는 여럿이 하는 게임",
   "oneLinerEn": "A multiplayer game about not hitting anyone’s line",
-  "maker": null,
+  "maker": "Klikk AS",
   "makerNote": "프로그래밍을 처음 해 본 회계사",
   "makerNoteEn": "An accountant with no programming experience",
   "aiTools": [
@@ -10862,7 +10936,8 @@
    "web",
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://curveclash.com"
  },
  {
   "id": "terafree",
@@ -10876,7 +10951,7 @@
   "category": "도구",
   "oneLiner": "아이폰에 쌓인 사진과 영상을 줄여 주는 앱",
   "oneLinerEn": "Frees up space by shrinking photos and videos on an iPhone",
-  "maker": null,
+  "maker": "Ponsold Holding GmbH",
   "makerNote": "개발자가 아닌 창업자",
   "makerNoteEn": "A founder who is not a developer",
   "aiTools": [],
@@ -10948,7 +11023,8 @@
   "links": [],
   "use": [
    "iphone"
-  ]
+  ],
+  "makerSource": "https://terafree.app/en/"
  },
  {
   "id": "sphinx-riddle",
@@ -11244,7 +11320,7 @@
   "category": "게임",
   "oneLiner": "주사위 보드게임과 카드 모험을 섞은 스팀 게임",
   "oneLinerEn": "A board game crossed with a card-based dungeon adventure",
-  "maker": null,
+  "maker": "Yoigoshi Studio",
   "makerNote": "게임을 처음 만든 사람",
   "makerNoteEn": "A first-time game maker",
   "aiTools": [
@@ -11313,7 +11389,9 @@
   ],
   "use": [
    "pc"
-  ]
+  ],
+  "makerSource": "https://store.steampowered.com/app/4465120",
+  "makerUrl": "https://store.steampowered.com/developer/yoigoshi-studio"
  },
  {
   "id": "firefield",
@@ -11327,7 +11405,7 @@
   "category": "게임",
   "oneLiner": "사람이 쓴 코드가 한 줄도 없다는 액션 게임",
   "oneLinerEn": "An action RPG whose maker says no human wrote a line of code",
-  "maker": null,
+  "maker": "Robe of Fire",
   "makerNote": "보디빌더 출신 제작자",
   "makerNoteEn": "A former bodybuilder",
   "aiTools": [
@@ -11392,7 +11470,9 @@
   ],
   "use": [
    "pc"
-  ]
+  ],
+  "makerSource": "https://store.steampowered.com/app/4527100",
+  "makerUrl": "https://store.steampowered.com/developer/RobeofFire"
  },
  {
   "id": "truffle-music",
@@ -11485,7 +11565,7 @@
   "category": "기타",
   "oneLiner": "불안을 다루는 법을 15일 동안 연습하는 앱",
   "oneLinerEn": "A 15-day course for handling anxiety",
-  "maker": null,
+  "maker": "Curious Humans LLC",
   "makerNote": "코드를 써 본 적 없는 제작자",
   "makerNoteEn": "A maker who had never written code",
   "aiTools": [
@@ -11565,7 +11645,9 @@
   "use": [
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://apps.apple.com/us/app/id6639612800",
+  "makerUrl": "https://apps.apple.com/us/developer/curious-humans-llc/id1763209092"
  },
  {
   "id": "wave-ai",
@@ -11579,7 +11661,7 @@
   "category": "도구",
   "oneLiner": "회의와 통화를 녹음해 요약해 주는 앱",
   "oneLinerEn": "Records meetings and calls, then writes the notes",
-  "maker": null,
+  "maker": "Mohrer Associates LLC",
   "makerNote": "개발자가 아닌 1인 창업자",
   "makerNoteEn": "A solo founder who is not a developer",
   "aiTools": [
@@ -11674,7 +11756,9 @@
    "web",
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://apps.apple.com/us/app/id6451491556",
+  "makerUrl": "https://apps.apple.com/us/developer/mohrer-associates-llc/id1698529821"
  },
  {
   "id": "soccer-player-sim",
@@ -11688,7 +11772,7 @@
   "category": "게임",
   "oneLiner": "열일곱 살 유스 선수를 은퇴까지 키우는 축구 게임",
   "oneLinerEn": "Guide one footballer from academy kid to retirement",
-  "maker": null,
+  "maker": "YT Lab",
   "makerNote": "본업이 따로 있는 비개발자",
   "makerNoteEn": "Not a developer, with a separate day job",
   "aiTools": [
@@ -11788,7 +11872,9 @@
    "web",
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://ytlab.site/soccer-career/en/",
+  "makerUrl": "https://ytlab.site/"
  },
  {
   "id": "online-jjimjilbang",
@@ -12470,7 +12556,7 @@
   "category": "게임",
   "oneLiner": "용병을 모아 999층 탑에 보내는 게임",
   "oneLinerEn": "Run a mercenary guild and send it up a 999-floor tower",
-  "maker": null,
+  "maker": "givepro",
   "makerNote": "게임 개발을 배운 적 없는 경력 개발자",
   "makerNoteEn": "An experienced developer with no game training",
   "aiTools": [
@@ -12565,7 +12651,9 @@
   "use": [
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://tower-mercenaries-support.vercel.app/",
+  "makerUrl": "https://www.youtube.com/@givepro_dev"
  },
  {
   "id": "dspot-discount-codes",
@@ -12579,7 +12667,7 @@
   "category": "지도·생활",
   "oneLiner": "여행과 직구 할인코드를 모아 보여 주는 미니앱",
   "oneLinerEn": "Discount codes for travel and shopping, inside the Toss app",
-  "maker": null,
+  "maker": "포트밸류",
   "makerNote": "개발자가 아닌 창업자 두 명",
   "makerNoteEn": "Two founders who are not developers",
   "aiTools": [
@@ -12660,7 +12748,8 @@
   "caveatEn": "The website has run since 2019. The version confirmed as built with AI is the Toss mini app.",
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://www.discountspot.co.kr/about/"
  },
  {
   "id": "lagos-life",
@@ -12784,7 +12873,7 @@
   "category": "게임",
   "oneLiner": "라고스의 노란 버스를 모는 달리기 게임",
   "oneLinerEn": "Drive a yellow Lagos minibus and dodge the traffic",
-  "maker": null,
+  "maker": "Eureka Gaming Studios Limited",
   "makerNote": "프런트엔드 개발자",
   "makerNoteEn": "A front-end developer",
   "aiTools": [
@@ -12871,7 +12960,8 @@
   "caveatEn": "A first-month figure given by the maker and not checked by anyone outside.",
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://danforun.com/ad-terms.html"
  },
  {
   "id": "seats-movie",
@@ -12885,7 +12975,7 @@
   "category": "지도·생활",
   "oneLiner": "영화관 자리를 앉아 본 것처럼 3D로 보여 주는 서비스",
   "oneLinerEn": "See the screen from any cinema seat before you book",
-  "maker": null,
+  "maker": "PETAERA TECHNOLOGIES",
   "makerNote": "프로덕트 엔지니어",
   "makerNoteEn": "A product engineer",
   "aiTools": [
@@ -12983,7 +13073,8 @@
    "web",
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://play.google.com/store/apps/details?id=com.seats.movie"
  },
  {
   "id": "you-are-doing-okay",
@@ -13301,7 +13392,7 @@
   "category": "도구",
   "oneLiner": "사진과 문서를 암호로 잠가 두는 아이폰 앱",
   "oneLinerEn": "An encrypted iPhone vault for photos and documents",
-  "maker": null,
+  "maker": "Wraxle LLC",
   "makerNote": "아이폰 앱은 처음 만든 경력 개발자",
   "makerNoteEn": "A veteran engineer making his first iPhone app",
   "aiTools": [
@@ -13388,7 +13479,8 @@
   ],
   "use": [
    "iphone"
-  ]
+  ],
+  "makerSource": "https://vaultaire.app/"
  },
  {
   "id": "canary-songs",
@@ -13402,7 +13494,7 @@
   "category": "기타",
   "oneLiner": "좋아하는 노래로 외국어를 배우는 앱",
   "oneLinerEn": "Learn a language through the songs you love",
-  "maker": null,
+  "maker": "Laxir Corp",
   "makerNote": "개발자가 아닌 영상 크리에이터",
   "makerNoteEn": "A content creator who is not a developer",
   "aiTools": [
@@ -13503,7 +13595,9 @@
   "use": [
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://apps.apple.com/us/app/id6744040636",
+  "makerUrl": "https://apps.apple.com/us/developer/laxir-corp/id1533232223"
  },
  {
   "id": "coherence-breathwork",
@@ -13517,7 +13611,7 @@
   "category": "기타",
   "oneLiner": "화면을 보며 호흡을 맞추는 앱",
   "oneLinerEn": "Guided breathing with moving visuals",
-  "maker": null,
+  "maker": "Jack & Nick",
   "makerNote": "형제 두 사람",
   "makerNoteEn": "Two brothers",
   "aiTools": [
@@ -13620,7 +13714,8 @@
   ],
   "use": [
    "iphone"
-  ]
+  ],
+  "makerSource": "https://www.coherencebreath.com/"
  },
  {
   "id": "snag-free-stuff",
@@ -13634,7 +13729,7 @@
   "category": "지도·생활",
   "oneLiner": "가까운 곳의 공짜 물건을 찾아 주는 앱",
   "oneLinerEn": "Find free things being given away near you",
-  "maker": null,
+  "maker": "rotu.ai",
   "makerNote": "앱을 45개 넘게 만든 제작자와 작은 팀",
   "makerNoteEn": "A small team led by someone who has built over 45 apps",
   "aiTools": [
@@ -13735,7 +13830,9 @@
   "use": [
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://play.google.com/store/apps/details?id=com.improvement.snag",
+  "makerUrl": "https://play.google.com/store/apps/dev?id=7646713953927884232"
  },
  {
   "id": "toqui-pools",
@@ -14264,7 +14361,7 @@
   "category": "운세",
   "oneLiner": "생년월일로 보는 태국식 수호동물 테스트",
   "oneLinerEn": "A Thai-style birth chart test with 24 guardian animals",
-  "maker": null,
+  "maker": "프루퍼 주식회사",
   "makerNote": "현업 UX 리서처",
   "makerNoteEn": "A working UX researcher",
   "aiTools": [
@@ -14371,7 +14468,8 @@
   "caveatEn": "Both figures come from the makers. The maker speaks of two weeks, but the statistics screen shown in the course lists 1.2 million visitors over the last 90 days. There are several similar Thai astrology sites.",
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://horasat.sowonary.com/terms"
  },
  {
   "id": "ranggu-volleyball",
@@ -14492,7 +14590,7 @@
   "category": "쉼·놀이",
   "oneLiner": "여럿의 글과 사진을 모아 선물하는 온라인 전시",
   "oneLinerEn": "Turn friends' messages into an online exhibition as a gift",
-  "maker": null,
+  "maker": "코어베이스",
   "makerNote": "인테리어 일을 하던 1인 창업자",
   "makerNoteEn": "A solo founder from interior design",
   "aiTools": [],
@@ -14575,7 +14673,8 @@
   "caveatEn": "Toss counted this over one month, which includes the 19 days before the mini app opened.",
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://hansaramgift.com/terms"
  },
  {
   "id": "legend-smith",
@@ -14589,7 +14688,7 @@
   "category": "게임",
   "oneLiner": "망치질 세 번으로 용사의 검을 만드는 게임",
   "oneLinerEn": "Three hammer blows decide the hero's sword",
-  "maker": null,
+  "maker": "Patrick Games KR",
   "makerNote": "조선소와 식당에서 일하던 비개발자",
   "makerNoteEn": "A former shipyard and restaurant worker",
   "aiTools": [
@@ -14717,7 +14816,9 @@
   ],
   "use": [
    "android"
-  ]
+  ],
+  "makerSource": "https://play.google.com/store/apps/details?id=com.patrick.legendsmith",
+  "makerUrl": "https://play.google.com/store/apps/dev?id=7767593904453390018"
  },
  {
   "id": "easycut-shorts",
@@ -14731,7 +14832,7 @@
   "category": "도구",
   "oneLiner": "긴 영상을 넣으면 짧은 영상 초안을 만들어 줘요",
   "oneLinerEn": "Turns a long video into draft short clips",
-  "maker": null,
+  "maker": "아티룸",
   "makerNote": "1인 창업자",
   "makerNoteEn": "A solo founder",
   "aiTools": [],
@@ -14824,7 +14925,8 @@
   "caveatEn": "These are the company's own figures.",
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://www.easycut.co.kr/"
  },
  {
   "id": "zendi-fortune-chat",
@@ -14838,7 +14940,7 @@
   "category": "운세",
   "oneLiner": "사주와 연애 고민을 채팅으로 상담하는 앱",
   "oneLinerEn": "Chat with an AI about your birth chart and love life",
-  "maker": null,
+  "maker": "AboveTech Inc.",
   "makerNote": "여러 AI 서비스를 만들어 온 창업팀",
   "makerNoteEn": "A startup team that had built many AI products",
   "aiTools": [
@@ -14950,7 +15052,9 @@
   "use": [
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://play.google.com/store/apps/details?id=io.abovetech.zendi.app",
+  "makerUrl": "https://play.google.com/store/apps/dev?id=5820940312534856947"
  },
  {
   "id": "wolyeongsa",
@@ -15273,7 +15377,7 @@
   "category": "쉼·놀이",
   "oneLiner": "질문에 답하면 일본 어디 출신인지 맞히는 게임",
   "oneLinerEn": "Answer quick questions and it guesses your home region",
-  "maker": null,
+  "maker": "N.K. Works",
   "makerNote": "혼자 게임을 만드는 개인 제작자",
   "makerNoteEn": "A solo maker of browser games",
   "aiTools": [
@@ -15358,7 +15462,8 @@
   "original": "出身地、当てます",
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://nkworks-games.com/about.html"
  },
  {
   "id": "tategaki-for-docs",
@@ -15475,7 +15580,7 @@
   "category": "지도·생활",
   "oneLiner": "빈 시간에 맞는 할 일을 골라 넣는 계획 앱",
   "oneLinerEn": "A planner that fits tasks into your free time",
-  "maker": null,
+  "maker": "MMS合同会社",
   "makerNote": "혼자 앱을 만드는 엔지니어",
   "makerNoteEn": "An engineer building alone",
   "aiTools": [
@@ -15589,7 +15694,8 @@
    "web",
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://any-planner.com/"
  },
  {
   "id": "shikaku-anki",
@@ -16127,7 +16233,7 @@
   "category": "정보",
   "oneLiner": "해커뉴스에서 언급된 책 모음",
   "oneLinerEn": "Books mentioned on Hacker News",
-  "maker": null,
+  "maker": "roansh",
   "aiTools": [
    "Claude"
   ],
@@ -16144,7 +16250,9 @@
   "checkedAt": "2026-12-25",
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://hackerbooks.org/about",
+  "makerUrl": "https://x.com/roansh_"
  },
  {
   "id": "cleanyourtv",
@@ -16214,7 +16322,7 @@
   "category": "게임",
   "oneLiner": "문방구 뽑기판처럼 칸을 뜯는 전략 게임",
   "oneLinerEn": "A strategy game played like a stationery-shop prize board",
-  "maker": null,
+  "maker": "송이스토어",
   "aiTools": [
    "Codex"
   ],
@@ -16246,7 +16354,9 @@
   "use": [
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://play.google.com/store/apps/details?id=com.songistore.abyssexpedition",
+  "makerUrl": "https://play.google.com/store/apps/dev?id=7664237752943118500"
  },
  {
   "id": "destiny-raising",
@@ -16258,7 +16368,7 @@
   "category": "운세",
   "oneLiner": "신년운세와 작명, 궁합을 풀어 주는 사주 앱",
   "oneLinerEn": "Korean fortune, naming and compatibility readings",
-  "maker": null,
+  "maker": "대운철학(Daeun Philosophy)",
   "aiTools": [
    "Claude Code"
   ],
@@ -16287,7 +16397,9 @@
   "checkedAt": "2026-12-25",
   "use": [
    "android"
-  ]
+  ],
+  "makerSource": "https://play.google.com/store/apps/details?id=kr.hanja.saju",
+  "makerUrl": "https://play.google.com/store/apps/developer?id=%EB%8C%80%EC%9A%B4%EC%B2%A0%ED%95%99%28Daeun+Philosophy%29"
  },
  {
   "id": "claw-spot",
@@ -16299,7 +16411,7 @@
   "category": "지도·생활",
   "oneLiner": "내 주변 인형뽑기 매장을 후기와 함께 찾는 지도",
   "oneLinerEn": "A map of claw machine arcades with reviews",
-  "maker": null,
+  "maker": "새순랩",
   "aiTools": [
    "Claude Code"
   ],
@@ -16328,7 +16440,9 @@
   "checkedAt": "2026-12-25",
   "use": [
    "android"
-  ]
+  ],
+  "makerSource": "https://play.google.com/store/apps/details?id=uk.clawspot.app",
+  "makerUrl": "https://play.google.com/store/apps/dev?id=6039046734297240736"
  },
  {
   "id": "kimtaja",
@@ -16340,7 +16454,7 @@
   "category": "쉼·놀이",
   "oneLiner": "도스 시절 화면으로 하는 무료 타자연습",
   "oneLinerEn": "Free typing practice with a 1990s DOS look",
-  "maker": null,
+  "maker": "공대오빠",
   "aiTools": [
    "Claude Code"
   ],
@@ -16357,7 +16471,8 @@
   "checkedAt": "2026-12-25",
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://kimtaja.com"
  },
  {
   "id": "jugeo-compass",
@@ -16399,7 +16514,7 @@
   "category": "게임",
   "oneLiner": "고3부터 은퇴까지 한 축구선수로 사는 게임",
   "oneLinerEn": "Live one footballer's career from high school to retirement",
-  "maker": null,
+  "maker": "Offside Lab",
   "aiTools": [
    "Claude Code"
   ],
@@ -16416,7 +16531,8 @@
   "checkedAt": "2026-12-25",
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://offside-lab.com/app/"
  },
  {
   "id": "ai-training-jobs",
@@ -16428,7 +16544,7 @@
   "category": "정보",
   "oneLiner": "AI를 가르치는 일자리를 시급과 함께 모은 곳",
   "oneLinerEn": "AI training jobs gathered with their hourly pay",
-  "maker": null,
+  "maker": "O-mega Enterprise, Inc.",
   "aiTools": [
    "Claude Code"
   ],
@@ -16446,7 +16562,8 @@
   "checkedAt": "2026-12-25",
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://aitraining.jobs"
  },
  {
   "id": "sowonbong",
@@ -16458,7 +16575,7 @@
   "category": "쉼·놀이",
   "oneLiner": "소원 한 줄을 적고 돌탑을 쌓는 산",
   "oneLinerEn": "Write a wish and add a stone to a shared cairn",
-  "maker": null,
+  "maker": "KIDEM",
   "aiTools": [
    "Claude Code"
   ],
@@ -16475,7 +16592,8 @@
   "checkedAt": "2026-12-25",
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://dol.kidem.kr"
  },
  {
   "id": "mugunghwa-3d",
@@ -16517,7 +16635,7 @@
   "category": "게임",
   "oneLiner": "낚시하고 사냥하는 아기자기한 온라인 RPG",
   "oneLinerEn": "A cute online fishing and hunting RPG",
-  "maker": null,
+  "maker": "UNDERLEAF",
   "aiTools": [
    "Cursor"
   ],
@@ -16534,7 +16652,8 @@
   "checkedAt": "2026-12-25",
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://fishingland.underleaf.kr"
  },
  {
   "id": "hackable",
@@ -16663,7 +16782,7 @@
   "category": "정보",
   "oneLiner": "전국 공항버스 시간표와 공항 이동 정보",
   "oneLinerEn": "Airport bus timetables and travel times across Korea",
-  "maker": null,
+  "maker": "westc",
   "aiTools": [
    "Codex",
    "Gemini CLI"
@@ -16682,7 +16801,8 @@
   "checkedAt": "2026-12-25",
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://airport.westcedu.com/"
  },
  {
   "id": "navidia-ev",
@@ -16723,7 +16843,7 @@
   "category": "게임",
   "oneLiner": "여럿이 먹고 먹히는 실시간 세포 전쟁",
   "oneLinerEn": "A real-time multiplayer cell battle",
-  "maker": null,
+  "maker": "WAGGLE GAMES",
   "aiTools": [
    "Claude Code",
    "Codex"
@@ -16741,7 +16861,9 @@
   "checkedAt": "2026-12-25",
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://waggle.games",
+  "makerUrl": "https://www.instagram.com/waggle.games"
  },
  {
   "id": "ody",
@@ -16872,7 +16994,7 @@
   "category": "게임",
   "oneLiner": "연산, 추리, 기억 문제를 모은 두뇌 게임",
   "oneLinerEn": "Small number, logic and memory puzzles",
-  "maker": null,
+  "maker": "onion_mania",
   "aiTools": [
    "Lovable"
   ],
@@ -16889,7 +17011,8 @@
   "checkedAt": "2026-12-25",
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://onion-brain.lovable.app"
  },
  {
   "id": "yukmok-king",
@@ -16988,7 +17111,7 @@
   "category": "쉼·놀이",
   "oneLiner": "끌어다 놓아 만드는 티어표",
   "oneLinerEn": "Drag-and-drop tier list maker",
-  "maker": null,
+  "maker": "@jaequery",
   "aiTools": [],
   "aiEvidence": {
    "level": "full",
@@ -17003,7 +17126,9 @@
   "checkedAt": "2026-12-25",
   "use": [
    "web"
-  ]
+  ],
+  "makerSource": "https://tierbuddy.com",
+  "makerUrl": "https://x.com/jaequery"
  },
  {
   "id": "agensi",
@@ -17075,7 +17200,7 @@
   "category": "게임",
   "oneLiner": "사진에 찍힌 귀신의 사연을 듣는 공포 게임",
   "oneLinerEn": "A horror game about ghosts caught in your photos",
-  "maker": null,
+  "maker": "alyduho.develop",
   "aiTools": [
    "Claude Code"
   ],
@@ -17106,7 +17231,9 @@
   "use": [
    "android",
    "iphone"
-  ]
+  ],
+  "makerSource": "https://play.google.com/store/apps/details?id=com.aly.GhostLens",
+  "makerUrl": "https://play.google.com/store/apps/developer?id=alyduho.develop"
  },
  {
   "id": "getbol-explorer-for-kids",

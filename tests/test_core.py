@@ -42,6 +42,14 @@ class Rules(unittest.TestCase):
         for broken in (dict(kind="site"), dict(addedAt=None), dict(launched="2026-02-30"), dict(launched="2027-03"), dict(closed="2025-13")):
             self.assertNotEqual(core.problems([service(**broken)], TODAY), [], broken)
 
+    def test_a_builder_account_is_never_named_as_the_maker(self):
+        good = {"maker": "Studio X", "makerSource": "https://x.example/about", "makerUrl": "https://x.example/"}
+        told = lambda **more: core.problems([service(**{**good, **more})], TODAY)  # noqa: E731
+        self.assertEqual(told(), [])
+        self.assertTrue(told(makerSource=None))
+        self.assertTrue(told(makerUrl="http://x.example/"))
+        self.assertTrue(told(aiEvidence={"level": "full", "url": "https://example.com", "label": "x"}))
+
     def test_store_links_must_be_on_the_store(self):
         for link in ("javascript:alert(1)", "https://apps.apple.com.evil.example/x", "file:///etc/passwd"):
             self.assertIn("ios link", " ".join(core.problems([service(stores={"ios": link})], TODAY)))

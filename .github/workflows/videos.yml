@@ -1,7 +1,6 @@
 name: video leads
+# Started by the weekly job on our PC (content_system.toplist.videos) when it needs fresh leads.
 on:
-  schedule:
-    - cron: "17 3 * * 0" # Sunday 12:17 in Seoul
   workflow_dispatch:
 permissions:
   contents: read
