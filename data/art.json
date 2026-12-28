@@ -124,13 +124,13 @@
   "playReleased": "2026-01-27"
  },
  "reincarnated-pitcher": {
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/bb/f2/3ebbf26d-773d-eca8-79a2-e2f13f8250bc/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/2c/24/382c24c4-7b6e-e2cb-8ae3-1d542ce3d4ba/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "shots": [
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/7d/9c/ed7d9c8f-89af-7612-9345-6755b37a4085/2.0.0-01.png/320x480bb.jpg",
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/85/36/19853631-cc31-26c4-979e-cf5c4b21af71/2.0.0-02.png/320x480bb.jpg",
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/54/d8/ec54d882-e5f7-bc07-4c82-51a3bfe82c77/2.0.0-03.png/320x480bb.jpg",
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/bb/d2/13bbd226-c598-dc9c-d371-34b5a0d4251e/2.0.0-04.png/320x480bb.jpg",
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/a1/13/dda113d4-bbcd-2972-bba8-0c9c7e7a0469/2.0.0-05.png/320x480bb.jpg"
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/55/e6/a255e693-1148-fc2b-4219-3f81bdadac37/2.0.0-01.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/ec/63/1eec6398-4618-b32c-1196-25506042614b/2.0.0-02.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/ae/33/afae3303-674f-38b3-4214-97661750acbc/2.0.0-03.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/b5/7f/d4b57f36-763e-23af-51ca-8268182d1692/2.0.0-04.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/21/00/fd210047-9f6c-a9e5-086e-679e3d53cb0e/2.0.0-05.png/320x480bb.jpg"
   ],
   "iosReleased": "2026-07-31",
   "playReleased": "2026-09-09"
@@ -504,7 +504,7 @@
   "playReleased": "2025-12-11"
  },
  "terafree": {
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/1b/7d/fd1b7d53-8082-0e4a-87fb-02ec73f8979e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/c5/a9/9dc5a9e6-26f4-a73f-f497-0c495e9cdc39/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "shots": [
    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3d/5d/54/3d5d5459-be16-8e70-3da0-bd10a1bc673f/i103_en_01_home.jpg/320x480bb.jpg",
    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/e5/0e/d5e50e3f-b8d5-230e-4995-8fcf9e140b1a/i103_en_02_videos.jpg/320x480bb.jpg",
@@ -550,13 +550,13 @@
   "playReleased": "2024-03-15"
  },
  "soccer-player-sim": {
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/75/71/7b7571b5-55ab-d44f-3edc-06e54f783b50/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/62/62/b46262a9-9fb2-b61c-e2d2-edb493fa05ec/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "shots": [
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/ff/e9/8fffe90b-70a6-1525-fbe8-7a27e9c552bc/ko_00xmas.png/320x480bb.jpg",
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bc/f7/dd/bcf7dd43-4831-70fc-c266-c49f23cb95c8/ko_01world.png/320x480bb.jpg",
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/3c/5d/1d3c5d85-2368-6b81-54b2-524c51a57dfe/ko_02retired.png/320x480bb.jpg",
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/3f/8d/533f8dae-6b63-3ef5-9989-e34bf1168c39/ko_03league.png/320x480bb.jpg",
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/c5/14/26c514d4-9586-1fb4-ee9d-f0b0d3e0633e/ko_04friendly.png/320x480bb.jpg"
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/6f/7d/576f7d28-3617-6f5d-8c92-ad7d218d824c/ko_00newyear.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/07/87/39078798-82d0-4c27-7314-cedaae822e9f/ko_01world.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/f5/f7/fdf5f7c2-fc00-3e19-b2ae-cf641e83b481/ko_02retired.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/ee/e0/2deee0a0-d941-15cb-1a1a-d75ff2ce5e5b/ko_03league.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/3d/d2/993dd2a3-14f7-3b04-b117-2691b4f85d75/ko_04friendly.png/320x480bb.jpg"
   ],
   "iosReleased": "2026-09-21",
   "playReleased": "2026-09-01"
