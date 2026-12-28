@@ -812,7 +812,7 @@ def record(s: dict, d: Site, p: Page) -> str:
             + (f'<section><h2>{t["questions"]}</h2><p class="note">{t["checked"].format(day=day(s["addedAt"], p.lang))}</p>{faq}</section>' if faq else "")
             + (f'<section><h2>{t["figures"]}</h2><div class="scroll"><table>{figs}</table></div></section>' if figs else "")
             + (f'<section><h2>{f'<a href="{shelf_}">' if shelf_ else ""}{t["near"].format(x=t["groups"][group_of(s)])}{"</a>" if shelf_ else ""}</h2>{grid(near[:4], d, p, app)}</section>' if near else "")
-            + f'<p class="note"><a href="{REPO}/issues/new?template=fix.yml&amp;page={SITE}s/{i}/">{t["fix"]}</a></p>'
+            + f'<p class="note"><a href="{REPO}/issues/new?template=fix.yml&amp;page={SITE}s/{i}/">{t["fix"]}</a> · <a href="mailto:dotconnects.lab@gmail.com?subject={i}">{t["mail"]}</a></p>'
             + f'<div class="bar">{out(target(s, app)[0], t["get" if app else "open"], p, extra=target(s, app)[1], name=name)}{after}</div></article>')
     share = f"share/{i}.jpg" if (OUT / "share" / f"{i}.jpg").exists() else "og.png"
     used = t["madewith"].format(tools=", ".join(core.tools(s))) if core.tools(s) else ""
