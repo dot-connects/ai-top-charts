@@ -325,6 +325,7 @@ def rows(key: str, d: Site, p: Page, limit: int | None = None) -> str:
     return f'<ol class="chart" data-chart="{key}" data-title="{esc(heading(key, d, p)[0])}">{body}</ol>'
 
 
+ALIASES = ["AI Top Charts", "AI 톱차트", "AI톱차트", "topcharts.dotconnects.kr"]      # other names a search engine may match to the home page
 KOREAN_TOOLS = {"Claude": "클로드", "Codex": "코덱스", "Cursor": "커서", "ChatGPT": "챗GPT 챗지피티", "Gemini": "제미나이", "Lovable": "러버블", "Suno": "수노"}
 
 
@@ -514,7 +515,8 @@ def with_page(name: str, d: Site, p: Page) -> str:
             body += f'<details class="rest"><summary>{p.t["rest"].format(n=len(web) - 24)}</summary>{grid(web[24:], d, p)}</details>'
     if app:
         body += f'<h2>{p.t["nav"]["apps"]}</h2>{grid(app, d, p, True)}'
-    return shell(p, d, f'{title} | {p.t["name"]}', note, body, data=[listing(title, members, p)])
+    said = f"{name}({KOREAN_TOOLS[name].split()[0]})" if p.lang == "ko" and name in KOREAN_TOOLS else name
+    return shell(p, d, f'{p.t["withtab"].format(tool=said, n=len(members))} | {p.t["name"]}', note, body, data=[listing(title, members, p)])
 
 
 # ---------- home ----------
@@ -633,7 +635,7 @@ def home(d: Site, p: Page) -> str:
     past = weeks(d)
     body += (f'<p class="all"><button type="button" data-lucky>{t["luckylong"]}</button></p><p class="note why">{t["ideas"]["why"]} {t["homenote"].format(**sizes)}'
              f'{f""" <a href="{p.link(week_path(past[0]))}">{t["pastweek"]}</a>""" if past else ""}</p>')
-    return shell(p, d, t["title"], t["desc"].format(**sizes), body, nav="sites", data=[{"@context": "https://schema.org", "@type": "WebSite", "name": t["name"], "url": SITE + ("en/" if p.lang == "en" else "")}])
+    return shell(p, d, t["title"], t["desc"].format(**sizes), body, nav="sites", data=[{"@context": "https://schema.org", "@type": "WebSite", "name": t["name"], "alternateName": [x for x in ALIASES if x != t["name"]], "url": SITE + ("en/" if p.lang == "en" else "")}])
 
 
 def week_page(monday: date, d: Site, p: Page) -> str:
