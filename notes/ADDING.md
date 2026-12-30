@@ -21,4 +21,5 @@ New entries come from an automatic pipeline kept outside this repo; its commits 
 - `closed`: the date we found it closed. Closed products leave every chart.
 - `launched`: only when a source gives it. Unknown dates never count as new.
 - `oldUrl`: set it when a product changes address, or the move is charted as a sudden rise.
+- `story`, `storyEn`: two or three plain sentences written only from what the product's own page shows. No usage figures, no maker's name; "you must sign up" only when the page says so. Leave it empty when the page cannot be read.
 - `aiEvidence.kind`: `built_by_ai`, `built_with_ai`, `tool_tag`, `badge` or `press`. It decides the words a visitor sees.
