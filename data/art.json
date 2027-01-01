@@ -100,7 +100,7 @@
   "iosReleased": "2026-09-03"
  },
  "seokgamoney": {
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/90/24/ee9024d8-c978-3d91-fadd-8da7f9c16ccb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/67/78/74677807-91cd-24bc-20dd-c64f90d1e119/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "shots": [
    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/48/ba/1248ba1d-b42f-350e-31c8-08a2ef75a899/1037_ko_APP_IPHONE_67_00_miniroom.png/320x480bb.jpg",
    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/9c/bf/ff9cbf23-74b3-d5ad-7a1e-98969cd442e0/6.9_2.png/320x480bb.jpg",
@@ -112,7 +112,7 @@
   "playReleased": "2026-08-12"
  },
  "trend-widget": {
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/b7/e3/bcb7e3f2-2713-eb0e-eef9-c279474ba5ae/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/5a/ab/d25aab89-d2e6-31fa-315d-351894bf96e7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "shots": [
    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/84/e9/fd84e952-dc89-39c3-9654-616a0174365e/screen11.png/320x480bb.jpg",
    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/1f/15/791f154c-3a7a-3555-2c48-a1590a394949/screen22.png/320x480bb.jpg",
@@ -441,7 +441,7 @@
   "playReleased": "2025-08-31"
  },
  "ieum-office": {
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/65/e4/c465e4fb-396c-082a-9064-430c96feb2ec/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/c4/3a/e2c43ab4-b081-3415-a766-7f5db47a0a0f/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
   "shots": [
    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/eb/3b/c8eb3b57-ece8-0a4e-4360-2b0c61d159e5/ieumoffice-v3-ko-ios69-1.png/320x480bb.jpg",
    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/ea/6d/b3ea6ddc-968f-c40d-2a42-23216023a01d/ieumoffice-v3-ko-ios69-2.png/320x480bb.jpg",
@@ -480,13 +480,13 @@
   "iosReleased": "2025-09-17"
  },
  "voicy": {
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/33/dc/fe33dc9e-e24b-3051-b0ca-4916d6a367f3/AppIcon-0-0-1x_U007emarketing-0-6-0-P3-85-220.png/512x512bb.jpg",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/18/c1/e318c101-b72d-d1d4-22bd-0e9ab0b7d950/AppIcon-0-0-1x_U007emarketing-0-6-0-P3-85-220.png/512x512bb.jpg",
   "shots": [
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/9e/ad/799ead7d-0342-c96a-3480-d779c61bc6da/Voicy_Apple-App-Store_01.jpg/320x480bb.jpg",
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/c4/10/adc4100d-d757-a069-1ddd-709fd143bf8b/Voicy_Apple-App-Store_07.jpg/320x480bb.jpg",
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/f4/76/bef476ac-c0e4-d51f-1874-fc058b239258/Voicy_Apple-App-Store_02.jpg/320x480bb.jpg",
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/2c/2d/342c2d87-2d64-5731-6bc2-7018ce6541e6/Voicy_Apple-App-Store_03.jpg/320x480bb.jpg",
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/26/20/1c26205d-8683-2ff3-7e22-e1f795c5091d/Voicy_Apple-App-Store_05.jpg/320x480bb.jpg"
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/a4/9f/0ba49fe1-22f3-fbca-eb78-56d85507aef2/01_email.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/92/ea/a992ea57-d4ef-1ce0-4b11-f37aefb69fe2/02_reviews.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/5c/da/915cda1d-f47d-904b-5541-00ffdb3fb140/03_every-app.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/c1/cc/0ac1cc9e-6877-7f0f-3465-6e9d46eb25f0/04_private.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/b6/71/37b671b1-96c9-10d5-ed72-dc1854073bd9/05_languages.jpg/320x480bb.jpg"
   ],
   "iosReleased": "2026-04-08",
   "playReleased": "2026-05-23"
@@ -550,13 +550,13 @@
   "playReleased": "2024-03-15"
  },
  "soccer-player-sim": {
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/62/62/b46262a9-9fb2-b61c-e2d2-edb493fa05ec/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/10/25/3a102547-ffd0-e205-e31a-b4d4eb4788c9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "shots": [
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/6f/7d/576f7d28-3617-6f5d-8c92-ad7d218d824c/ko_00newyear.png/320x480bb.jpg",
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/07/87/39078798-82d0-4c27-7314-cedaae822e9f/ko_01world.png/320x480bb.jpg",
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/f5/f7/fdf5f7c2-fc00-3e19-b2ae-cf641e83b481/ko_02retired.png/320x480bb.jpg",
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/ee/e0/2deee0a0-d941-15cb-1a1a-d75ff2ce5e5b/ko_03league.png/320x480bb.jpg",
-   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/3d/d2/993dd2a3-14f7-3b04-b117-2691b4f85d75/ko_04friendly.png/320x480bb.jpg"
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/32/00/f8320062-dd3a-d3a4-20ed-438324e2cea9/ko_00newyear.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/29/0c/39/290c3979-e5a0-2276-fa23-2efdfc1f97b8/ko_01world.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/b1/6c/92b16cd1-fdd8-7e06-5eaf-15cf23bb74fd/ko_02retired.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/a1/a4/d5a1a463-bb8e-12f5-b528-6c212a8543c0/ko_03league.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/3f/c9/253fc990-9c3d-5a2d-732f-dd26e1c43fae/ko_04friendly.png/320x480bb.jpg"
   ],
   "iosReleased": "2026-09-21",
   "playReleased": "2026-09-01"
@@ -585,7 +585,7 @@
   "iosReleased": "2026-11-18"
  },
  "vaultaire": {
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3c/9a/10/3c9a10e6-4a94-1506-fa41-9b031de7c4fc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/ab/b0/97abb069-3212-4422-342b-c048e555fe29/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "shots": [
    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/d0/87/b5d087f2-d648-b696-69e3-92748a008412/01-private-life.png/320x480bb.jpg",
    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/f9/69/1cf9699e-7ab7-3bbe-db46-e4d12eb569cd/02-share-your-phone.png/320x480bb.jpg",
@@ -658,7 +658,7 @@
   "playReleased": "2025-02-23"
  },
  "anyplanner": {
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/c4/b1/02c4b1ed-a606-fe68-1c8b-f45cd605cb49/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/7f/66/f97f66ec-e405-a509-e4b7-9621c2b7869d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "shots": [
    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/22/ef/9022ef5e-5d35-a256-4a52-f6efac5f6d36/anyplanner-simple-ja-01-capture.png/320x480bb.jpg",
    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/82/a4/de82a420-94cc-05d3-473b-5b78c4abd6da/anyplanner-simple-ja-02-timeline.png/320x480bb.jpg",
